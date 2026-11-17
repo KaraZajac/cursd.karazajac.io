@@ -92,10 +92,12 @@ const SERIES = {
     name: 'Ransomware leak-site victim posts', unit: 'victims posted per month', start: '2020-01',
     source: 'https://www.ransomware.live/',
     note: 'Victims published on ransomware groups\' leak sites each month, as tracked by ransomware.live (counts only; names are not stored). Leak-site posts undercount attacks (paid victims are not posted) and include some false claims; ransomware.live removes groups it judges unreliable.',
+    // ransomware.live's free API allows one request a minute per endpoint, so a routine run
+    // reads only the current and previous month, a minute apart.
     async month(p) {
       const [y, m] = p.split('-');
-      const d = await get(`https://api.ransomware.live/v2/victims/${y}/${m}`, { tries: 4, pause: 5000 });
-      await sleep(1500);
+      const d = await get(`https://api.ransomware.live/v2/victims/${y}/${m}`, { tries: 2, pause: 65000 });
+      await sleep(61000);
       return Array.isArray(d) ? d.length : null;
     },
   },

@@ -4,6 +4,18 @@ import { events, sectors, reviewed, services } from '../lib/data.js';
 import { WEIGHT, CUTS } from '../lib/analysis.js';
 import { fmtDate, fmtInt } from '../lib/format.js';
 const publishers = new Set(events.flatMap((e) => e.sources.map((s) => s.publisher)));
+// Verification results, one JSON line per checked record (research/verify/*.jsonl).
+const verifyFiles = import.meta.glob('../../research/verify/*.jsonl', { query: '?raw', import: 'default', eager: true });
+const checks = { outages: { n: 0, ok: 0, fix: 0, unsupported: 0 }, cyber: { n: 0, ok: 0, fix: 0, unsupported: 0 } };
+for (const [path, text] of Object.entries(verifyFiles)) {
+  const k = path.includes('/cyber-') ? 'cyber' : 'outages';
+  for (const line of String(text).split('\n')) {
+    if (!line.trim()) continue;
+    const r = JSON.parse(line);
+    checks[k].n++;
+    if (r.verdict in checks[k]) checks[k][r.verdict]++;
+  }
+}
 const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
 ---
 <Base title="Method" description="How CURSD builds its outage catalog, scores each period, and decides whether recent outages are normal, elevated, high or abnormal.">
@@ -104,7 +116,8 @@ const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
       outlet, a government or the victim reported it. Non-malicious failures stay in the outage catalog. Each event is rated on
       the same 2 to 5 scale (with cyber-specific examples in <a href="/data/cyber-brief.md">the cyber research brief</a>), scored the same
       way, and judged against the five years before it; the charts go back to 2006. When a cyber event caused an outage in the
-      outage catalog, the two records are linked.
+      outage catalog, the two records are linked. The two catalogs look at such an incident from different sides, so its
+      ratings can differ: the outage record rates how broad the downtime was, the cyber record how significant the attack was.
     </p>
 
     <h2>6. Measured activity</h2>
@@ -116,7 +129,29 @@ const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
       a month with many new CVEs is not a month of many attacks.
     </p>
 
-    <h2>7. What this can and cannot tell you</h2>
+    <h2>7. Checks before publishing</h2>
+    <p>
+      Every record was written from its sources by a researcher following the brief. A separate reader then checked
+      {' '}{fmtInt(checks.outages.n)} outage records (every 2026 outage rated 3 or higher, every 2021–2025 outage rated 4 or higher,
+      everything from the last 90 days, and a random sample) and {fmtInt(checks.cyber.n)} cyber records (every 2026 event rated 3 or
+      higher, every severity-5 event, everything from the last 90 days, and a random sample) against the pages they cite.
+    </p>
+    <ul>
+      <li>{fmtInt(checks.outages.ok + checks.cyber.ok)} were confirmed as written. {fmtInt(checks.outages.fix + checks.cyber.fix)} needed a
+        detail corrected, most often a duration counted to the wrong end point, an impact figure no cited page contained, or (for cyber
+        events) an attribution that came from a security firm or the attackers rather than a government or the victim. Every correction,
+        with the reason for it, is published in <a href="/data/corrections.json">corrections.json</a>.</li>
+      <li>{fmtInt(checks.outages.unsupported + checks.cyber.unsupported)} described something their sources did not support{checks.outages.unsupported + checks.cyber.unsupported ? '; those were removed' : ''}.</li>
+      <li>Seven national halts of critical systems rated 4 were raised to 5 so the scale is applied the same way everywhere.</li>
+      <li>Every source link was tested. News sites often refuse scripted requests, so "refused" is normal; links that no longer
+        existed were removed where the record had other sources.</li>
+    </ul>
+    <p>
+      The unchecked records were written by the same method, so expect a similar rate of small errors in their details. Attribution
+      in the cyber catalog is as reported in the sources, and the record says who made it.
+    </p>
+
+    <h2>8. What this can and cannot tell you</h2>
     <ul>
       <li><strong>It measures outages that were reported.</strong> A quiet outage at a big company and a loud one at a small company
         can look alike. Coverage is strongest for the United States, the United Kingdom and English-language news.</li>
@@ -128,7 +163,7 @@ const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
         refreshed every day; the catalog is updated by review, and the date is on every page.</li>
     </ul>
 
-    <h2>8. Updates and corrections</h2>
+    <h2>9. Updates and corrections</h2>
     <p>
       Everything is in the <a href="/data/">data files</a>, and each outage has its own id and sources. To correct an entry or
       suggest one, contact <a href="https://karazajac.io/about/">Kara Zajac</a>.

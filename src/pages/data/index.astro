@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ContextCards from '../../components/ContextCards.astro';
-import { events, reviewed, services, feeds, cyber, series } from '../../lib/data.js';
+import { events, reviewed, services, feeds, cyber, series, contextCyber } from '../../lib/data.js';
 import { fmtDate, fmtInt } from '../../lib/format.js';
 const pubs = new Map();
 for (const e of events) for (const s of e.sources) pubs.set(s.publisher, (pubs.get(s.publisher) ?? 0) + 1);
@@ -55,9 +55,9 @@ const FIELDS = [
         <p><a href="/data/indicators.json">indicators.json</a></p>
       </div>
       <div class="card">
-        <h3>Research brief</h3>
-        <p class="card-note">The written rules every sector's research followed.</p>
-        <p><a href="/data/research-brief.md">research-brief.md</a></p>
+        <h3>Research brief and corrections</h3>
+        <p class="card-note">The written rules every sector's research followed, and every correction made after checking.</p>
+        <p><a href="/data/research-brief.md">research-brief.md</a> · <a href="/data/corrections.json">corrections.json</a></p>
       </div>
     </div>
   </section>
@@ -82,6 +82,7 @@ const FIELDS = [
   </section>
 
   <ContextCards full />
+  <ContextCards full list={contextCyber} heading="Cyber figures" anchor="context-cyber" intro={`${contextCyber.length} series on cybercrime, ransomware, DDoS, breaches and vulnerabilities from agencies, regulators and security firms, each read at the source given. Many mix real growth with more reporting; the notes give each one's breaks in definition.`} />
 
   <section aria-labelledby="pubs-h">
     <h2 id="pubs-h" style="margin-bottom:0.8rem">Most-cited sources</h2>

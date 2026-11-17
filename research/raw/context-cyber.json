@@ -2977,6 +2977,18 @@
   "unit": "incidents",
   "values": [
    {
+    "period": "2016-10/2017-09",
+    "value": 35277,
+    "url": "https://web.archive.org/web/20190819214429id_/https://www.whitehouse.gov/wp-content/uploads/2019/08/FISMA-2018-Report-FINAL-to-post.pdf",
+    "note": "as stated in the FY2018 report ('a 12% decrease over the 35,277 incidents that agencies reported in FY 2017')"
+   },
+   {
+    "period": "2017-10/2018-09",
+    "value": 31107,
+    "url": "https://web.archive.org/web/20190819214429id_/https://www.whitehouse.gov/wp-content/uploads/2019/08/FISMA-2018-Report-FINAL-to-post.pdf",
+    "note": "'reported by Federal agencies, and validated with US-CERT, across nine attack vector categories'"
+   },
+   {
     "period": "2020-10/2021-09",
     "value": 32543,
     "url": "https://web.archive.org/web/20230504233609id_/https://www.whitehouse.gov/wp-content/uploads/2023/05/FY22-FISMA-Report.pdf",
@@ -2994,7 +3006,7 @@
    }
   ],
   "url": "https://web.archive.org/web/20240610165122id_/https://www.whitehouse.gov/wp-content/uploads/2024/06/FY23-FISMA-Report.pdf",
-  "notes": "Counts are dominated by low-priority incidents ('Improper Usage' was the largest attack vector in FY2023, and the FY2023 rise was 5,396 more 'Minor' incidents); changes in reporting guidance move the totals (the FY2022 report warns against 'drawing conclusions ... as agencies have adjusted to several new sets of reporting guidelines'). whitehouse.gov no longer serves these PDFs at their original paths, so they were read from Internet Archive captures (timestamps in the URLs). FISMA reports for other years were not found in this session (Wayback CDX searches timed out)."
+  "notes": "Counts are dominated by low-priority incidents ('Improper Usage' was the largest attack vector in FY2023, and the FY2023 rise was 5,396 more 'Minor' incidents); changes in reporting guidance move the totals (the FY2022 report warns against 'drawing conclusions ... as agencies have adjusted to several new sets of reporting guidelines'). whitehouse.gov no longer serves these PDFs at their original paths, so they were read from Internet Archive captures (timestamps in the URLs). Reports for FY2016, FY2019, FY2020 and FY2024 were not found in this session (Wayback CDX searches of whitehouse.gov upload folders often timed out)."
  },
  {
   "id": "us-federal-major-incidents-fisma",
@@ -3002,6 +3014,12 @@
   "title": "Major cybersecurity incidents declared by US federal agencies per fiscal year",
   "unit": "incidents",
   "values": [
+   {
+    "period": "2017-10/2018-09",
+    "value": 0,
+    "url": "https://web.archive.org/web/20190819214429id_/https://www.whitehouse.gov/wp-content/uploads/2019/08/FISMA-2018-Report-FINAL-to-post.pdf",
+    "note": "'FY 2018 marked the first year since the creation of the major incident designation that no incidents met the threshold'"
+   },
    {
     "period": "2021-10/2022-09",
     "value": 3,
@@ -3015,7 +3033,7 @@
    }
   ],
   "url": "https://web.archive.org/web/20240610165122id_/https://www.whitehouse.gov/wp-content/uploads/2024/06/FY23-FISMA-Report.pdf",
-  "notes": "'Major incident' follows OMB's definition for the year (M-22-05, M-23-03); small counts swing with single campaigns. whitehouse.gov no longer serves these PDFs at their original paths, so they were read from Internet Archive captures (timestamps in the URLs). FISMA reports for other years were not found in this session (Wayback CDX searches timed out)."
+  "notes": "'Major incident' follows OMB's definition for the year (M-22-05, M-23-03); small counts swing with single campaigns. whitehouse.gov no longer serves these PDFs at their original paths, so they were read from Internet Archive captures (timestamps in the URLs). Reports for FY2016, FY2019, FY2020 and FY2024 were not found in this session (Wayback CDX searches of whitehouse.gov upload folders often timed out)."
  },
  {
   "id": "emsisoft-us-public-sector-ransomware",
@@ -3315,5 +3333,120 @@
   ],
   "url": "https://efts.sec.gov/LATEST/search-index?q=%22Item%201.05%22&forms=8-K&dateRange=custom&startdt=2026-10-01&enddt=2026-11-16",
   "notes": "Agent's count via EDGAR full-text search (efts.sec.gov): for each month, 8-K filings matching \"Item 1.05\" or \"Material Cybersecurity Incidents\", kept only when EDGAR's item list for the filing includes 1.05, original 8-Ks only (amendments noted per month). Filers found include VF Corp and First American (Dec 2023), Microsoft and HPE (Jan 2024), UnitedHealth (Feb 2024) and AT&T (Jul 2024); Live Nation's May 2024 disclosure is tagged Item 8.01 and so is not counted. Item 1.05 is for incidents the company has judged material, so counts are small and exclude the many incidents disclosed in other ways. Ransomware.live's /8k page tracks 988 filings, apparently with a wider definition."
+ },
+ {
+  "id": "nvd-cves-published",
+  "publisher": "NIST National Vulnerability Database (NVD)",
+  "title": "CVE records published in the NVD per year (excluding rejected)",
+  "unit": "CVEs",
+  "values": [
+   {
+    "period": "2006",
+    "value": 6608,
+    "note": "including rejected CVEs: 6659"
+   },
+   {
+    "period": "2007",
+    "value": 6516,
+    "note": "including rejected CVEs: 6596"
+   },
+   {
+    "period": "2008",
+    "value": 5632,
+    "note": "including rejected CVEs: 5664"
+   },
+   {
+    "period": "2009",
+    "value": 5732,
+    "note": "including rejected CVEs: 5778"
+   },
+   {
+    "period": "2010",
+    "value": 4639,
+    "note": "including rejected CVEs: 4667"
+   },
+   {
+    "period": "2011",
+    "value": 4150,
+    "note": "including rejected CVEs: 4172"
+   },
+   {
+    "period": "2012",
+    "value": 5288,
+    "note": "including rejected CVEs: 5351"
+   },
+   {
+    "period": "2013",
+    "value": 5187,
+    "note": "including rejected CVEs: 5324"
+   },
+   {
+    "period": "2014",
+    "value": 7928,
+    "note": "including rejected CVEs: 8008"
+   },
+   {
+    "period": "2015",
+    "value": 6494,
+    "note": "including rejected CVEs: 6595"
+   },
+   {
+    "period": "2016",
+    "value": 6449,
+    "note": "including rejected CVEs: 6517"
+   },
+   {
+    "period": "2017",
+    "value": 14642,
+    "note": "including rejected CVEs: 18113"
+   },
+   {
+    "period": "2018",
+    "value": 16510,
+    "note": "including rejected CVEs: 18154"
+   },
+   {
+    "period": "2019",
+    "value": 17305,
+    "note": "including rejected CVEs: 18938"
+   },
+   {
+    "period": "2020",
+    "value": 18322,
+    "note": "including rejected CVEs: 19222"
+   },
+   {
+    "period": "2021",
+    "value": 20149,
+    "note": "including rejected CVEs: 21950"
+   },
+   {
+    "period": "2022",
+    "value": 25073,
+    "note": "including rejected CVEs: 26431"
+   },
+   {
+    "period": "2023",
+    "value": 28816,
+    "note": "including rejected CVEs: 30949"
+   },
+   {
+    "period": "2024",
+    "value": 39953,
+    "note": "including rejected CVEs: 40704"
+   },
+   {
+    "period": "2025",
+    "value": 48150,
+    "note": "including rejected CVEs: 49972"
+   },
+   {
+    "period": "2026",
+    "value": 98546,
+    "note": "to 17 Nov 2026; quarters [15152, 20688, 36952, 25754]; including rejected CVEs: 101236"
+   }
+  ],
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1&noRejected&pubStartDate=2026-07-01T00:00:00.000&pubEndDate=2026-09-30T23:59:59.999",
+  "notes": "Agent's count: totalResults of the NVD CVE API 2.0 for each calendar quarter (pubStartDate/pubEndDate, noRejected), summed per year; the URL shows the query for 2026-Q3 (36,952 CVEs). Counts by date published to the NVD, which can differ from the CVE ID year. This measures vulnerability disclosure, not attacks or outages; 2026 is about double 2025 and the reasons were not investigated here."
  }
 ]

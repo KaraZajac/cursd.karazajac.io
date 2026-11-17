@@ -11,4 +11,4 @@ export const KIND = {
 };
 export const KIND_LANES = Object.entries(KIND).map(([id, k]) => ({ id, short: k.short, name: k.label }));
 export const DISRUPTION = { outage: 'Took systems down', degraded: 'Partial disruption', possible: 'Could have disrupted' };
-export const ACTOR = { state: 'State-linked', criminal: 'Criminal', hacktivist: 'Hacktivist', insider: 'Insider', unknown: 'Unattributed' };
+export const ACTOR = { state: 'State-linked', criminal: 'Criminal group', hacktivist: 'Hacktivists', insider: 'Insider', unknown: 'Not attributed' };

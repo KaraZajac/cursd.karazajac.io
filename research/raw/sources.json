@@ -17,7 +17,7 @@
   "coverage": "All CVEs (CVE numbering began in 1999) to today.",
   "access": "open API",
   "terms": "Public; anonymous use is rate-limited (the API returned HTTP 429 after a few rapid calls); a free API key raises the limit. Date windows are limited to 120 days.",
-  "tested": "GET resultsPerPage=1 for Q1 2026 returned totalResults 16,255. Ran per-quarter counts for 2006-2026 with 7-second pauses; several 429s were retried. Results in context-cyber.json as nvd-cves-published (if the run finished; see notes).",
+  "tested": "GET resultsPerPage=1 for Q1 2026 returned totalResults 16,255. Ran per-quarter counts for 2006-2026 with 7-second pauses; several 429s were retried. Rerun with noRejected (rejected CVEs excluded): 6,608 CVEs in 2006, 6,449 in 2016, 14,642 in 2017, 48,150 in 2025 and 98,546 in 2026 to 17 Nov; in context-cyber.json as nvd-cves-published.",
   "recommend": "maybe",
   "notes": "Measures vulnerability disclosure volume (driven by CVE numbering authorities), not attacks or outages. Useful as background for 'is patch pressure unusual', not as an incident measure."
  },

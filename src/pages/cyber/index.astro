@@ -5,7 +5,8 @@ import RollingChart from '../../components/RollingChart.astro';
 import YearBars from '../../components/YearBars.astro';
 import Timeline from '../../components/Timeline.astro';
 import SeriesCard from '../../components/SeriesCard.astro';
-import { cyber, cyberReviewed, series, sectorById } from '../../lib/data.js';
+import PublishedCard from '../../components/PublishedCard.astro';
+import { cyber, cyberReviewed, series, sectorById, contextCyber } from '../../lib/data.js';
 import { assessEvents, annual, poissonTrend, LEVELS } from '../../lib/analysis.js';
 import { KIND, KIND_LANES, DISRUPTION, ACTOR } from '../../lib/cyber.js';
 import { fmtDate, fmtMonth, fmtNum, fmtPct, plural, SEVERITY } from '../../lib/format.js';
@@ -35,7 +36,10 @@ const answer = {
   high: 'Not quite. The last 30 days were busier than 95% of 30-day stretches in the past five years.',
   abnormal: 'No. The last 30 days were busier than 99% of 30-day stretches in the past five years.',
 }[lv.id];
-const recent = a90 ? [...a90.events].sort((a, b) => (a.date < b.date ? 1 : -1)) : [];
+const recent90 = a90 ? [...a90.events].sort((a, b) => (a.date < b.date ? 1 : -1)) : [];
+const recent = recent90.filter((e) => e.severity >= 3);
+const recentModerate = recent90.length - recent.length;
+const pub = Object.fromEntries((Array.isArray(contextCyber) ? contextCyber : []).map((x) => [x.id, x]));
 ---
 <Base title="Cyber events" description="Twenty years of major cyberattacks, compromises and mass exploitation that caused or could have caused disruption, scored so the latest can be judged against the past.">
   <section class="hero">
@@ -64,7 +68,7 @@ const recent = a90 ? [...a90.events].sort((a, b) => (a.date < b.date ? 1 : -1)) 
   {have && (
     <>
       <section aria-labelledby="recent-h">
-        <h2 id="recent-h" style="margin-bottom:0.8rem">The last 90 days</h2>
+        <div class="section-head"><div><h2 id="recent-h">The last 90 days</h2><p>Events rated 3 or higher, newest first.{recentModerate > 0 && <> Plus {recentModerate} moderate (severity 2) events in <a href="/cyber/events/">the full table</a>.</>}</p></div></div>
         {recent.length ? (
           <ul class="event-list">
             {recent.map((e) => (
@@ -127,6 +131,23 @@ const recent = a90 ? [...a90.events].sort((a, b) => (a.date < b.date ? 1 : -1)) 
       <SeriesCard s={series['hn-outage']} title="Outages on Hacker News" note="Stories with 100+ points about outages: what reached tech news." />
     </div>
   </section>
+
+  {Object.keys(pub).length > 0 && (
+    <section aria-labelledby="published-h">
+      <div class="section-head"><div><h2 id="published-h">What agencies and the industry count</h2><p>Published yearly and quarterly figures, read at the source. Most mix real growth with more reporting, so compare a period with its recent past. <a href="/data/#context-cyber">All {Object.keys(pub).length} series with notes</a>.</p></div></div>
+      <div class="svc-grid">
+        <PublishedCard s={pub['ico-cyber-breach-reports']} title="UK cyber breach reports (ICO)" judge note="Reports to the UK data regulator, per quarter; the level compares the latest quarter with the ones before." />
+        <PublishedCard s={pub['ncsc-nationally-significant-incidents']} title="UK nationally significant incidents (NCSC)" note="Per NCSC annual review year (to August)." />
+        <PublishedCard s={pub['fbi-ic3-ransomware-complaints']} title="Ransomware complaints to the FBI" note="IC3 complaints; most ransomware is never reported." />
+        <PublishedCard s={pub['fbi-ic3-complaints']} title="All cybercrime complaints to the FBI" />
+        <PublishedCard s={pub['chainalysis-ransomware-payments']} title="Ransoms paid, US$ million (Chainalysis)" />
+        <PublishedCard s={pub['coveware-ransom-payment-rate']} title="Share of ransomware victims who paid (Coveware)" />
+        <PublishedCard s={pub['hhs-ocr-hacking-breaches']} title="US health-care hacking breaches (HHS)" note="Breaches of 500+ records reported to HHS as hacking/IT incidents; 2026 to date." />
+        <PublishedCard s={pub['cloudflare-network-layer-ddos-quarterly']} title="Network-layer DDoS attacks, millions (Cloudflare)" />
+        <PublishedCard s={pub['csis-significant-cyber-incidents']} title="Significant cyber incidents (CSIS list)" note="Entries per year on CSIS's running list, a cross-check on this catalog." />
+      </div>
+    </section>
+  )}
 
   {have && (
     <section aria-labelledby="all-h">

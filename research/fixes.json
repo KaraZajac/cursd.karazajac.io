@@ -45,6 +45,275 @@
   "2023-05-12-internet-provider-power-disruption-halts-hawaiian-airlines": {
    "severity": 3,
    "why": "About four hours with no flight dispatch (Simple Flying), which the scale rates 3; flagged by the fill-in pass."
+  },
+  "2016-01-26-ransomware-shuts-lincolnshire-county-council-it-for": {
+   "duration_h": 144,
+   "why": "Verification: SC Media (1 Feb 2016, via scworld.com redirect): ransomware deployed by a phishing email 'On 26th January', ~US$500 demand refused, systems 'down for almost a week', all services now restored. The Register (1 Feb): council shut everything down last week; 'as of Monday morning [1 Feb]... pretty close to normal'; 300 machines infected. Date, event and severity 2 are supported. 26 Jan to Monday 1 Feb is about six days, so ~144 h rather than 120 h (the record's own impact gives 26 Jan to 1 Feb). Neither source mentions libraries or bookings."
+  },
+  "2021-03-15-azure-ad-key-rotation-error-blocks-sign": {
+   "start_utc": "2021-03-15T19:00Z",
+   "duration_h": 7.5,
+   "why": "Verification: Outage, cause (key-rotation bug removed a signing key marked 'retain'), services and severity 4 are supported. Start: Microsoft's RCA quoted by BleepingComputer gives 'Between 19:00 UTC (approx) on March 15, 2021, and 09:25 UTC on March 16'; ZDNet (fetched with curl; WebFetch is blocked there) says the metadata changed 'around 3pm ET (the start of the outage)' = 19:00 UTC and rollback was around 5pm ET. The record's 20:40Z is ENow's time for when it noticed the issue. ENow: 'at ~2:30 am UTC... most services had recovered', impact 'largely mitigated' ~5:30 am, outage 'spanned over 9 hours'. 19:"
+  },
+  "2021-07-22-ransomware-attack-forces-transnet-to-declare-force": {
+   "duration_h": null,
+   "why": "Verification: Both URLs refuse WebFetch and curl (403); read via Wayback Machine copies of the same URLs. Bloomberg: force majeure at key container terminals 'due to disruptions caused by a July 22 cyberattack'. Moneyweb: force majeure notice of Monday 26 July for container terminals at Durban, Ngqura, Port Elizabeth and Cape Town; the event 'occurred on 22nd July 2021 and continues to persist'; manual loading and discharge; Durban handles over 60% of SA container traffic. Date, event and severity 4 are supported. Neither source (both 27 Jul) says when port operations were restored, so 144 h and 'restored a"
+  },
+  "2023-03-10-wells-fargo-glitch-hides-direct-deposits-and": {
+   "sources": [
+    {
+     "url": "https://www.nbcnews.com/business/business-news/wells-fargo-says-technical-issue-causing-customers-report-missing-depo-rcna74419",
+     "publisher": "NBC News",
+     "date": "2023-03-10"
+    }
+   ],
+   "why": "Verification: NBC News (10 Mar 2023) supports the record: some customers' direct deposits 'are not showing on their accounts', possibly 'incorrect balances or missing transactions', a 'technical issue' to be resolved 'no later than Saturday, March 11', fees refunded. The Fox Business article is about a different glitch: published 4 Aug 2023 (it says 'Twitter, now branded as X'), customers reporting missing deposits 'on Thursday' (3 Aug 2023), a 'limited number' affected. Remove it. Date, event and severity 2 hold, but the two-outlet test for severity 2 now rests on NBC alone until a second March 10 report i"
+  },
+  "2024-02-24-red-sea-cable-cuts-sever-seacom-aae": {
+   "severity": 2,
+   "why": "Verification: Cloudflare (29 Apr 2024), the only source: Seacom/Tata, AAE-1 and EIG cables damaged on 24 February 2024, believed cut by the Rubymar's anchor; 'Reports said' East African countries incl. Tanzania, Kenya, Uganda and Mozambique were affected, but 'no loss of traffic was observed across these countries in Cloudflare Radar'. Date and cables match. The source shows no user-visible outage, so severity 3 (broad outage, or a regional outage lasting many hours) is not supported; 2 is the floor. The summary's 'large share of Asia-Europe and East Africa traffic' rerouted is also not in the source. With"
+  },
+  "2024-06-19-blacksuit-ransomware-outage-at-cdk-global-cripples": {
+   "duration_h": null,
+   "why": "Verification: BleepingComputer (19 Jun 2024): CDK's data centres went offline 'at approximately 2 AM last night' after a cyberattack; platform 'used by over 15,000 car dealerships in North America', dealers back to 'paper and pencil'. (20 Jun): breach found Tuesday night (18 Jun), second incident 'late in the evening on June 19th', systems unavailable 'likely for several days'. (22 Jun): BlackSuit behind it, CDK negotiating for a decryptor. Date, event and severity 4 fit. All three sources predate recovery and none says when service returned, so 360 h and 'nearly all restored by 4 July' are unsourced; resto"
+  },
+  "2025-07-07-fire-at-telecom-egypts-ramses-exchange-disrupts": {
+   "duration_h": 72,
+   "why": "Verification: Cloudflare (28 Oct 2025): fire in a Telecom Egypt equipment room at the Ramses exchange on 7 July; traffic across Etisalat, Mobinil, Orange Egypt and Vodafone Egypt 'initially dropped at 14:30 UTC'; Etisalat recovered by 9 July, Vodafone and Mobinil by 10 July, Orange on 11 July; Telecom Egypt announced restoration on 10 July. Date, start and severity 4 fit. The record's 48 h counts only to the first carrier's recovery; most users (Telecom Egypt, Vodafone, Mobinil) had service back on 10 July, about 72 h after the start (the source gives dates, not times)."
+  },
+  "2026-02-18-youtube-home-page-subscriptions-and-shorts-fail": {
+   "duration_h": 2.5,
+   "why": "Verification: 9to5Google (17 Feb 2026): outage 'Starting at around 7:45pm ET' (00:45 UTC 18 Feb); homepage, subscriptions feed and Shorts failed; 'nearly 300,000 reports' on Downdetector; Google blamed its recommendations system. Mashable (fetched with curl; WebFetch blocked): issues from around 8:00 p.m. ET, and 'around 10:15 p.m. ET' YouTube's 'final update' said the issue was resolved and all platforms were 'back to normal'; Downdetector logged more than 1.6 million reports in 24 hours, about half from the US. Date, start, dd_peak and title fit. The sources give an end, so duration is ~2.5 h, not null. S"
+  },
+  "2026-04-20-japan-atc-flight-plan-system-glitch-halts": {
+   "title": "Japan ATC flight-plan system glitch disrupts Haneda and other airports; ~200 cancellations",
+   "summary": "A failure in the transport ministry's system for exchanging flight plans with airlines, from about 5:40 a.m. on 21 April (JST), left Haneda's air traffic control unable to receive airline data and caused about 200 domestic cancellations before a switch to a backup system resolved it around 10:50 a.m.",
+   "why": "Verification: Jiji via Adnkronos (21 Apr 2026): glitch 'around 5:40 a.m.' (20:40 UTC on 20 Apr) in the flight-plan system at the Fukuoka ACC; JAL cancelled 179 domestic flights and ANA 30, about 200 in all; about 30,000 people affected; internal failure, not a cyberattack; 'resolved at around 10:50 a.m. by switching to a backup system'. The second report: from about 6:50 a.m. Haneda's ATC system could not receive airline data (it says first detected at the Kobe ACC). Date, start, 5 h and severity 3 fit. Neither source says Haneda departures were halted (or for ~15 minutes), so the title's 'halts Haneda depa"
+  },
+  "2026-07-07-telstra-national-mobile-outage-cuts-coverage-eftpos": {
+   "duration_h": 11.5,
+   "why": "Verification: Guardian (8 Jul 2026, fetched with curl): outage 'began at 4.30am AEST' (18:30 UTC 7 Jul), 'all services restored by 4pm AEST'; ~25m mobile services; V/Line and NSW trains, EFTPOS (CBA, Tyro) and triple-zero calls hit (333 welfare checks). The Nightly (13 Jul): network went dark ~2am WA time, up to 25 million people incl. Aldi Mobile, Belong and Boost, 'It took about 12 hours for the network to repair 90 per cent of its issues', over 600 emergency calls failed. ACS (13 Jul): obsolete Symmetricom SyncServer S300 week-counter bug reset time to 2006; 639 triple-zero callers could not connect. Dat"
+  },
+  "2026-09-21-nats-prestwick-connectivity-fault-disrupts-flights-in": {
+   "title": "NATS Prestwick technical fault disrupts flights in Scotland and northern UK",
+   "cause": "unknown",
+   "why": "Verification: AP via BusinessDay (21 Sep 2026): Monday's fault at NATS's Prestwick centre, since fixed and unconnected to the 8 Sep software defect, cancelled 'at least 200' UK flights (Cirium); Ryanair said more than 25,000 of its passengers faced disruption; Manchester, Belfast International, Edinburgh and Belfast City worst hit. ITV (live site timed out; Wayback copy of the same URL, 14:08 UTC): 'The issue in our Prestwick centre is now fixed'; 'This morning's disruption'; northbound and Scottish departures delayed. Date, event and severity 3 fit. Neither source gives a cause (no 'connectivity' or networ"
+  },
+  "2016-07-20-data-centre-ups-failure-knocks-about-10": {
+   "start_utc": null,
+   "duration_h": null,
+   "why": "Verification: Date, cause (UPS power issue at Equinix's ex-Telecity LD8 site) and scale (BT: 'around 10 per cent' of customers' internet usage affected, BT and Plusnet) are supported; severity 2 fits a partial outage. Neither source gives the 07:55-08:17 BST window: Equinix said its power was 'restored within minutes', but Engadget (09:12 UTC) reported BT services still 'being restored' with engineers fixing remaining customers, and BT only declared it fixed by its 1pm update, so customer impact lasted well over 0.5 h from an unstated start. Duration and start time should be null. The Register says only tha"
+  },
+  "2021-02-24-federal-reserve-operational-error-takes-down-fedwire": {
+   "impact": "All Fed payment services disrupted from about 11:15am ET; Fedwire Funds, Fedwire Securities and National Settlement resumed around 2:45pm ET (~3.5 h); nearly all services unavailable or limited for about four hours; Fed extended submission windows by a few hours",
+   "why": "Verification: Date, 16:15Z start (CNBC: Fed aware of a problem around 11:15am ET), ~4 h duration (Modern Treasury: 'for about four hours ... nearly all Federal Reserve Bank Services were unavailable or significantly limited'), title and severity 4 are supported. Only the impact text is off: CNBC has Fedwire coming back around 2:45pm ET, i.e. ~3.5 h, not 2.5 h; and Modern Treasury describes next-day settlement only generically while saying its own customers' payments met deadlines after the Fed extended the window."
+  },
+  "2021-04-19-rogers-nationwide-wireless-outage-traced-to-ericsson": {
+   "impact": "Rogers wireless calls, SMS and data disrupted across Canada on Monday 19 April 2021; restored for the vast majority of customers by Monday evening",
+   "why": "Verification: Narcity (20 Apr 2021): a 'huge Rogers outage on Monday'; CTO Jorge Fernandes said services were restored across Canada by Monday evening and the root cause was a recent Ericsson software update; the embedded Rogers statement says 'Wireless calls, SMS and data services are now restored for the vast majority of our customers'. Date, title and summary are supported. The source gives no start time or duration, so 'for most of Monday' in impact is unsupported; severity 4 rests on the nationwide scope only (the only source is Narcity, not general national news)."
+  },
+  "2021-05-30-revil-ransomware-shuts-jbs-meat-plants-in": {
+   "impact": "All JBS US beef plants (almost a quarter of US beef supply) shut and pork and poultry output cut; slaughter halted across Australia and a large Canadian plant idled; USDA could not publish some meat prices; JBS said the vast majority of plants would be operating by 2 June",
+   "summary": "A REvil ransomware attack on the world's largest meat processor, detected on Sunday 30 May 2021, forced JBS to halt all its US beef plants and its Australian slaughter operations for about three days, raising food-supply concerns.",
+   "why": "Verification: Sources (read via the article JSON in Bloomberg's pages) support the date (JBS determined on Sunday 30 May it was attacked), REvil attribution, all US beef plants shut, Australian slaughter halted, and the 'vast majority' of plants operational by Wednesday 2 June (~72 h). Not in any cited source: '~7,000 Australian workers stood down' (BleepingComputer says only 'thousands') and the $11 million ransom payment, so those are removed. Severity 4 kept: the scale puts a single-company ransomware shutdown at 3, but here a quarter of US beef capacity and Australian meat processing stopped and the Whi"
+  },
+  "2021-07-02-kaseya-vsa-ransomware-attack-shuts-coop-swedens": {
+   "title": "Kaseya VSA ransomware attack shuts about 500 of Coop Sweden's 800 stores",
+   "impact": "Hundreds of businesses downstream of Kaseya VSA users encrypted (Huntress: about 200 by 3 July); Coop Sweden closed some 500 of its 800 stores after its tills and self-service checkouts stopped working",
+   "why": "Verification: BBC (3 Jul 2021): REvil's attack via Kaseya's VSA tool emerged on Friday 2 July; Coop Sweden, hit indirectly through a software provider, closed 'more than half of its 800 stores' (some 500) after its till and self-checkout payment system failed; Huntress counted about 200 businesses hit. Date, summary ('most of its 800 stores') and severity 4 fit, but the title's '800 stores' and impact's 'about 800 stores for nearly a week' overstate it; BBC gives no closure length. Reuters (401 to curl, refused by WebFetch) could not be read, so the 800-1,500 businesses, ~60 MSPs and NZ schools figures in i"
+  },
+  "2021-10-04-facebook-instagram-whatsapp-and-messenger-offline-worldwide": {
+   "duration_h": 6,
+   "impact": "About 3.5 billion users of Facebook, Instagram, WhatsApp and Messenger cut off for almost six hours; 10.6 million Downdetector problem reports worldwide; Meta's internal tools, email and staff passes also failed",
+   "summary": "A faulty maintenance command disconnected Meta's data centres from its backbone and its DNS servers withdrew from the internet, taking all Meta apps offline worldwide for almost six hours on 4 October 2021.",
+   "why": "Verification: Meta's post supports the cause (a backbone capacity command, an audit-tool bug, DNS servers withdrawing BGP routes). BBC: services down 'from about 16:00 GMT until around 22:00' Monday, 'almost six hours', 10.6 million Downdetector reports worldwide (a total, so dd_peak null is right), 3.5bn users. Neither readable source gives 22:45 UTC or 7 h, so duration should be ~6; the 15:39Z start is within rounding of BBC's 'about 16:00'. Date and severity 5 (a scale example) are right. Reuters returned 401."
+  },
+  "2022-07-01-kddi-au-network-failure-cuts-up-to": {
+   "impact": "up to 39.15 million lines and over 30.91 million users affected; emergency calls delayed (one maritime report by 5 h); 190 of Ogaki Kyoritsu Bank's 221 off-site ATMs down; Yamato and JR Freight systems disrupted; 288 AMeDAS weather stations had data gaps; connected cars offline; mostly restored on 4 July, full restoration declared 15:36 JST on 5 July",
+   "why": "Verification: All key fields check out: Wikipedia (ja) gives 01:35 JST 2 July (=16:35Z 1 July) to 15:36 JST 5 July, up to 39.15M lines and 30.91M+ users, cause a router replacement followed by a data inconsistency flooding VoLTE switches; Asahi: full restoration at 15:36 on the 5th after about 86 hours. Severity 5 fits. Only fix: the bank is 大垣共立銀行, Ogaki Kyoritsu Bank, not 'Daigaki Kyoritsu Bank'."
+  },
+  "2023-04-18-vendor-firewall-failure-triggers-southwest-nationwide-ground": {
+   "duration_h": null,
+   "why": "Verification: CNN (via ABC7) and AP (via ClickOnDetroit), 18 Apr 2023: 'early this morning, a vendor-supplied firewall went down and connection to some operational data was unexpectedly lost'; FAA nationwide ground stop for Southwest at the airline's request; AP quotes an analyst calling it 'a 17-minute ground stop'; Southwest tweeted at 11:35 a.m. that it had resumed; 1,728 flights (41%) delayed by late morning and 9 cancelled (AP later: more than half delayed, about a dozen cancelled). Title, summary and severity 3 fit. duration_h 1 matches neither the 17-minute ground stop nor the IT failure, which ran f"
+  },
+  "2023-10-14-equinix-cooling-fault-takes-down-dbs-and": {
+   "duration_h": null,
+   "why": "Verification: CNA: outage began about 3pm SGT on Saturday 14 Oct 2023 (07:00Z); at 10:10pm DBS said all ATMs were back but digital banking and PayLah! remained unavailable (still so at the 11pm update). The Register: Equinix cooling fault; full or partial unavailability of the two banks' apps for around two days; 810,000 failed log-ins and 2.5 million failed payment/ATM transactions; DBS's backup recovery failed on a network misconfiguration. CNA: MAS barred DBS from new acquisitions for six months. Date, title, impact and severity 4 are supported, but 7 h is only the ATM restoration; the main digital servi"
+  },
+  "2023-11-17-saeol-network-failure-halts-civil-document-issuance": {
+   "start_utc": null,
+   "summary": "From the morning of 17 November 2023 the Saeol network used by all South Korean local governments failed, halting certificate issuance nationwide for most of three days.",
+   "why": "Verification: Korea Times (Yonhap): Saeol went down on Friday morning 17 Nov 2023, followed by the Government24 portal, an 'unprecedented halt' to certificate issuance; Government24 back at 10 a.m. Saturday; PM Han apologised. Asia Economy: Saeol fully restored on the 19th, with on-site issuance normal from Monday 20th. Date, title, ~56 h (roughly) and severity 4 are supported. No source gives a clock time ('morning'), so the 00:00Z start and 'about 9 a.m.' are unsupported; deadline extensions are not mentioned either."
+  },
+  "2024-06-03-synnovis-ransomware-cripples-pathology-for-major-london": {
+   "severity": 3,
+   "why": "Verification: Facts all supported: Qilin attack on 3 June 2024 (Wikipedia, BleepingComputer); more than 800 planned operations and 700 outpatient appointments rearranged in week one at King's and Guy's and St Thomas'; O-type blood shortage; HIPAA Journal: 10,000+ appointments cancelled, blood tests at ~10% of normal, systems back to pre-attack levels only by late autumn 2024. Severity: the disruption was regional (two south-east London trusts and local GPs). The scale's level 4 requires a large share of users nationally or globally; level 3 covers 'a regional or partial outage lasting many hours' and 'a ran"
+  },
+  "2024-09-30-verizon-wireless-network-disruption-hits-customers-across": {
+   "start_utc": "2024-09-30T13:00Z",
+   "duration_h": 8,
+   "severity": 3,
+   "impact": "Verizon mobile customers in many US cities (Chicago, New York, Atlanta, Phoenix, Los Angeles and others) saw SOS and could not make or receive calls from about 09:00 ET; traffic back to normal about 17:15 ET, declared fully restored 19:18 ET; Cloudflare saw request volume down at most 9%",
+   "why": "Verification: Cloudflare Q3 2024: on Monday 30 Sep, 'initial reports of connectivity problems started around 09:00 ET (13:00 UTC)'; the ASN-level traffic dip was visible from ~15:00 UTC, bottomed at -9% at 17:45 UTC and returned to expected levels ~21:15 UTC; Verizon declared it fully restored at 23:18 UTC. So the start is 13:00Z and the outage lasted ~8 h to broad restoration, not 6 h from 15:00Z. Severity: Verizon said it affected 'some customers' and traffic fell at most 9%, so it was a partial outage lasting many hours, which the scale places at 3; level 4 needs a large share of users down."
+  },
+  "2026-02-19-ransomware-knocks-out-ummc-records-and-phones": {
+   "summary": "Mississippi's only academic medical centre lost its Epic records and many IT systems, including phones, to ransomware on 19 February 2026, closing its clinics statewide until 2 March (what UMMC called a nine-day ordeal) while hospitals worked on paper.",
+   "why": "Verification: BleepingComputer: UMMC (7 hospitals, 35 clinics) closed all clinics statewide on Thursday 19 Feb 2026 after ransomware took down many IT systems and Epic; outpatient surgeries and imaging cancelled; hospitals on downtime procedures (UMMC VC note, 20 Feb: paper documentation and orders). The 4 Mar article quotes a Monday (2 Mar) statement that clinics resumed normal operations 'following a nine-day ordeal' and phone lines were back. Date, title, 264 h (19 Feb to 2 Mar) and severity 3 fit. Only the summary's 'about nine working days' is wrong: clinics were shut about seven working days, and the"
+  },
+  "2026-03-03-fedach-goes-offline-overnight-delaying-direct-deposits": {
+   "impact": "ACH files due at 11:30pm ET on 2 March distributed about 8 hours late; payroll direct deposits, inbound transfers and returns delayed; FedACH application offline and Same Day ACH windows delayed on 3 March; briefly normal around 2pm ET, delayed again that afternoon, and processing normally from about 8:30pm ET on 3 March",
+   "why": "Verification: Check: FedACH distributed files ~8 h late (7:30am ET vs the usual 11:30pm ET); direct deposits delayed. Springbrook (09:28 PST, 3 Mar): 'The FedACH Services application is currently offline', same-day and future-dated windows delayed. Increase: delays first posted 04:23 UTC 3 Mar; 'now operating normally' at 18:59 UTC; delays again at 21:32 UTC; 'processing normally since around 8:30PM Eastern on 2026-03-03'. Date, 04:30Z start, 21 h and severity 3 (only status pages, no general news cited) fit. Fix: the renewed delays were on the afternoon of 3 March, not 'early on 4 March'."
+  },
+  "2026-06-02-claudeai-claude-code-and-api-hit-by": {
+   "duration_h": 4.7,
+   "impact": "Intermittent failures and slow responses across Claude.ai, Claude Code, Cowork and the API from about 06:00 UTC; Downdetector reports peaked at 09:48 UTC; fix deployed 10:42 UTC with some complaints after; Anthropic's 'fully restored' statement was published by The Register at 16:18 UTC; Vertex AI and Bedrock access unaffected",
+   "why": "Verification: The Register (2 Jun 2026): outage from around 06:00 UTC on Tuesday, the day after Anthropic filed for its IPO; status page said a fix was implemented by 10:42 UTC; Downdetector reports peaked at 09:48 UTC then fell; an update added at 16:18 UTC quotes Anthropic saying service 'has been fully restored' (intermittent issues or slower responses; Vertex AI and Bedrock unaffected). 16:18 UTC is the article's update time, not a restoration time, so the 10.3 h runs to a publication timestamp; the best-supported broad restoration is the 10:42 fix (~4.7 h, with some complaints after). Date, title and s"
+  },
+  "2026-08-06-minneapolis-en-route-centre-telecom-failure-grounds": {
+   "impact": "flights into, out of and through Minneapolis Center airspace (Minnesota and nine other states) held or diverted from about 2 p.m. to 4 p.m. CDT; average delay 205 minutes for affected flights; MSP delays still averaged 90 minutes that evening",
+   "why": "Verification: MPR News: telecommunication issues at the Minneapolis Air Route Traffic Control Center caused a ground stoppage from about 2 p.m. to 4 p.m. Thursday 6 Aug 2026 (19:00Z, ~2 h); FAA: services fully restored; Flightradar24 cited a 205-minute average delay. ABC7 (ABC News): flights to and from Minnesota and nine other Midwest states diverted or held; the facility covers 330,000 square miles; systems 'which included radar and ATC' came back online. Date, start, duration, title and severity 3 (regional, ~2 h) fit. Neither source mentions storms or national cancellations passing 1,000, so that clause"
+  },
+  "2026-11-10-westpac-app-online-banking-payidosko-and-card": {
+   "start_utc": "2026-11-10T04:32Z",
+   "duration_h": 8,
+   "impact": "Westpac, St George and Bank of Melbourne customers unable to pay at checkouts, transfer money or log in; Downdetector reports began 3:32pm AEDT and peaked 5:02pm; app, online banking, PayID and Osko still failing past 10pm; Westpac said services were available again with its update around 11:30pm AEDT",
+   "why": "Verification: YourLifeChoices: problems began appearing on tracking sites 'at exactly 3:32pm' on Tuesday 10 Nov (AEDT = 04:32Z), Downdetector peak 5:02pm; app, online portals, PayID and Osko failed, issues persisted past 10pm; Westpac's late update around 11:30pm, with its tweet 'Our services are now available'; technical glitch, not a cyberattack; St George and Bank of Melbourne also hit. So start is 04:32Z (not 'about 4pm'/05:00Z) and duration ~8 h (3:32pm to ~11:30pm), not 7. TokenPost dates the intermittent app/PayID problems to Tuesday 10 Nov, not the next day. Date, title and severity 3 (one large ban"
+  },
+  "2019-06-28-slack-connectivity-problems-for-hours-as-servers": {
+   "duration_h": 10,
+   "why": "Verification: Outage and date confirmed (worldwide, status page 10/10 services affected). Core6 says seven hours, but the Slack status updates quoted by BleepingComputer run from the first report at 2:54 PM GMT+3 (11:54 UTC) 28 Jun, through a renamed \"Outage - Many users unable to connect\" incident, to \"users able to connect after a refresh\" at 00:54 GMT+3 29 Jun (21:54 UTC), with full functionality only at 06:15 GMT+3 (03:15 UTC); TechCrunch at 1:26 PM PDT says Slack was down again for real. So about 10 h until broadly restored (15 h to full fix). Severity 3 stays (multi-hour outage of a major work app, te"
+  },
+  "2021-02-28-mizuho-data-migration-takes-80-of-its": {
+   "title": "Mizuho data migration takes about 80% of its ATMs offline, swallowing cards and passbooks",
+   "why": "Verification: Confirmed: failed time-deposit data migration on Sunday morning 28 Feb 2021; about 80% of Mizuho's 5,000+ ATMs offline, cards and passbooks swallowed, internet banking down for a time, most machines restored by Monday afternoon (~30 h, so duration ok); FSA cites it as the first of eight failures in Feb-Sep 2021 behind its business improvement orders. Severity 4 fits. But no cited source gives the number of cards: The Register says an unknown number; the 4,318/5,395 ATM and 5,244 card figures in impact are not in these sources either, so the title's 5,000+ cards is unsupported."
+  },
+  "2021-06-02-orange-software-bug-blocks-emergency-calls-15": {
+   "summary": "A software fault on Orange's interconnection call servers stopped many calls to France's emergency numbers for over seven hours; Orange published an internal inquiry and its CEO was called before a National Assembly committee.",
+   "why": "Verification: Siecle Digital confirms: on 2 June 2021 from 16:45 to midnight (CEST) about 3 million calls failed, 11,800 of them to emergency numbers (11% failure vs 3% normally); bug in partner-supplied call-server software handling VoIP/switched interconnection; at least five deaths. Date, start 14:45Z, 7.3 h and severity 4 fit. But the summary's \"government audits and a Senate inquiry\" is not in the source, which mentions Orange's internal inquiry and a National Assembly economic affairs committee hearing of the CEO on 16 June; the workaround numbers until 4 June and the 15/17/18/112 list are not in it e"
+  },
+  "2021-10-14-ntt-docomo-outage-disrupts-data-for-83": {
+   "duration_h": 29,
+   "why": "Verification: Japanese Wikipedia: outage from about 17:00 JST 14 Oct 2021 during an IoT server switchover, taxi e-payments and Uber Eats orders failed, impact later corrected to 8.3M+ data and 4.6M voice users (Kyodo). Date, start 08:00Z, title and severity 4 fit. But the end time is sourced: Nikkei (published 22:06 JST 15 Oct) says full recovery took until late night on the 15th, an unusually long outage, i.e. about 29 h from 17:00 JST on the 14th (to full recovery). The summary's \"end time is not sourced\" should go."
+  },
+  "2021-12-07-aws-us-east-1-network-congestion-disrupts": {
+   "title": "AWS us-east-1 network congestion disrupts Disney+, Netflix, Ring and Amazon deliveries",
+   "why": "Verification: AWS summary: automated scaling activity at 7:30 AM PST (15:30Z) on 7 Dec 2021 congested the devices linking the internal and main networks; network devices fully recovered 2:22 PM PST, API Gateway largely by 4:37 PM, EventBridge backlog until 6:40 PM PST, so 7 h fits. CNBC: began 10:30 a.m. ET; Disney+, Netflix, Ticketmaster, Roomba and Ring down; warehouse and delivery workers unable to scan packages for most of the day. Severity 5 fits. Minor: neither source mentions Alexa, so the title is fixed to name services the sources do."
+  },
+  "2024-02-22-att-nationwide-wireless-outage-after-faulty-network": {
+   "duration_h": 8,
+   "why": "Verification: AP (Tech Xplore): outages began about 3:30 a.m. ET 22 Feb 2024 and peaked around 73,000 Downdetector reports (dd_peak ok); no restoration time given. Cloudflare: interruptions from just before 04:00 ET with connectivity disrupted for approximately eight hours; AT&T blamed an incorrect process used while expanding its network. RCR: 70,000+ AT&T reports, phones in SOS, AT&T said about three-quarters of the network restored shortly after 11 a.m. ET. No cited source supports 11 h; the sources give about 8 h to broad restoration (full restoration later in the day is not in these sources). Severity"
+  },
+  "2024-04-18-ransomware-halts-synlab-italias-lab-testing-and": {
+   "severity": 3,
+   "why": "Verification: BleepingComputer (22 Apr 2024): attack in the early hours of 18 Apr; Synlab Italia suspended all medical diagnostic and testing services, lab analysis and sample collection until further notice across its 380 labs and medical centres, email down; only gradual partial restoration after four days, no recovery timeline. Date and description fit. Severity: the scale names \"a ransomware shutdown of one large company's operations\" as a level-3 example, and that is what this is (nationwide, multi-day, top trade press); the record gives no reason for 2 and rates comparable ransomware shutdowns (Bridge"
+  },
+  "2024-10-01-playstation-network-down-worldwide-for-about-seven": {
+   "duration_h": 8,
+   "title": "PlayStation Network down worldwide for about eight hours",
+   "why": "Verification: The Verge: outage started Monday night (US) 30 Sep 2024, sign-in, online play and network-dependent games failed on every PlayStation system, and the overall outage lasted around eight hours, largely resolved Tuesday morning. Cyber Daily (posted ~05:10 UTC 1 Oct): began about four hours earlier, Account Management, Gaming and Social, Video and Store down, no cause. Start ~01:00Z and severity 4 fit, but the only stated duration is about eight hours, not seven."
+  },
+  "2025-02-07-playstation-network-down-worldwide-for-almost-24": {
+   "dd_peak": 70000,
+   "why": "Verification: The Verge: outage began Friday evening 7 Feb 2025 (Sony status 7PM ET, Downdetector reports from ~6PM ET), all PSN services hit, restored the next day after almost a day; \"At the peak, Downdetector showed a bit fewer than 70,000 reports\", so dd_peak should not be null (just under 70,000). MobileSyrup (Ookla 2025 report): 3.9M reports worldwide, 1.6M in US and Canada, top outage of 2025 there (the record's \"US and Europe\" and \"offered compensation\" are not in these sources). Date, 24 h and severity 4 fit."
+  },
+  "2025-04-12-indias-upi-payment-network-fails-half-of": {
+   "title": "India's UPI degraded for five hours, with about half of payments failing for two",
+   "why": "Verification: Moneycontrol (read via archive.org copies of both cited URLs; live site blocks fetches), quoting NPCI's RCA: on 12 Apr 2025 the success rate fell to around 50% for about 2 hours and to around 80% for the next 3 hours, between 11.40 am and 4.40 pm IST, normal at 4.40 pm; banks flooding Check Transaction requests; longest outage in more than three years. Wikipedia agrees (over five hours, status-check limiter). Date, start 06:10Z, 5 h and severity 4 fit, but half of payments did not fail for five hours: the impact text (50% from 11:40 to 4:40, then 80% for three more hours) misreads the RCA, and"
+  },
+  "2025-11-28-cyrusone-data-centre-cooling-failure-halts-cme": {
+   "sources": [
+    {
+     "url": "https://www.fi-desk.com/cme-markets-down-as-data-centre-overheats/",
+     "publisher": "FI Desk",
+     "date": "2025-11-28"
+    },
+    {
+     "url": "https://finance.yahoo.com/news/frustration-confusion-ripple-across-markets-113939399.html",
+     "publisher": "Bloomberg via Yahoo Finance",
+     "date": "2025-11-28"
+    }
+   ],
+   "why": "Verification: FI Desk: CME Globex futures and options, EBS and BMD halted from 20:40 CT on 27 Nov 2025 (02:40Z 28 Nov), cause a cooling issue at CyrusOne data centres. Bloomberg (Yahoo URL now 404; read via archive.org copy): data-centre fault froze S&P 500, Treasury, oil and FX futures; EBS restored at 12 p.m. London after several hours; outage longer than CME's 2019 one. Date, title and severity 4 fit; 11 h is plausible but the Globex reopening time is not in the readable sources. The Investing.com source is a different event (\"CME Group stock falls after technical glitch halts trading\", published 25 Feb"
+  },
+  "2026-05-05-denic-dnssec-key-rollover-error-makes-de": {
+   "duration_h": 3.75,
+   "why": "Verification: Cloudflare: from roughly 19:30 UTC on 5 May 2026 DENIC published DNSSEC signatures that validating resolvers had to reject (SERVFAIL), during a routine key rollover; Cloudflare marked .de insecure on 1.1.1.1 at 22:17 UTC, ending impact for its own resolver only. The Q2 summary says validating resolvers worldwide returned SERVFAIL for .de until normal operation was restored at 23:15 UTC (01:15 local, 6 May): 3.75 h, not ~3. Date, start, title and severity 3 fit."
+  },
+  "2026-11-17-apple-account-sign-in-app-store-and": {
+   "cause": "change",
+   "cause_note": "Apple said an internal update caused the outages and that it was not a cyberattack",
+   "summary": "An internal Apple update broke Apple Account and iCloud sign-in on the morning of 17 November (Pacific time), taking down the App Store, Apple Music and other account-linked services for about two hours, followed by iCloud Mail and iCloud.com problems for some users; Apple said it was not a cyberattack.",
+   "why": "Verification: Re-fetched 20:49 UTC. MacRumors (9:47 am PST, update 1:10 p.m. ET), 9to5Mac (9:33 am PT) and TechCrunch (10:55 AM PST, updated 20:37 UTC): status page showed iCloud Account & Sign In issues for all users plus App Store, Apple Music and AppleCare on Device outages, developer outages for Accounts and App Store Connect, later iCloud Mail, iCloud.com, Apple School Manager, Schoolwork and VPP; sign-outs, failed activation, Apple Pay and retail problems. Date, title and severity 3 fit (keep 3: ~2 h, tech press; Bloomberg had Apple's statement, which leans toward 4 but not shown here). Now sourced: A"
+  },
+  "2023-01-01-air-traffic-management-centre-failure-closes-philippine": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. National airspace closed about 6 hours."
+  },
+  "2026-01-04-radio-frequency-collapse-halts-flights-across-greek": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. All Greek airports halted for several hours."
+  },
+  "2022-04-17-conti-ransomware-cripples-costa-ricas-tax-and": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. National tax and customs systems down for weeks; national emergency."
+  },
+  "2021-10-26-cyberattack-cripples-fuel-card-payments-at-irans": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. Fuel payments at most of the country's ~4,300 stations halted for days."
+  },
+  "2025-09-26-battery-fire-at-state-data-centre-halts": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. 647 national government systems offline for weeks."
+  },
+  "2023-06-25-bt-configuration-error-disrupts-uk-999-emergency": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. UK 999 call handling disrupted for 10.5 hours."
+  },
+  "2019-06-24-kpn-telephone-network-failure-makes-dutch-emergency": {
+   "severity": 5,
+   "why": "Consistency review after verification: the scale rates 'a whole country's critical service disrupted for roughly 4+ hours (or a nationwide halt of a critical system)' as 5, as for the FAA NOTAM failure and NATS 2023. Dutch emergency number 112 unreachable nationwide for 3.3 hours."
+  },
+  "2026-09-02-docmail-hybrid-mail-outage-halts-nhs-and": {
+   "impact": "Service used by more than 30,000 UK organisations (operator says over 75% of medical practices, plus NHS trusts such as Croydon Health Services) unavailable from 2 Sept and still down on 4 Sept; appointment reminders and council letters could go unsent",
+   "summary": "The Docmail hybrid-mail service, which its operator says more than 75% of UK medical practices use for patient letters, went offline on 2 September 2026 and was still down on day three while an external security review ran.",
+   "why": "Verification: The Register (4 Sep, updated 12:59 UTC): Docmail unavailable since start of business 2 Sep and still down on Friday, day three; CFH took it offline 'out of an abundance of caution' after an issue on an isolated server used by one client and was waiting for an external review. Date, title, cause, severity fine. But the source does not say Docmail sends 'most UK GP and many NHS trust letters': CFH claims over 75% of medical practices use it for bulk and patient mail, NHS trusts 'such as Croydon Health Services' are customers, and letters 'may go unsent'. Wording corrected."
+  },
+  "2026-09-08-chatgpt-image-generation-and-file-uploads-fail": {
+   "cause_note": "no cause given; OpenAI reported more failed Images API requests since its previous status update and was applying mitigations",
+   "why": "Verification: BleepingComputer (8 Sep, 12:28 PM): incident began 'more than an hour ago' with errors in ChatGPT image generation and the Images API, plus file-upload failures and hangs; hundreds of Downdetector reports; mitigations being applied, still ongoing. Date, title, summary, severity fine. The cause_note misreads OpenAI's 'increase in failed Images API requests after our last update': 'update' means OpenAI's previous status post, not a software update."
+  },
+  "2026-09-08-cyber-incident-takes-wyomings-hilltop-national-bank": {
+   "duration_h": 336,
+   "why": "Verification: Cowboy State Daily (9 Sep): online/mobile banking and phone problems from Tue 8 Sep, cyber incident found after midnight, bank and backups disconnected, debit capped at $1,000/day, scheduled payments not made. American Banker (15 Sep, paywalled summary): $1.14B bank a week without online or mobile banking. CSD (30 Sep): problems began 8 Sep; personal mobile banking back 21 Sep; all personal banking systems operational 22 Sep. 312 h runs to the mobile-banking return (one channel); broad restoration was 22 Sep, about 336 h. Sources call it 'Hilltop Bank'."
+  },
+  "2026-09-30-azure-gateway-servicing-fault-disrupts-expressroute-and": {
+   "title": "Azure gateway servicing fault disrupts ExpressRoute and network management in 33 regions",
+   "impact": "management operations failed intermittently for ExpressRoute, VPN and Application Gateways, Azure Firewall, Bastion and Virtual WAN; some ExpressRoute gateways and Azure VMware Solution lost connectivity temporarily; 33 regions, 20:30-02:15 UTC",
+   "summary": "Resumed gateway updates overloaded Azure's regional networking control plane, already slowed by an earlier change, causing management failures and temporary ExpressRoute and VMware connectivity loss across 33 regions for almost six hours; mostly management and hybrid links, so rated 2.",
+   "why": "Verification: Azure PIR 7Q30-010: 20:30 UTC 30 Sep to 02:15 UTC 1 Oct (5.75 h); management operations failed across ExpressRoute Gateway, Application Gateway, Firewall, Bastion, Virtual WAN and VPN Gateway; a subset of ExpressRoute gateways and Azure VMware Solution lost connectivity temporarily; cause: paused gateway updates resumed at once against a control plane slowed by an earlier change. Date, start, duration, cause, severity fine. But the PIR lists 33 affected regions; '18' was The Register's count 'at the time of writing', mid-incident. The Register also says affected VPN gateways mostly lost redund"
+  },
+  "2026-10-26-security-incident-shuts-unm-health-clinics-and": {
+   "title": "Security incident shuts UNM Health clinics for a day and diverts ambulances",
+   "summary": "UNM Health, which runs New Mexico's only Level 1 trauma center, diverted ambulances, stopped taking new patients from 12:30 to 2:30 p.m. and cancelled clinic appointments for the rest of the day after a security incident detected around 11 a.m. on 26 October 2026; operations were normal the next day.",
+   "why": "Verification: Security Affairs (5 Nov): on Mon 26 Oct UNM Health identified the threat around 11 a.m. (17:00Z MDT), diverted all ambulance traffic, cancelled appointments at 30+ clinics and suspended outpatient surgeries for the rest of the day, and stopped accepting new patients from 12:30 to 2:30 p.m.; restoration began that afternoon and hospitals, ambulance services and clinics were back to normal the next day; end-user devices hit, not core servers; criminal investigation. Date, start, ~24 h, severity fine. Fixes: 'diverts ambulances for a day' is not supported (the only stated window is 12:30-2:30 p.m"
+  },
+  "2026-10-30-abrigo-pulls-sageworks-lending-platform-used-by": {
+   "title": "Abrigo takes Sageworks lending platform offline over irregular activity",
+   "cause": "unknown",
+   "impact": "Sageworks (loan applications, credit analysis, portfolio monitoring) offline from about 11:25 a.m. ET on 30 October through the weekend; most functions back on 2 November except borrower-facing features; Abrigo serves more than 2,400 US community banks and credit unions",
+   "summary": "Fintech firm Abrigo shut down its Sageworks lending platform after detecting irregular activity, disrupting a loan-processing tool used by US community banks and credit unions for about three days; whether it was a breach was not disclosed. Rated 2: back-office software, no consumer payments affected.",
+   "why": "Verification: BleepingComputer (2 Nov): Abrigo disabled Sageworks at about 11:25 a.m. ET 30 Oct (15:25Z) after 'irregular activity'; outage continued through the weekend; on 2 Nov most functionality was restored except borrower-facing features; Online Portal Now, Sageworks Analyst and Sageworks API affected. Date, start, severity fine. But the 2,400 figure is Abrigo's total customer count ('serves more than 2,400 entities'), not Sageworks users, and the article says 'it is unclear if the outage was caused by a breach or a technical issue', so cause should be unknown per the brief."
+  },
+  "2026-11-02-second-refrigeration-hack-wave-hits-supermarkets-in": {
+   "cause_note": "attackers remotely raised fridge and freezer temperatures; an expert said the refrigeration control units sit directly on the public internet; unclaimed",
+   "impact": "Dozens of Delhaize stores in Belgium and Luxembourg, 15 Carrefour, 15 Intermarché and 5 Colruyt Spar stores in Belgium, plus stores in Sweden, Finland, Ireland and Estonia; up to 50°C in one store; food discarded",
+   "summary": "On 2 November attackers again remotely overheated supermarket fridges and freezers, this time in Belgium, Luxembourg, Sweden, Finland, Ireland and Estonia, and stores had to discard food; Ahold Delhaize said its stores were back to normal by the next day.",
+   "why": "Verification: CNBC (3 Nov): on Monday 2 Nov attackers remotely heated supermarket fridges and freezers: dozens of Delhaize stores in Belgium and Luxembourg (food discarded, since back to normal), 15 Carrefour and 15 of 153 Intermarché stores in Belgium, 5 Colruyt Spar stores, IKEA Mons, ICA (Sweden), Kesko (Finland), Supervalu (Ireland), One Selver (Estonia); second hit in a month after October's French attack. Date, countries, severity fine. Not in the source: 'no closures' / 'no stores closed'; 'losses far smaller than in October' was only Intermarché's comment on its own stores; and it does not say the s"
+  },
+  "2026-11-17-charles-schwab-website-shows-server-errors-during": {
+   "start_utc": "2026-11-17T14:55Z",
+   "duration_h": 0.7,
+   "why": "Verification: Yahoo/Business Insider (17 Nov): website showed an 'internal error or misconfiguration' page for some users on Tuesday; more than 1,400 Downdetector reports by 10:20 a.m. ET; working again around 10:38 a.m. ET; Schwab: 'brief webpage loading issue', trading, schwab.com/login and the app available. IBTimes AU: Downdetector reports began about 9:55 a.m. EST; Chase, Wells Fargo and BofA problems on Monday. Everything in the record is supported; the fix only fills start_utc and duration_h, which the sources give (about 14:55Z to 15:38Z, roughly 45 min)."
   }
  },
  "drop": {
@@ -54,5 +323,17 @@
   "2017-06-27-notpetya-wiper-paralyses-ukrainian-government-banks-and": "Duplicate of the commerce NotPetya record; one outage, counted once (its sectors are kept as 'also').",
   "2024-07-19-deltas-crew-tracking-system-collapses-after-crowdstrike": "Knock-on of the CrowdStrike outage of the same day, which is already counted in aviation; kept out so one failure is not scored twice."
  },
- "drop_sources": {}
+ "drop_sources": {
+  "https://finance.yahoo.com/news/frustration-confusion-ripple-across-markets-113939399.html": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://www.itiger.com/hant/news/2532702508": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://mainichi.jp/english/articles/20250429/p2g/00m/0bu/022000c": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://www.government.nl/latest/news/2020/06/25/response-to-inspectorates-report-on-unavailability-of-112": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://news.sophos.com/en-us/2018/11/29/microsofts-office-365-mfa-security-crashes-for-second-time/?amp=1": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://news.sophos.com/en-us/2018/07/27/nerves-jangled-by-new-ransomware-attack-on-shipping-giant": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://news.sophos.com/en-us/2017/11/07/googles-halloween-lock-out-caused-by-false-positive/?amp=1": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://www.internationalairportreview.com/news/38777/systems-crash-hits-five-major-airports/": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://www.bbc.com/news/business-40074751": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "https://www.local10.com/travel/2016/08/26/power-outage-temporarily-grounds-flights-at-south-florida-airports/": "Returned 404 on 2026-11-17; the outage has other working sources.",
+  "http://www.dallasnews.com/business/airline-industry/20160725-2300-canceled-flights-later-southwest-airlines-recovers-from-technical-outage.ece": "Returned 404 on 2026-11-17; the outage has other working sources."
+ }
 }

@@ -1,0 +1,308 @@
+{
+ "about": "Corrections applied by scripts/merge-cyber.mjs after the cyber research files are merged. Each says why.",
+ "fix": {
+  "2010-06-17-stuxnet-worm-sabotages-irans-natanz-uranium-enrichment": {
+   "actor": "not publicly attributed by any government; the New York Times reported in 2012, citing anonymous participants, that the US and Israel built it (operation Olympic Games)",
+   "actor_type": "unknown",
+   "why": "Verification: Date, impact and severity hold: Krebs says VirusBlokAda found the samples on 17 June 2010 and Microsoft issued a .lnk advisory on 16 July; the NYT (2012) says the last wave of attacks, weeks after the worm was detected, temporarily took out nearly 1,000 of 5,000 centrifuges at Natanz; CSIS (PDF list linked from the cited page) has only 'speculation that it was a government cyber weapon'. Sabotage/outage/5 fit. Actor fails the rule: the US-Israel attribution comes from NYT interviews with officials who 'would not allow their names to be used' because the effort 'remains highly classified', and "
+  },
+  "2015-04-08-tv5mondes-12-channels-knocked-off-air-by": {
+   "duration_h": 9,
+   "actor": "APT28 (Russian hackers), per French investigators as relayed by TV5Monde's director-general (BBC, 2016); first claimed by 'Cyber Caliphate'",
+   "why": "Verification: Date (Wed 8 April 2015), wiper/outage and severity 3 hold. Duration: the BBC (2016, director-general Yves Bigot) says all 12 channels went off air at 20:40 local time and the first channel came back at 05:25, others later that morning, i.e. ~9 h; the Guardian's '10pm to 1am' blackout conflicts with that and adds that only pre-recorded material aired until normal live broadcasting resumed at 6pm on 9 April. The impact text ('about three hours overnight') should follow. Actor: the cited sources support APT28 via the victim (Bigot was told by French investigators the attack was linked to APT28 'R"
+  },
+  "2015-12-23-hackers-cut-power-to-about-225000-people": {
+   "actor": "Russia, per Ukraine's intelligence community; the US DHS report named no perpetrator (security firm iSight Partners linked it to Sandworm)",
+   "why": "Verification: Facts hold: Wired (Mar 2016) has the attack from ~3:30pm on 23 Dec 2015, about 30 substations at Prykarpattyaoblenergo plus two other distribution centres, more than 230,000 residents in the dark for one to six hours, telephone DoS on call centres, KillDisk on operator stations, firmware overwritten at 16 substations, control centres not fully operational two months later. BBC (Feb 2016): 225,000 people per the DHS report, which did not name a perpetrator. Sabotage/outage, severity 5 (brief example), duration_h 6 fit. Actor wording is off: in the sources Ukraine's intelligence community blamed"
+  },
+  "2016-12-17-industroyercrashoverride-attack-on-ukrenergo-substation-blacks-out": {
+   "actor": "Russian security services, per Ukraine's President Poroshenko, who said they were directly or indirectly involved in the wave of attacks that included the blackout; Dragos linked the malware to Sandworm",
+   "why": "Verification: Facts hold: BBC (Jan 2017) says the blackout started just before midnight on 17 Dec 2016 at the Pivnichna substation, cost about a fifth of Kyiv's consumption at that hour and lasted until shortly after 01:00; ESET confirms 17 Dec and the Industroyer activation timestamp; Wired says about an hour. Sabotage/outage, duration_h 1.25 and severity 5 (named in the brief) fit. Actor: 'per CFR' is neither a cited source nor a government. BBC says the attack 'has not publicly been attributed to any state actor' but Poroshenko said investigations showed direct or indirect complicity of Russian security "
+  },
+  "2021-07-02-kaseya-vsa-supply-chain-ransomware-attack-hits": {
+   "actor": "REvil ransomware gang, per security firm Huntress Labs; no government or Kaseya attribution in the cited sources",
+   "why": "Verification: Facts hold: Wired (2 Jul 2021) has ransomware pushed through Kaseya VSA to MSPs on Friday; BBC (3 Jul) says Coop Sweden closed more than half of its 800 stores; CSIS (PDF list linked from the cited page) says around 1,500 businesses and a $70 million demand. Supply-chain/outage, criminal and severity 5 (brief example) fit. The bare actor 'REvil ransomware group' is not worded as an attribution: in the sources the REvil link comes from Huntress Labs (BBC: 'The firm believes the Russia-linked REvil ransomware gang was responsible') and Wired relays Huntress and BreachQuest; CSIS says only 'Russi"
+  },
+  "2024-02-21-change-healthcare-ransomware-halts-us-pharmacy-claims": {
+   "actor": "ALPHV/BlackCat ransomware gang, per BleepingComputer's reporting; UnitedHealth's SEC filing first blamed a 'suspected nation-state associated' actor",
+   "why": "Verification: Facts hold: The Register (22 Feb 2024) says trouble started Wednesday 21 Feb, pharmacies nationwide (CVS, Publix and others) could not process insurance; BleepingComputer (23 Feb) quotes UnitedHealth's 8-K, 'On February 21, 2024' it identified the intruder, and says most pharmacies could not process claims and military pharmacies went manual; The Record (Oct 2024) says the attack crippled the US healthcare system for months, 100 million notified, $22M ransom paid. Ransomware/outage and severity 5 (brief example) fit; criminal fits The Record's 'gang taken down by law enforcement'. Actor: no vi"
+  },
+  "2024-07-31-ransomware-at-c-edge-technologies-cuts-payment": {
+   "actor": "RansomEXX ransomware gang (claimed on its leak site); researchers (Juniper) traced entry to a Jenkins flaw",
+   "why": "Verification: The Record (16 Aug 2024): on 31 July NPCI said it was dealing with disruption from a ransomware attack on third-party provider C-Edge Technologies, which serves regional rural banks; NPCI isolated C-Edge from retail payment systems and its customers could not access payments; services restored one day later. Date, ransomware/outage, duration_h 24 and severity 3 fit. Actor wording: the source says RansomEXX 'took credit' on its leak site; the researchers (Juniper) only analysed the Jenkins CVE-2024-23897 entry point, so '(per researchers)' misstates the basis. 'UPI' is not named in the source."
+  },
+  "2024-08-21-ransomhub-attack-forces-halliburton-to-shut-down": {
+   "actor": "RansomHub ransomware gang, per BleepingComputer's analysis of indicators Halliburton shared with suppliers (Halliburton did not name the group)",
+   "why": "Verification: Facts hold: Halliburton's SEC filing says it became aware on 21 Aug 2024 of unauthorised access and took certain systems offline; BleepingComputer (29 Aug) says customers could not generate invoices or purchase orders; Nov 2024 filing: $35 million loss, 'limited operational impact and client system disconnections'. Ransomware/outage, criminal and severity 3 fit. Actor: in the sources the RansomHub link comes from rumours plus BleepingComputer confirming that a file in the IOCs Halliburton sent suppliers is a RansomHub encryptor; Halliburton declined to comment, so it is media attribution, not "
+  },
+  "2025-01-21-cyberattack-outage-at-conduent-delays-state-benefit": {
+   "date": "2025-01-16",
+   "why": "Verification: The outage is real, but 21 Jan is the day Conduent called it a 'third-party compromise' (The Record, Tue 21 Jan), two days after systems were restored on Sunday 19 Jan (BleepingComputer: Conduent spoke 'two days after restoring systems'). Both sources place the outage in the previous week ('News of the outage emerged last week'; affected services 'over the last week'), hitting Wisconsin DCF, Oklahoma Human Services and four states' payments. The earliest dated evidence is a user complaint The Record links from 16 Jan, with WBAY reporting on 18 Jan, so the outage began on or shortly before 16 J"
+  },
+  "2025-03-23-cyberattack-takes-down-ukrainian-railways-online-ticketing": {
+   "actor": "unattributed; Ukraine's state cyber agencies had not attributed it to any group",
+   "duration_h": 89,
+   "why": "Verification: The Record (Mon 24 Mar 2025): a 'systematic, complex and multi-layered' attack took down Ukrzaliznytsia's online services and ticketing app; long queues at Kyiv station; trains ran; systems to be restored from backups. The Record (27 Mar): app and website back online 'after 89 hours of nonstop work' per Thursday's statement, which puts the start around Sunday 23 Mar; freight paperwork went manual. Date, intrusion/outage, unknown actor_type and severity 3 fit. Actor: neither article says Ukrainian officials pointed to Russia; The Record says the state cyber agencies 'have not publicly commented"
+  },
+  "2026-03-19-teampcp-supply-chain-campaign-backdoors-trivy-and": {
+   "title": "TeamPCP supply-chain campaign backdoors Trivy and LiteLLM, then breaches the European Commission and GitHub",
+   "disruption": "possible",
+   "severity": 3,
+   "why": "Verification: Supported: BleepingComputer (21 Mar 2026) says TeamPCP backdoored Trivy v0.69.4 and force-pushed 75 of 76 trivy-action tags to push a CI/CD credential stealer. The Record (18 Jun) has CERT-EU attributing the 19 March theft of ~92 GB from the Commission's Europa AWS account to TeamPCP via the Trivy compromise, with LiteLLM linked per Mercor. The Record (27 Aug) has the AFP charging two Perth men, the FBI saying 1,000+ organisations were potentially compromised, 500,000+ credentials exposed, and EC and GitHub among downstream victims. Date, kind and actor fit. Not in any cited source: Cisco (in "
+  },
+  "2026-04-06-ddos-on-rostelecom-disrupts-banking-government-and": {
+   "disruption": "degraded",
+   "why": "Verification: The Record (7 Apr 2026): a 'large-scale' DDoS hit Rostelecom's network on Monday evening (6 Apr), temporarily disrupting online banking, Gosuslugi, Rutube, Steam and other services for users in roughly 30 cities; Rostelecom said it was quickly contained and the disruption came from its emergency filtering; some problems persisted Tuesday. Date, ddos, unattributed and severity 3 (important services unreachable for hours) fit. Disruption: the source describes a partial, temporary disruption of a national ISP's service in about 30 cities rather than systems going down, and the record's own summar"
+  },
+  "2026-04-30-shinyhunters-breach-of-instructures-canvas-forces-outage": {
+   "severity": 3,
+   "why": "Verification: Supported: Instructure disclosed a criminal intrusion on 1 May; The Record says the first attack was discovered 29 April (the 30 April date is within a day). On Thursday 7 May ShinyHunters defaced pages seen by logged-in users via a Free-For-Teacher accounts issue, and Instructure took the whole Canvas platform offline 'for several hours'. Universities rescheduled final exams. ShinyHunters claimed 3.6 TB from 9,000+ schools; Instructure paid ShinyHunters and the House Homeland Security Committee opened an inquiry. Intrusion/outage and the claimed actor (whom the victim paid) fit. Severity: the"
+  },
+  "2026-06-07-check-point-vpn-zero-day-exploited-by": {
+   "date": "2026-05-07",
+   "actor": "a Qilin ransomware affiliate in at least one case, per Check Point; no government attribution",
+   "why": "Verification: BleepingComputer (9 Jun 2026): Check Point released fixes for CVE-2026-50751 (IKEv1 auth bypass in Remote Access VPN, Mobile Access and Spark) on Monday (8 Jun), 'flagging it as exploited in attacks that began on May 7 and surged over the weekend'. Breaches at 'a few dozen' organisations, one with confirmed Qilin-affiliate activity; CISA KEV with a 11 June deadline. Kind, possible disruption and severity 3 fit. Date: the start is known (7 May), so under the brief it should be 2026-05-07, not 7 June (which looks like a misread of 'May 7'). If Kara prefers disclosure dating for vulnerability eve"
+  },
+  "2026-07-14-attack-wipes-romanias-land-registry-systems-freezing": {
+   "actor": "ByteToBreach, a financially motivated initial-access broker suspected to be based in Algeria, per Romania's National Cyber Security Directorate (DNSC); it claimed the attack",
+   "severity": 4,
+   "why": "Verification: Facts hold: Balkan Insight and The Record say a 14 July 2026 attack disabled ANCPI's central IT, including the nationwide e-Terra platform, email and notaries' apps; no transactions could be registered and services were still offline nearly a week later. Wikipedia (citing Eon, Risky Business and HotNews) says the intruder used valid credentials, demanded payment and wiped production systems and backups, an offline copy survived, and the property market was blocked for about a month. Date and wiper/outage fit; ANCPI says its core legal and technical databases were not compromised. Actor: not un"
+  },
+  "2026-08-16-ukrainian-intelligence-claims-cyberattack-disrupting-russian-marketplace": {
+   "disruption": "possible",
+   "why": "Verification: The Record (17 Aug 2026): Ukraine's HUR said in a statement on Saturday (15 Aug, within a day of the record's date) that, with the Cyber Corps group, it caused 'widespread disruption' to Wildberries' customer service, contact centres and payment infrastructure, timed with drone strikes. Kind, the self-claimed state actor and the title's 'claims' framing fit. Disruption: the only evidence is the attacker's own statement; The Record says 'The claims could not be independently verified' and Wildberries did not comment. Under the definitions an unconfirmed disruption is 'possible', not 'degraded'."
+  },
+  "2026-08-25-cyberattack-disrupts-boston-scientific-manufacturing-order-processing": {
+   "title": "Cyberattack causes network outage at Boston Scientific, disrupting order processing and shipping worldwide",
+   "why": "Verification: BleepingComputer and The Record (26 Aug 2026): Boston Scientific detected the incident on 25 August; it caused a network outage and 'impacted access to certain operating systems and business applications, including the ability to process and ship customer orders', disrupting global operations; no restoration timeline (investors told it may take weeks); no group claimed it. Date, intrusion/outage, unattributed and severity 3 fit. Neither source says manufacturing was disrupted (the only 'manufacturing' mention is the company's 13 plants), and neither says the incident was 'limited to on-premise"
+  },
+  "2026-10-22-litellm-release-pipeline-hijacked-to-push-credential": {
+   "duration_h": 2,
+   "why": "Verification: The Record (Mon 26 Oct 2026): LiteLLM's root-cause analysis says a master key exposed in May and never revoked let an unidentified attacker take control of its GitHub repositories and, 'last week', publish credential-stealing v1.107.0; it stayed on PyPI 'for about two hours'; Wiz counted ~49,000 downloads, with AWS credentials tried within 4.5 hours; believed to have hit tens of thousands of users. Supply-chain/possible, unattributed and severity 3 fit; the exact day (22 Oct) is not in the source but fits 'last week'. duration_h: the source gives about two hours on PyPI; the 'Docker Hub for ne"
+  },
+  "2026-10-29-north-korean-hackers-steal-63-billion-from": {
+   "duration_h": 60,
+   "why": "Verification: The Record (30 Oct 2026): $6.3bn stolen in a Thursday-evening (29 Oct) attack, the largest crypto theft on record, ~$3bn frozen; deposits and withdrawals suspended, with Yi He saying the suspension 'would last 48 hours'. The Record (2 Nov): the FBI and Secret Service blamed North Korea's TraderTraitor; the attack 'forced the platform to shut down for several days', and Binance 'reopened its site for deposits and withdrawals on Sunday morning'. The Record (3 Nov): campaign traced to a June malicious download and a September fake-job lure, lateral movement from 20 Oct, wallet tools reached 29 Oc"
+  },
+  "2026-11-02-second-refrigeration-sabotage-wave-hits-stores-in": {
+   "title": "Second refrigeration-sabotage wave hits stores in at least 11 European countries and French blood banks",
+   "why": "Verification: CNBC (3 Nov 2026): on Monday 2 Nov dozens of Delhaize stores in Belgium and Luxembourg, 15 Carrefour and 15 Intermarché stores in Belgium, five Colruyt Spar stores, ICA (Sweden), Kesko (Finland), SuperValu (Ireland) and Selver (Estonia) had refrigeration tampered with; some food discarded; unclaimed. The Record (4 Nov): EFS said temperature and defrost thresholds were raised at three blood-service sites, no products lost; 'businesses in at least 11 countries' were affected (Belgium, Estonia, Finland, France, Germany, Ireland, Luxembourg, the Netherlands, Portugal, Sweden, UK); no one claimed i"
+  },
+  "2026-08-20-cyber-intrusion-shuts-down-a-small-uk": {
+   "date": "2026-08-22",
+   "summary": "A cyber intrusion shut down a small, locally connected British power generator for four days; the Telegraph called it the first time Iran-linked hackers had closed such a facility in the UK, and an industry expert called it a major escalation from attacks on water utilities. The Telegraph disclosed it on 22 August 2026 and reported that it took place in July, at the same time as the attacks on US water utilities; the exact start date is not public.",
+   "sources": [
+    {
+     "url": "https://www.telegraph.co.uk/news/2026/08/22/iranian-hackers-shut-down-uk-power-plant/",
+     "publisher": "The Telegraph",
+     "date": "2026-08-22"
+    },
+    {
+     "url": "https://therecord.media/iran-cyberattacks-us-uk",
+     "publisher": "The Record",
+     "date": "2026-08-24"
+    },
+    {
+     "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+     "publisher": "CSIS",
+     "date": "2026-11-05"
+    }
+   ],
+   "why": "Verification: Event, impact, kind, outage, severity 2 (small plant, no customer impact), duration 96 h and the actor wording all hold. The Record (24 Aug): Iran's hackers 'reportedly' shut a small British power plant for four days, no one lost power, grid unaffected, per the Telegraph; a Nozomi expert called it a 'major escalation' from water-utility attacks. CSIS: 'Iran-linked hackers were blamed', small-scale locally connected generator, UK government said no risk to the wider system. The date is wrong on both readings: the Telegraph scoop linked from The Record (published 22 Aug 2026 21:50 BST) says the "
+  },
+  "2026-08-28-mckesson-warns-of-service-degradation-after-hackers": {
+   "date": "2026-08-25",
+   "actor": "ShinyHunters, which claimed the attack on its blog and to BleepingComputer; McKesson has not named the attacker in the cited sources",
+   "impact": "Customers of the major US drug distributor, which delivers about a third of North American prescriptions, were warned of intermittent service degradation; McKesson said data tied to customers of its oncology and surgical units was exfiltrated, and ShinyHunters claimed about 284 million patient-related records (rows, not people)",
+   "summary": "McKesson said it discovered the incident on 25 August 2026 and disclosed it on 28 August in an SEC filing and customer notice: attackers had reached an unnamed third-party application and were exfiltrating data, and customers might see intermittent service degradation; it did not proactively disconnect systems. ShinyHunters claims it stole data from 21 to 25 August after vishing employees' Okta accounts.",
+   "why": "Verification: BleepingComputer (28 Aug): 8-K filing; McKesson 'discovered the cybersecurity incident on August 25, 2026'; third-party applications, unauthorized access and exfiltration; customers 'may experience intermittent service degradation'; not proactively disconnecting systems. ShinyHunters told BleepingComputer it vished employees' Okta SSO accounts, reached Salesforce and Snowflake, exfiltrated ~1 TB between 21 and 25 Aug and claims ~284M patient-related records (rows, not individuals), unverified. The Record (31 Aug): same SEC filing/notice; CTO says 'We are aware of these issues'; Saturday update"
+  },
+  "2026-08-31-cyberattack-disrupts-luminis-health-systems-rerouting-patients": {
+   "actor": "an unauthorized criminal actor, per Luminis Health's 10 September statement; no group named",
+   "sources": [
+    {
+     "url": "https://www.luminishealth.org/en/cybersecurity-incident-update",
+     "publisher": "Luminis Health",
+     "date": "2026-10-08"
+    },
+    {
+     "url": "http://web.archive.org/web/20260916051648/https://www.luminishealth.org/en/cybersecurity-incident-update",
+     "publisher": "Luminis Health (archived 16 Sep 2026)",
+     "date": "2026-09-10"
+    },
+    {
+     "url": "https://konbriefing.com/en-topics/cyber-attacks-usa.html",
+     "publisher": "KonBriefing",
+     "date": "2026"
+    }
+   ],
+   "why": "Verification: The event and every field are right, but the one cited page (now the 8 Oct update) supports only restoration by 8 Oct, the phone/MyChart outage, paper downtime procedures and 'investigation ongoing' on who was responsible; it has no start date, no rerouting, no postponed care and no 'criminal actor'. The earlier version of the same page (Wayback 16 Sep; update dated 10 Sep 2026 5:30 PM) says 'Luminis Health was victim to a cyber incident by an unauthorized criminal actor' and 'Our phone system and MyChart are currently unavailable'; KonBriefing (cited by the linked outage record) says technolo"
+  },
+  "2026-09-02-ddos-on-payout-systems-delays-wildberries-payments": {
+   "impact": "Sellers' union said about 20 billion rubles for goods sold in the last week of July was still unpaid; Wildberries blamed some of the delays on security measures taken against DDoS attacks on its 'Seller Balance' payout system, an explanation the union disputed",
+   "why": "Verification: The Record (10 Sep): Wildberries told Russian media 'earlier this week' that payments to some sellers were delayed by security measures introduced after a DDoS attack on systems used to track and withdraw earnings; it did not attribute the attacks; HUR said in August it had disrupted Wildberries with the Cyber Corps group, unconfirmed by the company; the sellers' union put unpaid sums at ~20bn rubles for late-July sales and called the DDoS explanation 'very convenient'. Kommersant (8 Sep) carries RWB's statement on DDoS attacks on 'Seller Balance'. The union's Telegram post (8 Sep) says its 3 "
+  },
+  "2026-09-08-cyber-incident-takes-wyomings-hilltop-national-bank": {
+   "impact": "$1.1B Wyoming bank in offline or partial mode from 8 Sept: all branches closed on 9 Sept, then seven of eight offices open for limited transactions; debit capped at $1,000/day and scheduled payments not sent; personal banking fully operational 22 Sept",
+   "sources": [
+    {
+     "url": "https://www.americanbanker.com/news/wyoming-bank-has-been-offline-a-week-due-to-cyber-incident",
+     "publisher": "American Banker",
+     "date": "2026-09-15"
+    },
+    {
+     "url": "https://cowboystatedaily.com/2026/09/09/hilltop-bank-suffers-cybersecurity-incident-unplugs-from-internet/",
+     "publisher": "Cowboy State Daily",
+     "date": "2026-09-09"
+    },
+    {
+     "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+     "publisher": "Cowboy State Daily",
+     "date": "2026-09-30"
+    }
+   ],
+   "why": "Verification: Cowboy State Daily (9 Sep): 'interruptions' to online/mobile banking and phones announced Tuesday 8 Sep, degradation from that day, identified as a cybersecurity incident just after midnight; all branches closed Wednesday 9 Sep; bank and backups disconnected from the internet; debit limit $1,000/day; scheduled transfers not made; ~$1.11B assets. American Banker (15 Sep, paywalled; summary bullets readable): a week without online/mobile banking, $1,000 debit cap, seven of eight offices open, bank would not say what caused it. Neither cited source has the restoration: Cowboy State Daily (30 Sep,"
+  },
+  "2026-10-05-hackers-deface-and-extort-ukraines-largest-grocery": {
+   "actor": "claimed by DataSuckers, a self-described financially motivated group, via the extortion notice on ATB's website and its Telegram channel, per The Record; ATB did not name the attacker",
+   "why": "Verification: The Record (Mon 5 Oct 2026): ATB, Ukraine's largest grocery chain, confirmed Monday a cyberattack after hackers posted an extortion demand with a countdown timer on its website; DataSuckers claimed it and demanded $400,000, claiming data on 7.9M customers (unverified); the site was unavailable and ATB took some online services offline for 'technical maintenance'; ATB denied customer data was compromised. Date (confirmation day; the notice appeared just before), title, impact, summary, intrusion/degraded and severity 2 fit. Only the actor needs rewording: the name rests on the group's own claim"
+  },
+  "2026-10-06-attack-on-contractor-senture-knocks-out-fmcsa": {
+   "summary": "A cyberattack on the government contractor's network domain and phones disrupted the DOT trucking regulator's contact centre; the Department of Transportation confirmed the incident and officials said FMCSA data was not compromised. The date is when the disruption was first reported; the start is not public. Only CSIS's summary (in the PDF list linked from its page) was available.",
+   "why": "Verification: The entry is not in the HTML text of the cited CSIS page; it is in the PDF list linked from it (5 Nov 2026): 'October 2026: A cyberattack targeting government contractor Senture disrupted the FMCSA's contact center, temporarily taking offline telephone support for commercial truck drivers and operators using the Department of Transportation's new Motus registration platform. The contractor's network domain and phone services were affected... alternative online ticketing and chat support. The disruption was first reported on October 6, and the Department of Transportation confirmed the incident"
+  },
+  "2026-10-06-ddos-claimed-by-ukrainian-hackers-disrupts-st": {
+   "title": "DDoS disrupts St. Petersburg ISP SkyNet for days; Ukrainian group BO Team claims attacks",
+   "disruption": "degraded",
+   "actor": "BO Team (Black Owl), a Ukrainian hacking group, which claimed attacks on SkyNet's infrastructure on 14 Sept and 5 Oct, per The Record; SkyNet has not confirmed its claims",
+   "summary": "SkyNet said a DDoS attack had disrupted its network since 6 October, causing slow connections, high latency and interruptions to voice and video services; customers still reported problems a week later. BO Team claimed it had disabled more than 15,000 network devices and posted screenshots of internal systems, which SkyNet has not confirmed.",
+   "why": "Verification: The Record (13 Oct 2026): SkyNet said Friday its network had been disrupted by a DDoS attack since 6 Oct (online gaming, voice calls, video conferencing), with slow connections, high latency and interruptions; Detector404 users still reported problems on Tuesday 13 Oct. BO Team claimed attacks on 14 Sep and 5 Oct and said it disabled 15,000+ network devices; SkyNet has not confirmed. Date, ddos kind (the victim's description), impact and severity 2 hold. Fixes: the title merged the victim's DDoS with the group's claim of disabling devices; the victim describes partial disruption (degraded, not"
+  },
+  "2026-10-07-attackers-hijack-cctld-registries-to-redirect-domains": {
+   "date": "2026-10-06",
+   "severity": 3,
+   "summary": "By compromising the third-party operators of three national top-level domains, attackers modified authoritative DNS records, redirected domains to their own infrastructure and obtained valid HTTPS certificates for several Google domains and, per Certificate Transparency logs, for several leading global brands; Chrome blocked the certificates through its CRLSets emergency mechanism and Google said its own systems were not breached. Google disclosed the hijacks on 6 October and said it learned of them the previous week; exact dates are not public.",
+   "sources": [
+    {
+     "url": "https://blog.google/security/chromes-response-to-recent-cctld-registry-hijacks/",
+     "publisher": "Google",
+     "date": "2026-10-06"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-google-domains-after-breaching-cctld-registries/",
+     "publisher": "BleepingComputer",
+     "date": "2026-10-07"
+    }
+   ],
+   "why": "Verification: Google's post (6 Oct 2026, linked from the cited article): 'Last week, we became aware of a series of domain hijacks in the .gh, .sl and .as' ccTLDs; attackers compromised the third-party ccTLDs, 'putting any domain ending in .gh, .sl, or .as at risk', modified authoritative DNS and obtained unauthorized certificates for several Google domains and other organisations; CT logs revealed 'several leading global brands and widely used online services'; Chrome blocked them via CRLSets. BleepingComputer (7 Oct) repeats this; attackers unidentified. Title, orgs, impact, intrusion/possible and unknown"
+  },
+  "2026-10-09-cyber-incident-at-bae-systems-halts-us": {
+   "date": "2026-10-07",
+   "duration_h": 480,
+   "severity": 3,
+   "summary": "A cybersecurity incident at contractor BAE Systems, which runs the federal judiciary's Bankruptcy Noticing Center, took the BNC systems and websites offline and stopped the production and mailing of notices for all federal bankruptcy courts for about 20 days; the courts announced it on 15 October, the backlog of court data dated back to 7 October, and BAE later said no data was stolen.",
+   "why": "Verification: AOUSC (release of 15 Oct, updated 27 Oct; original text checked in a 17 Oct archive): BAE-operated BNC systems and websites unavailable, production and distribution of notices for all federal bankruptcy courts halted; Judicial Conference declared a Bankruptcy Rules emergency on 22 Oct; BNC back online per the 27 Oct update. BleepingComputer (16 Oct, updated 29 Oct): BAE says incident isolated to BNC, 'No data was extracted'. The Record (29 Oct): no group claimed it; on Monday 26 Oct officials said BNC would process a backlog of court data 'dating back to October 7'. No cited source gives 9 Oct"
+  },
+  "2026-10-16-bullhorn-takes-staffing-software-platform-offline-after": {
+   "severity": 3,
+   "why": "Verification: BleepingComputer (Mon 19 Oct 2026): customers saw job-posting issues on Friday 16 Oct; next day Bullhorn reported a 'system-wide outage', then a detected cyber incident, and disabled access to contain it (CrowdStrike assisting); 10,000+ customers; major outages on ATS/CRM, Automation, Back Office, Talent Platform; no restoration timeline; data exfiltration not yet determined. Bullhorn's customer FAQ linked from the article (updated 30 Oct) says the incident affected Bullhorn ATS/CRM, service was still being restored region by region, and features were removed and rebuilt. Date, title, impact, "
+  },
+  "2026-10-26-byod-ransomware-shuts-unm-health-clinics-and": {
+   "title": "Cyberattack claimed by BYOD ransomware gang shuts UNM Health clinics and diverts ambulances in New Mexico",
+   "actor": "claimed by the BYOD ransomware gang on its leak site, per BleepingComputer and The Record; UNM did not name the attacker or confirm ransomware",
+   "impact": "Ambulances diverted to other Albuquerque and Santa Fe hospitals for about two hours; outpatient surgeries and appointments suspended for the rest of Monday and staff told to unplug desktops; classes at four health-sciences schools cancelled the next day; critical systems back online and clinics reopened on 27 October",
+   "summary": "A cyberattack on the University of New Mexico Health Sciences Center on Monday 26 October forced ambulance diversions and a day of cancelled outpatient care; UNM said it affected some end-user devices but not core systems or servers. The BYOD gang claimed it and said it compromised 36,000 machines and stole patient, student and staff data, which UNM has not confirmed.",
+   "why": "Verification: BleepingComputer (27 Oct 2026): on Monday UNM Health limited admissions, diverted ambulances and suspended outpatient surgeries and appointments; clinics resumed Tuesday 27 Oct; UNM did not disclose the attack type; the new Byod gang claimed it on its leak site (36,000 systems, data theft); UNM later said critical systems were back online and 'the event affected some end-user devices but did not penetrate core systems or servers'. The Record (27 Oct): diversion lasted 'about two hours' on Monday; outpatient care suspended for the rest of the day; BYOD took credit Monday evening; spokesperson w"
+  },
+  "2026-10-27-fec-e-filing-system-offline-41-hours": {
+   "impact": "Super PACs and other groups could not file mandatory 24- and 48-hour spending reports a week before the 3 November midterms",
+   "why": "Verification: Reuters via Investing.com (28 Oct 2026; curl refused with 403, read through WebFetch): the FEC took its e-filing system offline for 'nearly 41 hours' to contain a cyberattack, posting a notice just after 10 p.m. ET on Monday 26 Oct, and restored it Wednesday night; 'Super PACs and other groups could not file mandatory 24- and 48-hour reports', hiding late spending before the 3 Nov midterms; an FEC officer's email said a 'bad actor' had tried to breach its systems; the FEC did not comment on the cause and Reuters could not establish a motive. Date (late 26 Oct ET = 27 Oct UTC, within a day), ti"
+  },
+  "2026-10-28-cyberattack-disrupts-drone-operations-of-german-military": {
+   "kind": "supply-chain",
+   "impact": "Malware was reportedly placed on the vendor's internal update server and pushed to customers as an unscheduled update of its QBase mission-planning software (how many installed it is unclear); the Bundeswehr reportedly grounded Quantum Systems drones as a precaution and left them out of an exercise; the company says there is no risk in operating its unmanned systems",
+   "summary": "The maker of reconnaissance and interceptor drones used by Germany's military said on 12 November that it had identified an active attack by 'hostile actors' at the end of October, which it linked to its support for Ukraine; Der Spiegel and the Financial Times reported, citing internal sources, that the attackers planted a malicious QBase update on its update server. Military counterintelligence, the BfV and the BSI are reportedly involved. The exact start date is not public.",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-13"
+    },
+    {
+     "url": "http://web.archive.org/web/20261114033251/https://quantum-systems.com/news/cyberattack-defeated/",
+     "publisher": "Quantum Systems (archived)",
+     "date": "2026-11-12"
+    },
+    {
+     "url": "https://www.spiegel.de/politik/massiver-cyberangriff-auf-drohnenhersteller-quantum-systems-a-354b0289-2281-4af6-a532-ee03b45d8b30",
+     "publisher": "Der Spiegel",
+     "date": "2026-11-12"
+    }
+   ],
+   "why": "Verification: Quantum Systems' statement (12 Nov 2026; live URL geo-redirects to a US 404, read via a 14 Nov archive linked from BleepingComputer): identified a cybersecurity incident 'at the end of October 2026', 'an active cyberattack by hostile actors', contained with the authorities, 'no risk in operating Quantum Systems' unmanned systems'; no attribution. Der Spiegel (12 Nov, paywalled teaser): unknown actors deposited malware on an internal update server. BleepingComputer (13 Nov): per Der Spiegel and the FT, a malicious QBase update file from the update distribution server reached customers, unclear "
+  },
+  "2026-10-29-compromised-third-party-script-drains-polymarket-accounts": {
+   "sources": [
+    {
+     "url": "https://therecord.media/polymarket-confirms-cyberattack-third-party",
+     "publisher": "The Record",
+     "date": "2026-10-30"
+    },
+    {
+     "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-11/261105_STP_Cyber_Events.pdf?VersionId=kRD.zf3EstXMblRtBc83ivdclwVHF07o",
+     "publisher": "CSIS",
+     "date": "2026-11-05"
+    }
+   ],
+   "why": "Verification: The Record (byline 30 Oct 2026): outages from 2 p.m. ET on Thursday 29 Oct; Polymarket said 'One of our 3rd party providers was compromised', temporarily halted trading, later 'fully back online', and is reimbursing affected traders; it did not say how much was stolen or by whom; blockchain firms traced 'more than $2.1 million' to one account; Hudson Rock named DebugBear (which confirmed 'an ongoing security incident') and found no identified attacker. Date, title, supply-chain/outage, unknown actor and severity 2 hold. But the impact's '$2.7 million from 737 accounts in 985 unauthorized withd"
+  },
+  "2026-10-29-cursor-marketplace-breach-distributes-malicious-claude-code": {
+   "disruption": "degraded",
+   "orgs": [
+    "Cursor",
+    "Fireworks AI"
+   ],
+   "impact": "Up to 5,000 developers may have received a trojanized Claude Code extension (versions 2.1.312-313, live about 11 hours) that tried to install persistent SSH backdoors, though coding errors likely stopped it on many Windows and macOS machines; customer data and AI coding-agent traces with credentials stolen; Cursor turned off some internal and product services as a precaution",
+   "why": "Verification: BleepingComputer (14 Nov 2026), citing Cursor's incident report: attackers used an access key stored at Fireworks AI to copy a bucket of historical coding-agent traces, some with unredacted credentials, then stole data from Cursor SaaS tools; Cursor 'temporarily turned off some internal and product services as a precaution'; on 29 Oct a stolen credential let them place malicious copies of Anthropic's Claude Code extension on the cache serving Cursor's marketplace for ~11 hours; up to 5,000 users may have got them; the code 'attempted to install persistent SSH backdoors' but coding errors likel"
+  },
+  "2026-11-01-hackers-hijack-ukrainian-and-russian-alert-apps": {
+   "actor": "Air Alert: claimed by Hitcore Corp, a previously unknown group, via a link in the fake alerts (Ukraine's Air Force said only that the app was 'likely compromised by the enemy'); Russian EMERCOM app: claimed by DC8044, a self-described Kyiv-based hacking community, on its Telegram channel; per The Record",
+   "why": "Verification: The Record (2 Nov 2026): late on Sunday 1 Nov Kyiv users of Air Alert (Ajax Systems, 6.6M active users) received fake radiation, chemical, street-fighting and Oreshnik-strike alerts; the Air Force said the app had 'likely been compromised by the enemy'; Hitcore Corp claimed it; developers disabled push notifications and suspended the service, restoring it gradually by early Monday; national warning systems unaffected. Hours later DC8044 claimed a hack of Russia's EMERCOM app via its API and sent false nuclear-launch warnings; the ministry acknowledged the hack on Monday and said its public war"
+  },
+  "2026-11-02-cpguard-update-infrastructure-hijacked-to-push-backdoor": {
+   "severity": 3,
+   "impact": "cPGuard versions 5.88.12-5.88.19 pushed from 02:06 UTC on 2 November carried a backdoor and data-stealing script to hosting servers until the vendor stopped distribution within 12 hours; OpsShield said 2,946 servers were affected and had password hashes, root database configuration, shell history and SSH files copied, and its own billing database was copied too",
+   "why": "Verification: BleepingComputer (3 Nov 2026), citing OpsShield's alert: on 2 Nov at 02:06 UTC an unidentified attacker used compromised credentials to reach the update CDN and pushed a malicious script in cPGuard 5.88.12-5.88.19; distribution stopped within 12 hours; the script stole Linux password hashes, root DB config, root shell history and SSH files (32 files per customer) via a compromised licensing-server account; a spokesperson said '2946 servers were affected' and the billing database was copied. Date, 12 h, title, summary, supply-chain/possible and unknown actor hold. Severity 2 to 3: root-level cr"
+  },
+  "2026-11-09-byod-ransomware-attack-forces-vanderbilt-university-to": {
+   "title": "Cyberattack claimed by BYOD ransomware gang forces Vanderbilt University to shut down campus devices",
+   "actor": "claimed by the BYOD ransomware gang, which listed the university on its leak site, per The Record; Vanderbilt did not name the attacker",
+   "why": "Verification: The Record (Mon 9 Nov 2026): Vanderbilt announced a cyberattack Monday morning; campus devices and systems may be impacted; everyone told to shut down devices and disconnect from university Wi-Fi; the incident emerged after the BYOD gang added the university to its leak site with data-theft claims; BYOD has claimed Michigan State and UNM in recent weeks. Date, impact, summary, degraded, criminal type and severity 2 fit; kind 'ransomware' rests on the gang being a ransomware group (Vanderbilt did not confirm encryption). Fixes: the title stated BYOD ransomware as fact and the actor rests only o"
+  },
+  "2026-11-10-ransomware-attack-on-belarusian-cloud-provider-activecloud": {
+   "severity": 3,
+   "why": "Verification: The Record (13 Nov 2026): ActiveCloud first disclosed the attack on Tuesday (10 Nov); hackers breached its systems and encrypted parts of its cloud infrastructure, cutting off corporate websites, email (SmartMail), virtual servers (E-Cloud) and support for businesses across Belarus (it also serves Russia); key parts restored Wednesday, main services by Friday 13 Nov, some customers still restoring VMs; no evidence of data theft; attackers unidentified; Smartpress and Domino's Belarus among those affected. Date, title, impact, summary, ransomware/outage and unknown actor hold. Severity 2 to 3: "
+  },
+  "2026-11-11-screenconnect-attacks-via-the-rmm-extension-breach": {
+   "severity": 3,
+   "impact": "Huntress saw rogue ScreenConnect clients installed on 288 endpoints across 48 organisations on 11 November and 205 hosts across 41 organisations in a second wave on 13 November; ConnectWise disabled the RMM+ extension in about 400 partner environments; the SCKit toolkit gave attackers persistent access, though its attempts to spread to technicians' workstations failed in every case Huntress checked",
+   "summary": "Attackers abused RMM+, a third-party ScreenConnect extension with a remote-command API whose versions 1.0.31-1.0.32 accepted a blank access key when none had been set (per Huntress), to run commands through managed service providers' ScreenConnect panels and install rogue remote-access clients and the SCKit toolkit on their customers' endpoints; Blackpoint researchers also tied the toolkit to the CVE-2026-84869 ScreenConnect flaw patched in September.",
+   "sources": [
+    {
+     "url": "https://www.huntress.com/blog/sckit-worm-rogue-screenconnect",
+     "publisher": "Huntress",
+     "date": "2026-11-11"
+    },
+    {
+     "url": "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool",
+     "publisher": "The Record",
+     "date": "2026-11-12"
+    }
+   ],
+   "why": "Verification: The Record (12 Nov 2026): ConnectWise said late Wednesday 11 Nov the activity was tied to the third-party RMM+ extension, found in ~400 partner environments, and disabled it; Huntress saw 288 endpoints across 48 organisations within 90 minutes and early on suspected compromised credentials or hijacked sessions; Blackpoint linked the toolkit to CVE-2026-84869. Huntress's own report (linked from The Record; dated 11 Nov, updated 11 and 13 Nov): activity observed 11 Nov; RMM+ 1.0.31-1.0.32 accepted a blank access key, with no matching login activity; a second wave on 13 Nov hit 205 hosts across 4"
+  }
+ },
+ "drop": {
+  "2026-10-30-suspicious-activity-takes-abrigos-sageworks-lending-platform": "Not a confirmed cyber event: Abrigo reported only \"irregular activity\" and it is unclear whether a breach or a technical fault caused the outage (verification). The outage stays in the outage catalog with cause unknown."
+ }
+}

@@ -5,7 +5,7 @@
 
 Live at **https://cursd.karazajac.io** (also on Tor: `2qzl7zgv6377on7krer3mhvkfplfb3a2qeu334bzcx6gexaiurc2ezyd.onion`).
 
-CURSD keeps a catalog of notable outages since January 2016, scores every 30- and 90-day
+CURSD keeps a catalog of notable outages since January 2016 and of major cyber events since 2006, scores every 30- and 90-day
 stretch, and says how rare the latest one is against the five years before it: **Normal**,
 **Elevated**, **High** or **Abnormal**. A second, independent signal comes from 28 companies
 that publish their full incident history on a public status page.
@@ -19,6 +19,12 @@ that publish their full incident history on a public status page.
 | `data/status/*.json` | Incident histories from public Statuspage pages (`services.json` lists them) |
 | `data/feeds/*.json` | Rolling feeds kept daily: Google Cloud, Google Workspace, Slack, AWS, Apple |
 | `data/collected.json` | The day the status pages and feeds were last read |
+| `data/cyber.json` | Major cyber events since 2006 (ransomware, wipers, DDoS, supply chain, intrusions, exploited flaws), rated 2 to 5, linked to outages they caused |
+| `data/series/*.json` | Monthly series: ransomware leak-site posts, CISA KEV additions, NVD CVEs, Hacker News attention |
+| `data/context.json`, `data/context-cyber.json` | Published figures from monitors, surveys, regulators and agencies, each with its source |
+| `research/CYBER.md`, `FILL.md`, `VERIFY.md` | The cyber brief, the fill-in pass and the verification pass |
+| `research/fixes.json`, `fixes-cyber.json` | Corrections applied after research and verification, each with its reason |
+| `research/verify/` | The verification results, one line per checked record |
 | `research/BRIEF.md` | The rules every sector's research followed |
 | `research/raw/` | The research as it came in, per sector, with notes |
 | `research/merge-report.txt` | How the sector files were merged into the catalog |
@@ -37,8 +43,11 @@ that publish their full incident history on a public status page.
 
 ```sh
 npm ci
-npm run collect                 # read the status pages and feeds (also runs every 6 h in Actions)
-node scripts/merge-research.mjs --reviewed YYYY-MM-DD   # research/raw -> data/events.json
+npm run collect                 # status pages and feeds (also runs every 6 h in Actions)
+node scripts/collect-series.mjs # monthly cyber series (also in Actions)
+node scripts/merge-research.mjs --reviewed YYYY-MM-DD   # research/raw -> data/events.json (+ research/fixes.json)
+node scripts/merge-cyber.mjs --reviewed YYYY-MM-DD      # research/raw/cyber-* -> data/cyber.json (+ fixes-cyber.json)
+node scripts/check-links.mjs [--file data/cyber.json]  # test every source link
 npm run check                   # validate data/events.json
 npm run build                   # check + build to dist/
 ```

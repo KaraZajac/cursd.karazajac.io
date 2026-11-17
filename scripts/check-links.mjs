@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Check that every source link in data/events.json still answers.
+// Check that every source link in data/events.json (or --file data/cyber.json) still answers.
 //
 //   node scripts/check-links.mjs [--out report.json]
 //
@@ -12,7 +12,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
 const out = argv.includes('--out') ? argv[argv.indexOf('--out') + 1] : null;
-const cat = JSON.parse(readFileSync(join(ROOT, 'data', 'events.json'), 'utf8'));
+// --file data/cyber.json checks the cyber catalog instead
+const file = argv.includes('--file') ? argv[argv.indexOf('--file') + 1] : join('data', 'events.json');
+const cat = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
 const UA = 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0';
 const urls = new Map();
 for (const e of cat.events) for (const s of e.sources) {

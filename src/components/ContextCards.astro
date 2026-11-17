@@ -6,9 +6,9 @@ import { context } from '../lib/data.js';
 import { levelFor } from '../lib/analysis.js';
 import { fmtDate, fmtInt, fmtNum, fmtPct, fmtCompact } from '../lib/format.js';
 
-interface Props { full?: boolean }
-const { full = false } = Astro.props;
-const ctx: any[] = Array.isArray(context) ? context : [];
+interface Props { full?: boolean; list?: any[]; heading?: string; anchor?: string; intro?: string }
+const { full = false, list = null, heading = 'Industry figures', anchor = 'context', intro = null } = Astro.props;
+const ctx: any[] = Array.isArray(list) ? list : Array.isArray(context) ? context : [];
 const by = Object.fromEntries(ctx.map((s) => [s.id, s]));
 const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 
@@ -178,9 +178,9 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
 )}
 
 {full && ctx.length > 0 && (
-  <section aria-labelledby="context-h" id="context">
-    <h2 id="context-h" style="margin-bottom:0.6rem">Industry figures</h2>
-    <p class="muted" style="max-width:75ch">{ctx.length} series from outage monitors, surveys, regulators and auditors, each read at the source given. Notes explain definitions and revisions; publishers often restate earlier years.</p>
+  <section aria-labelledby={`${anchor}-h`} id={anchor}>
+    <h2 id={`${anchor}-h`} style="margin-bottom:0.6rem">{heading}</h2>
+    <p class="muted" style="max-width:75ch">{intro ?? `${ctx.length} series from outage monitors, surveys, regulators and auditors, each read at the source given. Notes explain definitions and revisions; publishers often restate earlier years.`}</p>
     {ctx.map((s) => (
       <details class="card" style="margin:0 0 0.6rem;padding:0.7rem 1rem">
         <summary style="cursor:pointer"><strong style="color:var(--ink-strong)">{s.title}</strong> <span class="muted small">· {s.publisher} · {s.values.length} values</span></summary>

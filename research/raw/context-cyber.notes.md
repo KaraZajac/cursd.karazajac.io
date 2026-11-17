@@ -23,7 +23,7 @@ are labelled by the year in which they end, with the window in each value note.
 | FBI IC3 annual reports | `fbi-ic3-complaints` (2000-2025), `fbi-ic3-losses` (2001, 2005, 2011-2025), `fbi-ic3-ransomware-complaints`, `fbi-ic3-ransomware-losses` (2015-2025), `fbi-ic3-critical-infrastructure-ransomware` (2021-2025) | 2000-2025 |
 | UK NCSC annual reviews | `ncsc-incidents-supported-2017-2021`, `ncsc-incidents-handled` (2022-2026), `ncsc-nationally-significant-incidents`, `ncsc-highly-significant-incidents`, `ncsc-incident-reports` | 2017-2026 |
 | Australia ASD/ACSC threat reports | `asd-cyber-incidents-responded`, `asd-cybercrime-reports` (FY2019-20 to FY2025-26), `asd-ransomware-incidents`, `asd-c2-incidents`, `asd-cyber-incidents-monthly` (36 months: FY2019-20, FY2023-24, FY2024-25) | 2019-2026 |
-| US federal (OMB FISMA reports) | `us-federal-incidents-fisma` (FY2021-FY2023), `us-federal-major-incidents-fisma` (FY2022-FY2023) | 2020-2023 |
+| US federal (OMB FISMA reports) | `us-federal-incidents-fisma` (FY2017-FY2018, FY2021-FY2023), `us-federal-major-incidents-fisma` (FY2018, FY2022-FY2023) | 2016-2023 |
 | US listed companies (SEC) | `sec-8k-item-105-filings` (monthly, 2023-12 to 2026-11) | 2023-2026 |
 | Ransomware money | `chainalysis-ransomware-payments` (2019-2025), `coveware-average-ransom-payment` (2018-Q3 to 2026-Q3), `coveware-median-ransom-payment` (2019-Q4 to 2026-Q3), `coveware-ransom-payment-rate` (14 quarters 2019-2026) | 2018-2026 |
 | Ransomware activity | `ransomware-live-victims-monthly` (2023-01 to 2026-11), `ransomware-live-victims-annual`, `emsisoft-us-public-sector-ransomware` (2019-2024, by category) | 2019-2026 |
@@ -48,8 +48,10 @@ are labelled by the year in which they end, with the window in each value note.
   2026 against 8,227 in all of 2025 (August 2026, 1,162, is the busiest month on its page); ASD responded to
   1,524 incidents in FY2025-26 (+20%, 'a 36% rise over the past five years'); Cloudflare network-layer DDoS
   attacks in 2026-Q3 were +208% year on year; CISA KEV additions in 2026 (298 to 17 Nov) are the most since 2022;
-  NVD_SENTENCE Against that, ransomware money is falling: Chainalysis' 2025 on-chain total ($820M, 'likely to
-  approach or exceed $900 million') is below 2023's $1,230M, Coveware's payment rate is about 20-23% (85% in
+  the NVD published 98,546 CVEs (excluding rejected) in 2026 to 17 Nov, against 48,150 in all of 2025 and
+  4,150-7,928 a year in 2006-2016 (a disclosure measure, not attacks). Against that, ransomware money is falling:
+  Chainalysis' 2025 on-chain total ($820M, 'likely to approach or exceed $900 million') is below 2023's $1,230M,
+  Coveware's payment rate is about 20-23% (85% in
   Q1 2019), UK ICO ransomware reports in 2026 are the lowest since mid-2020, NCSC nationally significant
   incidents fell from 204 (2024-25) to 80 (2025-26), and material-incident 8-Ks (Item 1.05) stay at 0-4 a month
   (0-3 in 2026).
@@ -78,9 +80,12 @@ are labelled by the year in which they end, with the window in each value note.
   WebFetch tool and to headless Chromium. All ASD figures were read from Internet Archive captures of the ASD
   pages and PDFs (capture URLs in the file). FY2020-21 to FY2022-23 give only rounded headline numbers
   ('over 1,100'), and the pre-2019 ACSC/CERT Australia reports use different definitions (not included).
-- **US FISMA reports:** whitehouse.gov now returns 404 at the original paths; only the FY2022 and FY2023 reports
-  were found through the Wayback Machine. FISMA_SENTENCE GAO's FY2006-FY2015 federal incident counts could not be
-  located without search.
+- **US FISMA reports:** whitehouse.gov now returns 404 at the original paths. A month-by-month search of the
+  Wayback Machine's index of whitehouse.gov upload folders found the FY2018, FY2022 and FY2023 reports (FY2017
+  comes from the FY2018 report and FY2021 from the FY2022 report); FY2016, FY2019, FY2020 and FY2024 were not
+  found (many index queries returned 503/504). Federal incidents: 35,277 (FY2017), 31,107 (FY2018, the first year
+  with no major incident), 32,543 (FY2021), 29,319 (FY2022, corrected), 32,211 (FY2023, 11 major incidents).
+  GAO's FY2006-FY2015 federal incident counts could not be located without search.
 - **ITRC** annual reports are behind a form; counts for 2016-2024 come from ITRC press releases. 2005-2015 and
   2025 were not in any readable page.
 - **NETSCOUT:** half-year counts for 2022-H1 to 2025-H1 (except 2023-H1) are only in gated PDFs.

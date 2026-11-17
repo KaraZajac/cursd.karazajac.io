@@ -37,7 +37,7 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
           <th>Kind</th>
           <th class="n" data-key="sev"><button type="button">Severity</button></th>
           <th>Disruption</th>
-          <th>Attributed to</th>
+          <th>Reported actor</th>
         </tr>
       </thead>
       <tbody>
@@ -58,7 +58,7 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
                     · <strong>Sectors:</strong> {e.sectors.map((s) => sectorById[s]?.name).join(', ')}
                     {e.duration_h != null && <> · <strong>Down for:</strong> {fmtDuration(e.duration_h)}</>}
                   </p>
-                  {e.actor && <p><strong>Attribution:</strong> {e.actor}</p>}
+                  {e.actor && <p><strong>Attribution, as reported:</strong> {e.actor}</p>}
                   {e.outage_id && <p><strong>Outage:</strong> <a href={`/outages/#${e.outage_id}`}>in the outage catalog</a></p>}
                   <p><strong>Sources:</strong></p>
                   <ul>{e.sources.map((s) => <li><a href={s.url} rel="noopener noreferrer">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>)}</ul>

@@ -10,7 +10,7 @@
     "dev": "astro dev",
     "build": "node scripts/check-events.mjs && astro build",
     "preview": "astro preview",
-    "collect": "node scripts/collect-statuspage.mjs && node scripts/collect-feeds.mjs",
+    "collect": "node scripts/collect-statuspage.mjs && node scripts/collect-feeds.mjs && node scripts/collect-series.mjs",
     "check": "node scripts/check-events.mjs"
   },
   "dependencies": {
