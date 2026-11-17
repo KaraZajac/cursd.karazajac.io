@@ -7,8 +7,8 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-11-17T18:50:24Z",
- "pages_read": 44,
+ "collected": "2026-11-17T19:01:17Z",
+ "pages_read": 2,
  "incidents": [
   {
    "code": "f11qs65jgf7q",
@@ -6392,21 +6392,21 @@
    "approx": false
   },
   {
-   "code": "j567bhzq9jfp",
-   "title": "ETH and ERC-20s Sends and Receives Delayed",
-   "impact": "minor",
-   "start": "2021-09-09T17:37Z",
-   "end": "2021-09-09T19:11Z",
-   "minutes": 94,
-   "approx": false
-  },
-  {
    "code": "qrj19fs7ryd6",
    "title": "ETH and ERC-20s Sends and Receives Delayed",
    "impact": "minor",
    "start": "2021-09-09T17:37Z",
    "end": "2021-09-09T19:14Z",
    "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "j567bhzq9jfp",
+   "title": "ETH and ERC-20s Sends and Receives Delayed",
+   "impact": "minor",
+   "start": "2021-09-09T17:37Z",
+   "end": "2021-09-09T19:11Z",
+   "minutes": 94,
    "approx": false
   },
   {

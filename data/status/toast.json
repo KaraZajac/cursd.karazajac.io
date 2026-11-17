@@ -7,8 +7,8 @@
  "page_created": "2016-03-24",
  "since": "2016-03-24",
  "first_incident": "2018-07-12",
- "collected": "2026-11-17T18:53:22Z",
- "pages_read": 44,
+ "collected": "2026-11-17T19:01:30Z",
+ "pages_read": 2,
  "incidents": [
   {
    "code": "mtl95p1vm96n",
@@ -1856,7 +1856,7 @@
    "approx": false
   },
   {
-   "code": "t9531yf8rbb8",
+   "code": "rh8ngz728nlm",
    "title": "Toast Status Update - Credit Card Processing Issue",
    "impact": "minor",
    "start": "2020-08-20T23:15Z",
@@ -1865,7 +1865,7 @@
    "approx": false
   },
   {
-   "code": "rh8ngz728nlm",
+   "code": "t9531yf8rbb8",
    "title": "Toast Status Update - Credit Card Processing Issue",
    "impact": "minor",
    "start": "2020-08-20T23:15Z",

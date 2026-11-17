@@ -7,8 +7,8 @@
  "page_created": "2013-03-25",
  "since": "2016-01-01",
  "first_incident": "2016-01-14",
- "collected": "2026-11-17T18:52:54Z",
- "pages_read": 44,
+ "collected": "2026-11-17T19:01:28Z",
+ "pages_read": 2,
  "incidents": [
   {
    "code": "mf41s0b5mhc4",
@@ -3962,8 +3962,8 @@
    "approx": false
   },
   {
-   "code": "z30h2wkrcjxp",
-   "title": "Paypal is unable to process some transactions",
+   "code": "cd2qh9cgmgrh",
+   "title": "Authorize.net is unable to process some transactions",
    "impact": "minor",
    "start": "2017-04-09T04:38Z",
    "end": "2017-04-09T05:28Z",
@@ -3971,8 +3971,8 @@
    "approx": false
   },
   {
-   "code": "cd2qh9cgmgrh",
-   "title": "Authorize.net is unable to process some transactions",
+   "code": "z30h2wkrcjxp",
+   "title": "Paypal is unable to process some transactions",
    "impact": "minor",
    "start": "2017-04-09T04:38Z",
    "end": "2017-04-09T05:28Z",

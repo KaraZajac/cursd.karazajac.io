@@ -7,8 +7,8 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-17T18:46:11Z",
- "pages_read": 44,
+ "collected": "2026-11-17T19:01:01Z",
+ "pages_read": 2,
  "incidents": [
   {
    "code": "0my8fgf507q8",
@@ -2522,21 +2522,21 @@
    "approx": false
   },
   {
-   "code": "ltjgftwjljrl",
-   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
-   "impact": "minor",
-   "start": "2026-09-30T22:08Z",
-   "end": "2026-10-01T00:39Z",
-   "minutes": 151,
-   "approx": false
-  },
-  {
    "code": "mf27hcwr9nqc",
    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-09-30T22:08Z",
    "end": "2026-10-01T06:20Z",
    "minutes": 492,
+   "approx": false
+  },
+  {
+   "code": "ltjgftwjljrl",
+   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+   "impact": "minor",
+   "start": "2026-09-30T22:08Z",
+   "end": "2026-10-01T00:39Z",
+   "minutes": 151,
    "approx": false
   },
   {
@@ -4925,21 +4925,21 @@
    "approx": false
   },
   {
-   "code": "90kx5hc0v6gg",
-   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to DiGi Malaysia",
-   "impact": "minor",
-   "start": "2026-08-13T22:37Z",
-   "end": "2026-08-14T04:19Z",
-   "minutes": 342,
-   "approx": false
-  },
-  {
    "code": "cgdb931hhkln",
    "title": "Voice Call Failures from Twilio Phone Numbers to United Kingdom",
    "impact": "minor",
    "start": "2026-08-13T22:37Z",
    "end": "2026-08-14T15:15Z",
    "minutes": 998,
+   "approx": false
+  },
+  {
+   "code": "90kx5hc0v6gg",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to DiGi Malaysia",
+   "impact": "minor",
+   "start": "2026-08-13T22:37Z",
+   "end": "2026-08-14T04:19Z",
+   "minutes": 342,
    "approx": false
   },
   {
@@ -10235,21 +10235,21 @@
    "approx": false
   },
   {
-   "code": "p4l3nky96ljc",
-   "title": "SMS Delivery Failures from Network Subscribers to a Subset of Twilio France Phone Numbers",
-   "impact": "minor",
-   "start": "2026-04-09T12:51Z",
-   "end": "2026-04-09T16:26Z",
-   "minutes": 215,
-   "approx": false
-  },
-  {
    "code": "5ddrxl45hvwy",
    "title": "SMS Delivery Delays from Twilio to O2 Czech Republic",
    "impact": "minor",
    "start": "2026-04-09T12:51Z",
    "end": "2026-04-09T18:59Z",
    "minutes": 368,
+   "approx": false
+  },
+  {
+   "code": "p4l3nky96ljc",
+   "title": "SMS Delivery Failures from Network Subscribers to a Subset of Twilio France Phone Numbers",
+   "impact": "minor",
+   "start": "2026-04-09T12:51Z",
+   "end": "2026-04-09T16:26Z",
+   "minutes": 215,
    "approx": false
   },
   {
@@ -17732,21 +17732,21 @@
    "approx": false
   },
   {
-   "code": "nprm9gjtx1x6",
-   "title": "Video Rooms, Video Recordings and Media Compositions are down",
-   "impact": "minor",
-   "start": "2025-10-20T07:26Z",
-   "end": "2025-10-20T08:33Z",
-   "minutes": 67,
-   "approx": false
-  },
-  {
    "code": "2mjg0mr2pf29",
    "title": "Elevated Errors Affecting Multiple Products",
    "impact": "major",
    "start": "2025-10-20T07:26Z",
    "end": "2025-10-20T23:08Z",
    "minutes": 942,
+   "approx": false
+  },
+  {
+   "code": "nprm9gjtx1x6",
+   "title": "Video Rooms, Video Recordings and Media Compositions are down",
+   "impact": "minor",
+   "start": "2025-10-20T07:26Z",
+   "end": "2025-10-20T08:33Z",
+   "minutes": 67,
    "approx": false
   },
   {
@@ -47999,21 +47999,21 @@
    "approx": false
   },
   {
-   "code": "r0m2ypkb88sx",
-   "title": "SMS Delivery Delays From Twilio Toll-Free Numbers to US Carriers",
-   "impact": "minor",
-   "start": "2023-11-24T17:21Z",
-   "end": "2023-11-24T19:23Z",
-   "minutes": 122,
-   "approx": false
-  },
-  {
    "code": "j4gdfnrtqgrj",
    "title": "SMS Delivery Delays From Twilio Long-Code Numbers to US Carriers",
    "impact": "minor",
    "start": "2023-11-24T17:21Z",
    "end": "2023-11-25T02:45Z",
    "minutes": 564,
+   "approx": false
+  },
+  {
+   "code": "r0m2ypkb88sx",
+   "title": "SMS Delivery Delays From Twilio Toll-Free Numbers to US Carriers",
+   "impact": "minor",
+   "start": "2023-11-24T17:21Z",
+   "end": "2023-11-24T19:23Z",
+   "minutes": 122,
    "approx": false
   },
   {
@@ -61337,8 +61337,8 @@
    "approx": false
   },
   {
-   "code": "p3w2dp3npnt3",
-   "title": "SMS Delivery Delays from Twilio Toll-Free Numbers to US Carriers",
+   "code": "hjlw9xwl3p23",
+   "title": "SMS Delivery Delays from Twilio Short-Codes to US Carriers",
    "impact": "minor",
    "start": "2022-11-26T20:16Z",
    "end": "2022-11-27T09:55Z",
@@ -61346,8 +61346,8 @@
    "approx": false
   },
   {
-   "code": "hjlw9xwl3p23",
-   "title": "SMS Delivery Delays from Twilio Short-Codes to US Carriers",
+   "code": "p3w2dp3npnt3",
+   "title": "SMS Delivery Delays from Twilio Toll-Free Numbers to US Carriers",
    "impact": "minor",
    "start": "2022-11-26T20:16Z",
    "end": "2022-11-27T09:55Z",
@@ -63848,21 +63848,21 @@
    "approx": false
   },
   {
-   "code": "fb5z6kz9h4fh",
-   "title": "On Call Engineers are Investigating",
-   "impact": "minor",
-   "start": "2022-09-22T08:02Z",
-   "end": "2022-09-22T08:08Z",
-   "minutes": 6,
-   "approx": false
-  },
-  {
    "code": "dpfpf641304x",
    "title": "SMS Delivery Delays to Etisalat Network in Afghanistan",
    "impact": "minor",
    "start": "2022-09-22T08:02Z",
    "end": "2022-09-22T10:59Z",
    "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "fb5z6kz9h4fh",
+   "title": "On Call Engineers are Investigating",
+   "impact": "minor",
+   "start": "2022-09-22T08:02Z",
+   "end": "2022-09-22T08:08Z",
+   "minutes": 6,
    "approx": false
   },
   {
@@ -71849,21 +71849,21 @@
    "approx": false
   },
   {
-   "code": "45rt7tk31xcj",
-   "title": "Message Delivery Delays Across All Channels",
-   "impact": "minor",
-   "start": "2022-02-15T17:19Z",
-   "end": "2022-02-15T18:47Z",
-   "minutes": 88,
-   "approx": false
-  },
-  {
    "code": "4pk854pjn05y",
    "title": "Errors with Approved Customer Number Bundles",
    "impact": "minor",
    "start": "2022-02-15T17:19Z",
    "end": "2022-02-15T23:19Z",
    "minutes": 360,
+   "approx": false
+  },
+  {
+   "code": "45rt7tk31xcj",
+   "title": "Message Delivery Delays Across All Channels",
+   "impact": "minor",
+   "start": "2022-02-15T17:19Z",
+   "end": "2022-02-15T18:47Z",
+   "minutes": 88,
    "approx": false
   },
   {

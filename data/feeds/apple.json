@@ -23,6 +23,21 @@
    "first_seen": "2026-11-17T18:58:16Z"
   },
   {
+   "key": "1000005986-1794933900000",
+   "start": "2026-11-17T16:45Z",
+   "end": null,
+   "severity": "Issue",
+   "impact": "All users are affected",
+   "service": "iCloud Account & Sign In",
+   "services": [
+    "iCloud Account & Sign In"
+   ],
+   "title": "This service may be slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "ongoing",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
    "key": "3274-1794933900000",
    "start": "2026-11-17T16:45Z",
    "end": null,
@@ -32,21 +47,6 @@
    "services": [
     "App Store",
     "Apple Music"
-   ],
-   "title": "This service may be slow or unavailable.",
-   "url": "https://www.apple.com/support/systemstatus/",
-   "status": "ongoing",
-   "first_seen": "2026-11-17T18:42:24Z"
-  },
-  {
-   "key": "1000005986-1794933900000",
-   "start": "2026-11-17T16:45Z",
-   "end": null,
-   "severity": "Issue",
-   "impact": "All users are affected",
-   "service": "iCloud Account & Sign In",
-   "services": [
-    "iCloud Account & Sign In"
    ],
    "title": "This service may be slow or unavailable.",
    "url": "https://www.apple.com/support/systemstatus/",
