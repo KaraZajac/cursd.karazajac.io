@@ -45,7 +45,7 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
 )}
 <div class="card table-card">
   <div class="scroll-x">
-    <table class="data" id={id} data-filterable>
+    <table class="data ev" id={id} data-filterable>
       <thead>
         <tr>
           <th aria-sort="descending" data-key="date"><button type="button">Date</button></th>
@@ -62,9 +62,9 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
           <tr class="ev-row" id={e.id}
             data-date={e.date} data-sev={e.severity} data-dur={e.duration_h ?? ''} data-dd={e.dd_peak ?? ''}
             data-sector={[e.sector, ...e.also].join(' ')} data-year={e.date.slice(0, 4)} data-cause={e.cause}
-            data-text={`${e.title} ${e.orgs.join(' ')} ${e.services.join(' ')} ${e.summary ?? ''} ${e.cause_note ?? ''}`.toLowerCase()}>
-            <td class="num" style="white-space:nowrap">{fmtDate(e.date)}</td>
-            <td style="min-width:18rem">
+            data-text={`${e.title} ${e.orgs.join(' ')} ${e.services.join(' ')} ${e.cause_note ?? ''}`.toLowerCase()}>
+            <td class="num c-date">{fmtDate(e.date)}</td>
+            <td class="c-title">
               <details>
                 <summary><span class="t-title">{e.title}</span></summary>
                 <div class="ev-more">
@@ -88,11 +88,11 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
                 </div>
               </details>
             </td>
-            <td><span class="tag">{sectorById[e.sector]?.short}</span></td>
-            <td class="n"><span class={`sev sev-${e.severity}`} title={SEVERITY[e.severity].label}>{e.severity}</span></td>
-            <td class="n">{e.duration_h != null ? fmtDuration(e.duration_h) : '–'}</td>
-            <td class="n">{e.dd_peak != null ? fmtCompact(e.dd_peak) : '–'}</td>
-            <td class="small">{CAUSE[e.cause]}</td>
+            <td class="c-sector"><span class="tag">{sectorById[e.sector]?.short}</span></td>
+            <td class="n c-sev"><span class={`sev sev-${e.severity}`} title={SEVERITY[e.severity].label}>{e.severity}<span class="c-sev-word"> {SEVERITY[e.severity].label}</span></span></td>
+            <td class="n c-dur">{e.duration_h != null ? fmtDuration(e.duration_h) : <span class="dash">–</span>}</td>
+            <td class="n c-dd">{e.dd_peak != null ? <>{fmtCompact(e.dd_peak)}<span class="c-dd-word"> Downdetector reports</span></> : <span class="dash">–</span>}</td>
+            <td class="small c-cause">{CAUSE[e.cause]}</td>
           </tr>
         ))}
       </tbody>

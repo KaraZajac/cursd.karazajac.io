@@ -7,7 +7,7 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-11-17T19:01:10Z",
+ "collected": "2026-11-17T19:02:36Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -1784,21 +1784,21 @@
    "approx": false
   },
   {
-   "code": "mzptx5wb08qx",
-   "title": "SDWAN Metrics and Stats for multiple regions are impacted",
-   "impact": "major",
-   "start": "2025-06-12T19:19Z",
-   "end": "2025-06-13T06:00Z",
-   "minutes": 641,
-   "approx": false
-  },
-  {
    "code": "9sqd0sb0x3gg",
    "title": "DLP Service Degradation",
    "impact": "critical",
    "start": "2025-06-12T19:19Z",
    "end": "2025-06-12T22:51Z",
    "minutes": 212,
+   "approx": false
+  },
+  {
+   "code": "mzptx5wb08qx",
+   "title": "SDWAN Metrics and Stats for multiple regions are impacted",
+   "impact": "major",
+   "start": "2025-06-12T19:19Z",
+   "end": "2025-06-13T06:00Z",
+   "minutes": 641,
    "approx": false
   },
   {
@@ -1901,6 +1901,15 @@
    "approx": false
   },
   {
+   "code": "71ndrkpdnwnn",
+   "title": "Advanced Threat Prevention (ATP) - Major Outage In All Regions (Global)",
+   "impact": "critical",
+   "start": "2025-06-12T18:00Z",
+   "end": "2025-06-12T21:30Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
    "code": "x8tt46d5ctb3",
    "title": "App-ID Cloud Engine (ACE) - Major Outage in all regions",
    "impact": "critical",
@@ -1912,15 +1921,6 @@
   {
    "code": "zslfy1mv0f48",
    "title": "AI Runtime Security Cloud - Major Outage in United States",
-   "impact": "critical",
-   "start": "2025-06-12T18:00Z",
-   "end": "2025-06-12T21:30Z",
-   "minutes": 210,
-   "approx": false
-  },
-  {
-   "code": "71ndrkpdnwnn",
-   "title": "Advanced Threat Prevention (ATP) - Major Outage In All Regions (Global)",
    "impact": "critical",
    "start": "2025-06-12T18:00Z",
    "end": "2025-06-12T21:30Z",
@@ -3791,21 +3791,21 @@
    "approx": false
   },
   {
-   "code": "nm72983rnppz",
-   "title": "Strata Cloud Manager Config Push Failures",
-   "impact": "major",
-   "start": "2024-04-18T00:56Z",
-   "end": "2024-04-18T04:44Z",
-   "minutes": 228,
-   "approx": false
-  },
-  {
    "code": "h1vbgp5r7ych",
    "title": "Strata Cloud Manager Configuration Push Failures",
    "impact": "major",
    "start": "2024-04-18T00:56Z",
    "end": "2024-04-18T04:42Z",
    "minutes": 226,
+   "approx": false
+  },
+  {
+   "code": "nm72983rnppz",
+   "title": "Strata Cloud Manager Config Push Failures",
+   "impact": "major",
+   "start": "2024-04-18T00:56Z",
+   "end": "2024-04-18T04:44Z",
+   "minutes": 228,
    "approx": false
   },
   {
@@ -5429,8 +5429,8 @@
    "approx": false
   },
   {
-   "code": "l84dzgk653lg",
-   "title": "Advanced Threat Prevention (ATP) - Service Disruption",
+   "code": "4lxn16scwtyh",
+   "title": "App-ID Cloud Engine (ACE) - Service Disruption",
    "impact": "major",
    "start": "2023-08-04T10:00Z",
    "end": "2023-08-04T16:15Z",
@@ -5438,8 +5438,8 @@
    "approx": false
   },
   {
-   "code": "4lxn16scwtyh",
-   "title": "App-ID Cloud Engine (ACE) - Service Disruption",
+   "code": "l84dzgk653lg",
+   "title": "Advanced Threat Prevention (ATP) - Service Disruption",
    "impact": "major",
    "start": "2023-08-04T10:00Z",
    "end": "2023-08-04T16:15Z",
@@ -5897,21 +5897,21 @@
    "approx": false
   },
   {
-   "code": "v9y69fh1ymnx",
-   "title": "Advanced Threat Prevention - Extended outage in France",
-   "impact": "minor",
-   "start": "2023-04-26T02:00Z",
-   "end": "2023-05-11T17:00Z",
-   "minutes": 22500,
-   "approx": false
-  },
-  {
    "code": "f124q68mqr13",
    "title": "CIE France outage",
    "impact": "major",
    "start": "2023-04-26T02:00Z",
    "end": "2023-04-29T01:49Z",
    "minutes": 4309,
+   "approx": false
+  },
+  {
+   "code": "v9y69fh1ymnx",
+   "title": "Advanced Threat Prevention - Extended outage in France",
+   "impact": "minor",
+   "start": "2023-04-26T02:00Z",
+   "end": "2023-05-11T17:00Z",
+   "minutes": 22500,
    "approx": false
   },
   {
@@ -8273,8 +8273,8 @@
    "approx": false
   },
   {
-   "code": "h5rwwgfcsrnh",
-   "title": "Prisma Cloud APP4: Compute service - Some tenants not receiving the latest Intelligence Stream",
+   "code": "9drd5wc6trcf",
+   "title": "Prisma Cloud APP: Compute service - Some tenants not receiving the latest Intelligence Stream",
    "impact": "minor",
    "start": "2022-04-08T18:36Z",
    "end": "2022-04-08T20:16Z",
@@ -8282,8 +8282,8 @@
    "approx": false
   },
   {
-   "code": "9drd5wc6trcf",
-   "title": "Prisma Cloud APP: Compute service - Some tenants not receiving the latest Intelligence Stream",
+   "code": "h5rwwgfcsrnh",
+   "title": "Prisma Cloud APP4: Compute service - Some tenants not receiving the latest Intelligence Stream",
    "impact": "minor",
    "start": "2022-04-08T18:36Z",
    "end": "2022-04-08T20:16Z",

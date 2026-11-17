@@ -268,3 +268,32 @@ export function byOrg(events, { minSeverity = 3, top = 12 } = {}) {
   }
   return [...m.values()].sort((a, b) => b.n - a.n || b.score - a.score).slice(0, top);
 }
+
+/** The latest week of a weekly series against the 52 weeks before it. */
+export function latestWeek(series) {
+  if (!series || series.values.length < 20) return null;
+  const vals = [...series.values].sort((a, b) => (a.period < b.period ? -1 : 1));
+  const last = vals.at(-1);
+  const prev = vals.slice(-53, -1);
+  const exceed = prev.filter((v) => v.value >= last.value).length / prev.length;
+  const sorted = prev.map((v) => v.value).sort((a, b) => a - b);
+  return { last, prev, exceed, median: sorted[Math.floor(sorted.length / 2)], level: levelFor(last.value, exceed) };
+}
+
+/**
+ * How many status pages are above their usual rate, against chance. Each page's Elevated
+ * bar is set so that at most a quarter of its own past windows reach it, so in an ordinary
+ * period about one page in four is Elevated or higher by chance alone.
+ */
+export function statusBreadth(assessments) {
+  const judged = assessments.filter((a) => a && !a.tooShort && a.level);
+  const n = judged.length;
+  const k = judged.filter((a) => a.level.rank >= 1).length;
+  const p = 0.25;
+  // P(X >= k) for X ~ Binomial(n, p)
+  let tail = 0;
+  const lgamma = (z) => { let s = 0; for (let i = 2; i < z; i++) s += Math.log(i); return s; }; // log((z-1)!)
+  const logC = (a, b) => lgamma(a + 1) - lgamma(b + 1) - lgamma(a - b + 1);
+  for (let i = k; i <= n; i++) tail += Math.exp(logC(n, i) + i * Math.log(p) + (n - i) * Math.log(1 - p));
+  return { n, k, expected: n * p, tail, level: levelFor(k > n * p ? 1 : 0, tail) };
+}

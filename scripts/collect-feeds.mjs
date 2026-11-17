@@ -117,7 +117,10 @@ for (const [id, feed] of Object.entries(FEEDS)) {
       // Keep the first time we saw a record; a later run may add its end time.
       merged.set(r.key, { ...prev, ...r, first_seen: prev?.first_seen ?? now });
     }
-    const records = [...merged.values()].sort((a, b) => ((a.start ?? '') < (b.start ?? '') ? 1 : -1));
+    const records = [...merged.values()].sort((a, b) => {
+      const x = a.start ?? '', y = b.start ?? '';
+      return x < y ? 1 : x > y ? -1 : a.key < b.key ? -1 : 1; // stable: newest first, then by key
+    });
     const out = {
       id, name: feed.name, sector: feed.sector, source: feed.url,
       tracking_since: old?.tracking_since ?? now.slice(0, 10), records,

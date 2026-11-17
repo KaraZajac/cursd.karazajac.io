@@ -10,7 +10,7 @@ Every figure was read in this session at the URL given (PDFs were downloaded and
 pdftotext or rendered to images to read the charts). Where a value is the sum of two printed
 numbers, or my own tally of a published list, the note says so. Nothing is estimated.
 
-## What is in the file (32 series)
+## What is in the file (34 series)
 
 | Topic | Series | Coverage |
 |---|---|---|
@@ -20,7 +20,7 @@ numbers, or my own tally of a published list, the note says so. Nothing is estim
 | ThousandEyes (via Network World weekly reports) | weekly global, US, ISP and public-cloud outage events Jul 2023-Nov 2026; older 3-category weekly global/US counts Jul 2020-Jun 2023 | 2020-2026 |
 | ENISA | EU telecom incidents 2012-2024, user hours lost 2012-2024, very-large-impact incidents 2012-2024, trust-services incidents 2023-2024 | 2012-2024 |
 | UK banks | Treasury Committee: 158 IT failures at nine banks/building societies, Jan 2023-Feb 2025 | one aggregate |
-| US | GAO: FAA 2024 assessment of 138 ATC systems (51 unsustainable, 54 potentially unsustainable) | one assessment |
+| US | GAO: FAA 2024 assessment of 138 ATC systems (51 unsustainable, 54 potentially unsustainable); GAO-18-198 analysis of FCC NORS data: wireless outages reported to the FCC per year and per million subscribers | 2009-2016 (wireless); 2024 (FAA) |
 | Cloud downtime | Parametrix critical events and critical downtime hours (AWS+Azure+GCP) 2022-2025, all-severity events 2022-2023, human-error share 2022-2024; AWS Post-Event Summaries per year 2011-2026 (my tally of AWS's list) | 2011-2026 |
 
 ## Headline readings (for the dashboard narrative)
@@ -38,12 +38,14 @@ numbers, or my own tally of a published list, the note says so. Nothing is estim
 - **Parametrix (hyperscalers):** critical events 29 (2022) -> 40 (2023) -> 49 (2024) -> 45 (2025);
   critical downtime peaked at 244.8 h in 2024 and fell 28% to 175.3 h in 2025, with the big events in
   H2 2025 (AWS us-east-1 Oct 2025).
-- **ThousandEyes weekly counts:** network outage events per week rose from roughly 150-250 (2023-2024) to
-  300-600 (2026). The rise is partly or mostly methodological (coverage changes; public-cloud network
-  outages jump from tens to 100-170 a week), so use the weekly series for "is this week unusual relative
-  to recent weeks", not for multi-year trend claims. Week of 9-15 Nov 2026: 419 global, 282 US.
-  Agent-computed means of the published weekly totals (global / US): Jul-Dec 2023 172 / 74; 2024 185 / 79;
-  2025 299 / 128; 2026 to 15 Nov 401 / 252.
+- **ThousandEyes weekly counts:** global network outage events per week had a median of 171 (Jul-Dec 2023)
+  and 181 (2024), then 302 (2025) and 387 (2026 to 15 Nov; range 236-687). Much of the rise may be
+  methodological: public-cloud network outages went from a median of 14-24 a week (2023-2024) to 123 a week
+  in 2026. Use the weekly series to judge whether a week is unusual against recent weeks, not for
+  multi-year trend claims. Week of 9-15 Nov 2026: 419 global, 282 US. Agent-computed means of the published
+  weekly totals (global / US): Jul-Dec 2023 172 / 74; 2024 185 / 79; 2025 299 / 128; 2026 to 15 Nov 401 / 252.
+- **US wireless outages (GAO from FCC NORS):** 808 reports in 2009 rising to 2,400-3,000 a year in 2011-2016
+  (2,977 in 2016; 7.52 per million subscribers). No public NORS counts after 2016 were found.
 - **Cloudflare Radar:** 180+ (2023), 225 (2024), 174 (2025 YIR; 180+ full year) major Internet
   disruptions, around half government-directed shutdowns; Q3 2026: 49.
 - **Downdetector 2025:** AWS (2025-10-20) 17M+ reports, PSN 3.9M, Cloudflare (2025-11-18) 3.3M.
@@ -52,13 +54,19 @@ numbers, or my own tally of a published list, the note says so. Nothing is estim
 ## What I could not find or could not read
 
 - **Web search ran out early.** The session-wide WebSearch budget (shared with the sector agents) was
-  exhausted after about 10 searches and never came back during this run, so most work was done by
+  exhausted after about 10 searches and allowed only four more later in the run, so most work was done by
   navigating publishers' own sites. That is why several topics below are thin.
 - **Downdetector/Ookla lists before 2024** (2016-2023) and any 2026 mid-year list: not found. ookla.com
   and downdetector.com refuse automated fetches; ISPreview (which reproduces the tables) returned 403.
   The 2024 list covered Q1-Q3 only; its AT&T (rank 3) and Instagram (rank 4) counts were not in any page read.
-- **ThousandEyes annual statements** ("outages rose X% in 2024"): thousandeyes.com returned 403; only the
-  weekly Network World figures are included.
+  Search results show that Ookla also published an H1 2023 top-10 and a full-year 2022 top-10, but every page
+  carrying them (ISPreview, htxt.co.za, gsma.com) returned 403, so none of those figures are recorded.
+- **ThousandEyes annual statements** ("outages rose X% in 2024"): thousandeyes.com returned 403 to every request,
+  including its 2024 and 2025 outage-trend posts ('internet-report-2024-outage-trends-openai-meta-outages',
+  'internet-report-outage-patterns-in-2025'; search snippets suggest they hold monthly 2025 totals and 2023-2024
+  ISP-vs-cloud outage shares, but nothing could be read on the page, so no figures from them are recorded). Only the
+  weekly Network World figures are included; MEA Tech Watch
+  (https://meatechwatch.com/?p=26008, 2025-06-25) independently gives the same 664-event peak for 17-23 March 2025.
 - **Cloudflare quarterly counts 2022-2025:** the quarterly summaries explicitly are "not an exhaustive or
   complete list" and give no totals (first stated total: Q3 2026 = 49). The Radar Outage Center
   (radar.cloudflare.com) returned 403; its full annotated list is available through the Radar API with a free
@@ -66,7 +74,11 @@ numbers, or my own tally of a published list, the note says so. Nothing is estim
 - **UK Treasury Committee:** only the headline 158 incidents (Jan 2023-Feb 2025) via Digit; the committee site
   (committees.parliament.uk) returned 403, so the per-bank counts and exact hours of outage were not read.
   **FCA operational-incident statistics** and **Which? analyses**: not found (fca.org.uk listings 403; no search).
-- **FCC 911 / major network outage counts:** not found (fcc.gov returned 403 to direct fetches; no search).
+- **FCC 911 / major network outage counts after 2016:** not found. NORS filings are confidential; fcc.gov returned 403 to
+  direct fetches. GAO-18-198 gives 2009-2016 wireless counts. A Congressional Research Service report (R48776,
+  2025-12-22, read at https://www.everycrsreport.com/reports/R48776.html) only gives FCC Disaster Information Reporting
+  System activations (1 in 2016, 3 in 2018 and 2019, 5 in 2023, 7 in 2024; 'activated with increasing frequency'),
+  which track disasters rather than IT failures, so they are not in context.json.
 - **FAA unscheduled equipment outage counts:** none found. GAO-26-107992 gives the 2024 system-sustainability
   assessment but no outage counts; the DOT OIG FY2027 Top Management Challenges report and the 2018 OIG ERAM
   outage audit have no annual counts.

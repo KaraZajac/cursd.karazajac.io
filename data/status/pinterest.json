@@ -7,7 +7,7 @@
  "page_created": "2020-01-21",
  "since": "2020-01-21",
  "first_incident": "2020-01-30",
- "collected": "2026-11-17T19:01:40Z",
+ "collected": "2026-11-17T19:03:03Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -578,8 +578,8 @@
    "approx": false
   },
   {
-   "code": "g90d5llqyqcy",
-   "title": "Ads Reporting API  - outage",
+   "code": "71h8b68f127k",
+   "title": "Ads Manager - General - outage",
    "impact": "critical",
    "start": "2020-04-14T22:03Z",
    "end": "2020-04-14T22:30Z",
@@ -587,8 +587,8 @@
    "approx": false
   },
   {
-   "code": "71h8b68f127k",
-   "title": "Ads Manager - General - outage",
+   "code": "g90d5llqyqcy",
+   "title": "Ads Reporting API  - outage",
    "impact": "critical",
    "start": "2020-04-14T22:03Z",
    "end": "2020-04-14T22:30Z",

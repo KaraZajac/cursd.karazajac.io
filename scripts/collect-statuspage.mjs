@@ -117,7 +117,7 @@ async function collect(svc, existing) {
     if (created && data.end_time && data.end_time.slice(0, 10) < created) break;
     await sleep(PAUSE_MS);
   }
-  const incidents = [...out.values()].filter((i) => i.start >= FLOOR).sort((a, b) => (a.start < b.start ? 1 : -1));
+  const incidents = [...out.values()].filter((i) => i.start >= FLOOR).sort((a, b) => (a.start < b.start ? 1 : a.start > b.start ? -1 : a.code < b.code ? -1 : 1));
   // A history counts from the later of the page's creation and the floor, unless an
   // existing file already reaches further back.
   const since = existing?.since ?? [created, FLOOR].filter(Boolean).sort().at(-1);

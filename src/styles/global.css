@@ -73,7 +73,7 @@
   --critical: #d03b3b;
   --on-good: #ffffff;
   --on-warning: #0b0b0b;
-  --on-serious: #ffffff;
+  --on-serious: #0b0b0b;
   --on-critical: #ffffff;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -298,6 +298,25 @@ table.data th[aria-sort="descending"] button::after { content: " ↓"; }
 .ev-more { margin: 0.45rem 0 0.2rem; font-size: 0.86rem; color: var(--ink-2); max-width: 75ch; }
 .ev-more p { margin: 0 0 0.4rem; }
 .ev-more ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+
+/* the outage table: columns on wide screens, one card per outage on a phone */
+table.ev td.c-date { white-space: nowrap; }
+table.ev td.c-title { min-width: 18rem; }
+table.ev .c-sev-word, table.ev .c-dd-word { display: none; }
+@media (max-width: 680px) {
+  table.ev thead { display: none; }
+  table.ev, table.ev tbody, table.ev tr { display: block; width: 100%; }
+  table.ev tr { padding: 0.65rem 0.85rem 0.6rem; border-bottom: 1px solid var(--grid); }
+  table.ev td { display: inline; border: 0; padding: 0; text-align: left !important; }
+  table.ev td.c-date { display: block; font-size: 0.8rem; color: var(--muted); }
+  table.ev td.c-title { display: block; min-width: 0; margin: 0.1rem 0 0.35rem; }
+  table.ev td.c-sector, table.ev td.c-sev, table.ev td.c-dur, table.ev td.c-dd, table.ev td.c-cause { font-size: 0.8rem; color: var(--muted); margin-right: 0.7rem; white-space: nowrap; }
+  table.ev td.c-cause { white-space: normal; }
+  table.ev .c-sev-word, table.ev .c-dd-word { display: inline; }
+  table.ev .dash { display: none; }
+  table.ev td.c-dur:has(.dash), table.ev td.c-dd:has(.dash) { display: none; }
+  .table-card .scroll-x { overflow-x: visible; }
+}
 
 /* ---------- misc layout ---------- */
 .two-col { display: grid; gap: 1rem; }

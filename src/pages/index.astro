@@ -7,8 +7,8 @@ import YearBars from '../components/YearBars.astro';
 import Timeline from '../components/Timeline.astro';
 import EventList from '../components/EventList.astro';
 import ContextCards from '../components/ContextCards.astro';
-import { events, sectors, reviewed, services, statusAsOf } from '../lib/data.js';
-import { assessEvents, assessStatus, annual, poissonTrend, LEVELS } from '../lib/analysis.js';
+import { events, sectors, reviewed, services, statusAsOf, context } from '../lib/data.js';
+import { assessEvents, assessStatus, annual, poissonTrend, latestWeek, statusBreadth, LEVELS } from '../lib/analysis.js';
 import { fmtDate, fmtMonth, fmtNum, fmtPct, fmtInt, plural } from '../lib/format.js';
 
 const asOf = reviewed;
@@ -28,7 +28,8 @@ const avgSevere = fullYears.reduce((a, r) => a + r.s5, 0) / Math.max(1, fullYear
 const status = services
   .map((svc) => ({ svc, a: assessStatus(svc, { asOf: statusAsOf, W: 90 }) }))
   .filter((x) => !x.a.tooShort);
-const statusUp = status.filter((x) => x.a.level && x.a.level.rank >= 1).length;
+const breadth = statusBreadth(status.map((x) => x.a));
+const te = latestWeek((Array.isArray(context) ? context : []).find((s) => s.id === 'thousandeyes-weekly-global-outages'));
 
 const lv = all30.level ?? LEVELS.normal;
 const answer = {
@@ -63,12 +64,12 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
     </p>
     <div class="tiles">
       <div class="tile">
-        <div class="tile-label">Outage score, last 30 days</div>
-        <div class="tile-value">{fmtNum(all30.score)}</div>
-        <div class="tile-sub">typical {fmtNum(all30.baseline.median)} · Abnormal from {fmtNum(all30.thresholds?.abnormal)}</div>
+        <div class="tile-label">Outages in the news, last 30 days</div>
+        <div class="tile-value"><Level level={all30.level} /></div>
+        <div class="tile-sub">score {fmtNum(all30.score)} · typical {fmtNum(all30.baseline.median)} · Abnormal from {fmtNum(all30.thresholds?.abnormal)}</div>
       </div>
       <div class="tile">
-        <div class="tile-label">Last 90 days</div>
+        <div class="tile-label">Outages in the news, last 90 days</div>
         <div class="tile-value"><Level level={all90.level} /></div>
         <div class="tile-sub">score {fmtNum(all90.score)} · typical {fmtNum(all90.baseline.median)} · {plural(all90.count, 'significant outage')}</div>
       </div>
@@ -78,11 +79,22 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
         <div class="tile-sub">{fmtNum(avgSevere)} a year on average {fullYears[0]?.year}–{fullYears.at(-1)?.year}</div>
       </div>
       <div class="tile">
-        <div class="tile-label">Company status pages above their usual rate</div>
-        <div class="tile-value">{statusUp} of {status.length}</div>
-        <div class="tile-sub">major or critical incidents, last 90 days · <a href="/status-pages/">see them</a></div>
+        <div class="tile-label">Company status pages, last 90 days</div>
+        <div class="tile-value"><Level level={breadth.level} /></div>
+        <div class="tile-sub">{breadth.k} of {breadth.n} above their usual rate; about {Math.round(breadth.expected)} would be by chance · <a href="/status-pages/">see them</a></div>
       </div>
+      {te && (
+        <div class="tile">
+          <div class="tile-label">Internet outages, latest week</div>
+          <div class="tile-value"><Level level={te.level} /></div>
+          <div class="tile-sub">{fmtInt(te.last.value)} in the week of {fmtDate(te.last.period, { year: false })} (ThousandEyes) · typical {fmtInt(te.median)}</div>
+        </div>
+      )}
     </div>
+    <p class="small muted" style="margin:0">
+      The first three come from the outage catalog, built from news reports. The last two are independent: what companies post on
+      their own status pages, and what an internet monitor measures. <a href="/method/">How each is judged</a>.
+    </p>
   </section>
 
   <section aria-labelledby="sectors-h">

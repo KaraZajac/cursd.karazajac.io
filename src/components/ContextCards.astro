@@ -1,6 +1,208 @@
 ---
-// Published industry figures (data/context.json), filled in once the research is merged.
+// Published industry figures (data/context.json). The home page shows six headline cards;
+// the data page (full) lists every series with its values, notes and source.
+import Level from './Level.astro';
 import { context } from '../lib/data.js';
-const ctx = Array.isArray(context) ? context : [];
+import { levelFor } from '../lib/analysis.js';
+import { fmtDate, fmtInt, fmtNum, fmtPct, fmtCompact } from '../lib/format.js';
+
+interface Props { full?: boolean }
+const { full = false } = Astro.props;
+const ctx: any[] = Array.isArray(context) ? context : [];
+const by = Object.fromEntries(ctx.map((s) => [s.id, s]));
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+
+// ThousandEyes: the latest week against the 52 before it.
+const te = by['thousandeyes-weekly-global-outages'];
+let teCard = null;
+if (te && te.values.length > 20) {
+  const vals = [...te.values].sort((a, b) => (a.period < b.period ? -1 : 1));
+  const last = vals.at(-1);
+  const prev = vals.slice(-53, -1);
+  const ge = prev.filter((v) => v.value >= last.value).length;
+  const exceed = ge / prev.length;
+  const median = [...prev].map((v) => v.value).sort((a, b) => a - b)[Math.floor(prev.length / 2)];
+  const pts = vals.slice(-53);
+  const w = 300, h = 54, pad = 4;
+  const vmax = Math.max(...pts.map((p) => p.value));
+  const x = (i: number) => pad + (i / (pts.length - 1)) * (w - 2 * pad);
+  const y = (v: number) => h - pad - (v / vmax) * (h - 2 * pad);
+  const path = pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.value).toFixed(1)}`).join('');
+  teCard = { last, exceed, median, level: levelFor(last.value, exceed), path, end: [x(pts.length - 1), y(last.value)], w, h };
+}
+
+// Small column charts for yearly series.
+function columns(series: any, { last = 10 } = {}) {
+  if (!series) return null;
+  const vals = series.values.filter((v: any) => /^\d{4}$/.test(v.period) && !v.category).slice(-last);
+  if (!vals.length) return null;
+  const w = 300, h = 70, m = { l: 2, r: 2, t: 14, b: 14 };
+  const vmax = Math.max(...vals.map((v: any) => v.value));
+  const band = (w - m.l - m.r) / vals.length;
+  const bw = Math.min(18, band * 0.6);
+  const y = (v: number) => h - m.b - (v / vmax) * (h - m.t - m.b);
+  return {
+    w, h,
+    bars: vals.map((v: any, i: number) => {
+      const cx = m.l + band * i + band / 2;
+      const top = y(v.value), base = h - m.b, r = Math.min(3, base - top);
+      const x0 = cx - bw / 2, x1 = cx + bw / 2;
+      const d = `M${x0},${base}V${top + r}Q${x0},${top} ${x0 + r},${top}H${x1 - r}Q${x1},${top} ${x1},${top + r}V${base}Z`;
+      return { cx, d, v, label: i === 0 || i === vals.length - 1 || v.value === vmax };
+    }),
+    y, base: h - m.b,
+  };
+}
+const uptime = by['uptime-public-outages-count'];
+const upCols = columns(uptime);
+const serious = by['uptime-serious-severe-share'];
+const seriousLast = serious?.values.at(-1);
+const seriousMax = serious ? serious.values.reduce((a: any, b: any) => (b.value > a.value ? b : a)) : null;
+const para = by['parametrix-critical-cloud-downtime-hours'];
+const paraCols = columns(para);
+const enisa = by['enisa-telecom-incidents'];
+const enisaCols = columns(enisa, { last: 13 });
+const gao = by['gao-faa-atc-systems-sustainability'];
+const gaoVal = (c: string) => gao?.values.find((v: any) => v.category === c)?.value;
+const uk = by['uk-treasury-committee-bank-it-failures'];
+const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).length;
 ---
-{ctx.length > 0 && <section aria-labelledby="context-h"><h2 id="context-h">What the industry counts</h2></section>}
+{!full && cards > 0 && (
+  <section aria-labelledby="context-h">
+    <div class="section-head">
+      <div>
+        <h2 id="context-h">What the industry counts</h2>
+        <p>Published figures from outage monitors, surveys and auditors, for context. <a href="/data/#context">Every series, with sources</a>.</p>
+      </div>
+    </div>
+    <div class="three-col">
+      {teCard && (
+        <div class="card">
+          <div class="svc-card"><div class="row"><h3>Internet outages this week</h3><Level level={teCard.level} /></div></div>
+          <p class="card-note">ThousandEyes counted {fmtInt(teCard.last.value)} global network outage events in the week of {fmtDate(teCard.last.period)}. The past year's typical week: {fmtInt(teCard.median)}; {fmtPct(teCard.exceed)} of those 52 weeks had as many.</p>
+          <div class="chart">
+            <svg viewBox={`0 0 ${teCard.w} ${teCard.h}`} role="img" aria-label="ThousandEyes weekly global outage events, last 53 weeks">
+              <path class="line" d={teCard.path} style="stroke-width:1.75" />
+              <circle class="xdot" cx={teCard.end[0]} cy={teCard.end[1]} r="3.5" />
+            </svg>
+          </div>
+          <p class="small muted" style="margin:0.4rem 0 0">Weekly counts roughly doubled from 2024 to 2026, partly because more is monitored, so this compares with the past year only. Via <a href={te.url}>Network World</a>.</p>
+        </div>
+      )}
+      {upCols && (
+        <div class="card">
+          <h3>Outages in public view</h3>
+          <p class="card-note">Publicly reported outages Uptime Institute tracked each year: flat at about 110–122 since 2020.{seriousLast && <> The share rated serious or severe was {fmtNum(seriousLast.value)}% in {seriousLast.period}, down from {fmtNum(seriousMax.value)}% in {seriousMax.period}.</>}</p>
+          <div class="chart">
+            <svg viewBox={`0 0 ${upCols.w} ${upCols.h}`} role="img" aria-label="Uptime Institute: publicly reported outages per year">
+              {upCols.bars.map((b) => (
+                <g>
+                  <path class="bar s3" d={b.d} data-tip={JSON.stringify({ v: `${b.v.value} outages`, t: b.v.period })} />
+                  {b.label && <text x={b.cx} y={upCols.y(b.v.value) - 3} text-anchor="middle" style="font-size:9px">{b.v.value}</text>}
+                </g>
+              ))}
+              <line class="baseline" x1="0" x2={upCols.w} y1={upCols.base + 0.5} y2={upCols.base + 0.5} />
+              <text x={upCols.bars[0].cx} y={upCols.h - 2} text-anchor="middle" style="font-size:9px">{upCols.bars[0].v.period}</text>
+              <text x={upCols.bars.at(-1).cx} y={upCols.h - 2} text-anchor="middle" style="font-size:9px">{upCols.bars.at(-1).v.period}</text>
+            </svg>
+          </div>
+          <p class="small muted" style="margin:0.4rem 0 0">Uptime says the counts follow what gets reported, not every outage. <a href={uptime.url}>Annual Outage Analysis 2026</a>.</p>
+        </div>
+      )}
+      {paraCols && (
+        <div class="card">
+          <h3>Cloud downtime, hours a year</h3>
+          <p class="card-note">Critical downtime at AWS, Azure and Google Cloud combined, as measured by Parametrix: a peak of {fmtNum(Math.max(...para.values.map((v) => v.value)))} hours in 2024, then {fmtNum(para.values.at(-1).value)} in {para.values.at(-1).period}.</p>
+          <div class="chart">
+            <svg viewBox={`0 0 ${paraCols.w} ${paraCols.h}`} role="img" aria-label="Parametrix: critical cloud downtime hours per year">
+              {paraCols.bars.map((b) => (
+                <g>
+                  <path class="bar s4" d={b.d} data-tip={JSON.stringify({ v: `${fmtNum(b.v.value)} hours`, t: b.v.period })} />
+                  <text x={b.cx} y={paraCols.y(b.v.value) - 3} text-anchor="middle" style="font-size:9px">{fmtNum(b.v.value, 0)}</text>
+                  <text x={b.cx} y={paraCols.h - 2} text-anchor="middle" style="font-size:9px">{b.v.period}</text>
+                </g>
+              ))}
+              <line class="baseline" x1="0" x2={paraCols.w} y1={paraCols.base + 0.5} y2={paraCols.base + 0.5} />
+            </svg>
+          </div>
+          <p class="small muted" style="margin:0.4rem 0 0"><a href={para.url}>Parametrix Cloud Outage Risk Report</a>.</p>
+        </div>
+      )}
+      {gao && (
+        <div class="card">
+          <h3>Aging FAA systems</h3>
+          <p class="card-note">Of the FAA's {gaoVal('systems assessed')} air traffic control systems, {gaoVal('unsustainable')} were rated unsustainable and {gaoVal('potentially unsustainable')} potentially unsustainable in its 2024 risk assessment, as reported by GAO.</p>
+          <div style="display:flex;gap:2px;height:12px;margin:0.4rem 0 0.5rem" role="img" aria-label={`${gaoVal('unsustainable')} unsustainable, ${gaoVal('potentially unsustainable')} potentially unsustainable, ${gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')} other`}>
+            <span style={`flex:${gaoVal('unsustainable')};background:var(--critical);border-radius:6px 0 0 6px`}></span>
+            <span style={`flex:${gaoVal('potentially unsustainable')};background:var(--serious)`}></span>
+            <span style={`flex:${gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')};background:var(--surface-3);border-radius:0 6px 6px 0`}></span>
+          </div>
+          <div class="legend">
+            <span class="key"><span class="sw" style="background:var(--critical)"></span>Unsustainable {gaoVal('unsustainable')}</span>
+            <span class="key"><span class="sw" style="background:var(--serious)"></span>Potentially {gaoVal('potentially unsustainable')}</span>
+            <span class="key"><span class="sw" style="background:var(--surface-3)"></span>Other {gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')}</span>
+          </div>
+          <p class="small muted" style="margin:0.5rem 0 0"><a href={gao.url}>GAO-26-107992</a>.</p>
+        </div>
+      )}
+      {uk && (
+        <div class="card">
+          <h3>UK bank IT failures</h3>
+          <div class="tile-value">{uk.values[0].value}</div>
+          <p class="card-note">IT failures at nine major UK banks and building societies from January 2023 to February 2025, by the Treasury Committee's count: more than one a week.</p>
+          <p class="small muted" style="margin:0.4rem 0 0">Reported by <a href={uk.url}>Digit</a>; the committee's own pages could not be read.</p>
+        </div>
+      )}
+      {enisaCols && (
+        <div class="card">
+          <h3>EU telecom incidents a year</h3>
+          <p class="card-note">Major telecom incidents reported to ENISA: {enisa.values.at(-1).value} in {enisa.values.at(-1).period}, the most on record.</p>
+          <div class="chart">
+            <svg viewBox={`0 0 ${enisaCols.w} ${enisaCols.h}`} role="img" aria-label="ENISA: major EU telecom incidents per year">
+              {enisaCols.bars.map((b) => (
+                <g>
+                  <path class="bar s3" d={b.d} data-tip={JSON.stringify({ v: `${b.v.value} incidents`, t: b.v.period })} />
+                  {b.label && <text x={b.cx} y={enisaCols.y(b.v.value) - 3} text-anchor="middle" style="font-size:9px">{b.v.value}</text>}
+                </g>
+              ))}
+              <line class="baseline" x1="0" x2={enisaCols.w} y1={enisaCols.base + 0.5} y2={enisaCols.base + 0.5} />
+              <text x={enisaCols.bars[0].cx} y={enisaCols.h - 2} text-anchor="middle" style="font-size:9px">{enisaCols.bars[0].v.period}</text>
+              <text x={enisaCols.bars.at(-1).cx} y={enisaCols.h - 2} text-anchor="middle" style="font-size:9px">{enisaCols.bars.at(-1).v.period}</text>
+            </svg>
+          </div>
+          <p class="small muted" style="margin:0.4rem 0 0"><a href={enisa.values.at(-1).url ?? enisa.url}>ENISA Telecom Security Incidents</a>.</p>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+{full && ctx.length > 0 && (
+  <section aria-labelledby="context-h" id="context">
+    <h2 id="context-h" style="margin-bottom:0.6rem">Industry figures</h2>
+    <p class="muted" style="max-width:75ch">{ctx.length} series from outage monitors, surveys, regulators and auditors, each read at the source given. Notes explain definitions and revisions; publishers often restate earlier years.</p>
+    {ctx.map((s) => (
+      <details class="card" style="margin:0 0 0.6rem;padding:0.7rem 1rem">
+        <summary style="cursor:pointer"><strong style="color:var(--ink-strong)">{s.title}</strong> <span class="muted small">· {s.publisher} · {s.values.length} values</span></summary>
+        <p class="small" style="margin:0.6rem 0">{s.notes}</p>
+        <div class="scroll-x">
+          <table class="data">
+            <thead><tr><th>Period</th>{s.values.some((v) => v.service) && <th>Service</th>}{s.values.some((v) => v.category) && <th>Category</th>}<th class="n">{s.unit}</th><th>Note</th></tr></thead>
+            <tbody>
+              {s.values.map((v) => (
+                <tr>
+                  <td style="white-space:nowrap">{v.period}</td>
+                  {s.values.some((x) => x.service) && <td>{v.service}{v.region ? ` (${v.region})` : ''}</td>}
+                  {s.values.some((x) => x.category) && <td>{v.category}</td>}
+                  <td class="n">{v.value >= 1e5 ? fmtCompact(v.value) : fmtNum(v.value, Number.isInteger(v.value) ? 0 : 1)}</td>
+                  <td class="small">{v.note}{v.url && v.url !== s.url && <> <a href={v.url}>source</a></>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="small" style="margin:0.5rem 0 0">Source: <a href={s.url} rel="noopener noreferrer">{host(s.url)}</a></p>
+      </details>
+    ))}
+  </section>
+)}

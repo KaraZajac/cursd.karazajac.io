@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-17T19:01:01Z",
+ "collected": "2026-11-17T19:02:28Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -2522,21 +2522,21 @@
    "approx": false
   },
   {
-   "code": "mf27hcwr9nqc",
-   "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in Colombia",
-   "impact": "minor",
-   "start": "2026-09-30T22:08Z",
-   "end": "2026-10-01T06:20Z",
-   "minutes": 492,
-   "approx": false
-  },
-  {
    "code": "ltjgftwjljrl",
    "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "impact": "minor",
    "start": "2026-09-30T22:08Z",
    "end": "2026-10-01T00:39Z",
    "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "mf27hcwr9nqc",
+   "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in Colombia",
+   "impact": "minor",
+   "start": "2026-09-30T22:08Z",
+   "end": "2026-10-01T06:20Z",
+   "minutes": 492,
    "approx": false
   },
   {
@@ -4925,21 +4925,21 @@
    "approx": false
   },
   {
-   "code": "cgdb931hhkln",
-   "title": "Voice Call Failures from Twilio Phone Numbers to United Kingdom",
-   "impact": "minor",
-   "start": "2026-08-13T22:37Z",
-   "end": "2026-08-14T15:15Z",
-   "minutes": 998,
-   "approx": false
-  },
-  {
    "code": "90kx5hc0v6gg",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to DiGi Malaysia",
    "impact": "minor",
    "start": "2026-08-13T22:37Z",
    "end": "2026-08-14T04:19Z",
    "minutes": 342,
+   "approx": false
+  },
+  {
+   "code": "cgdb931hhkln",
+   "title": "Voice Call Failures from Twilio Phone Numbers to United Kingdom",
+   "impact": "minor",
+   "start": "2026-08-13T22:37Z",
+   "end": "2026-08-14T15:15Z",
+   "minutes": 998,
    "approx": false
   },
   {
@@ -71849,21 +71849,21 @@
    "approx": false
   },
   {
-   "code": "4pk854pjn05y",
-   "title": "Errors with Approved Customer Number Bundles",
-   "impact": "minor",
-   "start": "2022-02-15T17:19Z",
-   "end": "2022-02-15T23:19Z",
-   "minutes": 360,
-   "approx": false
-  },
-  {
    "code": "45rt7tk31xcj",
    "title": "Message Delivery Delays Across All Channels",
    "impact": "minor",
    "start": "2022-02-15T17:19Z",
    "end": "2022-02-15T18:47Z",
    "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "4pk854pjn05y",
+   "title": "Errors with Approved Customer Number Bundles",
+   "impact": "minor",
+   "start": "2022-02-15T17:19Z",
+   "end": "2022-02-15T23:19Z",
+   "minutes": 360,
    "approx": false
   },
   {
