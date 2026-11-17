@@ -1,0 +1,10 @@
+[
+  {"id": "workplace", "name": "Email & work apps", "short": "Email & work", "covers": "Outlook and Microsoft 365, Teams, Gmail and Google Workspace, Slack, Zoom, Salesforce, Atlassian"},
+  {"id": "finance", "name": "Banks & payments", "short": "Banks", "covers": "Banks and credit unions, card networks, payment apps and processors, Federal Reserve and other payment rails, exchanges and brokerages"},
+  {"id": "aviation", "name": "Aviation & the FAA", "short": "Aviation", "covers": "FAA air traffic systems (NOTAM, radar, radio, telecom), airline IT, airport systems, air-navigation providers abroad"},
+  {"id": "consumer", "name": "Apple & consumer platforms", "short": "Apple & consumer", "covers": "iCloud, App Store, Apple Account, Meta's apps, X, YouTube, gaming networks, AI assistants"},
+  {"id": "cloud", "name": "Cloud & internet backbone", "short": "Cloud", "covers": "AWS, Azure, Google Cloud, Cloudflare, Fastly, Akamai, DNS, CrowdStrike, identity and security platforms"},
+  {"id": "telecom", "name": "Phone, internet & 911", "short": "Telecom & 911", "covers": "Mobile carriers, broadband and cable, landlines, emergency calling, satellite internet, undersea cables"},
+  {"id": "public", "name": "Government & healthcare", "short": "Government & health", "covers": "Federal, state and city systems, border and passport systems, hospitals and health networks"},
+  {"id": "commerce", "name": "Retail, logistics & industry", "short": "Retail & industry", "covers": "Checkout and point-of-sale systems, shipping and ports, car dealers, factories, pipelines, food distribution"}
+]

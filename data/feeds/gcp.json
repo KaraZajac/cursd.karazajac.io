@@ -1,0 +1,97 @@
+{
+ "id": "gcp",
+ "name": "Google Cloud",
+ "sector": "cloud",
+ "source": "https://status.cloud.google.com/incidents.json",
+ "tracking_since": "2026-11-17",
+ "records": [
+  {
+   "key": "Xs2XTHzAVC9YnafnPyzj",
+   "start": "2026-10-20T06:00Z",
+   "end": "2026-10-20T12:08Z",
+   "severity": "medium",
+   "impact": "SERVICE_DISRUPTION",
+   "service": "Multiple Products",
+   "title": "Multiple services were experiencing issues in the europe-west2 region.",
+   "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "mSFVt6PiP557bjRyYsut",
+   "start": "2026-10-08T11:00Z",
+   "end": "2026-10-09T16:46Z",
+   "severity": "medium",
+   "impact": "SERVICE_DISRUPTION",
+   "service": "Google Cloud Storage",
+   "title": "Google Cloud Storage (GCS) customers experienced elevated latencies and error rates when performing upload or write operations.",
+   "url": "https://status.cloud.google.com/incidents/mSFVt6PiP557bjRyYsut",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "J5ia5t9p3g9Q5Wi7r8Ev",
+   "start": "2026-09-01T14:42Z",
+   "end": "2026-09-01T18:52Z",
+   "severity": "medium",
+   "impact": "SERVICE_DISRUPTION",
+   "service": "Multiple Products",
+   "title": "Multiple products in us-central1-b are experiencing network service degradation.",
+   "url": "https://status.cloud.google.com/incidents/J5ia5t9p3g9Q5Wi7r8Ev",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "utF3FMFdQfwBzJcGG6vf",
+   "start": "2026-08-20T15:40Z",
+   "end": "2026-08-20T19:20Z",
+   "severity": "high",
+   "impact": "SERVICE_OUTAGE",
+   "service": "Multiple Products",
+   "title": "We are investigating an issue where customers may experience timeouts, service degradations, errors, and elevated latencies across multiple products in the us-west1 region.",
+   "url": "https://status.cloud.google.com/incidents/utF3FMFdQfwBzJcGG6vf",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "3BvH3LVGcupoYqV6F4Nw",
+   "start": "2026-07-15T23:57Z",
+   "end": "2026-07-16T12:25Z",
+   "severity": "medium",
+   "impact": "SERVICE_DISRUPTION",
+   "service": "Multiple Products",
+   "title": "Google Cloud VMware Engine (GCVE), Google Cloud NetApp Volumes, and Bare Metal Solutions (BMS) services are experiencing a service outage in europe-west4-a due to a cooling failure.",
+   "url": "https://status.cloud.google.com/incidents/3BvH3LVGcupoYqV6F4Nw",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "T8gmtofFSTGT5tbhyciF",
+   "start": "2026-07-14T17:00Z",
+   "end": "2026-07-15T03:40Z",
+   "severity": "medium",
+   "impact": "SERVICE_DISRUPTION",
+   "service": "VMWare engine",
+   "title": "Google Cloud VMware Engine (GCVE) Stretched Cluster customers are experiencing zonal outages impacting network connectivity across multiple regions.",
+   "url": "https://status.cloud.google.com/incidents/T8gmtofFSTGT5tbhyciF",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "5fGQt4VbkDnr3Yp8PXPr",
+   "start": "2026-06-05T07:00Z",
+   "end": "2026-06-26T19:00Z",
+   "severity": "medium",
+   "impact": "SERVICE_DISRUPTION",
+   "service": "Multiple Products",
+   "title": "Network traffic to Google Cloud originating from Delhi, Chennai, Mumbai and surrounding areas is experiencing intermittent periods of elevated latency and possible packet loss.",
+   "url": "https://status.cloud.google.com/incidents/5fGQt4VbkDnr3Yp8PXPr",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "41E5S3mkTGDfkZuJZH5k",
+   "start": "2026-02-27T12:37Z",
+   "end": "2026-02-27T14:35Z",
+   "severity": "low",
+   "impact": "SERVICE_INFORMATION",
+   "service": "Multiple Products",
+   "title": "Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.",
+   "url": "https://status.cloud.google.com/incidents/41E5S3mkTGDfkZuJZH5k",
+   "first_seen": "2026-11-17T18:42:24Z"
+  }
+ ]
+}

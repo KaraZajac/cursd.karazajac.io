@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Level from '../../components/Level.astro';
+import { events, sectors, reviewed } from '../../lib/data.js';
+import { assessEvents } from '../../lib/analysis.js';
+import { fmtDate, fmtNum, plural } from '../../lib/format.js';
+const rows = sectors.map((s) => ({
+  s,
+  a30: assessEvents(events, { asOf: reviewed, W: 30, sector: s.id }),
+  a90: assessEvents(events, { asOf: reviewed, W: 90, sector: s.id }),
+  total: events.filter((e) => e.sector === s.id || e.also.includes(s.id)).length,
+}));
+---
+<Base title="Sectors" description="Outage levels for each sector: email and work apps, banks and payments, aviation and the FAA, Apple and consumer platforms, cloud, telecom, government and healthcare, retail and industry.">
+  <p class="eyebrow">As of {fmtDate(reviewed, { long: true })}</p>
+  <h1>Sectors</h1>
+  <p class="lede" style="margin-top:0.6rem">Each sector is judged against its own past five years. An outage that hit several sectors counts in each of them.</p>
+  <div class="card table-card" style="margin-top:1.2rem">
+    <div class="scroll-x">
+      <table class="data">
+        <thead><tr><th>Sector</th><th>Last 30 days</th><th class="n">Score</th><th class="n">Typical</th><th>Last 90 days</th><th class="n">Outages since 2016</th></tr></thead>
+        <tbody>
+          {rows.map(({ s, a30, a90, total }) => (
+            <tr>
+              <td><a href={`/sectors/${s.id}/`} class="t-title">{s.name}</a><div class="small muted">{s.covers}</div></td>
+              <td><Level level={a30.level} /></td>
+              <td class="n">{fmtNum(a30.score)}</td>
+              <td class="n">{fmtNum(a30.baseline.median)}</td>
+              <td><Level level={a90.level} /></td>
+              <td class="n">{total}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</Base>

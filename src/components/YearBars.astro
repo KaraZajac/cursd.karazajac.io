@@ -1,0 +1,101 @@
+---
+// Significant outages per year, stacked by severity (severe at the base), with this year's
+// pace drawn as an outline over the partial column.
+import { fmtInt, fmtNum, fmtPct } from '../lib/format.js';
+
+interface Props { rows: any[]; label: string; trend?: any }
+const { rows, label, trend = null } = Astro.props;
+const w = 1000, h = 260;
+const m = { l: 34, r: 16, t: 22, b: 28 };
+const last = rows.at(-1);
+const pace = last?.partial ? Math.round(last.significant / Math.max(0.05, last.fraction)) : null;
+const vmaxRaw = Math.max(1, ...rows.map((r) => r.significant), pace ?? 0);
+const step = vmaxRaw <= 8 ? 1 : vmaxRaw <= 20 ? 5 : vmaxRaw <= 60 ? 10 : 20;
+const vmax = Math.ceil((vmaxRaw * 1.06) / step) * step;
+const band = (w - m.l - m.r) / rows.length;
+const bw = Math.min(24, band * 0.5);
+const y = (v: number) => h - m.b - (v / vmax) * (h - m.t - m.b);
+const ticks: number[] = [];
+for (let v = 0; v <= vmax; v += step) ticks.push(v);
+const GAP = 2;
+// Build each column's segments bottom-up: severity 5, 4, 3. Only the top one gets the
+// rounded data-end; a 2px surface gap separates touching segments.
+const cols = rows.map((r, i) => {
+  const cx = m.l + band * i + band / 2;
+  let base = 0;
+  const segs = [];
+  const parts = [[5, r.s5], [4, r.s4], [3, r.s3]].filter(([, n]) => n > 0);
+  parts.forEach(([sev, n], k) => {
+    const y0 = y(base), y1 = y(base + n);
+    const top = k === parts.length - 1;
+    const yTop = y1 + (top ? 0 : GAP / 2);
+    const yBot = y0 - (k === 0 ? 0 : GAP / 2);
+    const hgt = Math.max(0.5, yBot - yTop);
+    const rad = top ? Math.min(4, hgt, bw / 2) : 0;
+    const x0 = cx - bw / 2, x1 = cx + bw / 2;
+    const d = rad
+      ? `M${x0},${yBot}V${yTop + rad}Q${x0},${yTop} ${x0 + rad},${yTop}H${x1 - rad}Q${x1},${yTop} ${x1},${yTop + rad}V${yBot}Z`
+      : `M${x0},${yBot}V${yTop}H${x1}V${yBot}Z`;
+    segs.push({ sev, n, d });
+    base += n;
+  });
+  return { r, cx, segs };
+});
+const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
+---
+<figure class="chart">
+  <div class="scroll-x">
+    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label} style="min-width:560px">
+      <g class="grid">{ticks.map((v) => <line x1={m.l} x2={w - m.r} y1={y(v) + 0.5} y2={y(v) + 0.5} />)}</g>
+      <g aria-hidden="true">{ticks.map((v) => <text x={m.l - 8} y={y(v) + 4} text-anchor="end">{v}</text>)}</g>
+      {cols.map(({ r, cx, segs }) => (
+        <g>
+          {segs.map((s) => (
+            <path class={`bar s${s.sev}`} d={s.d} tabindex="0"
+              data-tip={JSON.stringify({ v: `${s.n} ${sevName[s.sev]}`, t: `${r.year}${r.partial ? ' so far' : ''}`, s: [`${r.significant} significant outages in all`] })} />
+          ))}
+          {!(r.partial && pace != null && pace > r.significant && y(r.significant) - y(pace) < 18) && (
+            <text x={cx} y={y(r.significant) - 7} text-anchor="middle" class="label-strong">{r.significant}</text>
+          )}
+          <text x={cx} y={h - 9} text-anchor="middle">{r.partial ? `${r.year}*` : r.year}</text>
+        </g>
+      ))}
+      {pace != null && pace > last.significant && (
+        <g>
+          <rect class="pace" x={cols.at(-1).cx - bw / 2 - 3} y={y(pace)} width={bw + 6} height={y(0) - y(pace)} rx="4" />
+          <text x={Math.min(cols.at(-1).cx, w - m.r - 34)} y={y(pace) - 7} text-anchor="middle" class="label-strong">pace {pace}</text>
+        </g>
+      )}
+      <line class="baseline" x1={m.l} x2={w - m.r} y1={y(0) + 0.5} y2={y(0) + 0.5} />
+    </svg>
+  </div>
+  <figcaption class="chart-foot">
+    <span class="legend">
+      <span class="key"><span class="sw" style="background:var(--sev5)"></span>Severe (5)</span>
+      <span class="key"><span class="sw" style="background:var(--sev4)"></span>Major (4)</span>
+      <span class="key"><span class="sw" style="background:var(--sev3)"></span>Significant (3)</span>
+      {pace != null && <span class="key"><span class="sw" style="border:1.5px solid var(--ink-2);background:transparent"></span>{last.year} at this year's pace</span>}
+    </span>
+    {last?.partial && <span>* {last.year} to date ({fmtPct(last.fraction)} of the year)</span>}
+  </figcaption>
+  {trend && (
+    <p class="small muted" style="margin:0.5rem 0 0">
+      Trend {trend.years[0]}–{trend.years[1]}: {trend.change >= 0 ? '+' : ''}{fmtPct(trend.change)} a year
+      (95% range {trend.low >= 0 ? '+' : ''}{fmtPct(trend.low)} to {trend.high >= 0 ? '+' : ''}{fmtPct(trend.high)}), counting
+      outages rated 3 to 5. Newer outages are easier to find, so treat a rising trend with care.
+    </p>
+  )}
+  <details class="table-view">
+    <summary>Table view</summary>
+    <div class="scroll-x">
+      <table class="data">
+        <thead><tr><th>Year</th><th class="n">Severe (5)</th><th class="n">Major (4)</th><th class="n">Significant (3)</th><th class="n">All rated 3–5</th><th class="n">Moderate (2)</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr><td>{r.year}{r.partial ? ' (to date)' : ''}</td><td class="n">{r.s5}</td><td class="n">{r.s4}</td><td class="n">{r.s3}</td><td class="n"><strong>{r.significant}</strong></td><td class="n">{r.s2}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</figure>

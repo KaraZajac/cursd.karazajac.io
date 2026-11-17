@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import ContextCards from '../../components/ContextCards.astro';
+import { events, reviewed, services, feeds } from '../../lib/data.js';
+import { fmtDate, fmtInt } from '../../lib/format.js';
+const pubs = new Map();
+for (const e of events) for (const s of e.sources) pubs.set(s.publisher, (pubs.get(s.publisher) ?? 0) + 1);
+const topPubs = [...pubs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 24);
+const FIELDS = [
+  ['id', 'Stable identifier: date plus a slug of the title'],
+  ['date', 'Start date (UTC when known, otherwise local)'],
+  ['start_utc', 'Start time in UTC, when a source gives one'],
+  ['duration_h', 'Hours until service was broadly restored, when known'],
+  ['title', 'Neutral headline'],
+  ['sector', 'Primary sector'],
+  ['also', 'Other sectors it hit; it counts in each'],
+  ['orgs', 'Whose systems failed (a supplier first, when one caused it)'],
+  ['services', 'Named services that failed'],
+  ['region', 'ISO country codes affected, or "global"'],
+  ['cause', 'change, software, hardware, network, capacity, cyberattack, power or unknown'],
+  ['third_party', 'True when a supplier caused it'],
+  ['severity', '2 Moderate, 3 Significant, 4 Major, 5 Severe'],
+  ['dd_peak', 'Peak Downdetector reports, as quoted by a source'],
+  ['impact', 'Short note on the impact'],
+  ['summary', 'One or two sentences'],
+  ['sources', 'One to five sources: url, publisher, date'],
+];
+---
+<Base title="Data" description="Download the CURSD outage catalog, the computed levels and the status-page histories as JSON or CSV.">
+  <p class="eyebrow">Open data</p>
+  <h1>Data</h1>
+  <p class="lede" style="margin-top:0.6rem">Everything on this site is built from these files. The catalog was reviewed on {fmtDate(reviewed, { long: true })}; the status pages and feeds are refreshed daily.</p>
+
+  <section aria-labelledby="dl-h">
+    <h2 id="dl-h" style="margin:1.4rem 0 0.8rem">Downloads</h2>
+    <div class="three-col">
+      <div class="card">
+        <h3>Outage catalog</h3>
+        <p class="card-note">{fmtInt(events.length)} outages since 2016, each rated and sourced.</p>
+        <p><a href="/data/events.json">events.json</a> · <a href="/data/events.csv">events.csv</a></p>
+      </div>
+      <div class="card">
+        <h3>Levels</h3>
+        <p class="card-note">The computed 30- and 90-day levels for every sector and status page, with their baselines.</p>
+        <p><a href="/data/indicators.json">indicators.json</a></p>
+      </div>
+      <div class="card">
+        <h3>Research brief</h3>
+        <p class="card-note">The written rules every sector's research followed.</p>
+        <p><a href="/data/research-brief.md">research-brief.md</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sp-h">
+    <h2 id="sp-h" style="margin-bottom:0.8rem">Status-page histories</h2>
+    <p class="muted">Incidents each company rated minor, major or critical, from its public status page.</p>
+    <p style="line-height:2">{services.map((s, i) => <>{i > 0 && ' · '}<a href={`/data/status/${s.id}.json`}>{s.name}</a></>)}</p>
+    <p class="muted">Rolling feeds kept daily: {feeds.map((f, i) => <>{i > 0 && ' · '}<a href={`/data/feeds/${f.id}.json`}>{f.name}</a></>)}</p>
+  </section>
+
+  <section aria-labelledby="schema-h">
+    <h2 id="schema-h" style="margin-bottom:0.8rem">Catalog fields</h2>
+    <div class="card table-card">
+      <div class="scroll-x">
+        <table class="data">
+          <thead><tr><th>Field</th><th>Meaning</th></tr></thead>
+          <tbody>{FIELDS.map(([k, v]) => <tr><td><code>{k}</code></td><td>{v}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <ContextCards full />
+
+  <section aria-labelledby="pubs-h">
+    <h2 id="pubs-h" style="margin-bottom:0.8rem">Most-cited sources</h2>
+    <p class="muted" style="max-width:75ch">{fmtInt(pubs.size)} publishers in all. Every outage links to its sources on the <a href="/outages/">catalog page</a>.</p>
+    <p style="line-height:2">{topPubs.map(([p, n], i) => <>{i > 0 && ' · '}{p} <span class="muted">({n})</span></>)}</p>
+  </section>
+</Base>

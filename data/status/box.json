@@ -1,0 +1,4118 @@
+{
+ "id": "box",
+ "name": "Box",
+ "page_name": "Box",
+ "host": "status.box.com",
+ "sector": "workplace",
+ "page_created": "2014-06-26",
+ "since": "2016-01-01",
+ "first_incident": "2016-01-13",
+ "collected": "2026-11-17T18:43:55Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "zwwv3pxkq66v",
+   "title": "[Minor] Issue with Box AI",
+   "impact": "minor",
+   "start": "2026-11-04T05:48Z",
+   "end": "2026-11-04T09:07Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "8mlj3j9t0xx9",
+   "title": "[Medium] Issue with multiple Box Services",
+   "impact": "major",
+   "start": "2026-10-20T02:19Z",
+   "end": "2026-10-20T03:47Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "j6l1h67d01hc",
+   "title": "[Major] Issue with Box Drive",
+   "impact": "major",
+   "start": "2026-10-15T08:30Z",
+   "end": "2026-10-15T12:41Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "nby3tvjc88nf",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2026-10-08T09:27Z",
+   "end": "2026-10-08T09:33Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "gpq20z01s4y9",
+   "title": "[Medium] Issue with Enterprise Event Reports",
+   "impact": "major",
+   "start": "2026-10-08T01:48Z",
+   "end": "2026-10-08T03:54Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "9zt2kt0r08xy",
+   "title": "[Medium] Issue with File Requests",
+   "impact": "major",
+   "start": "2026-10-01T10:00Z",
+   "end": "2026-10-01T10:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "ykw1vy641q3p",
+   "title": "[Medium] Issue with multiple reports",
+   "impact": "major",
+   "start": "2026-09-30T18:08Z",
+   "end": "2026-10-05T14:09Z",
+   "minutes": 6961,
+   "approx": false
+  },
+  {
+   "code": "nymp07yk68rh",
+   "title": "[Critical] Issues with All Files Page, Box Notes, API calls, logins and downloads",
+   "impact": "critical",
+   "start": "2026-09-29T15:30Z",
+   "end": "2026-09-29T15:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "qvw8ppb72m38",
+   "title": "[Medium] Issues with Box Notes",
+   "impact": "major",
+   "start": "2026-09-28T10:04Z",
+   "end": "2026-09-28T10:31Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "sy0782slzd2t",
+   "title": "[Minor] Issue with Admin Reporting",
+   "impact": "minor",
+   "start": "2026-09-04T02:10Z",
+   "end": "2026-09-04T03:03Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "1yxxnk5jp1h9",
+   "title": "[Medium] Issues with Box Hubs Shared Links",
+   "impact": "major",
+   "start": "2026-08-28T08:20Z",
+   "end": "2026-08-28T10:00Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "3thgpsg9qpd6",
+   "title": "[Critical] Issue with Downloads",
+   "impact": "critical",
+   "start": "2026-08-25T06:53Z",
+   "end": "2026-08-25T07:37Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "sd640nc9mkr1",
+   "title": "[Medium] Issue with Uploads",
+   "impact": "major",
+   "start": "2026-08-24T21:21Z",
+   "end": "2026-08-24T22:03Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "xm3xmcl0c5hf",
+   "title": "[Minor] Issue with Logins & Files Page",
+   "impact": "minor",
+   "start": "2026-08-24T17:30Z",
+   "end": "2026-08-24T17:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nnsrr0wr5qpv",
+   "title": "[Medium] Issue with Microsoft Office Integration and Box Edit",
+   "impact": "major",
+   "start": "2026-08-20T00:31Z",
+   "end": "2026-08-20T01:44Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "zccvq8lr58jr",
+   "title": "[Medium] Issues with Multiple Box Services",
+   "impact": "major",
+   "start": "2026-08-19T22:00Z",
+   "end": "2026-08-19T22:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "lz8jjkn75gyg",
+   "title": "[Minor] Issues with All Files Page",
+   "impact": "minor",
+   "start": "2026-08-19T11:38Z",
+   "end": "2026-08-19T12:03Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "lpcwd88jzdzn",
+   "title": "[Medium] Issues affecting multiple Box services",
+   "impact": "major",
+   "start": "2026-08-07T02:37Z",
+   "end": "2026-08-07T05:16Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "lgpl7g7n0t84",
+   "title": "[Medium] Issues with Uploads and Downloads",
+   "impact": "major",
+   "start": "2026-08-04T20:23Z",
+   "end": "2026-08-04T20:44Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "4swwrrjj1y7s",
+   "title": "[Medium] Issues with Box Shuttle Standalone",
+   "impact": "major",
+   "start": "2026-07-31T11:09Z",
+   "end": "2026-07-31T11:30Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "5f0xf1cbcpvv",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2026-07-28T02:58Z",
+   "end": "2026-07-28T04:57Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "p8jg1sgbmk4n",
+   "title": "[Medium] Issues with Box Hubs",
+   "impact": "major",
+   "start": "2026-07-23T14:14Z",
+   "end": "2026-07-23T14:30Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "73k8gbsk6nf0",
+   "title": "[Medium] Issues with File Requests",
+   "impact": "major",
+   "start": "2026-07-23T09:45Z",
+   "end": "2026-07-23T11:42Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "tq711b9h023x",
+   "title": "[Medium] Issues with Box Edit and Microsoft Office Online",
+   "impact": "major",
+   "start": "2026-07-16T21:30Z",
+   "end": "2026-07-16T21:48Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "sqlxzk5v13d0",
+   "title": "[Medium] Issues with Box Relay",
+   "impact": "major",
+   "start": "2026-07-15T04:14Z",
+   "end": "2026-07-15T06:43Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "40zm4w1j4fyc",
+   "title": "[Medium] Issues with Search service, Box Sign Templates and Metadata queries",
+   "impact": "major",
+   "start": "2026-07-07T14:11Z",
+   "end": "2026-07-07T16:19Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "8wq1nq6mj333",
+   "title": "[Medium] Issues with Zip Downloads",
+   "impact": "major",
+   "start": "2026-06-25T19:29Z",
+   "end": "2026-06-25T21:47Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "z2877jpczd9r",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2026-06-24T12:18Z",
+   "end": "2026-06-24T12:33Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "0ws7h1m5npqw",
+   "title": "[Medium] Issue with Multiple Box Services",
+   "impact": "major",
+   "start": "2026-06-17T19:34Z",
+   "end": "2026-06-17T20:28Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "51dltrh13zzn",
+   "title": "[Medium] Issue with Multiple Box Services",
+   "impact": "major",
+   "start": "2026-06-11T00:34Z",
+   "end": "2026-06-11T02:01Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "hmldgmrlw7vw",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2026-06-03T17:53Z",
+   "end": "2026-06-03T17:53Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "yyz4tkky4fwr",
+   "title": "[Medium] Issues with Box AI",
+   "impact": "major",
+   "start": "2026-06-01T00:58Z",
+   "end": "2026-06-01T02:25Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "flg9088vj5bh",
+   "title": "[Medium] Issues with Box Drive",
+   "impact": "major",
+   "start": "2026-05-22T08:46Z",
+   "end": "2026-05-22T09:18Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "nz4lgqjc9kwn",
+   "title": "[Medium] Degradation of Enterprise Events API",
+   "impact": "major",
+   "start": "2026-05-14T19:30Z",
+   "end": "2026-05-14T19:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "6wq3xnxtnflt",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2026-05-07T01:20Z",
+   "end": "2026-05-07T03:07Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "wnjtwzb7dt5h",
+   "title": "[Medium] Issues with Box Search",
+   "impact": "major",
+   "start": "2026-04-27T17:36Z",
+   "end": "2026-04-27T19:11Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "bblsr3byykkt",
+   "title": "[Critical] Issues with Box Sign",
+   "impact": "critical",
+   "start": "2026-04-03T04:04Z",
+   "end": "2026-04-03T08:09Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "2950yxqgqf2y",
+   "title": "[Medium] Issues Accessing the Admin Console Dashboard",
+   "impact": "major",
+   "start": "2026-03-25T11:44Z",
+   "end": "2026-03-25T14:03Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "tc5ktgwbm9x2",
+   "title": "[Critical] Issue with Box Shuttle",
+   "impact": "critical",
+   "start": "2026-03-25T05:52Z",
+   "end": "2026-03-25T17:00Z",
+   "minutes": 668,
+   "approx": false
+  },
+  {
+   "code": "z5kwthjc2c7h",
+   "title": "[Medium] Issues with Logins, Folder and File Preview, and Shared Links",
+   "impact": "major",
+   "start": "2026-03-20T03:37Z",
+   "end": "2026-03-20T05:08Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "k7hsgbs103sx",
+   "title": "[Medium] Customers may experience issues previewing files",
+   "impact": "major",
+   "start": "2026-03-18T18:00Z",
+   "end": "2026-03-18T18:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "gky2z4ck5y6p",
+   "title": "[Minor] Issue affecting Logins",
+   "impact": "minor",
+   "start": "2026-03-10T00:30Z",
+   "end": "2026-03-10T01:14Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "hbkyb6npjb8w",
+   "title": "[Medium] Increased FTP 530 Captcha errors",
+   "impact": "major",
+   "start": "2026-02-27T20:02Z",
+   "end": "2026-02-27T23:51Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "8fz6wqqt5csw",
+   "title": "[Medium] Customers may experience issues with Uploads and Downloads for the UK zone",
+   "impact": "major",
+   "start": "2026-02-25T13:00Z",
+   "end": "2026-02-25T14:16Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "yb6gsksvbkzf",
+   "title": "[Critical] Issue with Box API",
+   "impact": "critical",
+   "start": "2026-02-24T23:32Z",
+   "end": "2026-02-25T00:15Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "wf5c7yk7rnss",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2026-02-24T14:59Z",
+   "end": "2026-02-24T16:07Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "7ws4ydyyxgrc",
+   "title": "[Minor] User May Encounter Issues Accessing Marketing Page box.com",
+   "impact": "minor",
+   "start": "2026-02-20T19:11Z",
+   "end": "2026-02-20T20:37Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "kxsd3vwnnn5m",
+   "title": "[Critical] Issues with Logins, Notes and API",
+   "impact": "critical",
+   "start": "2026-01-09T06:00Z",
+   "end": "2026-01-09T06:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nk46jrrlqdsr",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2026-01-08T01:39Z",
+   "end": "2026-01-08T02:37Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "qjfrndl5bzhq",
+   "title": "[Medium] Issue with Enterprise Reporting",
+   "impact": "major",
+   "start": "2026-01-02T13:30Z",
+   "end": "2026-01-02T13:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "2vpq71t668t4",
+   "title": "[Major] Issues with Box Sign",
+   "impact": "major",
+   "start": "2025-12-18T00:21Z",
+   "end": "2025-12-18T00:45Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "48t1p9xtd4tz",
+   "title": "[Critical] Issues with multiple Box services",
+   "impact": "critical",
+   "start": "2025-12-17T00:57Z",
+   "end": "2025-12-17T04:31Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "lnmh6xl25wg4",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2025-11-11T01:00Z",
+   "end": "2025-11-11T01:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "b86lj6nth68s",
+   "title": "[Major] Issues with Downloads, Preview, Box Notes and Box Sign",
+   "impact": "major",
+   "start": "2025-10-30T05:29Z",
+   "end": "2025-10-30T06:51Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "blb556g5yhj5",
+   "title": "[Major] Issues to receive SMS",
+   "impact": "major",
+   "start": "2025-10-20T09:01Z",
+   "end": "2025-10-20T10:08Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "0vwdkdg6b8p9",
+   "title": "[Major] Some Users May See Errors Accessing The All Files Page",
+   "impact": "major",
+   "start": "2025-10-17T13:36Z",
+   "end": "2025-10-17T15:07Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "4xlgf661whrm",
+   "title": "[Major] Issues with Multiple Box Services",
+   "impact": "major",
+   "start": "2025-10-01T19:00Z",
+   "end": "2025-10-01T19:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "520pt07jp7zc",
+   "title": "[Critical] Issues with Box AI within Box Hubs",
+   "impact": "critical",
+   "start": "2025-09-23T04:41Z",
+   "end": "2025-09-23T05:31Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "qj9gwp1lzrtg",
+   "title": "[Critical] Issue with Multiple Box Services",
+   "impact": "critical",
+   "start": "2025-09-18T20:50Z",
+   "end": "2025-09-19T00:12Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "560rdx54jq8g",
+   "title": "[Major] Issues with Admin Console Reports",
+   "impact": "major",
+   "start": "2025-09-18T15:47Z",
+   "end": "2025-09-18T18:51Z",
+   "minutes": 184,
+   "approx": false
+  },
+  {
+   "code": "mjl56s7gtgtt",
+   "title": "[Major] Issues with API Calls",
+   "impact": "major",
+   "start": "2025-09-18T08:50Z",
+   "end": "2025-09-18T11:11Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "yzjv7kp9h7rf",
+   "title": "[Critical] Issues with All Files Page, API calls, Logins and Box Notes",
+   "impact": "critical",
+   "start": "2025-09-15T09:54Z",
+   "end": "2025-09-15T11:46Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "g4wl3qc5mnlv",
+   "title": "[Outage] Issues with Box Services",
+   "impact": "critical",
+   "start": "2025-09-04T18:20Z",
+   "end": "2025-09-04T20:00Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "k0fwx4x09lr7",
+   "title": "[Critical] Customers may have experienced issues using Admin Console",
+   "impact": "critical",
+   "start": "2025-08-22T12:30Z",
+   "end": "2025-08-22T12:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "fxw6pd3pw28b",
+   "title": "[Outage] Issues with Box AI",
+   "impact": "critical",
+   "start": "2025-08-13T05:11Z",
+   "end": "2025-08-13T10:40Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "v2w3y8kmr78m",
+   "title": "[Minor] Issue with Logins and Box Notes",
+   "impact": "minor",
+   "start": "2025-08-06T16:30Z",
+   "end": "2025-08-06T16:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "fv3cpmp3kcgq",
+   "title": "[Outage] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2025-06-12T18:19Z",
+   "end": "2025-06-13T00:43Z",
+   "minutes": 384,
+   "approx": false
+  },
+  {
+   "code": "np6l3wntd830",
+   "title": "[Outage] Box Services Unavailable",
+   "impact": "critical",
+   "start": "2025-05-21T21:28Z",
+   "end": "2025-05-21T23:10Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "rgjpfn2ph8n2",
+   "title": "[Major] Issues with Box AI",
+   "impact": "major",
+   "start": "2025-05-20T01:25Z",
+   "end": "2025-05-20T01:49Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "bcmqzl2t6xmf",
+   "title": "[Major] Customers may have experienced issues with Login, SSO, Uploads and Downloads",
+   "impact": "major",
+   "start": "2025-05-19T08:00Z",
+   "end": "2025-05-19T08:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "40t6mxqn8g37",
+   "title": "[Major] Issue with Payment Processing",
+   "impact": "major",
+   "start": "2025-05-15T07:57Z",
+   "end": "2025-05-15T12:08Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "hl7519fkk3b8",
+   "title": "[Major] Issue Modifying Powerpoint Files with MS Office Online",
+   "impact": "major",
+   "start": "2025-05-15T07:35Z",
+   "end": "2025-05-15T12:48Z",
+   "minutes": 313,
+   "approx": false
+  },
+  {
+   "code": "slc6f8l75rj2",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2025-05-07T13:30Z",
+   "end": "2025-05-07T19:19Z",
+   "minutes": 349,
+   "approx": false
+  },
+  {
+   "code": "jvh8fsbgflsy",
+   "title": "[Major] Issues with Box Relay",
+   "impact": "major",
+   "start": "2025-04-29T23:40Z",
+   "end": "2025-04-30T01:13Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "fbqpbfhbqc1j",
+   "title": "[Minor] Issues with Multiple Box Services",
+   "impact": "minor",
+   "start": "2025-04-14T00:24Z",
+   "end": "2025-04-14T02:30Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "kh2g281g066x",
+   "title": "[Major] Box Shuttle Service Seeing Issues Creating New Jobs",
+   "impact": "major",
+   "start": "2025-03-25T15:44Z",
+   "end": "2025-03-25T16:44Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "clyy7wrdtfml",
+   "title": "[Minor] Customers may be experiencing issues with uploads and downloads",
+   "impact": "minor",
+   "start": "2025-03-21T16:50Z",
+   "end": "2025-03-21T18:07Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "30j6lgx8wqts",
+   "title": "[Major] Customers may experience issues with Login and All Files page",
+   "impact": "major",
+   "start": "2025-03-19T10:58Z",
+   "end": "2025-03-19T11:26Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "54k4mwdqpvr0",
+   "title": "[Major] Some customers can have issues to load or open MS Office Online",
+   "impact": "major",
+   "start": "2025-03-12T10:44Z",
+   "end": "2025-03-12T13:00Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "8k98zlp911gt",
+   "title": "[Minor] Customers may have experienced issues using All Files page and Public API",
+   "impact": "minor",
+   "start": "2025-03-04T04:00Z",
+   "end": "2025-03-04T04:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nrmshwcw475y",
+   "title": "[Major] Some Users Unable to View All Files and API Pages",
+   "impact": "major",
+   "start": "2025-03-03T10:27Z",
+   "end": "2025-03-03T11:03Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "4shks2nlxwyl",
+   "title": "[Critical] Customers may have issues with Uploads, Downloads, and accessing the All Files page",
+   "impact": "critical",
+   "start": "2025-02-19T20:07Z",
+   "end": "2025-02-20T00:12Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "416ltqwbcffx",
+   "title": "[Critical] Issue with Multiple Box Services",
+   "impact": "critical",
+   "start": "2025-02-07T03:10Z",
+   "end": "2025-02-07T04:33Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "sksq3wj58spf",
+   "title": "[Critical] Issues with Uploads, Downloads and Logins",
+   "impact": "critical",
+   "start": "2025-01-16T01:12Z",
+   "end": "2025-01-16T02:02Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "c1mf5rpf0z2k",
+   "title": "[Critical] Issues with the Admin Console",
+   "impact": "critical",
+   "start": "2024-12-11T00:00Z",
+   "end": "2024-12-11T00:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "r90cdvr1mz3w",
+   "title": "[Major] Issues with Shared Link Report",
+   "impact": "major",
+   "start": "2024-12-03T06:53Z",
+   "end": "2024-12-03T07:21Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "6c00h7hzw96x",
+   "title": "[Major] Issues with Box Notes",
+   "impact": "major",
+   "start": "2024-11-29T10:28Z",
+   "end": "2024-11-29T11:02Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "q9x63klptpdr",
+   "title": "[Major] Some customers may experience public shared links redirecting to a login prompt",
+   "impact": "major",
+   "start": "2024-11-14T16:47Z",
+   "end": "2024-11-14T18:33Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "9xtvbwvzssww",
+   "title": "[Major] Issues with opening PowerPoint files in Box for Office Online",
+   "impact": "major",
+   "start": "2024-11-07T18:53Z",
+   "end": "2024-11-08T14:40Z",
+   "minutes": 1187,
+   "approx": false
+  },
+  {
+   "code": "h3zpk757j3bd",
+   "title": "[Major] Issues with Search Feature",
+   "impact": "major",
+   "start": "2024-10-18T07:45Z",
+   "end": "2024-10-18T08:15Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "598qvh97ng52",
+   "title": "[Minor] Issue with Multiple Box Services",
+   "impact": "minor",
+   "start": "2024-10-10T09:10Z",
+   "end": "2024-10-10T09:43Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "n1vc6vxqp2fh",
+   "title": "[Major] 503 status code on API calls",
+   "impact": "major",
+   "start": "2024-10-03T06:47Z",
+   "end": "2024-10-03T09:39Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "z8926xk59fb8",
+   "title": "[Critical] Slowness issue",
+   "impact": "critical",
+   "start": "2024-09-30T06:41Z",
+   "end": "2024-09-30T06:58Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "1nhd5by12rv1",
+   "title": "[Major] Issue with Box Drive and Box Sync",
+   "impact": "major",
+   "start": "2024-09-06T15:10Z",
+   "end": "2024-09-06T20:39Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "cmbh0p0vmw44",
+   "title": "[Major] Issues with Uploads and Downloads",
+   "impact": "major",
+   "start": "2024-08-29T09:27Z",
+   "end": "2024-08-29T11:37Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "s4d2hrr27qmc",
+   "title": "[Major] Issues with Collections, Box AI and Box Notes",
+   "impact": "major",
+   "start": "2024-08-26T02:40Z",
+   "end": "2024-08-26T03:06Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "7n2qbvrhdxjr",
+   "title": "[Major] Delays in Box Relay",
+   "impact": "major",
+   "start": "2024-07-22T05:31Z",
+   "end": "2024-07-22T09:19Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "3h2p53ghzk9f",
+   "title": "[Minor] Issue with Box Notes",
+   "impact": "minor",
+   "start": "2024-06-25T21:30Z",
+   "end": "2024-06-25T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "665d43660sj5",
+   "title": "[Major] Issue Accessing Box All Files, Notes and API",
+   "impact": "major",
+   "start": "2024-06-25T16:30Z",
+   "end": "2024-06-25T16:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xxkl5fwf8s5f",
+   "title": "[Critical] Issues with Search",
+   "impact": "critical",
+   "start": "2024-06-17T15:52Z",
+   "end": "2024-06-18T03:19Z",
+   "minutes": 687,
+   "approx": false
+  },
+  {
+   "code": "knb3gq34kshk",
+   "title": "[Critical] Issues with Search",
+   "impact": "critical",
+   "start": "2024-06-14T08:42Z",
+   "end": "2024-06-14T09:55Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "41n98qhw018f",
+   "title": "[Critical] Issues with Search",
+   "impact": "critical",
+   "start": "2024-06-04T05:49Z",
+   "end": "2024-06-04T22:12Z",
+   "minutes": 983,
+   "approx": false
+  },
+  {
+   "code": "z7f2kpnlfh3k",
+   "title": "[MAJOR] Issues with Logins, All Files page",
+   "impact": "major",
+   "start": "2024-05-29T10:32Z",
+   "end": "2024-05-29T13:54Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "57m0myvjlz33",
+   "title": "[Minor] Issues with Box Sign",
+   "impact": "minor",
+   "start": "2024-04-29T17:43Z",
+   "end": "2024-04-29T19:30Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "nvq3rr6jyj8q",
+   "title": "[Minor] Customers may have experienced issues using Public API",
+   "impact": "minor",
+   "start": "2024-04-25T05:59Z",
+   "end": "2024-04-25T05:59Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "72qgqpj548lt",
+   "title": "[Major] Issues with multiple Box services",
+   "impact": "major",
+   "start": "2024-04-23T01:12Z",
+   "end": "2024-04-23T02:33Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "26djgg4s8zs6",
+   "title": "[Major] Issue Loading Some Box Notes",
+   "impact": "major",
+   "start": "2024-04-11T12:46Z",
+   "end": "2024-04-11T12:56Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "c6mn9hfdy7tb",
+   "title": "[Critical] Issues with Box Sign, Box Shield and metadata",
+   "impact": "critical",
+   "start": "2024-04-02T01:09Z",
+   "end": "2024-04-02T01:52Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "fq5bkwlq707p",
+   "title": "[Major] Issues with Box Sign",
+   "impact": "major",
+   "start": "2024-03-26T22:21Z",
+   "end": "2024-03-26T23:38Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "2yq9cnz9pdpj",
+   "title": "[Major] Issues with Box AI",
+   "impact": "major",
+   "start": "2024-03-08T09:27Z",
+   "end": "2024-03-08T10:14Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "dx1kml574sx6",
+   "title": "[Major] Issues with Logins",
+   "impact": "major",
+   "start": "2024-03-07T21:36Z",
+   "end": "2024-03-08T00:11Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "xrrpvksv8lq7",
+   "title": "[Major] Customers may experience issues with Logins, Uploads, and Box Notes",
+   "impact": "major",
+   "start": "2024-03-01T22:05Z",
+   "end": "2024-03-01T22:46Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "bwwdlfwmp513",
+   "title": "[Minor] Item Counts Not Updating",
+   "impact": "minor",
+   "start": "2024-02-19T17:59Z",
+   "end": "2024-02-20T02:24Z",
+   "minutes": 505,
+   "approx": false
+  },
+  {
+   "code": "ckl55ldh27t1",
+   "title": "[Major] Issues with Logins",
+   "impact": "major",
+   "start": "2024-02-14T19:22Z",
+   "end": "2024-02-14T20:36Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "t338nyx801f7",
+   "title": "[Minor] Issue with Uploads, Downloads and Public API",
+   "impact": "minor",
+   "start": "2024-01-23T00:16Z",
+   "end": "2024-01-23T00:16Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "84m9ty9g8wqt",
+   "title": "[Major] Customers may experience issues with Microsoft Office integration",
+   "impact": "major",
+   "start": "2024-01-18T11:43Z",
+   "end": "2024-01-18T13:08Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "hj7155sn4xj4",
+   "title": "[Outage] Issues with Logins, Uploads, Downloads, API calls",
+   "impact": "critical",
+   "start": "2024-01-09T19:20Z",
+   "end": "2024-01-09T20:57Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "mf6f5tswdqb8",
+   "title": "[Outage] Issues with Logins, Uploads, Downloads, API calls",
+   "impact": "critical",
+   "start": "2023-12-15T14:38Z",
+   "end": "2023-12-16T01:08Z",
+   "minutes": 630,
+   "approx": false
+  },
+  {
+   "code": "mpxhzbg316mn",
+   "title": "[MAJOR] Issues with All Files page, Downloads, API",
+   "impact": "major",
+   "start": "2023-12-15T13:12Z",
+   "end": "2023-12-15T14:35Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "4lbs6ry9jk01",
+   "title": "[Major] Customers May Experience Login Issues",
+   "impact": "major",
+   "start": "2023-11-06T15:29Z",
+   "end": "2023-11-06T18:56Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "4103d5cqw77d",
+   "title": "[Major] Customers may experience issues receiving email notifications",
+   "impact": "major",
+   "start": "2023-11-04T00:11Z",
+   "end": "2023-11-04T00:26Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "4wmkn9s7xj4p",
+   "title": "[Critical] Issues accessing Box for Salesforce",
+   "impact": "critical",
+   "start": "2023-11-03T21:57Z",
+   "end": "2023-11-04T02:41Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "j0g48mrwx4py",
+   "title": "[Major] Issues with Search Functionality",
+   "impact": "major",
+   "start": "2023-10-10T21:47Z",
+   "end": "2023-10-11T02:07Z",
+   "minutes": 260,
+   "approx": false
+  },
+  {
+   "code": "lgwplqbbfycb",
+   "title": "[Critical] Issue Impacting All Services",
+   "impact": "critical",
+   "start": "2023-10-06T17:49Z",
+   "end": "2023-10-06T17:55Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "2myythq0ft4l",
+   "title": "[Major] Issues with Uploads, Downloads, Previews, Box Sign, Box Notes and SSO Logins",
+   "impact": "major",
+   "start": "2023-10-02T17:15Z",
+   "end": "2023-10-02T18:56Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "k66wbrwbss20",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2023-09-28T08:16Z",
+   "end": "2023-09-28T11:55Z",
+   "minutes": 219,
+   "approx": false
+  },
+  {
+   "code": "93cs3md2y96f",
+   "title": "[Critical] Issues Accessing box.com",
+   "impact": "critical",
+   "start": "2023-09-22T17:30Z",
+   "end": "2023-09-22T17:40Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "yzg77dddd08n",
+   "title": "[Critical] Issues Opening Box Notes",
+   "impact": "critical",
+   "start": "2023-09-18T14:15Z",
+   "end": "2023-09-18T14:53Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "n3bzjknxk58l",
+   "title": "[Major] Delays in Box Relay",
+   "impact": "major",
+   "start": "2023-09-13T10:53Z",
+   "end": "2023-09-14T05:40Z",
+   "minutes": 1127,
+   "approx": false
+  },
+  {
+   "code": "hlb90jx53dzp",
+   "title": "[Major] Delay in email notifications",
+   "impact": "major",
+   "start": "2023-09-13T01:30Z",
+   "end": "2023-09-13T01:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xvk4hv00f99t",
+   "title": "[Major] Customers may have experienced failures when using Public API",
+   "impact": "major",
+   "start": "2023-09-12T09:39Z",
+   "end": "2023-09-12T10:29Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "sp676hwlhj9s",
+   "title": "[Major] Issues with SSO Logins",
+   "impact": "major",
+   "start": "2023-09-07T04:05Z",
+   "end": "2023-09-07T04:24Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "60pptml6j0s3",
+   "title": "[Major] Issues with Box Sign",
+   "impact": "major",
+   "start": "2023-08-28T01:59Z",
+   "end": "2023-08-28T03:28Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "nqjv5dcdm2ch",
+   "title": "[Major] Customers may have experienced issues using Box Sign and Public API",
+   "impact": "major",
+   "start": "2023-08-24T01:25Z",
+   "end": "2023-08-24T01:25Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "2rn0ymtpyhgl",
+   "title": "[Minor] Issues with Box Notes",
+   "impact": "minor",
+   "start": "2023-08-23T02:59Z",
+   "end": "2023-08-23T15:08Z",
+   "minutes": 729,
+   "approx": false
+  },
+  {
+   "code": "n8k811spfvph",
+   "title": "[Major] Issues with Multiple Box Services",
+   "impact": "major",
+   "start": "2023-08-23T00:55Z",
+   "end": "2023-08-23T01:36Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "ccj3gvsdqkt8",
+   "title": "[Minor] Issues with Public API",
+   "impact": "minor",
+   "start": "2023-08-22T01:31Z",
+   "end": "2023-08-22T02:15Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "7sl69j2lm10w",
+   "title": "[Major] Customers may have experienced issues using Box Sign",
+   "impact": "major",
+   "start": "2023-08-21T01:23Z",
+   "end": "2023-08-21T01:23Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "gsjypgwh6ggy",
+   "title": "[Minor] Customers may have been experiencing failures when using the Public API",
+   "impact": "minor",
+   "start": "2023-08-17T02:38Z",
+   "end": "2023-08-17T02:38Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "6vzzw586srv8",
+   "title": "[Major] Issues with Uploads, Downloads and Box Notes",
+   "impact": "major",
+   "start": "2023-08-16T15:54Z",
+   "end": "2023-08-16T17:23Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "6kwyn4w5lxb6",
+   "title": "[Major] Degradation of Box for Office Online",
+   "impact": "major",
+   "start": "2023-08-12T04:55Z",
+   "end": "2023-08-12T21:08Z",
+   "minutes": 973,
+   "approx": false
+  },
+  {
+   "code": "qcfb2w9x7dzw",
+   "title": "[Critical] Issues Logging In for some Admin Users",
+   "impact": "critical",
+   "start": "2023-08-10T15:46Z",
+   "end": "2023-08-10T16:20Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "s5mdtmcg04dh",
+   "title": "[Major] Issue with File Request Feature",
+   "impact": "major",
+   "start": "2023-08-10T06:27Z",
+   "end": "2023-08-10T07:37Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "hjz7fgfbfrxv",
+   "title": "[Major] Issues with Box for Google Workspace",
+   "impact": "major",
+   "start": "2023-08-09T03:11Z",
+   "end": "2023-08-09T09:38Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "qvvc5rg9mfnz",
+   "title": "[Major] Issue with Events API and Box Sign",
+   "impact": "major",
+   "start": "2023-08-09T01:53Z",
+   "end": "2023-08-09T01:53Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nm4l8fgxwkfh",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2023-08-08T21:28Z",
+   "end": "2023-08-08T23:04Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "gtzg5dcz21p7",
+   "title": "[Critical] Issues with Multiple Box Services",
+   "impact": "critical",
+   "start": "2023-07-27T00:49Z",
+   "end": "2023-07-27T02:07Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "9rlj725twd9f",
+   "title": "[Minor] Box.com Site Is Inaccessible",
+   "impact": "minor",
+   "start": "2023-07-20T20:16Z",
+   "end": "2023-07-20T20:52Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "qvzldqsqscy3",
+   "title": "[Major] Issues with multiple Box services",
+   "impact": "major",
+   "start": "2023-07-20T03:44Z",
+   "end": "2023-07-20T10:07Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "hcjzc249cpzt",
+   "title": "[Major] Issues with Download, Preview and Sign",
+   "impact": "major",
+   "start": "2023-07-19T19:30Z",
+   "end": "2023-07-19T19:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "tkclgjblg5sk",
+   "title": "[Major] Issues Opening Duplicated/Copied Box Notes",
+   "impact": "major",
+   "start": "2023-07-15T09:53Z",
+   "end": "2023-07-15T20:44Z",
+   "minutes": 651,
+   "approx": false
+  },
+  {
+   "code": "cbxyy0zg5h7r",
+   "title": "[Major] Issues with Watermarking",
+   "impact": "major",
+   "start": "2023-07-11T03:26Z",
+   "end": "2023-07-11T10:52Z",
+   "minutes": 446,
+   "approx": false
+  },
+  {
+   "code": "cl503b9g0tpz",
+   "title": "[Major] Errors in Box Sign",
+   "impact": "major",
+   "start": "2023-07-06T16:06Z",
+   "end": "2023-07-06T20:32Z",
+   "minutes": 266,
+   "approx": false
+  },
+  {
+   "code": "n48vd2nrgx70",
+   "title": "[CRITICAL] Customers may experience errors when using Box.com",
+   "impact": "critical",
+   "start": "2023-07-03T07:50Z",
+   "end": "2023-07-03T09:36Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "pfppkqf6r6sf",
+   "title": "[Major] Issues with Public API, Logins, Preview, Classifications & Tasks",
+   "impact": "major",
+   "start": "2023-06-23T00:50Z",
+   "end": "2023-06-23T01:16Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "cb1zzy4cr5py",
+   "title": "[Major] Customers may have been experiencing issues with Admin Console",
+   "impact": "major",
+   "start": "2023-06-22T10:04Z",
+   "end": "2023-06-22T10:04Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "sghrxw6bry85",
+   "title": "[Major] Issues with Search Functionality",
+   "impact": "major",
+   "start": "2023-06-08T05:47Z",
+   "end": "2023-06-08T07:51Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "2tflc2y3gm17",
+   "title": "[Minor] Issues with Public API and Downloads",
+   "impact": "minor",
+   "start": "2023-06-06T02:59Z",
+   "end": "2023-06-06T03:26Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "qyt1zprzdy3y",
+   "title": "[Major] Errors Accessing Box",
+   "impact": "major",
+   "start": "2023-06-01T19:06Z",
+   "end": "2023-06-01T21:07Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "bdm4lh76gbqc",
+   "title": "[Critical] Slowness when using Box",
+   "impact": "minor",
+   "start": "2023-05-15T08:38Z",
+   "end": "2023-05-15T09:18Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "tjjzkwwyspvw",
+   "title": "[Major] Issues with Metadata Queries",
+   "impact": "major",
+   "start": "2023-05-05T19:22Z",
+   "end": "2023-05-05T21:16Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "8cthfwn4gmzd",
+   "title": "[Major] Issues with Uploads and Downloads",
+   "impact": "major",
+   "start": "2023-04-26T14:13Z",
+   "end": "2023-04-26T16:46Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "j7h8z9jz0fzp",
+   "title": "[Major] Issues with Uploads and Downloads",
+   "impact": "critical",
+   "start": "2023-04-26T10:03Z",
+   "end": "2023-04-26T13:21Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "066st9vx3xhm",
+   "title": "[Critical] Issue with Uploads, Downloads, Logins and Notes",
+   "impact": "critical",
+   "start": "2023-04-21T16:38Z",
+   "end": "2023-04-21T22:00Z",
+   "minutes": 322,
+   "approx": false
+  },
+  {
+   "code": "kfs61p06vx6z",
+   "title": "[Major] Issues with Uploads, Downloads, Public API and Logins",
+   "impact": "minor",
+   "start": "2023-04-20T04:44Z",
+   "end": "2023-04-20T05:58Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "9zfz771sht67",
+   "title": "[Major] Issues with Public API, Box Relay and Box Sign",
+   "impact": "major",
+   "start": "2023-04-18T01:45Z",
+   "end": "2023-04-18T17:32Z",
+   "minutes": 947,
+   "approx": false
+  },
+  {
+   "code": "rp3y9yn0tw1l",
+   "title": "[Minor] Issues with Uploads, Downloads, Public API, Box Sign and Box Notes",
+   "impact": "minor",
+   "start": "2023-04-17T01:18Z",
+   "end": "2023-04-17T19:59Z",
+   "minutes": 1121,
+   "approx": false
+  },
+  {
+   "code": "18vmt4xcb687",
+   "title": "[Major] Customers may experience issues uploading new documents to Box Sign",
+   "impact": "minor",
+   "start": "2023-04-07T20:05Z",
+   "end": "2023-04-07T21:00Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "qfqsmg71jv9q",
+   "title": "[MAJOR] Delays in Box Relay",
+   "impact": "minor",
+   "start": "2023-04-04T06:39Z",
+   "end": "2023-04-04T15:17Z",
+   "minutes": 518,
+   "approx": false
+  },
+  {
+   "code": "660w4xwff96k",
+   "title": "[Minor] Delays in Box Sync, Box Drive",
+   "impact": "minor",
+   "start": "2023-03-29T10:00Z",
+   "end": "2023-03-29T10:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "gfsffngbfsck",
+   "title": "[Critical] Issue With File Request Links",
+   "impact": "critical",
+   "start": "2023-03-24T17:23Z",
+   "end": "2023-03-24T18:18Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "8m9nm6wwybx9",
+   "title": "[Major] Issues with Public API and Box Notes",
+   "impact": "major",
+   "start": "2023-03-22T05:48Z",
+   "end": "2023-03-22T06:10Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "2thnqnsq0gy6",
+   "title": "[Major] Issues with Uploads, Downloads and Logins",
+   "impact": "major",
+   "start": "2023-03-17T03:30Z",
+   "end": "2023-03-17T03:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "qj5f1wfsg662",
+   "title": "[Major] Customers may have been experiencing failures when using Uploads or Public API",
+   "impact": "major",
+   "start": "2023-03-15T09:00Z",
+   "end": "2023-03-15T09:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "ttkzc1c4s0wk",
+   "title": "[MInor] Customers may have been experiencing failures when using Box Sign",
+   "impact": "minor",
+   "start": "2023-03-14T02:00Z",
+   "end": "2023-03-14T02:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "y8z0czznnxgb",
+   "title": "[Major] Degradation of Search",
+   "impact": "major",
+   "start": "2023-03-08T16:30Z",
+   "end": "2023-03-10T19:15Z",
+   "minutes": 3045,
+   "approx": false
+  },
+  {
+   "code": "rzny9g6tjmxz",
+   "title": "[Major] Customers may have experienced failures when using Box Notes and Shared Links",
+   "impact": "major",
+   "start": "2023-03-03T03:15Z",
+   "end": "2023-03-03T03:15Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "mmr4r2jh0v82",
+   "title": "[Major] Customers may have experienced failures when using Box.com",
+   "impact": "major",
+   "start": "2023-02-27T13:00Z",
+   "end": "2023-02-27T13:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "npg7x05lf3fb",
+   "title": "[Minor] Issue with Uploads, Downloads, and Public API",
+   "impact": "minor",
+   "start": "2023-02-10T07:02Z",
+   "end": "2023-02-10T07:02Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "yyjybcb8bywk",
+   "title": "[Major] Degradation of Search",
+   "impact": "major",
+   "start": "2023-02-09T21:05Z",
+   "end": "2023-02-11T17:54Z",
+   "minutes": 2689,
+   "approx": false
+  },
+  {
+   "code": "r57kc22944kw",
+   "title": "[Major] Issues with Uploads, Downloads, Box Notes, API and Logins",
+   "impact": "major",
+   "start": "2023-02-06T18:44Z",
+   "end": "2023-02-06T19:54Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "q7698phkj2jj",
+   "title": "[Major] Issue with Box Uploads/Downloads",
+   "impact": "major",
+   "start": "2023-02-04T07:00Z",
+   "end": "2023-02-04T07:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "9j9v3lsp7bzy",
+   "title": "[Major] Admin Reports Issue",
+   "impact": "major",
+   "start": "2023-02-01T20:00Z",
+   "end": "2023-02-01T20:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "dl8mmx87wr90",
+   "title": "[Major] Customers are experiencing impact to Public API, Uploads, Downloads, and Metadata.",
+   "impact": "major",
+   "start": "2023-01-31T08:45Z",
+   "end": "2023-01-31T09:06Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "pdrjlfc2ywvn",
+   "title": "[Major] Issues with Uploads, Downloads, public API",
+   "impact": "major",
+   "start": "2023-01-26T18:24Z",
+   "end": "2023-01-27T15:13Z",
+   "minutes": 1249,
+   "approx": false
+  },
+  {
+   "code": "m35t37jyzd72",
+   "title": "[Major] Issues with Uploads, Downloads, metadata, public API and Sign",
+   "impact": "major",
+   "start": "2023-01-25T03:47Z",
+   "end": "2023-01-25T18:11Z",
+   "minutes": 864,
+   "approx": false
+  },
+  {
+   "code": "xgnhqhjs4ll9",
+   "title": "[Major] Issues with Uploads, Downloads and metadata",
+   "impact": "major",
+   "start": "2023-01-24T16:36Z",
+   "end": "2023-01-24T20:55Z",
+   "minutes": 259,
+   "approx": false
+  },
+  {
+   "code": "zhw5yctby3wx",
+   "title": "[Major] Issues with Uploads, Downloads and metadata",
+   "impact": "major",
+   "start": "2023-01-23T21:21Z",
+   "end": "2023-01-23T21:33Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "3l8ctzfws1yn",
+   "title": "[Minor] Issue with Office Online",
+   "impact": "minor",
+   "start": "2023-01-13T19:12Z",
+   "end": "2023-01-13T20:23Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "c3wp7gqvymj8",
+   "title": "[Minor] Issue with Uploads, Downloads, and Public API",
+   "impact": "minor",
+   "start": "2023-01-09T23:55Z",
+   "end": "2023-01-10T01:01Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "lcpwd1vcwmpv",
+   "title": "[Major] Issues with Downloads and performance with Box.com",
+   "impact": "major",
+   "start": "2022-12-06T00:50Z",
+   "end": "2022-12-06T14:20Z",
+   "minutes": 810,
+   "approx": false
+  },
+  {
+   "code": "fkz53ssc8xtf",
+   "title": "[MAJOR] Issues with Downloads and Public API",
+   "impact": "major",
+   "start": "2022-12-05T06:27Z",
+   "end": "2022-12-05T09:27Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "k6flcm4dls71",
+   "title": "[Minor] Issues Accessing Box",
+   "impact": "minor",
+   "start": "2022-12-01T10:15Z",
+   "end": "2022-12-01T10:15Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "5yjwbsqxykrk",
+   "title": "[Major] Issues with Shield - Admin, Classification, Manual Classification.",
+   "impact": "major",
+   "start": "2022-11-24T02:35Z",
+   "end": "2022-11-24T04:15Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "zpxp96sqxgnk",
+   "title": "[Major] Latency with Some Box Services",
+   "impact": "major",
+   "start": "2022-11-23T18:30Z",
+   "end": "2022-11-23T18:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "62hgzb30ttqp",
+   "title": "[Major] Issues with generating Content Preview",
+   "impact": "major",
+   "start": "2022-11-16T01:01Z",
+   "end": "2022-11-16T16:02Z",
+   "minutes": 901,
+   "approx": false
+  },
+  {
+   "code": "z93tczg61c93",
+   "title": "[Critical] Issues with File Requests, Tasks, and Notifications",
+   "impact": "critical",
+   "start": "2022-11-02T06:48Z",
+   "end": "2022-11-04T00:47Z",
+   "minutes": 2519,
+   "approx": false
+  },
+  {
+   "code": "nmwfc839ng8r",
+   "title": "[Major] Issues with Uploads, Downloads and Box Notes",
+   "impact": "major",
+   "start": "2022-10-19T15:45Z",
+   "end": "2022-10-19T20:38Z",
+   "minutes": 293,
+   "approx": false
+  },
+  {
+   "code": "9m6mbk7nv9lv",
+   "title": "[MAJOR] Issues with API uploads, downloads and previewing Microsoft Office Online",
+   "impact": "major",
+   "start": "2022-10-17T02:00Z",
+   "end": "2022-10-17T02:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "hcztyjgc3mf9",
+   "title": "[MAJOR] Degradation of Syncing from Web App to Box Drive",
+   "impact": "major",
+   "start": "2022-10-11T17:00Z",
+   "end": "2022-10-11T17:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "gx58zh35fryj",
+   "title": "[Major] Issues with Office Online",
+   "impact": "major",
+   "start": "2022-09-27T13:00Z",
+   "end": "2022-09-27T13:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bjcy16bx6wg8",
+   "title": "[Critical] Box Logins with SSO and Box Notes",
+   "impact": "major",
+   "start": "2022-09-14T15:13Z",
+   "end": "2022-09-14T16:15Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "v0rk8p213qj3",
+   "title": "[Major] Issues with Uploads, Downloads and Logins",
+   "impact": "minor",
+   "start": "2022-08-03T00:00Z",
+   "end": "2022-08-03T01:13Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "0yyv3zv35cr7",
+   "title": "[CRITICAL] Issue with Box Notes",
+   "impact": "critical",
+   "start": "2022-07-08T14:30Z",
+   "end": "2022-07-08T14:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "mrjw90q3nw2h",
+   "title": "[CRITICAL] Issue with Box Services",
+   "impact": "critical",
+   "start": "2022-07-08T02:00Z",
+   "end": "2022-07-08T03:45Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "8chtt1wdvcmv",
+   "title": "[Outage] Issue with Box Notes",
+   "impact": "critical",
+   "start": "2022-06-22T20:30Z",
+   "end": "2022-06-22T20:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "yh1625752d1t",
+   "title": "Issue with accessing Box.org, Community Site, and Submitting of tickets",
+   "impact": "major",
+   "start": "2022-06-21T06:30Z",
+   "end": "2022-06-21T06:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "kqq7mlzpc89q",
+   "title": "[Major] Issues with Uploads, Downloads and Box Notes",
+   "impact": "minor",
+   "start": "2022-06-08T03:03Z",
+   "end": "2022-06-08T04:10Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "5y5j1f4tlggs",
+   "title": "[Minor] Box Login Issue",
+   "impact": "minor",
+   "start": "2022-05-27T10:20Z",
+   "end": "2022-05-27T14:07Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "yc7nfbvvhyn5",
+   "title": "[Minor] Errors returned from search",
+   "impact": "minor",
+   "start": "2022-05-19T06:52Z",
+   "end": "2022-05-19T08:10Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "4qtdr6v81dbl",
+   "title": "[Minor] Issue with Public API",
+   "impact": "minor",
+   "start": "2022-04-23T15:00Z",
+   "end": "2022-04-23T15:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "kcl40t3q86hb",
+   "title": "[Major] Issue With Uploads",
+   "impact": "major",
+   "start": "2022-03-30T10:18Z",
+   "end": "2022-03-30T12:24Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "9wwp4673hn3x",
+   "title": "[Outage] Box  Login Issue",
+   "impact": "major",
+   "start": "2022-02-24T10:33Z",
+   "end": "2022-02-24T11:28Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "5g57csk93xpg",
+   "title": "[Major] Admin Console Unavailable",
+   "impact": "major",
+   "start": "2022-02-15T01:10Z",
+   "end": "2022-02-15T01:10Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nsfr748l3mvb",
+   "title": "[Outage] Box Sign page not loading.",
+   "impact": "critical",
+   "start": "2022-02-01T23:03Z",
+   "end": "2022-02-01T23:03Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "4ph5tm2c98sy",
+   "title": "[Minor] Issue With EMM Logins",
+   "impact": "minor",
+   "start": "2022-01-18T21:30Z",
+   "end": "2022-01-18T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "h6g1t35ss4z7",
+   "title": "Degradation of Box Sign",
+   "impact": "critical",
+   "start": "2022-01-13T09:57Z",
+   "end": "2022-01-13T10:04Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "v3xhcds6s1jl",
+   "title": "[Minor] Users in Asia-Pacific region may be unable to reach Box.",
+   "impact": "minor",
+   "start": "2022-01-13T02:56Z",
+   "end": "2022-01-13T03:14Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "33fbtd3b63hx",
+   "title": "[Minor] Delayed information in User Details Report",
+   "impact": "minor",
+   "start": "2021-12-27T03:12Z",
+   "end": "2021-12-28T01:14Z",
+   "minutes": 1322,
+   "approx": false
+  },
+  {
+   "code": "jjrth928hc83",
+   "title": "[Minor] Searching in \"Users & Groups\" within Admin Console will not generate results",
+   "impact": "minor",
+   "start": "2021-12-09T20:10Z",
+   "end": "2021-12-09T20:42Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "f3gn2w07fdf1",
+   "title": "[Critical] FTP Unavailable",
+   "impact": "critical",
+   "start": "2021-11-18T00:00Z",
+   "end": "2021-11-18T00:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "5z18w8y2bwgk",
+   "title": "[Minor] Some Users Unable to View All Files Pages",
+   "impact": "minor",
+   "start": "2021-10-07T08:47Z",
+   "end": "2021-10-07T11:07Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "nh3vh8tvw398",
+   "title": "[Critical] Issue with Box Embed Uploads",
+   "impact": "critical",
+   "start": "2021-09-27T19:53Z",
+   "end": "2021-09-28T05:37Z",
+   "minutes": 584,
+   "approx": false
+  },
+  {
+   "code": "bdy9j6jk6hky",
+   "title": "[Major] Issue delayed information in Admin Reports",
+   "impact": "minor",
+   "start": "2021-09-09T22:50Z",
+   "end": "2021-09-11T20:03Z",
+   "minutes": 2713,
+   "approx": false
+  },
+  {
+   "code": "kyrn8mhfxgnl",
+   "title": "Critical: Issue with Admin Events API",
+   "impact": "critical",
+   "start": "2021-08-31T16:20Z",
+   "end": "2021-08-31T23:17Z",
+   "minutes": 417,
+   "approx": false
+  },
+  {
+   "code": "43p33nn46d8y",
+   "title": "[Critical] Issue with Box User Events API",
+   "impact": "critical",
+   "start": "2021-08-20T17:05Z",
+   "end": "2021-08-20T18:28Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "f5wtj6km40dj",
+   "title": "[Critical] Box.com and Box API Partially Unavailable",
+   "impact": "critical",
+   "start": "2021-07-19T21:30Z",
+   "end": "2021-07-19T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bz3gmk5x1nqf",
+   "title": "[Critical] Issue with generating Reports",
+   "impact": "critical",
+   "start": "2021-07-13T18:15Z",
+   "end": "2021-07-13T21:03Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "n6xbfbp582nx",
+   "title": "Issue with Admin Events API",
+   "impact": "critical",
+   "start": "2021-07-08T22:31Z",
+   "end": "2021-07-09T00:26Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "yxpf8l8x4fdq",
+   "title": "[Major] Issues with Logins",
+   "impact": "major",
+   "start": "2021-07-03T13:58Z",
+   "end": "2021-07-03T17:07Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "f16y202x885c",
+   "title": "[Major] Issues with Uploads, Downloads and Box Notes",
+   "impact": "major",
+   "start": "2021-06-11T05:30Z",
+   "end": "2021-06-11T12:19Z",
+   "minutes": 409,
+   "approx": false
+  },
+  {
+   "code": "hpvfm6sjt08c",
+   "title": "Issue Accessing Box Notes",
+   "impact": "major",
+   "start": "2021-06-03T02:57Z",
+   "end": "2021-06-03T04:17Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "g5f7fm6x54kr",
+   "title": "[Minor] Issues With Box Drive",
+   "impact": "minor",
+   "start": "2021-04-28T16:36Z",
+   "end": "2021-04-29T02:22Z",
+   "minutes": 586,
+   "approx": false
+  },
+  {
+   "code": "pn76t8p24k6f",
+   "title": "[Major] Issue Accessing Admin Console",
+   "impact": "major",
+   "start": "2021-04-28T08:30Z",
+   "end": "2021-04-28T08:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7x2x42j8txdy",
+   "title": "[Minor] Issue With Uploads, Downloads and API",
+   "impact": "minor",
+   "start": "2021-04-27T21:08Z",
+   "end": "2021-04-28T01:23Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "llnnhbhz39r6",
+   "title": "[Critical] Server errors to Events API and failure to Admin Reports",
+   "impact": "critical",
+   "start": "2021-04-22T02:44Z",
+   "end": "2021-04-22T09:00Z",
+   "minutes": 376,
+   "approx": false
+  },
+  {
+   "code": "f6lbbjyhrwtl",
+   "title": "[Major] Delay in generating Admin Reports and latency to the Events API endpoint",
+   "impact": "major",
+   "start": "2021-04-19T16:19Z",
+   "end": "2021-04-21T19:18Z",
+   "minutes": 3059,
+   "approx": false
+  },
+  {
+   "code": "bn5qqkn3fjj9",
+   "title": "[Minor] Issue with API",
+   "impact": "minor",
+   "start": "2021-04-18T01:32Z",
+   "end": "2021-04-18T02:21Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "l16kkzyr4s21",
+   "title": "[Major] Box Notes inbox unavailable",
+   "impact": "minor",
+   "start": "2021-04-17T08:06Z",
+   "end": "2021-04-17T08:36Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "yn0fq9v5kpt7",
+   "title": "[Major] Delay in generating Admin Reports",
+   "impact": "major",
+   "start": "2021-04-16T03:30Z",
+   "end": "2021-04-17T01:54Z",
+   "minutes": 1344,
+   "approx": false
+  },
+  {
+   "code": "44ysgpnblprd",
+   "title": "[Critical] Issues with Accessing Content, Logins, Public API, Uploads, and Downloads",
+   "impact": "major",
+   "start": "2021-04-01T09:33Z",
+   "end": "2021-04-01T14:02Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "qnzsrkdd8ypv",
+   "title": "[Major] Delay in generating Admin Reports",
+   "impact": "major",
+   "start": "2021-03-29T13:27Z",
+   "end": "2021-03-29T18:48Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "7jlkf9y3gz22",
+   "title": "[Major] Issue with Admin Events API",
+   "impact": "major",
+   "start": "2021-03-23T13:52Z",
+   "end": "2021-03-24T00:23Z",
+   "minutes": 631,
+   "approx": false
+  },
+  {
+   "code": "461yrk5p8wgt",
+   "title": "[Major] Issue with Admin Events API",
+   "impact": "major",
+   "start": "2021-03-21T00:11Z",
+   "end": "2021-03-21T03:34Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "87qt2874x19n",
+   "title": "[Minor] Some Uploads and Downloads Slower Than Expected",
+   "impact": "minor",
+   "start": "2021-03-19T14:21Z",
+   "end": "2021-03-19T21:13Z",
+   "minutes": 412,
+   "approx": false
+  },
+  {
+   "code": "s1w3bqftrdwt",
+   "title": "[Minor] Issue With SSO Logins",
+   "impact": "minor",
+   "start": "2021-03-18T13:25Z",
+   "end": "2021-03-19T17:41Z",
+   "minutes": 1696,
+   "approx": false
+  },
+  {
+   "code": "kcxvrz04ws8l",
+   "title": "[Major] Issue Accessing Admin Console",
+   "impact": "major",
+   "start": "2021-03-17T18:16Z",
+   "end": "2021-03-17T19:00Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "pjhhd6q8pb6m",
+   "title": "[Major] Issue with Admin Events API",
+   "impact": "major",
+   "start": "2021-02-24T21:17Z",
+   "end": "2021-02-24T22:30Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "zwl5v6zfclf8",
+   "title": "Community and Support Site Issue",
+   "impact": "minor",
+   "start": "2021-02-08T15:24Z",
+   "end": "2021-02-08T19:06Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "n4061kdk3bbd",
+   "title": "[Major] Issue with Uploads, Downloads",
+   "impact": "major",
+   "start": "2021-02-02T01:09Z",
+   "end": "2021-02-02T01:31Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "7wf76spq7kts",
+   "title": "[Major] Service Degradation - Public API, Downloads, Collections, Notifications, Annotations & Conversion.",
+   "impact": "major",
+   "start": "2021-01-20T02:19Z",
+   "end": "2021-01-20T03:48Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "p05rv37fmp9l",
+   "title": "[Major] Issue with Uploads, Downloads, Preview and Box Notes",
+   "impact": "major",
+   "start": "2021-01-08T21:30Z",
+   "end": "2021-01-08T22:03Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "2gyc7fwsw3lz",
+   "title": "[Minor] Impact to Uploads and Downloads",
+   "impact": "minor",
+   "start": "2020-12-17T06:41Z",
+   "end": "2020-12-17T07:42Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "xxqqtgysy3s7",
+   "title": "[Outage] Login Failures with FTP",
+   "impact": "critical",
+   "start": "2020-11-27T03:00Z",
+   "end": "2020-11-27T03:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "ljr3d3vsy50x",
+   "title": "[Minor] Missing Events in Exported User Activity Reports from the Admin Console",
+   "impact": "minor",
+   "start": "2020-11-13T18:22Z",
+   "end": "2020-11-15T06:42Z",
+   "minutes": 2180,
+   "approx": false
+  },
+  {
+   "code": "cv1279v2p73z",
+   "title": "[Critical] Issues with Accessing Content, Logins, Public API, Uploads, and Downloads",
+   "impact": "critical",
+   "start": "2020-10-19T13:45Z",
+   "end": "2020-10-19T18:20Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "h8jnl93vvc1n",
+   "title": "[Major] Issue with Box Drive and Box Sync",
+   "impact": "major",
+   "start": "2020-10-09T19:33Z",
+   "end": "2020-10-10T02:53Z",
+   "minutes": 440,
+   "approx": false
+  },
+  {
+   "code": "qzy60gshw8qf",
+   "title": "[Outage] Issue Loading Box Site",
+   "impact": "critical",
+   "start": "2020-09-28T21:30Z",
+   "end": "2020-09-28T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "fq0dg12wzk73",
+   "title": "[Minor] Issues with Email Notification Delivery",
+   "impact": "minor",
+   "start": "2020-09-12T15:56Z",
+   "end": "2020-09-13T06:13Z",
+   "minutes": 857,
+   "approx": false
+  },
+  {
+   "code": "qdzfdkkqrs26",
+   "title": "Continuation of [Major]: Issues receiving messages from Box's two factor authentication service",
+   "impact": "critical",
+   "start": "2020-08-12T20:25Z",
+   "end": "2020-08-12T22:37Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "3zbbl1m02tsf",
+   "title": "[Major]: Issues receiving messages from Box's two factor authentication service",
+   "impact": "critical",
+   "start": "2020-08-12T17:07Z",
+   "end": "2020-08-12T18:36Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "y1q38n53h4xb",
+   "title": "[Minor] Some Webhooks May Not Respond",
+   "impact": "minor",
+   "start": "2020-07-21T02:07Z",
+   "end": "2020-07-21T03:18Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "x2g08x80v5w5",
+   "title": "[Minor] Issues with Box Relay",
+   "impact": "minor",
+   "start": "2020-07-15T19:12Z",
+   "end": "2020-07-15T19:14Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "5y139nbhy60w",
+   "title": "[Minor] Issues with Uploads and Box Notes",
+   "impact": "minor",
+   "start": "2020-07-14T06:28Z",
+   "end": "2020-07-14T07:08Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "kxlq980nk5xl",
+   "title": "[Outage] Issue with Box Services",
+   "impact": "critical",
+   "start": "2020-07-08T23:13Z",
+   "end": "2020-07-09T01:18Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "t91smc2plphm",
+   "title": "[Minor] Issue with degradation to Public API, Uploads and Downloads",
+   "impact": "minor",
+   "start": "2020-04-16T11:15Z",
+   "end": "2020-04-16T13:14Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "3jvtyt2zbcxy",
+   "title": "[Critical] Issue with Box Notes",
+   "impact": "critical",
+   "start": "2020-04-08T15:15Z",
+   "end": "2020-04-08T18:16Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "cqnyp2fczcln",
+   "title": "[Minor] Downloads in Asia-Pacific and Middle East regions may be slow for some users",
+   "impact": "minor",
+   "start": "2020-03-20T14:30Z",
+   "end": "2020-03-24T00:17Z",
+   "minutes": 4907,
+   "approx": false
+  },
+  {
+   "code": "8v9bbgz3nz4v",
+   "title": "[Critical] Issue with Login Sessions",
+   "impact": "critical",
+   "start": "2020-02-12T22:39Z",
+   "end": "2020-02-12T23:57Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "r7q4g3tgctdn",
+   "title": "[Outage] Login Failures with FTP",
+   "impact": "critical",
+   "start": "2020-02-11T01:06Z",
+   "end": "2020-02-11T01:06Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "45rmsv4glz45",
+   "title": "[Outage] Issue with Box Services",
+   "impact": "critical",
+   "start": "2019-12-03T21:10Z",
+   "end": "2019-12-03T22:34Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "j4ww303hrqtc",
+   "title": "[Outage] Issue with Box Services",
+   "impact": "critical",
+   "start": "2019-11-22T22:30Z",
+   "end": "2019-11-22T22:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "m75mlf62jj6g",
+   "title": "[Minor] Issue Accessing Content for Specific Users",
+   "impact": "minor",
+   "start": "2019-11-19T23:07Z",
+   "end": "2019-11-20T04:03Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "mbnqtsgbnz7f",
+   "title": "[Minor] New files and folders not available to search",
+   "impact": "minor",
+   "start": "2019-11-17T21:20Z",
+   "end": "2019-11-18T14:52Z",
+   "minutes": 1052,
+   "approx": false
+  },
+  {
+   "code": "1jz02ps2rzj9",
+   "title": "[Major] Subset of Customers Experiencing Latency in Web App and API Errors",
+   "impact": "major",
+   "start": "2019-11-13T18:43Z",
+   "end": "2019-11-13T21:21Z",
+   "minutes": 158,
+   "approx": false
+  },
+  {
+   "code": "55bggg4mc345",
+   "title": "[Major] Issues Accessing Box in the EMEA Region",
+   "impact": "major",
+   "start": "2019-11-12T08:19Z",
+   "end": "2019-11-12T09:46Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "7w9jcjzm3s8z",
+   "title": "[High] Issues with uploads and downloads",
+   "impact": "critical",
+   "start": "2019-11-04T16:51Z",
+   "end": "2019-11-04T18:17Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "c2vszgjhf055",
+   "title": "[High] Issue with Box Services",
+   "impact": "critical",
+   "start": "2019-11-01T21:08Z",
+   "end": "2019-11-01T21:53Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "h7cg6jhnly5l",
+   "title": "[Major] Issues with Public API, Uploads, and Downloads",
+   "impact": "major",
+   "start": "2019-10-10T23:06Z",
+   "end": "2019-10-11T03:08Z",
+   "minutes": 242,
+   "approx": false
+  },
+  {
+   "code": "vktlk3k80lss",
+   "title": "Error Submitting Support Cases on the Box Community",
+   "impact": "critical",
+   "start": "2019-09-13T15:58Z",
+   "end": "2019-09-13T18:25Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "fhx3xs37vvgf",
+   "title": "[Outage] Issue with Box Services",
+   "impact": "critical",
+   "start": "2019-09-12T16:04Z",
+   "end": "2019-09-12T21:33Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "4rtstnwr0hnh",
+   "title": "[Minor] Upload, Download, and Public API Issue",
+   "impact": "minor",
+   "start": "2019-09-10T06:41Z",
+   "end": "2019-09-10T12:36Z",
+   "minutes": 355,
+   "approx": false
+  },
+  {
+   "code": "3f26j5vbpsm1",
+   "title": "[Major] Issue with SSO Logins",
+   "impact": "major",
+   "start": "2019-08-13T18:35Z",
+   "end": "2019-08-13T18:35Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "x4xmdbkz09wt",
+   "title": "[Major] Admin reporting and Events API Issue",
+   "impact": "major",
+   "start": "2019-08-09T05:28Z",
+   "end": "2019-08-09T13:03Z",
+   "minutes": 455,
+   "approx": false
+  },
+  {
+   "code": "9ftrl4jknpf1",
+   "title": "Issue with Box Services",
+   "impact": "minor",
+   "start": "2019-07-25T19:53Z",
+   "end": "2019-07-25T20:09Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "5vwpn2ww46r6",
+   "title": "[Major] Issue with Search",
+   "impact": "major",
+   "start": "2019-07-09T20:30Z",
+   "end": "2019-07-09T20:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xfkj3jh0mh26",
+   "title": "[Major] Issue with Search",
+   "impact": "major",
+   "start": "2019-06-29T05:30Z",
+   "end": "2019-06-29T05:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "d2tst7kf13ny",
+   "title": "[Outage] Users May Experience Issues Accessing Box",
+   "impact": "critical",
+   "start": "2019-05-28T15:28Z",
+   "end": "2019-05-28T16:26Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "w4sks9fl2y25",
+   "title": "[Minor] Issue with Notes, Uploads, and Downloads",
+   "impact": "minor",
+   "start": "2019-05-22T10:57Z",
+   "end": "2019-05-22T13:03Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "c922185vlbzr",
+   "title": "Issue with Box Services",
+   "impact": "critical",
+   "start": "2019-05-02T20:29Z",
+   "end": "2019-05-03T01:50Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "vqqpdr3mf48d",
+   "title": "Issue Accessing www.box.com, Box Downloads, Box Notes, and Box Relay",
+   "impact": "minor",
+   "start": "2019-04-08T15:18Z",
+   "end": "2019-04-08T16:13Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "p79phsz9b94h",
+   "title": "Issues with Box Services",
+   "impact": "critical",
+   "start": "2019-04-04T09:29Z",
+   "end": "2019-04-04T10:51Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "5r3z2k7zf4xt",
+   "title": "Issues with Box Services",
+   "impact": "critical",
+   "start": "2019-04-03T17:13Z",
+   "end": "2019-04-03T19:28Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "05r8b75p00p4",
+   "title": "[Minor] Issues With Search",
+   "impact": "minor",
+   "start": "2019-03-21T13:32Z",
+   "end": "2019-03-21T14:12Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "q1l7ft5nxbdp",
+   "title": "[Minor] Developer documentation site (developer.box.com) returning intermittent errors",
+   "impact": "minor",
+   "start": "2019-03-15T15:26Z",
+   "end": "2019-03-15T22:27Z",
+   "minutes": 421,
+   "approx": false
+  },
+  {
+   "code": "x1tk1673m105",
+   "title": "[Minor] Issue with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2019-02-19T17:33Z",
+   "end": "2019-02-19T18:48Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "1cv4737y28gn",
+   "title": "[Minor] Issues with File Previews, Uploads, and Downloads",
+   "impact": "minor",
+   "start": "2019-02-18T13:04Z",
+   "end": "2019-02-18T16:03Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "ml6n0g08jnmt",
+   "title": "[Minor] Issue with Downloads",
+   "impact": "minor",
+   "start": "2019-02-15T21:27Z",
+   "end": "2019-02-15T22:22Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "rk6d4y9zbkx4",
+   "title": "[Medium] Uploads issue",
+   "impact": "minor",
+   "start": "2019-02-12T20:40Z",
+   "end": "2019-02-12T23:27Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "l8yd029782sx",
+   "title": "[Outage] Box University inaccessible",
+   "impact": "critical",
+   "start": "2019-02-11T21:05Z",
+   "end": "2019-02-12T05:39Z",
+   "minutes": 514,
+   "approx": false
+  },
+  {
+   "code": "5lzbhxvcmy6d",
+   "title": "[Medium] Issue with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2019-02-07T15:44Z",
+   "end": "2019-02-07T18:08Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "l53m30c866l3",
+   "title": "[Minor] Latency with the Box API",
+   "impact": "minor",
+   "start": "2019-01-29T21:53Z",
+   "end": "2019-01-29T21:53Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nn4txvfd4zgj",
+   "title": "[Minor] Issue with Uploads, Downloads, Box Edit, API",
+   "impact": "minor",
+   "start": "2019-01-23T15:32Z",
+   "end": "2019-01-28T17:59Z",
+   "minutes": 7347,
+   "approx": false
+  },
+  {
+   "code": "x5rtl6c4z0z3",
+   "title": "[Minor] Issue with Uploads, Downloads, Box Edit, API",
+   "impact": "minor",
+   "start": "2019-01-22T17:00Z",
+   "end": "2019-01-22T23:23Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "nh3pq9371prz",
+   "title": "[Medium] Issue loading the Box Web Application in Internet Explorer",
+   "impact": "major",
+   "start": "2019-01-19T06:45Z",
+   "end": "2019-01-19T07:27Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "wj60ydy823vs",
+   "title": "[Minor] Issue with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2019-01-18T19:21Z",
+   "end": "2019-01-18T22:55Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "sppzkqbc8580",
+   "title": "[High] Issue with Content API (Long Polling & Events)",
+   "impact": "major",
+   "start": "2019-01-16T20:43Z",
+   "end": "2019-01-16T22:25Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "xs509j08bmbt",
+   "title": "[High] Issue with Automations, Search, Relay",
+   "impact": "major",
+   "start": "2019-01-15T20:28Z",
+   "end": "2019-01-16T18:25Z",
+   "minutes": 1317,
+   "approx": false
+  },
+  {
+   "code": "kgrwwqgwh9t9",
+   "title": "[Medium] Issue with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2019-01-07T22:32Z",
+   "end": "2019-01-08T00:39Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "2mcyg0wn2022",
+   "title": "[Outage] Issue with Uploads",
+   "impact": "major",
+   "start": "2018-12-21T03:25Z",
+   "end": "2018-12-21T04:15Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "nyfdynztfb99",
+   "title": "[High] Box for Salesforce Issue",
+   "impact": "major",
+   "start": "2018-12-18T03:14Z",
+   "end": "2018-12-18T04:55Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "zn882k1zwd1g",
+   "title": "[Minor] Issues with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-12-16T02:08Z",
+   "end": "2018-12-16T04:22Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "lqhvtt7hx52m",
+   "title": "[Minor] Uploads, Downloads and Content API",
+   "impact": "minor",
+   "start": "2018-11-26T15:55Z",
+   "end": "2018-11-26T15:55Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xzpnvx3msxrj",
+   "title": "[Minor] Issues with Login, accessing Box via Public API, Upload, Download",
+   "impact": "minor",
+   "start": "2018-11-24T19:14Z",
+   "end": "2018-11-24T19:14Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "szk6f3ftyv1c",
+   "title": "[Minor] Search Indexing Delays",
+   "impact": "minor",
+   "start": "2018-11-16T21:49Z",
+   "end": "2018-11-17T01:21Z",
+   "minutes": 212,
+   "approx": false
+  },
+  {
+   "code": "y188ddc2d793",
+   "title": "[Minor] Issue with Uploads",
+   "impact": "minor",
+   "start": "2018-11-12T23:12Z",
+   "end": "2018-11-13T00:27Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "cphj6fxfw97j",
+   "title": "[Medium] Issues with Uploads and Downloads",
+   "impact": "major",
+   "start": "2018-11-12T04:47Z",
+   "end": "2018-11-12T07:12Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "y3ynkmt6csn8",
+   "title": "[Medium] Issues with Search",
+   "impact": "major",
+   "start": "2018-11-10T18:30Z",
+   "end": "2018-11-10T18:43Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "88j50bthrrmv",
+   "title": "[Minor] Search Indexing Delays",
+   "impact": "minor",
+   "start": "2018-11-09T19:35Z",
+   "end": "2018-11-09T21:59Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "9l3klstrn9vz",
+   "title": "[Minor] Issues with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-11-08T06:48Z",
+   "end": "2018-11-08T06:48Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "x5vn5cykqj4p",
+   "title": "[Minor] Issues with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-11-07T23:11Z",
+   "end": "2018-11-07T23:22Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "kcdzy4f6ypyj",
+   "title": "[Minor] Search Indexing Delays",
+   "impact": "minor",
+   "start": "2018-11-07T20:18Z",
+   "end": "2018-11-08T21:54Z",
+   "minutes": 1536,
+   "approx": false
+  },
+  {
+   "code": "tgq8z7x28g6h",
+   "title": "[Minor] Search Indexing Delays",
+   "impact": "minor",
+   "start": "2018-11-06T22:16Z",
+   "end": "2018-11-07T00:15Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "vrdp6jb14lyb",
+   "title": "[Minor] Issues with Email Notification Delivery",
+   "impact": "minor",
+   "start": "2018-11-06T00:52Z",
+   "end": "2018-11-06T05:24Z",
+   "minutes": 272,
+   "approx": false
+  },
+  {
+   "code": "jn65kprkt605",
+   "title": "[Outage] Box Services Unavailable",
+   "impact": "critical",
+   "start": "2018-11-02T21:32Z",
+   "end": "2018-11-03T00:23Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "6jw0tkyp285j",
+   "title": "[Minor] Issue with Uploads",
+   "impact": "minor",
+   "start": "2018-11-01T17:59Z",
+   "end": "2018-11-01T19:01Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "y615cps11wmp",
+   "title": "[High] Issues with Uploads, Downloads, Content API, and Box Notes",
+   "impact": "critical",
+   "start": "2018-10-31T18:55Z",
+   "end": "2018-10-31T20:24Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "11gzj5jt84n0",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2018-10-31T02:06Z",
+   "end": "2018-10-31T03:47Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "khl642d41mpv",
+   "title": "[Minor] Issues with Box Notes, Box Metadata, and Box API",
+   "impact": "minor",
+   "start": "2018-10-29T19:13Z",
+   "end": "2018-10-29T19:13Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "pv5kpvsxbrqp",
+   "title": "[Minor] Issues loading file previews",
+   "impact": "minor",
+   "start": "2018-10-27T00:01Z",
+   "end": "2018-10-27T00:01Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7qvkspljh1ks",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2018-10-26T18:03Z",
+   "end": "2018-10-26T23:21Z",
+   "minutes": 318,
+   "approx": false
+  },
+  {
+   "code": "ppcmz1mv8d8y",
+   "title": "[Minor] Issues opening PowerPoint files with Microsoft Online",
+   "impact": "minor",
+   "start": "2018-10-25T18:55Z",
+   "end": "2018-10-25T22:49Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "1f4l03zrmsl8",
+   "title": "[Medium] Issues with  Login, Upload, Download, Public API and Notes",
+   "impact": "major",
+   "start": "2018-10-24T21:57Z",
+   "end": "2018-10-24T21:57Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "x15vwr3fqc2r",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2018-10-24T15:48Z",
+   "end": "2018-10-24T20:23Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "sc8fndbczr8x",
+   "title": "[Minor] Issue with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-10-24T04:54Z",
+   "end": "2018-10-24T04:54Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "kq2j34xhkl7v",
+   "title": "[Minor] Issue with Content API Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-10-24T02:01Z",
+   "end": "2018-10-24T02:01Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "m9zjylx63s7q",
+   "title": "[Minor] Increased Latency with Content API",
+   "impact": "minor",
+   "start": "2018-10-23T22:53Z",
+   "end": "2018-10-23T23:53Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "0hylv456r302",
+   "title": "[Minor] Issues with Custom Logos and Avatars in the Web Application",
+   "impact": "minor",
+   "start": "2018-10-22T15:30Z",
+   "end": "2018-10-22T22:45Z",
+   "minutes": 435,
+   "approx": false
+  },
+  {
+   "code": "sn4gqffzcx5x",
+   "title": "[Minor] Issues with Uploads, Downloads, and Content API",
+   "impact": "minor",
+   "start": "2018-10-21T07:36Z",
+   "end": "2018-10-21T07:36Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "v4ypnbvsxrgf",
+   "title": "[Minor] Box University outage",
+   "impact": "minor",
+   "start": "2018-10-18T20:32Z",
+   "end": "2018-10-18T23:45Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "m051t923tjp5",
+   "title": "[Minor] Issue with Uploads",
+   "impact": "minor",
+   "start": "2018-10-12T17:51Z",
+   "end": "2018-10-12T17:51Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bl7rl3frfbzg",
+   "title": "[Minor] Uploads and Downloads issue",
+   "impact": "minor",
+   "start": "2018-10-12T15:15Z",
+   "end": "2018-10-12T16:00Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "g6ktz470y9yr",
+   "title": "[Minor] Box University Outage",
+   "impact": "minor",
+   "start": "2018-10-11T17:53Z",
+   "end": "2018-10-12T15:18Z",
+   "minutes": 1285,
+   "approx": false
+  },
+  {
+   "code": "f3fnkqwtspkk",
+   "title": "[Minor] Issue with Uploads",
+   "impact": "minor",
+   "start": "2018-10-10T23:59Z",
+   "end": "2018-10-10T23:59Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "zr2r328y7bpz",
+   "title": "[Minor] Content API latency",
+   "impact": "minor",
+   "start": "2018-10-08T21:56Z",
+   "end": "2018-10-09T01:17Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "fbkxms06v31k",
+   "title": "[Minor] Issues with Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-10-06T03:42Z",
+   "end": "2018-10-06T04:09Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "v8z0yd0199rt",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2018-10-05T14:43Z",
+   "end": "2018-10-05T21:20Z",
+   "minutes": 397,
+   "approx": false
+  },
+  {
+   "code": "tp95zh8kf3m2",
+   "title": "[Minor] Issues with Uploads",
+   "impact": "minor",
+   "start": "2018-10-04T18:30Z",
+   "end": "2018-10-04T19:08Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "2y53rg5bpc7d",
+   "title": "[Minor] Issues with Uploads in the Web Application for Free users",
+   "impact": "minor",
+   "start": "2018-10-02T19:51Z",
+   "end": "2018-10-02T20:38Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "ty588xpcfpcz",
+   "title": "[Minor] Errors returned from search",
+   "impact": "minor",
+   "start": "2018-10-01T15:40Z",
+   "end": "2018-10-02T00:31Z",
+   "minutes": 531,
+   "approx": false
+  },
+  {
+   "code": "9x25h1grkw48",
+   "title": "[Minor] Issues with Uploads, Downloads, and Content API",
+   "impact": "minor",
+   "start": "2018-09-26T18:22Z",
+   "end": "2018-09-26T18:22Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "9sqx4403xc73",
+   "title": "[Medium] Issues with Box Notes, Uploads, Downloads, Content API, and other Box Services",
+   "impact": "major",
+   "start": "2018-09-25T11:16Z",
+   "end": "2018-09-25T13:50Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "3rf6chzhv0cs",
+   "title": "[Minor] Issues loading Box Notes sidebar",
+   "impact": "minor",
+   "start": "2018-09-19T18:13Z",
+   "end": "2018-09-19T18:13Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nwxklbh3jgnm",
+   "title": "[High] Issues with Box Notes, Uploads/Downloads",
+   "impact": "critical",
+   "start": "2018-09-17T18:52Z",
+   "end": "2018-09-18T15:55Z",
+   "minutes": 1263,
+   "approx": false
+  },
+  {
+   "code": "57chgdkps52x",
+   "title": "[Medium] Content API Degradation - Response Latency and 502 Responses",
+   "impact": "major",
+   "start": "2018-09-12T17:34Z",
+   "end": "2018-09-12T20:44Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "gp9jwc958xql",
+   "title": "[Minor] Box Notes Inbox loading issue",
+   "impact": "minor",
+   "start": "2018-08-24T17:47Z",
+   "end": "2018-08-24T22:44Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "nqz3717m3692",
+   "title": "[Minor] Box Notes Inbox loading issue",
+   "impact": "minor",
+   "start": "2018-08-24T00:43Z",
+   "end": "2018-08-24T01:45Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "7ns5h0mxq3rp",
+   "title": "[Minor] Issue with Upload, New File Conversion and Preview",
+   "impact": "minor",
+   "start": "2018-08-21T00:31Z",
+   "end": "2018-08-21T04:14Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "9dt7pyyfy2x1",
+   "title": "[Minor] Box Uploads issue (5:15 PM Pacific to 5:30 PM Pacific)",
+   "impact": "minor",
+   "start": "2018-08-16T00:44Z",
+   "end": "2018-08-16T03:31Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "fwjxx18vv667",
+   "title": "[Medium] Issues loading multiple Box services",
+   "impact": "major",
+   "start": "2018-08-14T19:26Z",
+   "end": "2018-08-14T22:24Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "gxxtvhz8gl2f",
+   "title": "[Minor] Box Notes (Recents and Favorites) and Metadata Templates loading issue",
+   "impact": "minor",
+   "start": "2018-08-10T00:07Z",
+   "end": "2018-08-10T00:38Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "vy4zcl1n9gy7",
+   "title": "[Minor] Box Notes Recents and Favorites loading issue",
+   "impact": "minor",
+   "start": "2018-08-07T19:21Z",
+   "end": "2018-08-07T20:23Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "grbjl4mmd9v8",
+   "title": "Delay in API Event creation",
+   "impact": "minor",
+   "start": "2018-07-16T21:05Z",
+   "end": "2018-07-17T21:43Z",
+   "minutes": 1478,
+   "approx": false
+  },
+  {
+   "code": "qqjrt4q6fyqv",
+   "title": "Degradation of Uploads and Downloads",
+   "impact": "minor",
+   "start": "2018-07-12T17:06Z",
+   "end": "2018-07-16T23:53Z",
+   "minutes": 6167,
+   "approx": false
+  },
+  {
+   "code": "j5skt7j96jpj",
+   "title": "Some users are experiencing unexpected logouts with the Box iOS app",
+   "impact": "minor",
+   "start": "2018-07-04T01:54Z",
+   "end": "2018-07-04T03:29Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "6f2v9p177602",
+   "title": "Degradation of Box for Office Online",
+   "impact": "minor",
+   "start": "2018-06-11T17:31Z",
+   "end": "2018-06-12T01:02Z",
+   "minutes": 451,
+   "approx": false
+  },
+  {
+   "code": "p9wf354sswsm",
+   "title": "Degradation of Search",
+   "impact": "minor",
+   "start": "2018-05-10T15:33Z",
+   "end": "2018-05-10T20:37Z",
+   "minutes": 304,
+   "approx": false
+  },
+  {
+   "code": "rsn2v2wmdcv3",
+   "title": "Degradation of Search service",
+   "impact": "minor",
+   "start": "2018-04-12T17:44Z",
+   "end": "2018-04-13T00:59Z",
+   "minutes": 435,
+   "approx": false
+  },
+  {
+   "code": "4rjhkshxlyf4",
+   "title": "Degradation of Box Notes and Box Relay",
+   "impact": "minor",
+   "start": "2018-04-05T20:56Z",
+   "end": "2018-04-06T00:15Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "9gt589gvbm89",
+   "title": "Degradation of the Search Service",
+   "impact": "minor",
+   "start": "2018-04-02T19:48Z",
+   "end": "2018-04-04T03:15Z",
+   "minutes": 1887,
+   "approx": false
+  },
+  {
+   "code": "tlcljsd149dt",
+   "title": "Degradation of the Search Service",
+   "impact": "minor",
+   "start": "2018-03-28T15:05Z",
+   "end": "2018-03-29T19:03Z",
+   "minutes": 1678,
+   "approx": false
+  },
+  {
+   "code": "0gwvy23sqls1",
+   "title": "Some users may be experiencing issues with Box Search",
+   "impact": "minor",
+   "start": "2018-03-27T19:32Z",
+   "end": "2018-03-28T01:13Z",
+   "minutes": 341,
+   "approx": false
+  },
+  {
+   "code": "fpzb5pqbj365",
+   "title": "Intermittent Degradation of Box Services",
+   "impact": "minor",
+   "start": "2018-03-06T21:03Z",
+   "end": "2018-03-07T00:37Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "t8pdfj3t8q39",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "critical",
+   "start": "2018-02-10T22:52Z",
+   "end": "2018-02-11T15:00Z",
+   "minutes": 968,
+   "approx": false
+  },
+  {
+   "code": "z98k9f3bz9ch",
+   "title": "Some users may be experiencing issues with the Box Content API",
+   "impact": "minor",
+   "start": "2018-01-16T21:59Z",
+   "end": "2018-01-16T22:49Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "5p4czblfr59y",
+   "title": "Some users may be experiencing intermittent issues accessing Box",
+   "impact": "minor",
+   "start": "2018-01-12T17:47Z",
+   "end": "2018-01-12T21:22Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "4941dzpdbczr",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "minor",
+   "start": "2018-01-05T21:07Z",
+   "end": "2018-01-05T22:01Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "9n8qn56lr85r",
+   "title": "Some Users Unable to Access Box Relay",
+   "impact": "minor",
+   "start": "2017-12-15T18:49Z",
+   "end": "2017-12-15T19:10Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "zwn0qz3f6knc",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "minor",
+   "start": "2017-12-04T21:27Z",
+   "end": "2017-12-04T22:05Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "83h059vlwc0g",
+   "title": "Some users experiencing issues with View API",
+   "impact": "minor",
+   "start": "2017-11-29T14:33Z",
+   "end": "2017-11-29T21:23Z",
+   "minutes": 410,
+   "approx": false
+  },
+  {
+   "code": "dccjbtf57m5x",
+   "title": "Some users may be experiencing issues with Box Search",
+   "impact": "minor",
+   "start": "2017-11-28T21:13Z",
+   "end": "2017-11-28T22:06Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "t2yc3l1bmykm",
+   "title": "Some users may be experiencing issues with Box endpoints",
+   "impact": "minor",
+   "start": "2017-11-15T02:50Z",
+   "end": "2017-11-15T22:47Z",
+   "minutes": 1197,
+   "approx": false
+  },
+  {
+   "code": "f7llrz109csh",
+   "title": "Box Notes May Be Unavailable for Some Users",
+   "impact": "minor",
+   "start": "2017-11-10T08:04Z",
+   "end": "2017-11-10T08:23Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "gftyqhszps41",
+   "title": "Some users may be experiencing issues with Box Search",
+   "impact": "minor",
+   "start": "2017-10-31T18:28Z",
+   "end": "2017-10-31T19:40Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "kr8ytb92mn04",
+   "title": "Some users may be experiencing delays with API Events, Box Sync, Box Drive, search indexing, and email notifications",
+   "impact": "minor",
+   "start": "2017-10-26T23:03Z",
+   "end": "2017-10-28T19:30Z",
+   "minutes": 2667,
+   "approx": false
+  },
+  {
+   "code": "qhbvl7cj8c26",
+   "title": "Some users may receive multiple emails for collaboration acceptance notifications",
+   "impact": "minor",
+   "start": "2017-10-25T23:14Z",
+   "end": "2017-10-26T00:55Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "3zkq2shg7s69",
+   "title": "Some users may be experiencing delays with API Events, Box Sync, and Box Drive",
+   "impact": "minor",
+   "start": "2017-10-25T23:10Z",
+   "end": "2017-10-26T03:35Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "lts6zwyqk2s1",
+   "title": "Some Box Users May Be Unable to Use FTP",
+   "impact": "minor",
+   "start": "2017-10-23T07:13Z",
+   "end": "2017-10-23T08:19Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "028fst0bgj95",
+   "title": "Some Users May Be Experiencing Issues Logging Into Box, Previewing Content, and API returning 500's",
+   "impact": "critical",
+   "start": "2017-10-13T19:46Z",
+   "end": "2017-10-13T21:55Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "kfxj8w2qv41d",
+   "title": "Crocodoc Users May Experience Issues With Document Conversions and Previews",
+   "impact": "minor",
+   "start": "2017-10-10T14:45Z",
+   "end": "2017-10-10T15:44Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "cnqys0ht209y",
+   "title": "Some users may be experiencing issues with Box Search",
+   "impact": "minor",
+   "start": "2017-09-28T22:14Z",
+   "end": "2017-09-29T02:49Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "qd5qfh19njh0",
+   "title": "View API Users May Have Issues Uploading and Previewing Documents",
+   "impact": "minor",
+   "start": "2017-09-02T21:15Z",
+   "end": "2017-09-02T22:25Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "5y1f7hn5xc37",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "critical",
+   "start": "2017-08-19T16:44Z",
+   "end": "2017-08-20T01:23Z",
+   "minutes": 519,
+   "approx": false
+  },
+  {
+   "code": "qw85vhb9j1x9",
+   "title": "Some users may be experiencing delays with API Events, Box Sync and Box Drive",
+   "impact": "minor",
+   "start": "2017-08-09T18:42Z",
+   "end": "2017-08-09T22:56Z",
+   "minutes": 254,
+   "approx": false
+  },
+  {
+   "code": "8m1yc2l5c76m",
+   "title": "Some Users May Experience Issues Loading Box Notes",
+   "impact": "major",
+   "start": "2017-08-08T13:49Z",
+   "end": "2017-08-08T14:59Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "rrj7v6s64wmf",
+   "title": "Some Users May Experience Issues Logging Into Box and Uploading Content",
+   "impact": "minor",
+   "start": "2017-08-05T22:34Z",
+   "end": "2017-08-05T23:12Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "07b71g41yvj0",
+   "title": "New Users May be Unable to Upload or Download Content",
+   "impact": "minor",
+   "start": "2017-07-26T23:27Z",
+   "end": "2017-07-27T04:47Z",
+   "minutes": 320,
+   "approx": false
+  },
+  {
+   "code": "y71rsggl2nwk",
+   "title": "Some users may be experiencing issues with Box Search",
+   "impact": "minor",
+   "start": "2017-07-13T20:27Z",
+   "end": "2017-07-13T21:38Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "dccxpccktg7j",
+   "title": "Some users may be experiencing delays with API Events and Box Sync",
+   "impact": "minor",
+   "start": "2017-07-07T14:38Z",
+   "end": "2017-07-07T15:16Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "ytwgwzvvkt4x",
+   "title": "Some Box users may experience 404s when connecting with the Content API",
+   "impact": "minor",
+   "start": "2017-06-26T15:29Z",
+   "end": "2017-06-26T18:35Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "w8z6w0frzxly",
+   "title": "Some Internet Explorer users may be experiencing issues with Content Preview",
+   "impact": "minor",
+   "start": "2017-06-23T00:05Z",
+   "end": "2017-06-23T01:00Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "5wzfswdbxv9l",
+   "title": "Some users may be unable to create new Application and Managed Users",
+   "impact": "minor",
+   "start": "2017-06-22T15:49Z",
+   "end": "2017-06-22T19:08Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "q0zl2q5wgtsy",
+   "title": "Some users may be experiencing delays with API Events and Box Sync",
+   "impact": "minor",
+   "start": "2017-06-08T16:21Z",
+   "end": "2017-06-09T17:03Z",
+   "minutes": 1482,
+   "approx": false
+  },
+  {
+   "code": "m4t91t5ls4y7",
+   "title": "Some users may be experiencing delays with API Events and Box Sync",
+   "impact": "minor",
+   "start": "2017-06-07T21:42Z",
+   "end": "2017-06-08T07:03Z",
+   "minutes": 561,
+   "approx": false
+  },
+  {
+   "code": "8fvwx6z7gwhk",
+   "title": "Some Box Users May Be Experiencing Slow Page Loads and Failed Uploads",
+   "impact": "minor",
+   "start": "2017-06-04T23:33Z",
+   "end": "2017-06-05T00:49Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "05mywh8z0gxg",
+   "title": "Some users may be experiencing delays while using Box Search",
+   "impact": "minor",
+   "start": "2017-05-08T16:02Z",
+   "end": "2017-05-09T16:29Z",
+   "minutes": 1467,
+   "approx": false
+  },
+  {
+   "code": "dk9l8gsnxnh4",
+   "title": "Some users may be experiencing delays while accessing Box services",
+   "impact": "minor",
+   "start": "2017-04-27T14:41Z",
+   "end": "2017-04-28T01:52Z",
+   "minutes": 671,
+   "approx": false
+  },
+  {
+   "code": "tfs2kj45ld89",
+   "title": "Some users may be experiencing issues with Search",
+   "impact": "minor",
+   "start": "2017-04-26T18:20Z",
+   "end": "2017-04-26T19:31Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "8j8m6w1l13cd",
+   "title": "Search in Web App and API Endpoint Unavailable for Some Users",
+   "impact": "major",
+   "start": "2017-04-18T15:42Z",
+   "end": "2017-04-18T16:58Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "5lxfwg54sv72",
+   "title": "Search in Web App and API Endpoint Unavailable for Some Users",
+   "impact": "major",
+   "start": "2017-04-11T15:48Z",
+   "end": "2017-04-11T17:07Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "15mk2sldv485",
+   "title": "Some users may be unable to login to Box Sync",
+   "impact": "minor",
+   "start": "2017-04-03T16:21Z",
+   "end": "2017-04-03T17:49Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "93cxls73kg6b",
+   "title": "Some users may be experiencing issues with Search",
+   "impact": "minor",
+   "start": "2017-03-06T20:34Z",
+   "end": "2017-03-06T21:39Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "3kgd8rlmnvj4",
+   "title": "Some users may be experiencing issues with the Content API, FTP, Sync, Notes, Edit",
+   "impact": "minor",
+   "start": "2017-03-01T18:59Z",
+   "end": "2017-03-01T20:35Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "48vd7wyqw6n3",
+   "title": "Users may receive errors when uploading/viewing content with Box View API and Crocodoc",
+   "impact": "minor",
+   "start": "2017-02-28T18:08Z",
+   "end": "2017-02-28T23:11Z",
+   "minutes": 303,
+   "approx": false
+  },
+  {
+   "code": "z3gg9vwmgg5y",
+   "title": "Users May See An Error When Trying To Search For Content In Box",
+   "impact": "minor",
+   "start": "2017-02-21T17:05Z",
+   "end": "2017-02-21T18:53Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "sppw7784p8st",
+   "title": "Intermittent delays with Box Sync, email notification delivery, and content indexing for search",
+   "impact": "minor",
+   "start": "2017-02-02T00:36Z",
+   "end": "2017-02-06T19:17Z",
+   "minutes": 6881,
+   "approx": false
+  },
+  {
+   "code": "cnnhfhddwwn0",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "minor",
+   "start": "2017-02-01T16:16Z",
+   "end": "2017-02-01T20:18Z",
+   "minutes": 242,
+   "approx": false
+  },
+  {
+   "code": "vjb8qbctv5qy",
+   "title": "Some users may be experiencing issues with Sync delays, page load times, and Email Notification Delivery",
+   "impact": "critical",
+   "start": "2017-01-30T18:11Z",
+   "end": "2017-02-02T00:38Z",
+   "minutes": 3267,
+   "approx": false
+  },
+  {
+   "code": "y8xv9dgr35yx",
+   "title": "Users May Experience Issues Creating Items in Box",
+   "impact": "minor",
+   "start": "2017-01-24T06:16Z",
+   "end": "2017-01-24T09:38Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "2nzrtvl0wqfx",
+   "title": "Creating shared links",
+   "impact": "minor",
+   "start": "2017-01-19T00:10Z",
+   "end": "2017-01-19T03:30Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "frr7l85rn0lm",
+   "title": "New User Sign Ups May Not Work",
+   "impact": "minor",
+   "start": "2017-01-10T22:12Z",
+   "end": "2017-01-10T23:04Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "wfmk36r20dg0",
+   "title": "Email Delivery May Be Delayed for Some Users",
+   "impact": "minor",
+   "start": "2017-01-03T00:10Z",
+   "end": "2017-01-03T15:10Z",
+   "minutes": 900,
+   "approx": false
+  },
+  {
+   "code": "dtq549mwc67v",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "critical",
+   "start": "2016-12-21T19:51Z",
+   "end": "2016-12-21T21:00Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "rkc9jh7s8yxq",
+   "title": "Some users may be unable to upload by email",
+   "impact": "minor",
+   "start": "2016-12-21T17:27Z",
+   "end": "2016-12-21T20:46Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "hchv7q1sh7rv",
+   "title": "Some users may be experiencing issues with Box Uploads and Downloads",
+   "impact": "minor",
+   "start": "2016-12-13T22:42Z",
+   "end": "2016-12-13T23:41Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "gf2vhxdq9jf6",
+   "title": "Some users may be experiencing issues accessing Box",
+   "impact": "minor",
+   "start": "2016-12-07T20:41Z",
+   "end": "2016-12-07T23:48Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "dld92708hc6s",
+   "title": "Some Users May Experience Issues Accessing Box",
+   "impact": "minor",
+   "start": "2016-10-21T16:06Z",
+   "end": "2016-10-24T17:32Z",
+   "minutes": 4406,
+   "approx": false
+  },
+  {
+   "code": "p1xw1tl3mk4v",
+   "title": "Some Box Users May See Errors with Document Conversion, Uploads, Downloads, and Metadata",
+   "impact": "minor",
+   "start": "2016-10-18T18:30Z",
+   "end": "2016-10-19T01:40Z",
+   "minutes": 430,
+   "approx": false
+  },
+  {
+   "code": "w9w8wp73lsdn",
+   "title": "Users are Unable to Submit Support Cases on the Box Community",
+   "impact": "minor",
+   "start": "2016-10-18T16:32Z",
+   "end": "2016-10-18T19:32Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "n0834k8tb01p",
+   "title": "Some Box Users May See Errors with Document Conversion, Uploads, and Downloads",
+   "impact": "major",
+   "start": "2016-10-18T16:12Z",
+   "end": "2016-10-18T17:32Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "sfx9k8kf1thv",
+   "title": "Some Box Users May See Errors with Metadata, Search, and Document Conversion",
+   "impact": "minor",
+   "start": "2016-10-17T00:51Z",
+   "end": "2016-10-17T01:50Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "8k64c7hdh4td",
+   "title": "Some users may be experiencing issues logging into Box",
+   "impact": "minor",
+   "start": "2016-10-10T17:53Z",
+   "end": "2016-10-10T18:57Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "dwmh7s8ckxj5",
+   "title": "Some Users May Experience Issues Converting Documents with Box View",
+   "impact": "minor",
+   "start": "2016-10-06T18:19Z",
+   "end": "2016-10-06T19:16Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "1mqfrxsnxfzx",
+   "title": "Some users may be experiencing issues with Box Notes, Uploads, Downloads",
+   "impact": "minor",
+   "start": "2016-10-04T14:50Z",
+   "end": "2016-10-04T15:43Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "5jsx417w4cky",
+   "title": "Box View API Experiencing Increased Document Processing Timeouts",
+   "impact": "minor",
+   "start": "2016-09-30T17:00Z",
+   "end": "2016-09-30T17:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bby104xhg6r6",
+   "title": "Admin Console unavailable for some Box users",
+   "impact": "minor",
+   "start": "2016-09-30T16:07Z",
+   "end": "2016-09-30T19:12Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "y36wfm1604ck",
+   "title": "Some users may be experiencing degradation of service",
+   "impact": "minor",
+   "start": "2016-08-23T00:10Z",
+   "end": "2016-08-23T01:45Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "gs82fyrlhwvx",
+   "title": "Some users may be experiencing delays accessing Box",
+   "impact": "minor",
+   "start": "2016-08-12T22:41Z",
+   "end": "2016-08-13T00:25Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "d69lch6glmy9",
+   "title": "Some users may be experiencing issues with Box Notes and Uploads",
+   "impact": "minor",
+   "start": "2016-06-20T23:04Z",
+   "end": "2016-06-21T00:00Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "46mrsrd83g8y",
+   "title": "Some users may be experiencing issues loading Admin Console",
+   "impact": "minor",
+   "start": "2016-06-14T16:26Z",
+   "end": "2016-06-14T19:31Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "9g3cq85hsm4w",
+   "title": "Box may be unavailable for some users",
+   "impact": "minor",
+   "start": "2016-06-13T23:51Z",
+   "end": "2016-06-14T01:20Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "nf7xl4jxv03c",
+   "title": "Box may be unavailable for some users",
+   "impact": "minor",
+   "start": "2016-05-31T19:30Z",
+   "end": "2016-05-31T21:39Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "lc5yncqf1y15",
+   "title": "Box may be unavailable for some users",
+   "impact": "minor",
+   "start": "2016-05-27T02:46Z",
+   "end": "2016-05-27T03:51Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "l9dgzqhky8p7",
+   "title": "Box Notes and Box.com services temporarily unreachable",
+   "impact": "major",
+   "start": "2016-04-18T18:40Z",
+   "end": "2016-04-18T21:52Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "qky08znwyl1f",
+   "title": "View API is currently experiencing failures converting and viewing documents",
+   "impact": "minor",
+   "start": "2016-03-30T17:52Z",
+   "end": "2016-03-30T18:20Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "938fdmqt5m9t",
+   "title": "Box may be unavailable for some users",
+   "impact": "minor",
+   "start": "2016-03-30T15:25Z",
+   "end": "2016-03-30T18:14Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "vwt73g1qrjzk",
+   "title": "Search in Web App and API Endpoint Unavailable for Some Users",
+   "impact": "minor",
+   "start": "2016-03-28T14:49Z",
+   "end": "2016-03-29T15:00Z",
+   "minutes": 1451,
+   "approx": false
+  },
+  {
+   "code": "5k7gbfx9xwrv",
+   "title": "Issues with Preview via Content API",
+   "impact": "minor",
+   "start": "2016-03-22T13:58Z",
+   "end": "2016-03-22T15:32Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "jyrswmwdbstw",
+   "title": "Intermittent Upload failures and FTP connection issues",
+   "impact": "minor",
+   "start": "2016-03-17T01:30Z",
+   "end": "2016-03-21T17:52Z",
+   "minutes": 6742,
+   "approx": false
+  },
+  {
+   "code": "qjclf9n48tzf",
+   "title": "Users may see \"Sorry, we can't access that page.\"",
+   "impact": "major",
+   "start": "2016-03-07T21:35Z",
+   "end": "2016-03-07T21:48Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "xqgq78qx2bhf",
+   "title": "Users are unable to rename files on the \"All Files\" page",
+   "impact": "minor",
+   "start": "2016-02-29T23:59Z",
+   "end": "2016-03-03T04:18Z",
+   "minutes": 3139,
+   "approx": false
+  },
+  {
+   "code": "rhxcvn2c6ybk",
+   "title": "Uploads via email and zipped downloads not working",
+   "impact": "minor",
+   "start": "2016-02-24T14:27Z",
+   "end": "2016-02-25T14:52Z",
+   "minutes": 1465,
+   "approx": false
+  },
+  {
+   "code": "pkpjbmbbkpdn",
+   "title": "FTP is unavailable for some Box users",
+   "impact": "minor",
+   "start": "2016-02-01T19:35Z",
+   "end": "2016-02-01T22:06Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "mdgljncgldhb",
+   "title": "Daily digest emails for logins are not sent out to Box Administrators since Jan 4th, 2016",
+   "impact": "minor",
+   "start": "2016-01-21T21:55Z",
+   "end": "2016-01-27T22:11Z",
+   "minutes": 8656,
+   "approx": false
+  },
+  {
+   "code": "dchjdkngjfkg",
+   "title": "Intermittent Access Issues to Box Services",
+   "impact": "minor",
+   "start": "2016-01-21T07:00Z",
+   "end": "2016-01-22T00:07Z",
+   "minutes": 1027,
+   "approx": false
+  },
+  {
+   "code": "cjnbmbkbbdkh",
+   "title": "Box Web Application may be unavailable for some users",
+   "impact": "major",
+   "start": "2016-01-13T21:05Z",
+   "end": "2016-01-13T22:25Z",
+   "minutes": 80,
+   "approx": false
+  }
+ ]
+}

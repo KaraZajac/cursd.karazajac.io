@@ -1,0 +1,6 @@
+---
+// Published industry figures (data/context.json), filled in once the research is merged.
+import { context } from '../lib/data.js';
+const ctx = Array.isArray(context) ? context : [];
+---
+{ctx.length > 0 && <section aria-labelledby="context-h"><h2 id="context-h">What the industry counts</h2></section>}

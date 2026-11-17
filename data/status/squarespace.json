@@ -1,0 +1,4478 @@
+{
+ "id": "squarespace",
+ "name": "Squarespace",
+ "page_name": "Squarespace",
+ "host": "status.squarespace.com",
+ "sector": "commerce",
+ "page_created": "2015-11-08",
+ "since": "2016-01-01",
+ "first_incident": "2016-01-13",
+ "collected": "2026-11-17T18:53:51Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "1pz7bq4z190p",
+   "title": "Squarespace loading and editing Issues",
+   "impact": "major",
+   "start": "2026-09-28T13:17Z",
+   "end": "2026-09-28T14:06Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "kh77sr2kwjqg",
+   "title": "Acuity Scheduling Admin Mobile app crashing unexpectedly after iOS 27 update",
+   "impact": "major",
+   "start": "2026-09-18T20:35Z",
+   "end": "2026-09-22T19:25Z",
+   "minutes": 5690,
+   "approx": false
+  },
+  {
+   "code": "q2r6jc35q7bf",
+   "title": "Acuity Scheduling / Client Scheduling Page showing \"SORRY\" error",
+   "impact": "major",
+   "start": "2026-09-08T15:28Z",
+   "end": "2026-09-08T15:28Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "f14k5bnfq3xx",
+   "title": "Acuity Scheduling - Unable to Connect to Meta",
+   "impact": "minor",
+   "start": "2026-08-20T20:12Z",
+   "end": "2026-08-21T13:56Z",
+   "minutes": 1064,
+   "approx": false
+  },
+  {
+   "code": "b3b2hzp4rbbk",
+   "title": "Acuity Scheduling / Delayed Google calendar sync",
+   "impact": "minor",
+   "start": "2026-08-20T12:26Z",
+   "end": "2026-08-20T14:30Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "3jkt3qpcd5n8",
+   "title": "Acuity Scheduling Service Disruption",
+   "impact": "critical",
+   "start": "2026-08-12T22:55Z",
+   "end": "2026-08-12T23:12Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "y8jvtxx0jv7f",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2026-07-29T18:20Z",
+   "end": "2026-07-29T19:47Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "s997p77zp0ll",
+   "title": "Acuity Scheduling Elevated Errors",
+   "impact": "critical",
+   "start": "2026-06-04T18:58Z",
+   "end": "2026-06-04T19:30Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "m5hk8njy4h4q",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2026-05-20T17:45Z",
+   "end": "2026-05-20T18:15Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "fsk182w4cjtk",
+   "title": "Acuity Scheduling Service Disruption",
+   "impact": "major",
+   "start": "2026-05-19T17:06Z",
+   "end": "2026-05-19T17:35Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "7z3vhb1bg478",
+   "title": "Unable to create new sites and purchase or modify non-website subscriptions",
+   "impact": "critical",
+   "start": "2026-04-28T10:17Z",
+   "end": "2026-04-28T11:48Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "wh3sbh0f58l2",
+   "title": "Website subscriptions are not activated",
+   "impact": "major",
+   "start": "2026-04-27T17:12Z",
+   "end": "2026-04-27T17:48Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "ds387vglz970",
+   "title": "Site Loading and Editing Issues",
+   "impact": "minor",
+   "start": "2026-04-27T16:09Z",
+   "end": "2026-04-27T22:20Z",
+   "minutes": 371,
+   "approx": false
+  },
+  {
+   "code": "09z420765y10",
+   "title": "New Payment Methods Cannot Be Saved",
+   "impact": "major",
+   "start": "2026-04-21T17:21Z",
+   "end": "2026-04-21T18:41Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "dk650b3n3h5k",
+   "title": "Customers will see delays with domain transfers.",
+   "impact": "minor",
+   "start": "2026-04-09T10:02Z",
+   "end": "2026-04-09T11:22Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "sdy4jchg1mb3",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2026-03-31T21:06Z",
+   "end": "2026-03-31T22:01Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "mf6wf0xnnjll",
+   "title": "Acuity Scheduling - Clients of businesses may not be able to update card...",
+   "impact": "minor",
+   "start": "2026-03-31T17:40Z",
+   "end": "2026-03-31T18:37Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "2xrbw049lql2",
+   "title": "Site Loading Issues",
+   "impact": "major",
+   "start": "2026-03-18T15:38Z",
+   "end": "2026-03-18T16:56Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "zv2sqhnbk1hb",
+   "title": "Issues with Domain Registration & Billing",
+   "impact": "minor",
+   "start": "2026-03-10T13:35Z",
+   "end": "2026-03-10T15:57Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "rc2wxz40z0xv",
+   "title": "Customers will see errors with domain transfers",
+   "impact": "minor",
+   "start": "2026-03-06T12:48Z",
+   "end": "2026-03-06T13:31Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "0s244pzwf3h8",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2026-03-01T09:03Z",
+   "end": "2026-03-01T11:13Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "vzyr2v0f59w7",
+   "title": "Customers unable to create new trial sites",
+   "impact": "major",
+   "start": "2026-02-11T20:18Z",
+   "end": "2026-02-11T22:00Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "pljhhyxcnt0z",
+   "title": "Acuity Scheduling / Webhook delivery delay",
+   "impact": "major",
+   "start": "2026-02-11T14:08Z",
+   "end": "2026-02-11T15:57Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "m79nbsgt9v4x",
+   "title": "Issues with editing some Squarespace 7.0 sites",
+   "impact": "major",
+   "start": "2026-02-03T10:32Z",
+   "end": "2026-02-03T13:00Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "byx41pnhzbbq",
+   "title": "Collection Page Issues",
+   "impact": "major",
+   "start": "2026-01-28T17:51Z",
+   "end": "2026-01-28T18:46Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "zvkg6n8921vz",
+   "title": "Login verification emails delayed",
+   "impact": "minor",
+   "start": "2026-01-24T17:10Z",
+   "end": "2026-01-24T20:34Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "stwv888zg362",
+   "title": "Connectivity issues - 503 errors",
+   "impact": "major",
+   "start": "2026-01-12T11:05Z",
+   "end": "2026-01-12T11:27Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "hfdjw3t755m9",
+   "title": "Domain Registrations",
+   "impact": "major",
+   "start": "2025-12-22T13:52Z",
+   "end": "2025-12-22T15:37Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "khn1gwdyq3r7",
+   "title": "Non-English Template Front Sites",
+   "impact": "major",
+   "start": "2025-12-16T15:35Z",
+   "end": "2025-12-16T19:32Z",
+   "minutes": 237,
+   "approx": false
+  },
+  {
+   "code": "n81gzh5r0j3x",
+   "title": "Related products not loading on product detail pages",
+   "impact": "minor",
+   "start": "2025-12-09T04:01Z",
+   "end": "2025-12-09T05:32Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "z23wzts5g535",
+   "title": "3D Secure purchase attempts for subscriptions are failing",
+   "impact": "major",
+   "start": "2025-12-08T17:02Z",
+   "end": "2025-12-08T18:23Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "gdtcwksfpp4w",
+   "title": "Site Loading and Editing issues - due to 503 errors",
+   "impact": "critical",
+   "start": "2025-11-03T17:22Z",
+   "end": "2025-11-03T18:55Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "v6zxmlgd5tfn",
+   "title": "Acuity Scheduling / Slow loading or 500 errors",
+   "impact": "major",
+   "start": "2025-10-29T17:40Z",
+   "end": "2025-10-29T21:31Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "8m65jcpj7vqw",
+   "title": "PayPal Issues",
+   "impact": "major",
+   "start": "2025-10-16T16:20Z",
+   "end": "2025-10-16T17:04Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "0wh0fp4d6xvy",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2025-10-15T14:41Z",
+   "end": "2025-10-15T22:35Z",
+   "minutes": 474,
+   "approx": false
+  },
+  {
+   "code": "7247p2zvg0ly",
+   "title": "Acuity Scheduling / Appointment Types not loading for some users",
+   "impact": "major",
+   "start": "2025-10-01T16:48Z",
+   "end": "2025-10-01T16:58Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "66x58dphns10",
+   "title": "Acuity loading",
+   "impact": "major",
+   "start": "2025-10-01T03:02Z",
+   "end": "2025-10-01T04:14Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "sqw4fzmjb2yp",
+   "title": "Acuity Scheduling / Acuity doesn't load for some users",
+   "impact": "minor",
+   "start": "2025-09-24T11:12Z",
+   "end": "2025-09-24T13:36Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "bf01k990bll7",
+   "title": "Acuity Scheduling / 500 error",
+   "impact": "critical",
+   "start": "2025-09-23T14:55Z",
+   "end": "2025-09-23T15:24Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "mv0jjcqkb9x6",
+   "title": "Acuity Scheduling / Clients unable to process payments using Square",
+   "impact": "minor",
+   "start": "2025-09-23T10:30Z",
+   "end": "2025-09-23T22:03Z",
+   "minutes": 693,
+   "approx": false
+  },
+  {
+   "code": "00n4jsjt4mgn",
+   "title": "Acuity Scheduling / 500 error on direct calendar links",
+   "impact": "minor",
+   "start": "2025-09-16T18:04Z",
+   "end": "2025-09-16T18:12Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "vn2m8gsppnd8",
+   "title": "Acuity Scheduling / Undelivered SMS reminders",
+   "impact": "major",
+   "start": "2025-09-09T18:19Z",
+   "end": "2025-09-09T19:26Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "kz55yg405t1q",
+   "title": "Some Commerce features are failing to load",
+   "impact": "minor",
+   "start": "2025-09-03T20:39Z",
+   "end": "2025-09-03T23:33Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "tnc5qj4pn0rj",
+   "title": "New domain registration page domains.squarespace.com does not load",
+   "impact": "critical",
+   "start": "2025-09-02T17:56Z",
+   "end": "2025-09-02T18:13Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "vgzv7gx8w4db",
+   "title": "Acuity Scheduling Service Disruption",
+   "impact": "major",
+   "start": "2025-09-02T14:55Z",
+   "end": "2025-09-02T15:07Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "6w1r8d5dp506",
+   "title": "Errors with Billing and Domain Access",
+   "impact": "minor",
+   "start": "2025-08-28T18:55Z",
+   "end": "2025-08-28T20:43Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "6ywvxc1nfltm",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2025-08-26T16:55Z",
+   "end": "2025-08-26T18:39Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "0tb05yk7rckm",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2025-08-18T18:58Z",
+   "end": "2025-08-18T19:41Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "0wdfzfzz7z93",
+   "title": "Intermittent Loading Issue",
+   "impact": "minor",
+   "start": "2025-08-07T17:54Z",
+   "end": "2025-08-07T18:48Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "76l454kg38m1",
+   "title": "Error when accessing Acuity from Squarespace dashboard",
+   "impact": "critical",
+   "start": "2025-07-28T15:06Z",
+   "end": "2025-07-28T16:11Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "nkm0scdlm526",
+   "title": "Visibility of new and updated products delayed",
+   "impact": "minor",
+   "start": "2025-07-09T22:20Z",
+   "end": "2025-07-09T22:58Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "4f6kj5wvnb7k",
+   "title": "Intermittent 500 errors",
+   "impact": "major",
+   "start": "2025-07-09T16:16Z",
+   "end": "2025-07-09T17:22Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "0zwpp6ljwbch",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2025-06-12T18:34Z",
+   "end": "2025-06-12T22:22Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "qwqh6jnn054j",
+   "title": "Connectivity Errors",
+   "impact": "minor",
+   "start": "2025-05-29T16:57Z",
+   "end": "2025-05-29T19:15Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "6rp6jz36m430",
+   "title": "Delayed delivery of email messages from Squarespace.",
+   "impact": "minor",
+   "start": "2025-05-18T18:25Z",
+   "end": "2025-05-19T17:23Z",
+   "minutes": 1378,
+   "approx": false
+  },
+  {
+   "code": "y4yz5tbymrct",
+   "title": "SSL errors when connecting to sites",
+   "impact": "major",
+   "start": "2025-04-23T13:07Z",
+   "end": "2025-04-23T13:16Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "dkjh9cckd08w",
+   "title": "USPS Shipping labels / Tracking number associated with label might show different shipment on USPS tracking site",
+   "impact": "minor",
+   "start": "2025-04-04T18:39Z",
+   "end": "2025-04-05T00:38Z",
+   "minutes": 359,
+   "approx": false
+  },
+  {
+   "code": "gpsr5gjn0b7y",
+   "title": "Email Campaigns panel loading issue",
+   "impact": "critical",
+   "start": "2025-04-01T23:07Z",
+   "end": "2025-04-02T00:31Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "tmtsptvzt94n",
+   "title": "We’re investigating issues with using Paypal at checkout to pay for Squarespace subscriptions",
+   "impact": "minor",
+   "start": "2025-03-27T18:04Z",
+   "end": "2025-03-27T21:36Z",
+   "minutes": 212,
+   "approx": false
+  },
+  {
+   "code": "03th789d8z8d",
+   "title": "Email Campaigns errors",
+   "impact": "critical",
+   "start": "2025-03-19T23:45Z",
+   "end": "2025-03-20T00:46Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "4r9lgm6t11qn",
+   "title": "Acuity Scheduling Admin App Service Disruption",
+   "impact": "minor",
+   "start": "2025-03-06T16:43Z",
+   "end": "2025-03-06T17:39Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "51dphdzbzgps",
+   "title": "Domains Reseller API errors",
+   "impact": "minor",
+   "start": "2025-02-25T11:49Z",
+   "end": "2025-02-25T12:30Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "c8pxgc9t13ff",
+   "title": "Users cannot start a trial",
+   "impact": "major",
+   "start": "2025-02-18T22:06Z",
+   "end": "2025-02-18T23:35Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "mqsvhbwc65jj",
+   "title": "500 errors in Shop pages and product blocks",
+   "impact": "major",
+   "start": "2025-02-06T18:16Z",
+   "end": "2025-02-06T19:40Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "8rfnq860k5dc",
+   "title": "Templates Front Site",
+   "impact": "major",
+   "start": "2024-10-09T15:59Z",
+   "end": "2024-10-09T17:03Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "kxd9whgclw2s",
+   "title": "Acuity Scheduling - Error message when attempting intake form file upload",
+   "impact": "minor",
+   "start": "2024-10-01T18:38Z",
+   "end": "2024-10-01T20:48Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "jl9r8v65jc67",
+   "title": "Login Issues in Safari",
+   "impact": "major",
+   "start": "2024-09-10T14:51Z",
+   "end": "2024-09-10T18:56Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "mnv8wnbg0mbq",
+   "title": "Domains Reseller API component",
+   "impact": "major",
+   "start": "2024-08-28T12:13Z",
+   "end": "2024-08-28T13:06Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "vgrk3y05yxlq",
+   "title": "Squarespace Commerce: Unable to export orders for a specific product",
+   "impact": "major",
+   "start": "2024-08-22T22:04Z",
+   "end": "2024-08-22T22:39Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "wsybv1phwfs1",
+   "title": "Domains Reseller API service restored",
+   "impact": "major",
+   "start": "2024-07-17T18:22Z",
+   "end": "2024-07-17T18:49Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "bctmjk62szks",
+   "title": "Domain Registrations & Transfers",
+   "impact": "critical",
+   "start": "2024-07-15T18:31Z",
+   "end": "2024-07-15T19:55Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "2pyv5cg8dp8w",
+   "title": "Domains Reseller API errors",
+   "impact": "critical",
+   "start": "2024-06-25T23:19Z",
+   "end": "2024-06-25T23:49Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "px7kpp9z95pq",
+   "title": "Customer creation endpoint unresponsive on Domains Reseller API",
+   "impact": "major",
+   "start": "2024-06-25T18:41Z",
+   "end": "2024-06-25T19:34Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "m7q3mkhx1wqs",
+   "title": "Domain Reseller",
+   "impact": "major",
+   "start": "2024-06-03T18:44Z",
+   "end": "2024-06-03T19:19Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "jvs0j0811f7z",
+   "title": "Domain registrations and transfers failing",
+   "impact": "major",
+   "start": "2024-05-07T22:10Z",
+   "end": "2024-05-07T23:43Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "m1f3g96f8q23",
+   "title": "Website Creation failing for Resold Domains",
+   "impact": "major",
+   "start": "2024-05-06T15:25Z",
+   "end": "2024-05-06T15:53Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "kgmv49fj9d7l",
+   "title": "Delays in domain transfers and registrations",
+   "impact": "minor",
+   "start": "2024-04-26T03:25Z",
+   "end": "2024-04-26T04:49Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "zlqcb14h2g8v",
+   "title": "Getty Image purchases experiencing issues",
+   "impact": "minor",
+   "start": "2024-04-25T21:02Z",
+   "end": "2024-04-25T23:31Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "9kcftx3xdytv",
+   "title": "Migration delays caused by domain forwarding",
+   "impact": "major",
+   "start": "2024-04-19T17:00Z",
+   "end": "2024-04-19T17:19Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "hmrlynwgjzt5",
+   "title": "Increased latency for domain operations",
+   "impact": "minor",
+   "start": "2024-04-16T20:44Z",
+   "end": "2024-04-16T21:38Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "11xckt5b36d1",
+   "title": "Account Dashboard Issues",
+   "impact": "major",
+   "start": "2024-04-09T15:10Z",
+   "end": "2024-04-09T16:04Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "p69kst421b5g",
+   "title": "Commerce email notification delays",
+   "impact": "major",
+   "start": "2024-04-03T00:15Z",
+   "end": "2024-04-03T02:15Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "w6v2f0fpcn58",
+   "title": "Acuity Scheduling - We are investigating reports of SMS messages being delayed in sending.",
+   "impact": "minor",
+   "start": "2024-03-26T13:50Z",
+   "end": "2024-03-26T16:45Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "gpkw17zdhwtd",
+   "title": "Payment button redirects to the previous page.",
+   "impact": "major",
+   "start": "2024-03-25T21:34Z",
+   "end": "2024-03-25T22:15Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "kk7gdxph25xz",
+   "title": "Domain SSL certificate issues",
+   "impact": "major",
+   "start": "2024-03-23T19:02Z",
+   "end": "2024-03-25T00:49Z",
+   "minutes": 1787,
+   "approx": false
+  },
+  {
+   "code": "81z98l6tkvb4",
+   "title": "Account Dashboard Issues",
+   "impact": "major",
+   "start": "2024-03-12T17:10Z",
+   "end": "2024-03-12T17:40Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "94p05q9y4thv",
+   "title": "Acuity Scheduling / Intermittent errors accessing Client Scheduling Page",
+   "impact": "major",
+   "start": "2024-02-27T19:52Z",
+   "end": "2024-02-27T19:57Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "5mrng22b4s07",
+   "title": "Shipping Label Errors",
+   "impact": "minor",
+   "start": "2024-02-22T16:49Z",
+   "end": "2024-02-22T17:27Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "sxlrrlrvr1sb",
+   "title": "Delays in registering .com and .net domains",
+   "impact": "major",
+   "start": "2024-02-19T16:33Z",
+   "end": "2024-02-19T17:47Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "1ndfswlft752",
+   "title": "Acuity Scheduling - We are experiencing a disruption with one of our payment processors, transactions and other integrations may be impacted",
+   "impact": "minor",
+   "start": "2024-02-06T16:33Z",
+   "end": "2024-02-06T18:12Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "vwjgb42rw2tr",
+   "title": "Domains Degradation",
+   "impact": "minor",
+   "start": "2024-01-23T20:00Z",
+   "end": "2024-01-23T23:09Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "jjbblxv1pz4j",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2023-12-15T15:46Z",
+   "end": "2023-12-15T18:41Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "snyy5ht3swwq",
+   "title": "Block padding issues",
+   "impact": "major",
+   "start": "2023-11-30T21:53Z",
+   "end": "2023-11-30T23:40Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "vr0ynjhlwtfp",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2023-11-23T19:30Z",
+   "end": "2023-11-23T19:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "801yvxvmm5x1",
+   "title": "Acuity Scheduling - Admins having difficulty scheduling from mobile web view",
+   "impact": "minor",
+   "start": "2023-11-09T11:37Z",
+   "end": "2023-11-09T12:38Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "yr0jsc0291hq",
+   "title": "Issues with DNS Settings",
+   "impact": "minor",
+   "start": "2023-11-08T15:32Z",
+   "end": "2023-11-08T17:47Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "3ztygdg19jxj",
+   "title": "Domain registration and management issues",
+   "impact": "minor",
+   "start": "2023-10-21T07:04Z",
+   "end": "2023-10-21T07:31Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "vs2d070h73ys",
+   "title": "Acuity Scheduling experiencing intermittent issues",
+   "impact": "minor",
+   "start": "2023-10-19T16:38Z",
+   "end": "2023-10-19T16:54Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "l8bsrqrl7s3l",
+   "title": "Domain registration and management issues",
+   "impact": "minor",
+   "start": "2023-10-12T22:36Z",
+   "end": "2023-10-13T00:45Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "7s8w8bch1vsm",
+   "title": "Page Editing Issues",
+   "impact": "minor",
+   "start": "2023-09-29T19:25Z",
+   "end": "2023-09-29T20:20Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "2znv96k1mvs4",
+   "title": "Acuity Scheduling: Intermittent server errors",
+   "impact": "minor",
+   "start": "2023-09-29T18:53Z",
+   "end": "2023-09-29T22:17Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "8t3g4c17tfwd",
+   "title": "Site loading issues",
+   "impact": "critical",
+   "start": "2023-09-20T21:30Z",
+   "end": "2023-09-20T22:46Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "59c9x12vq3jn",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2023-09-20T09:33Z",
+   "end": "2023-09-20T10:27Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "4mhjyd5qs1t2",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2023-09-14T16:03Z",
+   "end": "2023-09-14T18:40Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "7kfcf2k8yn4z",
+   "title": "Acuity Scheduling - Some users outside of the US are having trouble loading acuityscheduling.com",
+   "impact": "minor",
+   "start": "2023-08-24T13:49Z",
+   "end": "2023-08-24T14:19Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "6437k2ssvjpt",
+   "title": "Intermittent Loading and Editing issues with 503 errors from Australia",
+   "impact": "minor",
+   "start": "2023-08-07T09:02Z",
+   "end": "2023-08-07T09:35Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "kp31ff90gbr1",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2023-08-02T16:49Z",
+   "end": "2023-08-02T17:17Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "zdlzyxc4ghvr",
+   "title": "Google Workspace Issues",
+   "impact": "minor",
+   "start": "2023-07-26T15:01Z",
+   "end": "2023-07-26T22:08Z",
+   "minutes": 427,
+   "approx": false
+  },
+  {
+   "code": "s721rbgp6kdd",
+   "title": "DNS Issues: Delays with domain transfers and registrations",
+   "impact": "minor",
+   "start": "2023-07-26T12:26Z",
+   "end": "2023-07-26T16:34Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "7ggg3h7vc14l",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2023-07-24T20:43Z",
+   "end": "2023-07-24T20:48Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "16t8132s3s27",
+   "title": "Acuity Scheduling - Direct links not working for a small percentage of users",
+   "impact": "minor",
+   "start": "2023-07-17T09:57Z",
+   "end": "2023-07-17T11:31Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "0vjbx6dvnjx1",
+   "title": "Domain registration and transfer",
+   "impact": "minor",
+   "start": "2023-07-07T01:56Z",
+   "end": "2023-07-07T03:18Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "67g0d9hdg6pk",
+   "title": "Loading and Editing issues",
+   "impact": "minor",
+   "start": "2023-06-30T12:04Z",
+   "end": "2023-06-30T18:02Z",
+   "minutes": 358,
+   "approx": false
+  },
+  {
+   "code": "63xv21wlgwkx",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2023-06-29T19:27Z",
+   "end": "2023-06-29T20:47Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "pvcpxdknwgrf",
+   "title": "Disruption to Site Serving, Site Editing, and Checkout",
+   "impact": "critical",
+   "start": "2023-06-28T23:54Z",
+   "end": "2023-06-29T03:58Z",
+   "minutes": 244,
+   "approx": false
+  },
+  {
+   "code": "tl9319zb4m27",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2023-06-28T22:00Z",
+   "end": "2023-06-28T23:18Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "zj6jls08ppf4",
+   "title": "Acuity Scheduling - We're experiencing increased response times and an increase in error rates.",
+   "impact": "critical",
+   "start": "2023-06-15T14:26Z",
+   "end": "2023-06-15T16:31Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "911vzf53x6ds",
+   "title": "Content Editing Issues",
+   "impact": "major",
+   "start": "2023-06-01T14:10Z",
+   "end": "2023-06-01T15:58Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "x761vq18tm5w",
+   "title": "Acuity - Mobile Admin App version 5.12.1",
+   "impact": "minor",
+   "start": "2023-05-24T13:22Z",
+   "end": "2023-05-25T10:20Z",
+   "minutes": 1258,
+   "approx": false
+  },
+  {
+   "code": "nxntr2y67g26",
+   "title": "We're experiencing increased response times and an increase in error rates.",
+   "impact": "minor",
+   "start": "2023-05-05T13:06Z",
+   "end": "2023-05-05T15:07Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "k8ykzxll4bp0",
+   "title": "Shipping Label Errors",
+   "impact": "minor",
+   "start": "2023-04-28T19:58Z",
+   "end": "2023-04-28T20:38Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "2bzgt4qkzyy4",
+   "title": "Acuity Scheduling - Delayed Email and SMS Notifications",
+   "impact": "minor",
+   "start": "2023-04-04T15:17Z",
+   "end": "2023-04-04T16:07Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "2m00hqwsyqh8",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2023-03-15T16:22Z",
+   "end": "2023-03-15T17:09Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "ycc8yz9kw5kk",
+   "title": "Images sporadically not loading in the Asset Library",
+   "impact": "major",
+   "start": "2023-03-10T10:02Z",
+   "end": "2023-03-10T15:14Z",
+   "minutes": 312,
+   "approx": false
+  },
+  {
+   "code": "h6wnhgk6mv10",
+   "title": "Commerce Issues",
+   "impact": "major",
+   "start": "2023-01-31T16:36Z",
+   "end": "2023-01-31T18:09Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "2rb24ql82r1b",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2023-01-18T19:29Z",
+   "end": "2023-01-18T19:51Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "kgqq6wdgk2k2",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2023-01-17T21:07Z",
+   "end": "2023-01-18T11:35Z",
+   "minutes": 868,
+   "approx": false
+  },
+  {
+   "code": "5n24cm140dbg",
+   "title": "Commerce Checkout Errors and Slow Loading",
+   "impact": "minor",
+   "start": "2023-01-13T18:47Z",
+   "end": "2023-01-13T19:21Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "rnxnh51grzq0",
+   "title": "Customers unable to transfer domains",
+   "impact": "minor",
+   "start": "2022-12-23T08:06Z",
+   "end": "2022-12-23T17:01Z",
+   "minutes": 535,
+   "approx": false
+  },
+  {
+   "code": "g73vz1hj2vq8",
+   "title": "Loading issues with Squarespace.com",
+   "impact": "major",
+   "start": "2022-12-12T19:00Z",
+   "end": "2022-12-12T19:19Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "ckj6q08fwfq7",
+   "title": "Intermittent issues connecting to some third-party applications",
+   "impact": "major",
+   "start": "2022-11-17T23:02Z",
+   "end": "2022-11-18T00:02Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "mcnr4vdjhxzk",
+   "title": "Issues connecting to Weglot",
+   "impact": "major",
+   "start": "2022-11-14T15:23Z",
+   "end": "2022-11-14T19:19Z",
+   "minutes": 236,
+   "approx": false
+  },
+  {
+   "code": "lb6xknlphsvy",
+   "title": "Issues with header and footer display",
+   "impact": "major",
+   "start": "2022-11-11T09:44Z",
+   "end": "2022-11-11T18:35Z",
+   "minutes": 531,
+   "approx": false
+  },
+  {
+   "code": "8df5lyfdgq0n",
+   "title": "Site Loading Issues",
+   "impact": "minor",
+   "start": "2022-11-02T17:39Z",
+   "end": "2022-11-02T19:15Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "kc9kqwjqgvld",
+   "title": "Some sites are loading inconsistently",
+   "impact": "minor",
+   "start": "2022-10-31T16:49Z",
+   "end": "2022-11-01T20:20Z",
+   "minutes": 1651,
+   "approx": false
+  },
+  {
+   "code": "5xhhw9jydz15",
+   "title": "Issues related to Outlook.com, Outlook 365, and Exchange calendar syncing with Scheduling.",
+   "impact": "minor",
+   "start": "2022-10-26T14:10Z",
+   "end": "2022-10-27T14:06Z",
+   "minutes": 1436,
+   "approx": false
+  },
+  {
+   "code": "3frbkqn119v7",
+   "title": "We're investigating issues with domain transfers.",
+   "impact": "major",
+   "start": "2022-10-19T23:04Z",
+   "end": "2022-10-20T01:51Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "yz2dq8wdt3sj",
+   "title": "Loading Issues - Squarespace.com",
+   "impact": "critical",
+   "start": "2022-09-21T17:51Z",
+   "end": "2022-09-21T18:56Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "l6yjfdqqfwj2",
+   "title": "Unable to save changes on sites with Fluid Engine enabled",
+   "impact": "major",
+   "start": "2022-08-08T22:23Z",
+   "end": "2022-08-09T01:02Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "48hwgmpmvwrs",
+   "title": "Account related emails and form submissions emails are not being delivered",
+   "impact": "minor",
+   "start": "2022-08-03T16:15Z",
+   "end": "2022-08-03T17:13Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "rscvsp8kp0z5",
+   "title": "Non-english templates store failing to load",
+   "impact": "minor",
+   "start": "2022-06-22T06:34Z",
+   "end": "2022-06-22T06:40Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "nx3rs6vmrk5z",
+   "title": "Unable to start a trial or select a template from the international template store",
+   "impact": "major",
+   "start": "2022-06-17T15:32Z",
+   "end": "2022-06-17T17:59Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "401yj8cstwjq",
+   "title": "Squarespace Scheduling Admin - Some payment amounts are displaying incorrectly on the Admin side of Scheduling",
+   "impact": "minor",
+   "start": "2022-06-16T17:26Z",
+   "end": "2022-06-16T18:33Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "mj1jx8sgt1j7",
+   "title": "Squarespace.com not loading for logged in users",
+   "impact": "minor",
+   "start": "2022-05-31T16:58Z",
+   "end": "2022-05-31T18:31Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "96t01xvf054c",
+   "title": "Merchants unable to purchase shipping labels",
+   "impact": "minor",
+   "start": "2022-05-24T16:49Z",
+   "end": "2022-05-24T17:41Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "tvybvynggvpd",
+   "title": "Scheduling - Square Payments - Double deposit/full payment within Appointment Details panel",
+   "impact": "major",
+   "start": "2022-05-18T10:03Z",
+   "end": "2022-05-18T19:11Z",
+   "minutes": 548,
+   "approx": false
+  },
+  {
+   "code": "46fj3x7vtbgy",
+   "title": "Squarespace Scheduling - Intermittent client-facing booking error",
+   "impact": "minor",
+   "start": "2022-04-25T14:01Z",
+   "end": "2022-04-25T15:06Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "9x3b3vnfjh7f",
+   "title": "Account Dashboard loading issues",
+   "impact": "major",
+   "start": "2022-04-01T00:37Z",
+   "end": "2022-04-01T02:51Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "gtj3vjcl2400",
+   "title": "Lock Screen Page Loading Issues",
+   "impact": "minor",
+   "start": "2022-03-21T19:31Z",
+   "end": "2022-03-21T20:34Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "81cw1n6jylms",
+   "title": "Some sites unable to load shopping carts",
+   "impact": "major",
+   "start": "2022-02-24T00:40Z",
+   "end": "2022-02-24T04:33Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "rtxfs9f93nrf",
+   "title": "Email Issues",
+   "impact": "critical",
+   "start": "2022-02-18T19:30Z",
+   "end": "2022-02-18T22:13Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "lkntmyqk4f81",
+   "title": "Scheduling Mobile App - Appointments not displayed on version 4.13.33",
+   "impact": "minor",
+   "start": "2022-02-17T22:00Z",
+   "end": "2022-02-17T22:46Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "15r85thmqtvb",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2022-02-09T21:44Z",
+   "end": "2022-02-09T22:08Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "rbnlp56fcyzp",
+   "title": "Account Dashboard displaying error message",
+   "impact": "minor",
+   "start": "2022-01-25T18:41Z",
+   "end": "2022-01-25T19:59Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "krxgtc7l50zq",
+   "title": "Inventory Panel Delay",
+   "impact": "minor",
+   "start": "2022-01-25T14:58Z",
+   "end": "2022-01-25T19:41Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "c3xwq04x7bj1",
+   "title": "Domain DNS Settings Issue",
+   "impact": "minor",
+   "start": "2022-01-20T20:06Z",
+   "end": "2022-01-20T20:21Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "0rzmjwkqbylm",
+   "title": "7.0 blog and events editing",
+   "impact": "minor",
+   "start": "2022-01-07T01:13Z",
+   "end": "2022-01-07T03:18Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "sk2jg3mtsykq",
+   "title": "Creation of new collection items",
+   "impact": "minor",
+   "start": "2021-12-22T23:49Z",
+   "end": "2021-12-23T02:35Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "jkcy4bhbj9gf",
+   "title": "Connectivity issues for Squarespace sites",
+   "impact": "major",
+   "start": "2021-12-20T11:52Z",
+   "end": "2021-12-20T12:02Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "r2j3n4jf15k9",
+   "title": "Site Duplications Failing to Complete",
+   "impact": "minor",
+   "start": "2021-12-17T15:34Z",
+   "end": "2021-12-17T16:34Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "vmjzmvq222fc",
+   "title": "Squarespace Scheduling intermittent errors",
+   "impact": "major",
+   "start": "2021-12-15T15:30Z",
+   "end": "2021-12-15T17:00Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "vrsthyt95yxn",
+   "title": "Commerce shopping cart display issue",
+   "impact": "minor",
+   "start": "2021-12-02T23:58Z",
+   "end": "2021-12-03T01:03Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "dv3gqz700bn0",
+   "title": "Template Store display issues",
+   "impact": "minor",
+   "start": "2021-11-23T23:13Z",
+   "end": "2021-11-24T02:17Z",
+   "minutes": 184,
+   "approx": false
+  },
+  {
+   "code": "n7cmrclzl33x",
+   "title": "Squarespace Scheduling latency",
+   "impact": "minor",
+   "start": "2021-11-15T19:29Z",
+   "end": "2021-11-15T19:57Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "vfjwlf29kkq5",
+   "title": "CSS rendering issues",
+   "impact": "critical",
+   "start": "2021-11-09T20:49Z",
+   "end": "2021-11-09T21:23Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "tzcgvfsch8n7",
+   "title": "Site showing 503 Service Unavailable",
+   "impact": "major",
+   "start": "2021-11-04T02:38Z",
+   "end": "2021-11-04T02:53Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "shsb28cq8z8w",
+   "title": "Some customers unable to log into Unfold",
+   "impact": "major",
+   "start": "2021-10-29T10:37Z",
+   "end": "2021-10-29T12:06Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "jpnv2mwpfgs3",
+   "title": "Squarespace Scheduling not loading",
+   "impact": "major",
+   "start": "2021-10-14T18:09Z",
+   "end": "2021-10-14T19:20Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "hlyf131xy727",
+   "title": "Intermittent delays with accessing Scheduling",
+   "impact": "minor",
+   "start": "2021-09-20T16:39Z",
+   "end": "2021-09-20T19:08Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "b0gd9657cc4d",
+   "title": "Issues reactivating expired domains",
+   "impact": "minor",
+   "start": "2021-09-14T22:58Z",
+   "end": "2021-09-15T00:43Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "nm58jhxzpq4m",
+   "title": "Product search is not finding results",
+   "impact": "minor",
+   "start": "2021-09-14T20:47Z",
+   "end": "2021-09-14T23:10Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "jz15773l1vww",
+   "title": "7.1 users are unable to save changes",
+   "impact": "critical",
+   "start": "2021-09-13T22:34Z",
+   "end": "2021-09-13T23:09Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "rtmqcddxy3qq",
+   "title": "Cropping issues with the Poster Image Block",
+   "impact": "minor",
+   "start": "2021-09-10T18:05Z",
+   "end": "2021-09-10T19:54Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "pzbcdrj822q8",
+   "title": "Issues adding List sections",
+   "impact": "minor",
+   "start": "2021-09-09T19:32Z",
+   "end": "2021-09-09T21:51Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "6hbsyj87x3ff",
+   "title": "Issues with category editing on Squarespace 7.0",
+   "impact": "major",
+   "start": "2021-09-01T01:51Z",
+   "end": "2021-09-01T03:24Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "88p7xlysxtwx",
+   "title": "Squarespace Scheduling Degraded Performance",
+   "impact": "minor",
+   "start": "2021-08-31T18:47Z",
+   "end": "2021-08-31T23:12Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "w4lsmvvkc30k",
+   "title": "Websites not rendering properly",
+   "impact": "critical",
+   "start": "2021-08-30T16:47Z",
+   "end": "2021-08-30T17:12Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "wtmdb2y2ds9d",
+   "title": "Issues with sites loading",
+   "impact": "critical",
+   "start": "2021-08-25T17:38Z",
+   "end": "2021-08-25T17:59Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "vqbxy249zzdw",
+   "title": "Some customers seeing privacy errors when visiting their sites; may also be unable to log in",
+   "impact": "major",
+   "start": "2021-08-21T18:17Z",
+   "end": "2021-08-21T22:26Z",
+   "minutes": 249,
+   "approx": false
+  },
+  {
+   "code": "ylnv502ld26w",
+   "title": "Some customers unable to log in and view sites",
+   "impact": "major",
+   "start": "2021-08-21T16:51Z",
+   "end": "2021-08-21T17:32Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "3l1klwfn4ts4",
+   "title": "Issues uploading images",
+   "impact": "minor",
+   "start": "2021-08-18T09:47Z",
+   "end": "2021-08-18T11:02Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "4tzvwgsm6dw0",
+   "title": "Scheduling Service Disruption",
+   "impact": "major",
+   "start": "2021-08-13T20:46Z",
+   "end": "2021-08-13T21:07Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "c8phbk94v74z",
+   "title": "Longer waiting period after registering a new domain name",
+   "impact": "minor",
+   "start": "2021-08-12T17:29Z",
+   "end": "2021-08-12T18:01Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "7xrg7m95qjsg",
+   "title": "Member Area Details Page Not Loading",
+   "impact": "major",
+   "start": "2021-08-05T18:07Z",
+   "end": "2021-08-05T18:36Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "26stmr5x1f4d",
+   "title": "Unable to access Help Center",
+   "impact": "critical",
+   "start": "2021-07-31T01:21Z",
+   "end": "2021-07-31T02:16Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "tlyk1cbr8vw4",
+   "title": "Issues with opening links in delivered Campaigns emails",
+   "impact": "minor",
+   "start": "2021-07-21T19:41Z",
+   "end": "2021-07-21T20:58Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "t3hf8dnqt7pv",
+   "title": "Google Workspace Registration Delay",
+   "impact": "minor",
+   "start": "2021-07-14T19:00Z",
+   "end": "2021-07-14T21:34Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "jl8rxdzty7b9",
+   "title": "Newsletter errors",
+   "impact": "minor",
+   "start": "2021-06-17T00:25Z",
+   "end": "2021-06-17T00:38Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "v6j1898gk7mc",
+   "title": "Reports of issues logging into Squarespace sites",
+   "impact": "critical",
+   "start": "2021-06-16T16:08Z",
+   "end": "2021-06-16T18:42Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "y0mgjbwtvwl4",
+   "title": "Scheduling Pages showing blank screen",
+   "impact": "major",
+   "start": "2021-06-15T18:37Z",
+   "end": "2021-06-15T19:04Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "49v5ws64x5l2",
+   "title": "Site loading issues",
+   "impact": "minor",
+   "start": "2021-06-11T16:24Z",
+   "end": "2021-06-11T20:32Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "gp0t910ts3hg",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2021-06-08T10:11Z",
+   "end": "2021-06-08T12:48Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "fzfv1z170ndn",
+   "title": "Delays in SSL Certificates being issued for domains",
+   "impact": "major",
+   "start": "2021-06-03T16:31Z",
+   "end": "2021-06-03T21:38Z",
+   "minutes": 307,
+   "approx": false
+  },
+  {
+   "code": "nm6wkfy11q26",
+   "title": "Customers unable to register domains",
+   "impact": "minor",
+   "start": "2021-05-25T11:45Z",
+   "end": "2021-05-25T14:23Z",
+   "minutes": 158,
+   "approx": false
+  },
+  {
+   "code": "3xxkq7kt7qw1",
+   "title": "Customers unable to register domains",
+   "impact": "minor",
+   "start": "2021-05-24T17:37Z",
+   "end": "2021-05-24T20:01Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "h708gm7781ks",
+   "title": "CSS rendering issues",
+   "impact": "critical",
+   "start": "2021-05-11T14:38Z",
+   "end": "2021-05-11T15:02Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "sw05ldvhb1cd",
+   "title": "Domain Registration and Transfer Delays",
+   "impact": "critical",
+   "start": "2021-05-05T12:04Z",
+   "end": "2021-05-05T12:53Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "t03mnh5pdk20",
+   "title": "Connectivity issues with Squarespace sites",
+   "impact": "major",
+   "start": "2021-04-24T15:07Z",
+   "end": "2021-04-24T15:42Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "4z4w073pl07r",
+   "title": "Member Areas, Profiles, Mailing Lists and Customer Accounts Are Not Loading",
+   "impact": "major",
+   "start": "2021-04-21T19:13Z",
+   "end": "2021-04-21T19:37Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "q2fjnhzpddyg",
+   "title": "Elevated error rates when viewing or editing sites",
+   "impact": "minor",
+   "start": "2021-04-20T18:13Z",
+   "end": "2021-04-20T18:46Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "ck567lfl9f04",
+   "title": "Override availability for specific days not saving",
+   "impact": "minor",
+   "start": "2021-04-13T00:42Z",
+   "end": "2021-04-13T01:12Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "d4t7wjrvjh8p",
+   "title": "Products and checkout option are missing on some merchant sites' cart page",
+   "impact": "minor",
+   "start": "2021-03-27T01:25Z",
+   "end": "2021-03-27T03:39Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "vf8c2fpvxp0d",
+   "title": "Advanced settings for Parking Pages are not loading",
+   "impact": "minor",
+   "start": "2021-03-25T22:34Z",
+   "end": "2021-03-25T23:09Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "qndzjx553ktz",
+   "title": "Mobile menus unresponsive",
+   "impact": "minor",
+   "start": "2021-03-18T17:42Z",
+   "end": "2021-03-18T19:44Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "pc7hw6j346zz",
+   "title": "Users experiencing issues saving changes to blocks",
+   "impact": "critical",
+   "start": "2021-03-08T18:19Z",
+   "end": "2021-03-08T19:48Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "7yt5nd334s6h",
+   "title": "Content loading Issues for some Squarespace 7.1 Sites",
+   "impact": "major",
+   "start": "2021-03-03T15:00Z",
+   "end": "2021-03-03T15:46Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "sr3339sryyxd",
+   "title": "Users unable to reactivate suspended Google Workspace accounts",
+   "impact": "minor",
+   "start": "2021-02-25T15:28Z",
+   "end": "2021-02-25T17:21Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "80ghrzgs9w5j",
+   "title": "Issues loading images on some Squarespace sites",
+   "impact": "minor",
+   "start": "2021-02-24T12:01Z",
+   "end": "2021-02-24T12:34Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "bmb79vz7grd1",
+   "title": "We are seeing connectivity issues with Squarespace 5 sites.",
+   "impact": "minor",
+   "start": "2021-02-16T13:25Z",
+   "end": "2021-02-16T19:05Z",
+   "minutes": 340,
+   "approx": false
+  },
+  {
+   "code": "tdbtbssdms9t",
+   "title": "Some users unable to access Account Dashboard",
+   "impact": "major",
+   "start": "2021-02-13T15:21Z",
+   "end": "2021-02-13T16:19Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "5l22f3lxf2wt",
+   "title": "Subscriptions panel loading blank",
+   "impact": "minor",
+   "start": "2021-02-09T19:22Z",
+   "end": "2021-02-09T19:31Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "qg6jzm7bxxtc",
+   "title": "Some sites are experiencing connectivity issues.",
+   "impact": "minor",
+   "start": "2021-02-08T19:05Z",
+   "end": "2021-02-08T19:29Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "zk8j90kzl198",
+   "title": "Login Issues",
+   "impact": "critical",
+   "start": "2021-02-04T15:25Z",
+   "end": "2021-02-04T15:32Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "w4nh3rc9ttz6",
+   "title": "Scheduling Product Purchases Error",
+   "impact": "minor",
+   "start": "2021-02-04T00:09Z",
+   "end": "2021-02-04T01:32Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "zn3zmdh79m08",
+   "title": "Editing Issues on Squarespace 7.1 Sites",
+   "impact": "major",
+   "start": "2021-01-27T18:32Z",
+   "end": "2021-01-27T19:57Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "9z92wc89t10s",
+   "title": "Unable to add images via third-party services",
+   "impact": "minor",
+   "start": "2021-01-26T19:14Z",
+   "end": "2021-01-26T19:24Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "bc7tmpv764l8",
+   "title": "Users unable to upgrade billing subscriptions",
+   "impact": "major",
+   "start": "2021-01-26T17:20Z",
+   "end": "2021-01-26T17:47Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "p680hgbbnmd7",
+   "title": "A small subset of emails being sent from unverified sender profiles are delayed",
+   "impact": "minor",
+   "start": "2021-01-25T15:17Z",
+   "end": "2021-01-25T19:10Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "jhq955lknnbh",
+   "title": "Sales Analytics delays",
+   "impact": "major",
+   "start": "2021-01-24T15:27Z",
+   "end": "2021-01-24T20:09Z",
+   "minutes": 282,
+   "approx": false
+  },
+  {
+   "code": "26rmp66vcwt6",
+   "title": "Sporadic Site Editor and image loading issues",
+   "impact": "minor",
+   "start": "2021-01-20T21:35Z",
+   "end": "2021-01-20T22:42Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "t2zrsnttlqvw",
+   "title": "Commerce Shopping Errors",
+   "impact": "minor",
+   "start": "2021-01-12T12:53Z",
+   "end": "2021-01-12T13:06Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "rndd8dkmgpcc",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2021-01-08T20:23Z",
+   "end": "2021-01-08T20:38Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "p5x447mzmt05",
+   "title": "Tax rule editing",
+   "impact": "major",
+   "start": "2021-01-07T00:45Z",
+   "end": "2021-01-07T01:10Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "5ktmsm5jb14k",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2021-01-06T21:47Z",
+   "end": "2021-01-06T22:08Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "v5y7xmlh9dd6",
+   "title": "Changes Aren't Appearing on Live Site and Background Images with Image Effects Enabled Fail to Load",
+   "impact": "minor",
+   "start": "2021-01-06T16:48Z",
+   "end": "2021-01-06T19:40Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "tbcs9l11vhpr",
+   "title": "Scheduling Service Disruption",
+   "impact": "minor",
+   "start": "2021-01-04T14:45Z",
+   "end": "2021-01-04T21:41Z",
+   "minutes": 416,
+   "approx": false
+  },
+  {
+   "code": "0tfzp7nxlpb2",
+   "title": "Squarespace Scheduling not loading",
+   "impact": "major",
+   "start": "2020-12-29T17:17Z",
+   "end": "2020-12-29T19:20Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "fh251yvj5htj",
+   "title": "Site Editing Issues",
+   "impact": "major",
+   "start": "2020-12-16T17:36Z",
+   "end": "2020-12-16T17:55Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "3y3gg3ypy4fd",
+   "title": "Customers may see a disruption in their Email Campaigns analytics and Form Submission emails.",
+   "impact": "minor",
+   "start": "2020-12-15T22:03Z",
+   "end": "2020-12-16T00:06Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "wdm2fywsbt42",
+   "title": "Analytics data processing delays",
+   "impact": "major",
+   "start": "2020-12-11T19:34Z",
+   "end": "2020-12-12T01:00Z",
+   "minutes": 326,
+   "approx": false
+  },
+  {
+   "code": "wgxt03wny7wq",
+   "title": "Issues with images loading slowly",
+   "impact": "minor",
+   "start": "2020-12-09T21:45Z",
+   "end": "2020-12-09T23:22Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "yrl5xpwbwmcw",
+   "title": "Some users unable to save cards when attempting to transfer in domains",
+   "impact": "minor",
+   "start": "2020-11-27T23:32Z",
+   "end": "2020-11-28T00:26Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "lkgcv23q0k95",
+   "title": "Site Search functionalities",
+   "impact": "major",
+   "start": "2020-11-23T21:00Z",
+   "end": "2020-11-23T22:48Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "hrrf5hpjktbq",
+   "title": "Users unable to add images to site from Getty and Unsplash",
+   "impact": "major",
+   "start": "2020-11-23T20:07Z",
+   "end": "2020-11-23T21:02Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "rm82yt5zdl83",
+   "title": "Merchants unable to edit products through the Inventory panel on some sites",
+   "impact": "major",
+   "start": "2020-11-23T18:04Z",
+   "end": "2020-11-23T20:29Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "7yg4tpnwd9hg",
+   "title": "Site Search functionalities",
+   "impact": "major",
+   "start": "2020-11-22T22:28Z",
+   "end": "2020-11-23T01:05Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "lj4y52bbhy7q",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-11-17T15:30Z",
+   "end": "2020-11-17T15:39Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "y26qy7x1cmgt",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-11-17T01:26Z",
+   "end": "2020-11-17T01:45Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "hd9fbnx01753",
+   "title": "Footer Editing Issues on Squarespace 7.1 Sites",
+   "impact": "major",
+   "start": "2020-10-28T13:03Z",
+   "end": "2020-10-28T14:40Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "q6jxcspy9b79",
+   "title": "Issues editing page sections within some sites",
+   "impact": "major",
+   "start": "2020-10-27T23:24Z",
+   "end": "2020-10-28T00:48Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "lvx20ky1qkvb",
+   "title": "USPS shipping options not available for some Squarespace stores",
+   "impact": "minor",
+   "start": "2020-10-20T03:43Z",
+   "end": "2020-10-20T07:13Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "p2fnlls7kkm8",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-10-13T18:01Z",
+   "end": "2020-10-13T18:31Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "dcd5h2s23wpk",
+   "title": "Sites loading slowly, some errors when saving and logging in",
+   "impact": "minor",
+   "start": "2020-10-13T14:32Z",
+   "end": "2020-10-13T15:18Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "pvy1rmv2vwvn",
+   "title": "International template store and login pages not loading",
+   "impact": "minor",
+   "start": "2020-10-12T09:29Z",
+   "end": "2020-10-12T10:21Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "b5xr1yj01z1m",
+   "title": "Page Editing Issues on Squarespace 7.1 Sites",
+   "impact": "major",
+   "start": "2020-10-09T16:06Z",
+   "end": "2020-10-09T17:43Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "v576mhm0vzv5",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-10-07T17:30Z",
+   "end": "2020-10-07T18:48Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "9ksrvftfwkj0",
+   "title": "Connectivity issues and some sites are loading slowly",
+   "impact": "major",
+   "start": "2020-10-07T14:53Z",
+   "end": "2020-10-07T15:23Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "f12n207f3y1w",
+   "title": "Customers are unable to connect domains to their Squarespace sites.",
+   "impact": "critical",
+   "start": "2020-10-02T16:34Z",
+   "end": "2020-10-02T17:37Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "qgn3c58m62pf",
+   "title": "Squarespace 5 loading issues",
+   "impact": "major",
+   "start": "2020-10-02T00:30Z",
+   "end": "2020-10-02T01:21Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "bz9j7s5j0dwv",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-10-01T14:35Z",
+   "end": "2020-10-01T16:20Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "gsgv5hlr4g05",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-09-25T16:13Z",
+   "end": "2020-09-25T16:48Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "rds66091flbx",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2020-09-25T03:12Z",
+   "end": "2020-09-25T04:45Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "dm7ss65z2shc",
+   "title": "Some Customers Unable to Log In",
+   "impact": "major",
+   "start": "2020-09-22T22:14Z",
+   "end": "2020-09-22T23:18Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "3lf3wz5g50zg",
+   "title": "Email Campaigns Analytics Data Delayed",
+   "impact": "minor",
+   "start": "2020-09-18T16:07Z",
+   "end": "2020-09-18T17:58Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "vgws6qncdppf",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2020-09-08T16:46Z",
+   "end": "2020-09-08T17:56Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "63snn16hcfdz",
+   "title": "Image Processing Issues",
+   "impact": "major",
+   "start": "2020-09-04T22:16Z",
+   "end": "2020-09-04T23:17Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "nsjz8rxfjtcz",
+   "title": "Intermittent slow page loads and connectivity issues",
+   "impact": "minor",
+   "start": "2020-08-30T13:01Z",
+   "end": "2020-08-30T15:41Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "pptfvbjtbc9s",
+   "title": "International template store pages not loading",
+   "impact": "minor",
+   "start": "2020-08-24T18:26Z",
+   "end": "2020-08-24T18:47Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "0qgk33nxl478",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-08-20T20:33Z",
+   "end": "2020-08-20T22:11Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "v9zrb5gc3fj9",
+   "title": "Creating and upgrading trial sites",
+   "impact": "minor",
+   "start": "2020-08-20T13:43Z",
+   "end": "2020-08-20T14:44Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "gdp3qfspzhmw",
+   "title": "Site Style editing",
+   "impact": "minor",
+   "start": "2020-08-20T00:02Z",
+   "end": "2020-08-20T01:08Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "j14cvzrb1p9x",
+   "title": "Promotional Pop-Ups are currently not working and disappearing for visitors",
+   "impact": "major",
+   "start": "2020-08-19T18:20Z",
+   "end": "2020-08-19T19:08Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "xr4wd53t2pm7",
+   "title": "Template Preview Issues",
+   "impact": "minor",
+   "start": "2020-08-18T13:20Z",
+   "end": "2020-08-18T17:51Z",
+   "minutes": 271,
+   "approx": false
+  },
+  {
+   "code": "yrypct886w77",
+   "title": "Errors creating trial sites, sites cannot be upgraded, errors when saving content",
+   "impact": "major",
+   "start": "2020-08-12T14:25Z",
+   "end": "2020-08-12T15:47Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "plyhvp766z25",
+   "title": "Elevated Commerce Donation Checkout Error Rates",
+   "impact": "major",
+   "start": "2020-08-11T18:18Z",
+   "end": "2020-08-11T19:39Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "6myz5r9b24l8",
+   "title": "Issue with editing on the Squarespace App",
+   "impact": "critical",
+   "start": "2020-08-10T16:57Z",
+   "end": "2020-08-10T17:57Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "v01tsmmwn39r",
+   "title": "Some sites loading slowly",
+   "impact": "major",
+   "start": "2020-08-07T18:45Z",
+   "end": "2020-08-07T19:12Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "h0tb36913g3k",
+   "title": "Commerce Subscription renewals delayed",
+   "impact": "minor",
+   "start": "2020-08-07T03:50Z",
+   "end": "2020-08-07T04:29Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "cpr6l1bh5lc4",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2020-07-27T17:41Z",
+   "end": "2020-07-27T18:14Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "v6ql728f1f4d",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-07-24T10:54Z",
+   "end": "2020-07-24T12:12Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "3sb7h3jvx43n",
+   "title": "Customers are unable to signup for G Suite services",
+   "impact": "minor",
+   "start": "2020-07-23T22:09Z",
+   "end": "2020-07-24T01:40Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "3cgg1171wyvz",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-07-22T20:41Z",
+   "end": "2020-07-22T21:25Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "hh3p432jcq03",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-07-22T01:37Z",
+   "end": "2020-07-22T02:47Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "78mhmnglnq5t",
+   "title": "Form submissions to Google Drive are not populating",
+   "impact": "minor",
+   "start": "2020-07-17T14:12Z",
+   "end": "2020-07-17T14:43Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "dn1qt9ts7hhj",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2020-07-09T06:32Z",
+   "end": "2020-07-09T07:02Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "q73lgz98xqkv",
+   "title": "Some Squarespace sites loading slowly",
+   "impact": "minor",
+   "start": "2020-06-17T16:25Z",
+   "end": "2020-06-17T18:22Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "zdg14xvzyvpd",
+   "title": "Domain Registrations Pending",
+   "impact": "minor",
+   "start": "2020-06-12T14:04Z",
+   "end": "2020-06-12T14:54Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "smtsd1khg9l4",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-06-08T23:40Z",
+   "end": "2020-06-09T04:08Z",
+   "minutes": 268,
+   "approx": false
+  },
+  {
+   "code": "zdlwh031b99l",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2020-06-04T17:53Z",
+   "end": "2020-06-04T22:08Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "1wg7g5tc5jy2",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-06-04T00:19Z",
+   "end": "2020-06-04T03:31Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "9ghl53s70k2r",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2020-05-27T15:08Z",
+   "end": "2020-05-27T15:18Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "7j6fp0wg4fgt",
+   "title": "Some sites loading slowly/not loading",
+   "impact": "major",
+   "start": "2020-05-21T17:36Z",
+   "end": "2020-05-21T19:44Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "4xzx3swss4pf",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-05-20T22:00Z",
+   "end": "2020-05-20T22:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "t1k0w1191vdp",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2020-05-20T18:26Z",
+   "end": "2020-05-20T18:58Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "xt968mnqrb88",
+   "title": "Commerce display issue",
+   "impact": "minor",
+   "start": "2020-05-15T19:04Z",
+   "end": "2020-05-15T19:17Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "bzyf59wzytx6",
+   "title": "Issues with Embedly Integration",
+   "impact": "minor",
+   "start": "2020-05-15T12:27Z",
+   "end": "2020-05-16T05:30Z",
+   "minutes": 1023,
+   "approx": false
+  },
+  {
+   "code": "r425wp7f9742",
+   "title": "Scheduling unavailable",
+   "impact": "critical",
+   "start": "2020-04-29T14:23Z",
+   "end": "2020-04-29T15:31Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "bn4j5ksn1gqh",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-04-15T19:20Z",
+   "end": "2020-04-15T19:51Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "42sbx5bmf2q5",
+   "title": "Customers are unable to transfer domains",
+   "impact": "major",
+   "start": "2020-04-08T00:23Z",
+   "end": "2020-04-08T01:12Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "xpzf642pm42b",
+   "title": "Merchants unable to connect PayPal",
+   "impact": "major",
+   "start": "2020-04-02T14:54Z",
+   "end": "2020-04-02T18:57Z",
+   "minutes": 243,
+   "approx": false
+  },
+  {
+   "code": "rqw1trm8phw6",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-03-25T23:10Z",
+   "end": "2020-03-25T23:51Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "hddxlnfyzhvk",
+   "title": "Customers unable to connect domains",
+   "impact": "minor",
+   "start": "2020-03-25T20:37Z",
+   "end": "2020-03-25T22:00Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "nsdt8145ztcq",
+   "title": "Items not loading in Squarespace 7.1 Portfolio Pages while logged in",
+   "impact": "minor",
+   "start": "2020-03-24T09:53Z",
+   "end": "2020-03-24T10:46Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "9bpc99d4ss56",
+   "title": "Issues uploading images",
+   "impact": "minor",
+   "start": "2020-03-23T15:08Z",
+   "end": "2020-03-23T15:16Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "pnj0rvjzzsck",
+   "title": "Customers unable to register and transfer in domains",
+   "impact": "major",
+   "start": "2020-03-12T22:03Z",
+   "end": "2020-03-13T00:22Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "kfb2f86w172l",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2020-03-10T19:11Z",
+   "end": "2020-03-10T19:59Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "wty6h7k20t4r",
+   "title": "Customers Panel Missing Contact Details",
+   "impact": "major",
+   "start": "2020-02-28T11:52Z",
+   "end": "2020-02-28T13:53Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "w2ctpg8pk5d5",
+   "title": "Commerce Shopping Errors",
+   "impact": "major",
+   "start": "2020-02-26T23:08Z",
+   "end": "2020-02-26T23:24Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "z496thw1v8kr",
+   "title": "Payment Issues",
+   "impact": "major",
+   "start": "2020-02-21T20:29Z",
+   "end": "2020-02-21T22:50Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "dnlm8804tt0n",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-02-18T16:03Z",
+   "end": "2020-02-18T16:19Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "shjcff0q8wry",
+   "title": "Unable to advance trial signups",
+   "impact": "minor",
+   "start": "2020-02-14T19:23Z",
+   "end": "2020-02-14T21:48Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "fzjbg89cfrjd",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-02-13T15:55Z",
+   "end": "2020-02-13T17:08Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "q2yk6lhbqprr",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2020-02-04T22:25Z",
+   "end": "2020-02-04T22:38Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "1bhhs5611yh7",
+   "title": "Commerce Shopping Errors",
+   "impact": "minor",
+   "start": "2020-01-29T17:46Z",
+   "end": "2020-01-29T18:03Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "rwyr9b43h768",
+   "title": "Issues Accessing G-Suite Billing Information",
+   "impact": "minor",
+   "start": "2020-01-29T00:28Z",
+   "end": "2020-01-29T04:05Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "mm2lxwggt004",
+   "title": "OpenSRS",
+   "impact": "minor",
+   "start": "2020-01-26T11:30Z",
+   "end": "2020-01-26T21:39Z",
+   "minutes": 609,
+   "approx": false
+  },
+  {
+   "code": "tgkkb51dkhmq",
+   "title": "Login Issues",
+   "impact": "critical",
+   "start": "2020-01-22T23:43Z",
+   "end": "2020-01-23T00:13Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "035lqpjywy6n",
+   "title": "Some V6 Domains are not loading correctly",
+   "impact": "minor",
+   "start": "2020-01-19T11:52Z",
+   "end": "2020-01-19T16:11Z",
+   "minutes": 259,
+   "approx": false
+  },
+  {
+   "code": "rq2hfw5tgd1b",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2020-01-14T15:19Z",
+   "end": "2020-01-14T15:49Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "3wwcgqhvnm1m",
+   "title": "Intermittent Serving Errors",
+   "impact": "major",
+   "start": "2020-01-09T19:59Z",
+   "end": "2020-01-09T20:17Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "kjjp5dx6n17r",
+   "title": "Errors while editing Billing Information on Parking Pages",
+   "impact": "major",
+   "start": "2019-12-20T22:32Z",
+   "end": "2019-12-21T00:03Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "ttkxrlpnqq33",
+   "title": "Billing plan change issues",
+   "impact": "major",
+   "start": "2019-12-18T16:46Z",
+   "end": "2019-12-18T20:21Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "y96xf02mkr85",
+   "title": "Page Editing Errors for Some Sites",
+   "impact": "major",
+   "start": "2019-12-17T01:59Z",
+   "end": "2019-12-17T03:14Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "568bpyb2cpkk",
+   "title": "Custom DNS settings for linked domains not viewable",
+   "impact": "minor",
+   "start": "2019-12-13T20:02Z",
+   "end": "2019-12-13T21:48Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "hmmnt3vwt4mk",
+   "title": "New Domain Registration Under Maintenance",
+   "impact": "major",
+   "start": "2019-12-08T02:54Z",
+   "end": "2019-12-08T04:10Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "lqvtsbgr1nl2",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2019-11-27T15:15Z",
+   "end": "2019-11-27T18:10Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "h954xcsp7q9x",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2019-11-19T19:04Z",
+   "end": "2019-11-19T21:04Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "5jlqd3ncw5k2",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2019-11-19T18:18Z",
+   "end": "2019-11-19T18:40Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "1tmv7p6llj2j",
+   "title": "Connectivity issues",
+   "impact": "critical",
+   "start": "2019-11-19T02:43Z",
+   "end": "2019-11-19T04:32Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "ygtbpg4bmpln",
+   "title": "Some customers unable to log in via account dashboard",
+   "impact": "major",
+   "start": "2019-11-15T14:06Z",
+   "end": "2019-11-15T14:40Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "s7t9kb2ff7kt",
+   "title": "Customers unable to register domains",
+   "impact": "critical",
+   "start": "2019-11-15T10:13Z",
+   "end": "2019-11-15T12:24Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "lrmtttmld4sb",
+   "title": "Some functionality not displaying",
+   "impact": "major",
+   "start": "2019-11-15T01:58Z",
+   "end": "2019-11-15T02:44Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "0vz6bf4y1gz2",
+   "title": "Performance degradation in search functions for some websites",
+   "impact": "minor",
+   "start": "2019-11-13T13:35Z",
+   "end": "2019-11-14T21:09Z",
+   "minutes": 1894,
+   "approx": false
+  },
+  {
+   "code": "wwh1h41slyjc",
+   "title": "Performance degradation in search functions for some websites",
+   "impact": "minor",
+   "start": "2019-11-13T02:57Z",
+   "end": "2019-11-13T11:10Z",
+   "minutes": 493,
+   "approx": false
+  },
+  {
+   "code": "ksn8lhs2j6j7",
+   "title": "Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-11-11T23:26Z",
+   "end": "2019-11-12T00:12Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "qlp6ch2256tv",
+   "title": "Domain Registration / Searching Issues",
+   "impact": "major",
+   "start": "2019-11-08T10:33Z",
+   "end": "2019-11-08T12:20Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "19154mxssb79",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2019-11-06T19:21Z",
+   "end": "2019-11-06T23:46Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "yjx0r92qrb6y",
+   "title": "Form block submissions are experiencing delays",
+   "impact": "minor",
+   "start": "2019-11-04T16:21Z",
+   "end": "2019-11-05T04:48Z",
+   "minutes": 747,
+   "approx": false
+  },
+  {
+   "code": "291bkvfjg7j1",
+   "title": "Billing / Checkout / Sites With Developer Mode Unable to See Plan Offerings",
+   "impact": "minor",
+   "start": "2019-10-31T17:19Z",
+   "end": "2019-10-31T21:48Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "zhkd6bgfqnvd",
+   "title": "[Domains] Google Domains / Unable to connect domain",
+   "impact": "minor",
+   "start": "2019-10-28T12:38Z",
+   "end": "2019-10-28T16:23Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "nzwdntsbqy3y",
+   "title": "[Connected accounts] Instagram rate limiting",
+   "impact": "minor",
+   "start": "2019-10-24T13:50Z",
+   "end": "2019-10-24T19:56Z",
+   "minutes": 366,
+   "approx": false
+  },
+  {
+   "code": "lktyq9lfkg6s",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2019-10-23T19:02Z",
+   "end": "2019-10-23T20:02Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "fdhqcfxsx77g",
+   "title": "Issues connecting to G Suite",
+   "impact": "major",
+   "start": "2019-10-17T19:54Z",
+   "end": "2019-10-17T20:27Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "vybvkpq7k7yc",
+   "title": "Reports of users unable to start trials",
+   "impact": "major",
+   "start": "2019-10-17T16:21Z",
+   "end": "2019-10-17T16:52Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "fv01ffmyc2w0",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2019-10-10T23:23Z",
+   "end": "2019-10-10T23:58Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "qny4ywmrpj41",
+   "title": "\"Not secure\" warning when visiting squarespace.com",
+   "impact": "minor",
+   "start": "2019-10-09T14:28Z",
+   "end": "2019-10-09T15:07Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "10bhq3gzqm60",
+   "title": "New Domain Registration Issue",
+   "impact": "minor",
+   "start": "2019-10-05T07:57Z",
+   "end": "2019-10-05T08:23Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "0nwl2kghtsgq",
+   "title": "Analytics and Email Campaigns Issue",
+   "impact": "minor",
+   "start": "2019-10-02T01:55Z",
+   "end": "2019-10-02T02:09Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "4g29fh852w0v",
+   "title": "Gift Cards unavailable",
+   "impact": "major",
+   "start": "2019-09-30T15:34Z",
+   "end": "2019-09-30T15:39Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "9p8z4dk17k9w",
+   "title": "Analytics outage",
+   "impact": "minor",
+   "start": "2019-09-30T14:15Z",
+   "end": "2019-09-30T15:10Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "40r1b6f2zks5",
+   "title": "Sites are not loading images and CSS",
+   "impact": "major",
+   "start": "2019-09-24T16:25Z",
+   "end": "2019-09-24T17:12Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "pjt4wpyrw9ws",
+   "title": "[Feature/System] Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-09-16T16:01Z",
+   "end": "2019-09-17T01:37Z",
+   "minutes": 576,
+   "approx": false
+  },
+  {
+   "code": "ztgbt2stptcz",
+   "title": "Intermittent connectivity Issues",
+   "impact": "major",
+   "start": "2019-09-15T18:31Z",
+   "end": "2019-09-15T21:43Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "zxn2s0vbt70d",
+   "title": "[Feature/System] Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-09-11T03:24Z",
+   "end": "2019-09-11T05:12Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "46bpxcyp9xm7",
+   "title": "Trial Creation Issues",
+   "impact": "major",
+   "start": "2019-09-06T14:18Z",
+   "end": "2019-09-06T15:01Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "50qyrrt40051",
+   "title": "Customers unable to switch plans",
+   "impact": "major",
+   "start": "2019-09-03T21:13Z",
+   "end": "2019-09-03T23:10Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "56k96456msdf",
+   "title": "G Suite signups failing",
+   "impact": "major",
+   "start": "2019-09-03T19:20Z",
+   "end": "2019-09-03T20:48Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "6px81r8wdxtx",
+   "title": "Sites are not loading CSS.",
+   "impact": "major",
+   "start": "2019-08-21T13:52Z",
+   "end": "2019-08-21T14:26Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "ghqkhyrpzd7x",
+   "title": "Impacted Login Issues and Email Campaigns outage",
+   "impact": "major",
+   "start": "2019-08-01T23:59Z",
+   "end": "2019-08-02T00:54Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "9vk4br5qhfn0",
+   "title": "Domains registration and management currently unavailable for .com and .net",
+   "impact": "major",
+   "start": "2019-07-21T01:38Z",
+   "end": "2019-07-21T01:57Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "vpynm0b1wstq",
+   "title": "[Feature/System] Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-07-10T22:12Z",
+   "end": "2019-07-10T23:05Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "b9lswsj73lsb",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2019-06-24T11:00Z",
+   "end": "2019-06-24T13:19Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "f2yc5lmlqshq",
+   "title": "Issues changing billing plan",
+   "impact": "major",
+   "start": "2019-06-18T19:06Z",
+   "end": "2019-06-18T19:50Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "t7bdqs5gdsjv",
+   "title": "Squarespace Domains Elevated Error Rates",
+   "impact": "critical",
+   "start": "2019-06-09T01:40Z",
+   "end": "2019-06-09T02:42Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "13kh12638s5r",
+   "title": "Squarespace Commerce Elevated Error Rates",
+   "impact": "major",
+   "start": "2019-06-09T01:35Z",
+   "end": "2019-06-09T02:43Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "sqt363mbnb9t",
+   "title": "Squarespace Campaigns is in a degraded state",
+   "impact": "minor",
+   "start": "2019-06-09T01:29Z",
+   "end": "2019-06-09T02:41Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "10l7d134dw89",
+   "title": "Elevated Error Rates in V5 platform",
+   "impact": "minor",
+   "start": "2019-05-30T23:38Z",
+   "end": "2019-05-31T00:56Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "yj80nh51msf9",
+   "title": "Elevated Error Rates in Squaresplace 5 Platform Comment, Image Upload, and Emails",
+   "impact": "major",
+   "start": "2019-05-29T18:39Z",
+   "end": "2019-05-29T20:47Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "f40vrk7gj56z",
+   "title": "Connecting and moving domains unavailable",
+   "impact": "major",
+   "start": "2019-05-22T18:14Z",
+   "end": "2019-05-22T20:59Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "qts8f909xf5d",
+   "title": "Domains registration and management unavailable",
+   "impact": "major",
+   "start": "2019-05-18T10:53Z",
+   "end": "2019-05-18T14:31Z",
+   "minutes": 218,
+   "approx": false
+  },
+  {
+   "code": "1cq4768l75mr",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2019-05-11T07:30Z",
+   "end": "2019-05-11T08:24Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "whhxnhnlblrr",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2019-05-09T19:36Z",
+   "end": "2019-05-09T19:57Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "bs7cqr72yl35",
+   "title": "Some sites loading slowly for some visitors using Microsoft Edge browsers.",
+   "impact": "minor",
+   "start": "2019-05-02T01:12Z",
+   "end": "2019-05-02T06:21Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "rq283gmqwjyh",
+   "title": "Billing / Credit Card panel is loading blank for some customers",
+   "impact": "minor",
+   "start": "2019-04-26T18:20Z",
+   "end": "2019-04-27T16:28Z",
+   "minutes": 1328,
+   "approx": false
+  },
+  {
+   "code": "xvwrswdbrqdb",
+   "title": "Domains / DNS records cannot be added",
+   "impact": "minor",
+   "start": "2019-04-26T14:16Z",
+   "end": "2019-04-26T17:58Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "hpp1dpdzsszl",
+   "title": "Domain Registration / Searching Issues",
+   "impact": "minor",
+   "start": "2019-04-25T16:19Z",
+   "end": "2019-04-25T17:24Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "2bc9t9xp9y2c",
+   "title": "Email Delivery Issues",
+   "impact": "minor",
+   "start": "2019-04-24T19:40Z",
+   "end": "2019-04-24T20:54Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "y79ghch9rdmv",
+   "title": "Session login unavailable",
+   "impact": "major",
+   "start": "2019-04-16T14:35Z",
+   "end": "2019-04-16T15:07Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "ldyfpmf0sn6m",
+   "title": "Support Center Outage",
+   "impact": "major",
+   "start": "2019-04-12T15:02Z",
+   "end": "2019-04-12T16:33Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "w8tvp6s2x5fr",
+   "title": "Incorrect HTTPS certificates being served for some sites",
+   "impact": "minor",
+   "start": "2019-04-01T00:36Z",
+   "end": "2019-04-01T01:52Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "g5716mn180lx",
+   "title": "Images, CSS, and other files not loading on some websites",
+   "impact": "major",
+   "start": "2019-03-18T19:51Z",
+   "end": "2019-03-18T21:49Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "t2tfwlmy0ct1",
+   "title": "Gift Card Functionality Outage",
+   "impact": "major",
+   "start": "2019-03-18T01:03Z",
+   "end": "2019-03-18T02:23Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "t19w873p1s65",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2019-03-15T17:40Z",
+   "end": "2019-03-15T18:19Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "4hvvl8z8sfdh",
+   "title": "Domain registration",
+   "impact": "minor",
+   "start": "2019-03-14T12:43Z",
+   "end": "2019-03-14T14:29Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "3yt384dqwgt3",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2019-03-11T19:10Z",
+   "end": "2019-03-11T20:11Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "y59bxp3j35tp",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2019-03-06T16:30Z",
+   "end": "2019-03-07T04:25Z",
+   "minutes": 715,
+   "approx": false
+  },
+  {
+   "code": "sw8hlslp28gw",
+   "title": "Media Panel loading Blank for Cover Page",
+   "impact": "major",
+   "start": "2019-03-05T17:17Z",
+   "end": "2019-03-05T18:23Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "x50gkzq4dy5s",
+   "title": "Issue with Commerce checkout for service products",
+   "impact": "critical",
+   "start": "2019-03-01T07:59Z",
+   "end": "2019-03-01T08:21Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "d3jhflzydtvn",
+   "title": "V5 Site Outage",
+   "impact": "major",
+   "start": "2019-02-26T23:36Z",
+   "end": "2019-02-27T00:40Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "pbn8bwh6w8wk",
+   "title": "Partial Outage Serving Site Media and Stylesheets",
+   "impact": "major",
+   "start": "2019-02-12T06:38Z",
+   "end": "2019-02-12T08:03Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "2yyj4d4v7snt",
+   "title": "Domain registration, update and transfer",
+   "impact": "critical",
+   "start": "2019-02-08T14:47Z",
+   "end": "2019-02-08T17:47Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "p3b6ykqymmzh",
+   "title": "Domain Searches not working.",
+   "impact": "critical",
+   "start": "2019-02-08T12:14Z",
+   "end": "2019-02-08T17:59Z",
+   "minutes": 345,
+   "approx": false
+  },
+  {
+   "code": "kmp1438hx6f4",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2019-02-07T21:38Z",
+   "end": "2019-02-07T22:38Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "062xbczhkmwq",
+   "title": "Domain registration, update and transfer",
+   "impact": "critical",
+   "start": "2019-02-07T19:33Z",
+   "end": "2019-02-07T22:14Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "rn2pvpc3g6s4",
+   "title": "Connectivity Issues.",
+   "impact": "minor",
+   "start": "2019-02-06T19:18Z",
+   "end": "2019-02-06T20:08Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "tw3tmp71cz6s",
+   "title": "Payment Processor Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-02-06T18:10Z",
+   "end": "2019-02-06T21:30Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "11g5gh13hzmq",
+   "title": "Payment Processor Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-02-06T15:58Z",
+   "end": "2019-02-06T17:19Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "w7fcp3vm4lsx",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2019-02-04T21:22Z",
+   "end": "2019-02-05T01:11Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "1qgcdxpk4l76",
+   "title": "[Feature/System] Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-01-31T22:35Z",
+   "end": "2019-01-31T23:52Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "v4f7yd9z51zb",
+   "title": "Site Editing Elevated Error Rates",
+   "impact": "minor",
+   "start": "2019-01-15T20:15Z",
+   "end": "2019-01-15T21:03Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "ykm6j5n76h8s",
+   "title": "Elevated Error Rates",
+   "impact": "critical",
+   "start": "2018-12-10T20:00Z",
+   "end": "2018-12-10T23:26Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "dyd71pm8qhtp",
+   "title": "Image Loading Issues",
+   "impact": "minor",
+   "start": "2018-11-12T17:04Z",
+   "end": "2018-11-13T03:43Z",
+   "minutes": 639,
+   "approx": false
+  },
+  {
+   "code": "yncxcxkx7hfk",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-10-29T22:43Z",
+   "end": "2018-10-29T23:06Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "zjpqs1xpfygb",
+   "title": "DDoS Attack",
+   "impact": "major",
+   "start": "2018-10-20T18:11Z",
+   "end": "2018-10-20T18:47Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "mdggmf4zgld9",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-10-02T21:18Z",
+   "end": "2018-10-02T21:46Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "wmkb3tx9plqr",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2018-10-01T18:36Z",
+   "end": "2018-10-01T19:48Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "yfk8d8rsr5sb",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-09-20T15:34Z",
+   "end": "2018-09-20T17:04Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "bhd8yyzcrg9p",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2018-09-20T15:20Z",
+   "end": "2018-09-20T15:33Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "kjccwzb9v3jy",
+   "title": "Squarespace Domains - Service Issue",
+   "impact": "major",
+   "start": "2018-09-13T11:42Z",
+   "end": "2018-09-13T19:04Z",
+   "minutes": 442,
+   "approx": false
+  },
+  {
+   "code": "dc0qrfywlmvk",
+   "title": "Connectivity Issues",
+   "impact": "critical",
+   "start": "2018-09-10T19:00Z",
+   "end": "2018-09-10T19:46Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "c4lsf2vphrgh",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2018-08-21T16:42Z",
+   "end": "2018-08-21T18:07Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "l6vv93lzhtl3",
+   "title": "Domain Registration / Searching Issues",
+   "impact": "minor",
+   "start": "2018-08-13T20:37Z",
+   "end": "2018-08-13T21:00Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "3dj04jdkr3cy",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-07-24T20:38Z",
+   "end": "2018-07-24T22:11Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "zh0zd216xj9h",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-07-22T19:55Z",
+   "end": "2018-07-22T21:43Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "f7lr90sm7v2s",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-06-29T18:30Z",
+   "end": "2018-06-29T18:49Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "vm8cp8f6bs2q",
+   "title": "Billing and Commerce",
+   "impact": "major",
+   "start": "2018-06-08T00:55Z",
+   "end": "2018-06-08T01:06Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "k4wp9ksfcfym",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-05-21T19:22Z",
+   "end": "2018-05-21T20:10Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "6mwn1n1dmx77",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-05-04T02:36Z",
+   "end": "2018-05-04T05:12Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "nv3mdxw3sbvb",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-04-11T19:50Z",
+   "end": "2018-04-11T20:24Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "p4s67hc3qyjd",
+   "title": "Page load issues",
+   "impact": "minor",
+   "start": "2018-04-11T08:26Z",
+   "end": "2018-04-11T10:45Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "82f9vspnzj97",
+   "title": "Templates / Sites Are Missing Content",
+   "impact": "minor",
+   "start": "2018-03-27T17:31Z",
+   "end": "2018-03-27T23:38Z",
+   "minutes": 367,
+   "approx": false
+  },
+  {
+   "code": "33hpxzhxx7l5",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-02-11T01:26Z",
+   "end": "2018-02-11T01:39Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "x8kb3mt5ssn3",
+   "title": "Website, Order, Product, and Customer Search",
+   "impact": "minor",
+   "start": "2018-02-09T20:57Z",
+   "end": "2018-02-10T03:37Z",
+   "minutes": 400,
+   "approx": false
+  },
+  {
+   "code": "ht3j16r958f3",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2018-01-23T06:03Z",
+   "end": "2018-01-23T06:51Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "qn31mrgr6hpy",
+   "title": "HTTPS certificate generation and renewal is delayed",
+   "impact": "major",
+   "start": "2018-01-10T05:40Z",
+   "end": "2018-01-11T15:45Z",
+   "minutes": 2045,
+   "approx": false
+  },
+  {
+   "code": "5njjnqx6ggvt",
+   "title": "Images Not Loading and Sites Loading Blank",
+   "impact": "minor",
+   "start": "2018-01-02T18:00Z",
+   "end": "2018-01-02T18:37Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "sgcv4xxkvfl8",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-11-30T20:25Z",
+   "end": "2017-11-30T21:08Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "gy2w26y82qgm",
+   "title": "Page load issues",
+   "impact": "minor",
+   "start": "2017-11-06T17:58Z",
+   "end": "2017-11-06T18:32Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "vc1wlm4gryxk",
+   "title": "Image Processing Issues",
+   "impact": "minor",
+   "start": "2017-10-27T23:13Z",
+   "end": "2017-10-28T00:17Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "xnjl4lr0m6k3",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-10-12T16:16Z",
+   "end": "2017-10-12T16:49Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "60t9f3xhs48x",
+   "title": "Domain Registration Issues",
+   "impact": "minor",
+   "start": "2017-10-02T13:59Z",
+   "end": "2017-10-02T15:04Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "6xzs6fkhkhm2",
+   "title": "Domain Registration Issues",
+   "impact": "major",
+   "start": "2017-10-01T23:41Z",
+   "end": "2017-10-02T02:26Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "hxcm1jc0bhpr",
+   "title": "Domain registration issues",
+   "impact": "minor",
+   "start": "2017-09-29T01:44Z",
+   "end": "2017-09-29T13:03Z",
+   "minutes": 679,
+   "approx": false
+  },
+  {
+   "code": "vpc4972gbywv",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-09-27T21:44Z",
+   "end": "2017-09-27T22:30Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "6jqk575x53zy",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2017-09-25T19:04Z",
+   "end": "2017-09-25T19:25Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "hg61jfk11b1q",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-09-13T18:42Z",
+   "end": "2017-09-13T19:00Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "sg544zv7k9s0",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-09-11T19:22Z",
+   "end": "2017-09-11T20:47Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "9xt2891yxnj2",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-09-05T20:02Z",
+   "end": "2017-09-05T21:14Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "3278wcvpftvv",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-09-05T16:11Z",
+   "end": "2017-09-05T19:18Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "kjv4llmqngyp",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-08-24T19:46Z",
+   "end": "2017-08-24T21:05Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "knwcb1z1qd8v",
+   "title": "Website Loading Issues",
+   "impact": "minor",
+   "start": "2017-08-15T15:48Z",
+   "end": "2017-08-15T18:52Z",
+   "minutes": 184,
+   "approx": false
+  },
+  {
+   "code": "2kqrn6sqrynb",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-07-07T15:18Z",
+   "end": "2017-07-07T16:03Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "y3c092qptrbg",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-06-03T15:31Z",
+   "end": "2017-06-03T20:27Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "214z9kyf45pc",
+   "title": "Commerce Checkout Issues",
+   "impact": "minor",
+   "start": "2017-05-24T21:38Z",
+   "end": "2017-05-24T22:45Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "hvl2k7bkndzw",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-04-25T18:41Z",
+   "end": "2017-04-25T20:12Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "9hwmgm71cnjn",
+   "title": "Sites loading slowly for some users",
+   "impact": "minor",
+   "start": "2017-04-20T19:01Z",
+   "end": "2017-04-20T19:55Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "1qt1d8wxcsl0",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2017-04-18T19:29Z",
+   "end": "2017-04-18T20:18Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "vmg9ptn9380n",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-04-12T15:15Z",
+   "end": "2017-04-12T16:19Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "p24dqt0gp7fg",
+   "title": "V5 Outage",
+   "impact": "major",
+   "start": "2017-03-28T08:35Z",
+   "end": "2017-03-28T09:20Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "hr8v2smq2qmw",
+   "title": "3rd-party DNS provider service outage",
+   "impact": "minor",
+   "start": "2017-03-24T19:33Z",
+   "end": "2017-03-24T20:04Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "x2q3nxvpyy6n",
+   "title": "Help Site Availability",
+   "impact": "minor",
+   "start": "2017-03-15T20:57Z",
+   "end": "2017-03-16T00:19Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "wrpbfkm0gl05",
+   "title": "Font Rendering Issues",
+   "impact": "minor",
+   "start": "2017-02-28T18:38Z",
+   "end": "2017-02-28T22:21Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "3m8fymj1v37w",
+   "title": "Login & Access Issues",
+   "impact": "minor",
+   "start": "2017-02-27T22:38Z",
+   "end": "2017-02-27T23:29Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "1k8zxt48rj0b",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2017-02-22T23:16Z",
+   "end": "2017-02-23T00:13Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "bt1nylvzctbk",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-02-14T19:14Z",
+   "end": "2017-02-14T19:25Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "sztw19kphtsv",
+   "title": "V5 Connectivity Issues",
+   "impact": "minor",
+   "start": "2017-02-08T16:43Z",
+   "end": "2017-02-08T17:01Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "2y70kl169vnq",
+   "title": "Website Rendering Issues",
+   "impact": "minor",
+   "start": "2017-02-01T21:59Z",
+   "end": "2017-02-02T00:22Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "28512d2p16h1",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-01-31T19:01Z",
+   "end": "2017-01-31T23:46Z",
+   "minutes": 285,
+   "approx": false
+  },
+  {
+   "code": "j0n4q1wycldl",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2017-01-24T19:28Z",
+   "end": "2017-01-24T20:21Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "cbqzrg492yh9",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2017-01-23T20:33Z",
+   "end": "2017-01-23T23:19Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "xr7d14j495z8",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2017-01-23T18:42Z",
+   "end": "2017-01-23T20:02Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "ncjbl1f2ssvl",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2017-01-19T20:24Z",
+   "end": "2017-01-19T21:04Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "pxsvn40kjf7j",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2017-01-18T18:42Z",
+   "end": "2017-01-18T19:17Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "41yfxt8hx9bm",
+   "title": "Squarespace Help Center issues",
+   "impact": "minor",
+   "start": "2017-01-12T12:21Z",
+   "end": "2017-01-12T14:44Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "t29kpjwjk42k",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2017-01-09T21:06Z",
+   "end": "2017-01-09T22:48Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "vq3dn4plwbwj",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2017-01-09T14:52Z",
+   "end": "2017-01-09T17:00Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "p6vtyl71z5gf",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2017-01-08T22:40Z",
+   "end": "2017-01-08T23:07Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "bhp94vnnlbx0",
+   "title": "Sites loading slowly",
+   "impact": "major",
+   "start": "2017-01-04T17:15Z",
+   "end": "2017-01-04T17:53Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "w60ppj4fw2zp",
+   "title": "High latency DNS for Squarespace Domains",
+   "impact": "minor",
+   "start": "2016-11-23T04:36Z",
+   "end": "2016-11-23T08:46Z",
+   "minutes": 250,
+   "approx": false
+  },
+  {
+   "code": "3p8246h519l4",
+   "title": "DDoS attack affecting all sites",
+   "impact": "major",
+   "start": "2016-11-22T08:05Z",
+   "end": "2016-11-22T14:54Z",
+   "minutes": 409,
+   "approx": false
+  },
+  {
+   "code": "3q8nf6ntym93",
+   "title": "DDoS attack affecting all sites",
+   "impact": "major",
+   "start": "2016-11-22T05:29Z",
+   "end": "2016-11-22T07:52Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "9rjxbcccl7s9",
+   "title": "HTTPS certificate generation is delayed",
+   "impact": "minor",
+   "start": "2016-10-31T14:14Z",
+   "end": "2016-10-31T17:44Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "hg3ryjmx9hlx",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2016-10-21T16:35Z",
+   "end": "2016-10-21T22:28Z",
+   "minutes": 353,
+   "approx": false
+  },
+  {
+   "code": "27hth8t17jfl",
+   "title": "Connectivity issue",
+   "impact": "major",
+   "start": "2016-10-21T11:27Z",
+   "end": "2016-10-21T14:09Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "7b2ljj172kgq",
+   "title": "We are investigating connectivity issues impacting all Squarespace sites.",
+   "impact": "major",
+   "start": "2016-10-14T18:58Z",
+   "end": "2016-10-14T19:05Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "xk8y3s9mrm1f",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2016-10-13T20:40Z",
+   "end": "2016-10-13T20:59Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "9fxt4m7kpzk4",
+   "title": "Squarespace Help Center Issues",
+   "impact": "minor",
+   "start": "2016-10-13T17:53Z",
+   "end": "2016-10-13T20:41Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "8fzn8pg0ttxk",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2016-10-12T15:00Z",
+   "end": "2016-10-12T16:56Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "2wmd9905spfb",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2016-10-11T18:16Z",
+   "end": "2016-10-11T19:18Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "sqhrllr7g1fp",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2016-10-05T18:50Z",
+   "end": "2016-10-05T22:27Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "bzdgdvm28jwl",
+   "title": "Squarespace Help Center Issues",
+   "impact": "major",
+   "start": "2016-10-04T03:10Z",
+   "end": "2016-10-04T04:46Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "47f7scbhhp0w",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2016-08-29T23:00Z",
+   "end": "2016-08-29T23:06Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "21h2kl8fkj0k",
+   "title": "Connectivity issues",
+   "impact": "minor",
+   "start": "2016-08-10T18:53Z",
+   "end": "2016-08-10T20:39Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "224qwdx5jxgf",
+   "title": "Squarespace SFTP connectivity",
+   "impact": "minor",
+   "start": "2016-08-03T16:26Z",
+   "end": "2016-08-03T21:16Z",
+   "minutes": 290,
+   "approx": false
+  },
+  {
+   "code": "1t0cs5p1h7z5",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2016-06-29T19:33Z",
+   "end": "2016-06-29T20:11Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "1dxhmp1807xz",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2016-06-27T20:58Z",
+   "end": "2016-06-27T21:28Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "972wbq1b0b5c",
+   "title": "Connectivity issues",
+   "impact": "major",
+   "start": "2016-06-15T22:14Z",
+   "end": "2016-06-15T22:30Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "kdhhs4m4x29s",
+   "title": "Form submissions and image uploading degraded",
+   "impact": "minor",
+   "start": "2016-06-07T22:02Z",
+   "end": "2016-06-07T23:36Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "69zvn2j9x82p",
+   "title": "CSS not loading for some websites",
+   "impact": "minor",
+   "start": "2016-06-07T21:55Z",
+   "end": "2016-06-07T22:03Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "jkgc166cl0tp",
+   "title": "Squarespace 7 site editing",
+   "impact": "minor",
+   "start": "2016-05-25T16:21Z",
+   "end": "2016-05-25T16:30Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "7w74hwv218dr",
+   "title": "Squarespace Help Center Issues",
+   "impact": "major",
+   "start": "2016-05-11T09:20Z",
+   "end": "2016-05-11T10:06Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "2f5360wyfmfb",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2016-04-27T18:25Z",
+   "end": "2016-04-27T18:37Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "x5bsbg3ytfh9",
+   "title": "Squarespace Help Issues",
+   "impact": "minor",
+   "start": "2016-04-26T17:24Z",
+   "end": "2016-04-26T19:41Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "wsnw7mm8082n",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2016-04-20T05:22Z",
+   "end": "2016-04-20T11:53Z",
+   "minutes": 391,
+   "approx": false
+  },
+  {
+   "code": "3m7nvyglqyz0",
+   "title": "Squarespace Help Center Issues",
+   "impact": "minor",
+   "start": "2016-04-13T12:56Z",
+   "end": "2016-04-13T15:10Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "k3bzbc5d6g77",
+   "title": "Image uploads not working for some customers.",
+   "impact": "minor",
+   "start": "2016-04-05T16:45Z",
+   "end": "2016-04-05T16:56Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "ck39yrcl3d1h",
+   "title": "Squarespace Help Center Issues",
+   "impact": "major",
+   "start": "2016-03-21T14:26Z",
+   "end": "2016-03-21T15:15Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "70765q7f5fd6",
+   "title": "Sites not loading properly",
+   "impact": "minor",
+   "start": "2016-03-21T02:48Z",
+   "end": "2016-03-21T04:51Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "xxtbp6tf0pd2",
+   "title": "[Scheduled] Squarespace 5 Emergency Maintenance",
+   "impact": "major",
+   "start": "2016-03-20T15:36Z",
+   "end": "2016-03-20T20:22Z",
+   "minutes": 286,
+   "approx": false
+  },
+  {
+   "code": "33d870j1ymcj",
+   "title": "Squarespace 6 Outage",
+   "impact": "major",
+   "start": "2016-03-20T11:19Z",
+   "end": "2016-03-20T23:16Z",
+   "minutes": 717,
+   "approx": false
+  },
+  {
+   "code": "cl6fxvxf5dwj",
+   "title": "Widespread outage",
+   "impact": "major",
+   "start": "2016-03-14T20:30Z",
+   "end": "2016-03-14T21:00Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "jnbzzfx7gn65",
+   "title": "[Scheduled] Squarespace Answers Maintenance Window",
+   "impact": "major",
+   "start": "2016-03-01T23:10Z",
+   "end": "2016-03-01T23:14Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "djmmpncfhnlk",
+   "title": "Squarespace 5 Outage",
+   "impact": "major",
+   "start": "2016-02-17T16:03Z",
+   "end": "2016-02-17T16:48Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "cbdfkfcdklhf",
+   "title": "Widespread outage",
+   "impact": "major",
+   "start": "2016-01-18T19:19Z",
+   "end": "2016-01-18T19:28Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "fnfcppjdhpgh",
+   "title": "Intermittent access issues",
+   "impact": "minor",
+   "start": "2016-01-13T18:57Z",
+   "end": "2016-01-13T22:10Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "mnbclpjdbkhm",
+   "title": "Intermittent access issues",
+   "impact": "minor",
+   "start": "2016-01-13T00:54Z",
+   "end": "2016-01-13T02:04Z",
+   "minutes": 70,
+   "approx": false
+  }
+ ]
+}

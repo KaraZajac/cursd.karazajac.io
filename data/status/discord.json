@@ -1,0 +1,3587 @@
+{
+ "id": "discord",
+ "name": "Discord",
+ "page_name": "Discord",
+ "host": "discordstatus.com",
+ "sector": "consumer",
+ "page_created": "2015-07-30",
+ "since": "2016-01-01",
+ "first_incident": "2016-01-03",
+ "collected": "2026-11-17T18:54:20Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "nrwykczfny3n",
+   "title": "Connectivity Issue w/ Discord's Homepage and Marketing Sites",
+   "impact": "major",
+   "start": "2026-11-09T17:05Z",
+   "end": "2026-11-09T17:05Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bg4s23tyzw6l",
+   "title": "Issues establishing voice call",
+   "impact": "major",
+   "start": "2026-10-31T15:26Z",
+   "end": "2026-10-31T21:43Z",
+   "minutes": 377,
+   "approx": false
+  },
+  {
+   "code": "fyf18nfvtqm7",
+   "title": "Issues establishing voice calls",
+   "impact": "major",
+   "start": "2026-10-30T15:23Z",
+   "end": "2026-10-30T16:18Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "yb8bzhp6nd87",
+   "title": "Elevated API error rate",
+   "impact": "minor",
+   "start": "2026-10-01T19:48Z",
+   "end": "2026-10-01T20:52Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "t00495fymyd6",
+   "title": "Age group status mismatch across devices",
+   "impact": "major",
+   "start": "2026-09-24T02:08Z",
+   "end": "2026-09-24T03:32Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "610vfhw9wjcj",
+   "title": "Issue / Delay in establishing call connection",
+   "impact": "major",
+   "start": "2026-09-17T18:18Z",
+   "end": "2026-09-17T20:39Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "c9vn3xqlhzyl",
+   "title": "Issue establishing voice call",
+   "impact": "major",
+   "start": "2026-09-16T21:32Z",
+   "end": "2026-09-16T22:35Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "1z5kbv8r5pkv",
+   "title": "Google Pay Outage",
+   "impact": "major",
+   "start": "2026-09-16T16:15Z",
+   "end": "2026-09-16T16:43Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "5sp34swnxkh0",
+   "title": "Media Proxy Latency High",
+   "impact": "minor",
+   "start": "2026-09-11T16:24Z",
+   "end": "2026-09-11T17:46Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "d82z44sn4fpx",
+   "title": "Issue with establishing voice calls",
+   "impact": "major",
+   "start": "2026-09-11T04:21Z",
+   "end": "2026-09-11T06:42Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "lf84xp6q5qjc",
+   "title": "Some servers unavailable",
+   "impact": "major",
+   "start": "2026-09-03T14:35Z",
+   "end": "2026-09-03T15:37Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "h3xfmqrqhqw3",
+   "title": "Voice endpoint selection issues",
+   "impact": "major",
+   "start": "2026-09-02T23:26Z",
+   "end": "2026-09-02T23:42Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "ty5bs3l7xgcf",
+   "title": "Server Unavailability",
+   "impact": "major",
+   "start": "2026-09-02T16:12Z",
+   "end": "2026-09-02T18:26Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "xpz8zbrdkgs2",
+   "title": "Some servers and other services (voice calls, activities) not available for some users",
+   "impact": "major",
+   "start": "2026-08-31T22:54Z",
+   "end": "2026-09-01T00:49Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "xtbm1jcfkbcs",
+   "title": "Issue with establishing a call",
+   "impact": "major",
+   "start": "2026-08-14T06:09Z",
+   "end": "2026-08-14T06:24Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "pcg3nsfq6l2y",
+   "title": "Issues sending messages for bots and users",
+   "impact": "critical",
+   "start": "2026-08-07T22:21Z",
+   "end": "2026-08-07T23:02Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "73wgk29dznv4",
+   "title": "Messaging failures",
+   "impact": "critical",
+   "start": "2026-08-04T18:49Z",
+   "end": "2026-08-04T20:17Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "0gz6pdq1c141",
+   "title": "session starts, DM message delivery down",
+   "impact": "major",
+   "start": "2026-07-27T17:48Z",
+   "end": "2026-07-27T18:05Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "g196lnx3h2cz",
+   "title": "unable to establish voice connection",
+   "impact": "major",
+   "start": "2026-07-22T23:32Z",
+   "end": "2026-07-22T23:57Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "vwmnnymc48b9",
+   "title": "API Errors",
+   "impact": "major",
+   "start": "2026-07-17T00:49Z",
+   "end": "2026-07-17T03:48Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "yj1xklr7ynwg",
+   "title": "Issues with billing operations",
+   "impact": "major",
+   "start": "2026-07-10T16:49Z",
+   "end": "2026-07-10T19:33Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "9kp14l66ty8s",
+   "title": "Intermittent chat functionality issues",
+   "impact": "minor",
+   "start": "2026-06-29T18:46Z",
+   "end": "2026-06-29T20:24Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "rtskh59jhdp2",
+   "title": "Activities cannot be launched",
+   "impact": "major",
+   "start": "2026-06-10T17:15Z",
+   "end": "2026-06-10T18:35Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "w13pp3bc12v3",
+   "title": "All clients may see issues connecting to Discord",
+   "impact": "major",
+   "start": "2026-06-09T21:24Z",
+   "end": "2026-06-09T21:44Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "vrdywypml5lf",
+   "title": "API errors affecting message sends, session starts, and billing operations",
+   "impact": "major",
+   "start": "2026-05-22T01:55Z",
+   "end": "2026-05-22T03:39Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "4hpm4454hxtx",
+   "title": "Increased API Errors",
+   "impact": "major",
+   "start": "2026-05-08T19:08Z",
+   "end": "2026-05-08T22:38Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "k42p6rqypf7v",
+   "title": "Message Sends affected on certain channels",
+   "impact": "major",
+   "start": "2026-05-02T17:03Z",
+   "end": "2026-05-02T17:29Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "mjj0126tzs2r",
+   "title": "Connection Delays",
+   "impact": "minor",
+   "start": "2026-04-28T19:20Z",
+   "end": "2026-04-28T21:12Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "g904ygw2n408",
+   "title": "User Profile Errors",
+   "impact": "major",
+   "start": "2026-04-19T02:37Z",
+   "end": "2026-04-19T03:52Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "947scltt0c6j",
+   "title": "Issues with invites",
+   "impact": "minor",
+   "start": "2026-04-16T19:47Z",
+   "end": "2026-04-16T20:30Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "44jrtg7vmnzx",
+   "title": "Embeds not working",
+   "impact": "minor",
+   "start": "2026-04-07T01:48Z",
+   "end": "2026-04-07T02:52Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "jt67pjfbbs3q",
+   "title": "General API errors",
+   "impact": "major",
+   "start": "2026-03-28T21:23Z",
+   "end": "2026-03-28T21:44Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "9sng5r2j71sq",
+   "title": "Issues connecting to Discord",
+   "impact": "critical",
+   "start": "2026-03-25T19:21Z",
+   "end": "2026-03-25T22:38Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "hm33xk31dk46",
+   "title": "Elevated errors for streaming and messaging",
+   "impact": "minor",
+   "start": "2026-03-25T15:18Z",
+   "end": "2026-03-25T15:51Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "2vw56wyzvjqn",
+   "title": "Failure to start new voice calls",
+   "impact": "major",
+   "start": "2026-03-20T02:47Z",
+   "end": "2026-03-20T05:56Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "jxpmdts24t6d",
+   "title": "Applications experiencing 503 errors",
+   "impact": "major",
+   "start": "2026-03-12T21:04Z",
+   "end": "2026-03-12T21:04Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "dsv750sj44fn",
+   "title": "Applications experiencing 503 errors",
+   "impact": "major",
+   "start": "2026-03-12T20:50Z",
+   "end": "2026-03-12T21:06Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "nhs3zcp3g3j7",
+   "title": "Some servers unavailable",
+   "impact": "major",
+   "start": "2026-03-11T23:07Z",
+   "end": "2026-03-11T23:33Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "clqzb7y8t0r8",
+   "title": "Issues sending and loading messages",
+   "impact": "major",
+   "start": "2026-03-09T17:08Z",
+   "end": "2026-03-09T17:58Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "jvqsklfdcvt8",
+   "title": "UK/AU: Issues Completing Age Verification via k-ID",
+   "impact": "minor",
+   "start": "2026-03-06T03:26Z",
+   "end": "2026-03-06T03:49Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "f3dxbcrcsysw",
+   "title": "Guild Unavailability",
+   "impact": "major",
+   "start": "2026-03-05T01:37Z",
+   "end": "2026-03-05T01:58Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "nm7zsjzv8kd2",
+   "title": "Continued issues with presence and DM delivery",
+   "impact": "major",
+   "start": "2026-02-28T21:54Z",
+   "end": "2026-02-28T22:54Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "fvb0y6yp00sn",
+   "title": "possible issues with presence and DM delivery",
+   "impact": "minor",
+   "start": "2026-02-28T14:39Z",
+   "end": "2026-02-28T16:37Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "vh11np1zhfbp",
+   "title": "Voice and video errors",
+   "impact": "major",
+   "start": "2026-01-27T21:23Z",
+   "end": "2026-01-27T23:03Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "r7nw212j7k2m",
+   "title": "Failing message sends on some channels",
+   "impact": "major",
+   "start": "2026-01-25T00:35Z",
+   "end": "2026-01-25T06:04Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "xt705bsck7sk",
+   "title": "Investigating slow and failing requests",
+   "impact": "major",
+   "start": "2025-12-19T22:55Z",
+   "end": "2025-12-19T23:23Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "l5vl9vchdqy5",
+   "title": "Voice issues in some regions",
+   "impact": "minor",
+   "start": "2025-12-17T17:49Z",
+   "end": "2025-12-17T18:09Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "rpjs6gtf6qwy",
+   "title": "API and Homepage Availability Issues",
+   "impact": "major",
+   "start": "2025-12-05T09:14Z",
+   "end": "2025-12-05T09:22Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "wwprfgd2yl2w",
+   "title": "Chat Functionality Degraded In Certain Regions",
+   "impact": "minor",
+   "start": "2025-12-03T15:53Z",
+   "end": "2025-12-03T18:29Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "7qg3jjsxcv7p",
+   "title": "API Availability Issues",
+   "impact": "major",
+   "start": "2025-11-17T21:57Z",
+   "end": "2025-11-17T22:33Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "5sqkt5xhj2pc",
+   "title": "API Availability Issues",
+   "impact": "major",
+   "start": "2025-11-15T13:42Z",
+   "end": "2025-11-15T18:38Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "x7sztj89v9qh",
+   "title": "This is a test",
+   "impact": "minor",
+   "start": "2025-10-23T19:51Z",
+   "end": "2025-10-23T19:51Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "84nqclp3rtg5",
+   "title": "Issues connecting to Voice",
+   "impact": "major",
+   "start": "2025-10-01T17:30Z",
+   "end": "2025-10-01T18:04Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "91qwn7zg2sts",
+   "title": "API availability issues",
+   "impact": "major",
+   "start": "2025-09-29T20:14Z",
+   "end": "2025-09-29T20:44Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "9bm86bnmfhfr",
+   "title": "Guilds Unavailability",
+   "impact": "critical",
+   "start": "2025-09-08T21:24Z",
+   "end": "2025-09-08T23:56Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "kj58wct508y0",
+   "title": "API availability issue",
+   "impact": "major",
+   "start": "2025-08-30T12:13Z",
+   "end": "2025-08-30T13:32Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "qnhh31d4f3wp",
+   "title": "Android Captcha errors",
+   "impact": "minor",
+   "start": "2025-08-13T21:22Z",
+   "end": "2025-08-14T14:43Z",
+   "minutes": 1041,
+   "approx": false
+  },
+  {
+   "code": "0yry6dn7wjft",
+   "title": "Elevated payment and subscription processing errors",
+   "impact": "critical",
+   "start": "2025-08-04T09:10Z",
+   "end": "2025-08-04T12:11Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "08p8pf5cq2yb",
+   "title": "Issues connecting to discord.com in certain regions",
+   "impact": "minor",
+   "start": "2025-06-30T17:28Z",
+   "end": "2025-06-30T19:42Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "fd2jxq50vrhf",
+   "title": "Errors related to payments, subscriptions",
+   "impact": "major",
+   "start": "2025-06-15T17:14Z",
+   "end": "2025-06-15T20:28Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "gqp5mqf1j54g",
+   "title": "API availability issue impacting all Discord functionality",
+   "impact": "major",
+   "start": "2025-05-14T00:44Z",
+   "end": "2025-05-14T00:56Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "n4cvm0824c40",
+   "title": "Discord attachments unavailable",
+   "impact": "minor",
+   "start": "2025-05-13T21:45Z",
+   "end": "2025-05-13T22:24Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "60fdf7tb9nxc",
+   "title": "Voice endpoint allocation degraded",
+   "impact": "major",
+   "start": "2025-04-29T17:01Z",
+   "end": "2025-04-29T17:47Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "cg9kgtcdlfn1",
+   "title": "Missing message notification sounds on desktop",
+   "impact": "minor",
+   "start": "2025-04-25T20:39Z",
+   "end": "2025-04-25T22:52Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "vzqpjr0bjccx",
+   "title": "Users unable to create new Paypal payment methods",
+   "impact": "minor",
+   "start": "2025-04-08T20:26Z",
+   "end": "2025-04-08T21:32Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "fnr044cxy38f",
+   "title": "infrastructure issues",
+   "impact": "major",
+   "start": "2025-03-13T19:29Z",
+   "end": "2025-03-13T19:35Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "0gstddwzm8nl",
+   "title": "Users are having trouble connecting to Discord",
+   "impact": "major",
+   "start": "2025-03-10T18:57Z",
+   "end": "2025-03-10T19:21Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "n5gc6n09zkfc",
+   "title": "Connections are failing",
+   "impact": "major",
+   "start": "2025-02-24T18:59Z",
+   "end": "2025-02-24T19:03Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "jwj6c8zlq2p9",
+   "title": "Krisp noise canceling missing on macOS",
+   "impact": "minor",
+   "start": "2025-02-20T21:16Z",
+   "end": "2025-02-20T23:08Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "xtbd4r07wqht",
+   "title": "[macOS Canary] Desktop Client Won't Start",
+   "impact": "minor",
+   "start": "2025-02-20T21:14Z",
+   "end": "2025-02-20T21:40Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "4wfbmn926ltz",
+   "title": "Not getting notifications in DM",
+   "impact": "major",
+   "start": "2025-02-20T21:08Z",
+   "end": "2025-02-20T21:33Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "tsb0t2j3d4td",
+   "title": "API Errors involving Messaging",
+   "impact": "critical",
+   "start": "2025-02-04T21:21Z",
+   "end": "2025-02-04T21:39Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "2yl1vht60441",
+   "title": "Duplicate \"Your Friend is Streaming\" notifications being received by users",
+   "impact": "minor",
+   "start": "2025-01-10T18:54Z",
+   "end": "2025-01-10T21:42Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "41xtl5znmt2h",
+   "title": "Blank screen when loading desktop/web app",
+   "impact": "minor",
+   "start": "2025-01-08T18:02Z",
+   "end": "2025-01-09T00:11Z",
+   "minutes": 369,
+   "approx": false
+  },
+  {
+   "code": "lbpysdqch672",
+   "title": "Issue preventing some bot interactions",
+   "impact": "major",
+   "start": "2024-11-21T20:15Z",
+   "end": "2024-11-21T23:21Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "5dthvyhbs866",
+   "title": "API Errors",
+   "impact": "major",
+   "start": "2024-11-17T05:03Z",
+   "end": "2024-11-17T06:18Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "h35wbyr4cc18",
+   "title": "Message search indexing behind",
+   "impact": "minor",
+   "start": "2024-10-27T21:14Z",
+   "end": "2024-10-28T09:39Z",
+   "minutes": 745,
+   "approx": false
+  },
+  {
+   "code": "tfqyj3yyp90g",
+   "title": "External links not unfurling",
+   "impact": "major",
+   "start": "2024-10-25T18:16Z",
+   "end": "2024-10-25T19:24Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "t4bnr756qgrg",
+   "title": "Elevated API Latency",
+   "impact": "minor",
+   "start": "2024-10-23T15:55Z",
+   "end": "2024-10-23T16:20Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "n255zmx3k11k",
+   "title": "Elevated API Latency, multiple endpoints impacted",
+   "impact": "major",
+   "start": "2024-10-16T15:53Z",
+   "end": "2024-10-16T17:49Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "q46p85t15s4t",
+   "title": "Media Proxy instability",
+   "impact": "major",
+   "start": "2024-09-23T17:38Z",
+   "end": "2024-09-23T20:28Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "gt4s3s89018k",
+   "title": "Spurious disconnects from voice servers",
+   "impact": "minor",
+   "start": "2024-09-13T06:45Z",
+   "end": "2024-09-13T23:16Z",
+   "minutes": 991,
+   "approx": false
+  },
+  {
+   "code": "k3k8z3htsmq1",
+   "title": "Voice and Video issues on some servers",
+   "impact": "major",
+   "start": "2024-09-12T16:34Z",
+   "end": "2024-09-12T16:56Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "c79lz37ft8q6",
+   "title": "discord.com marketing site unreachable in some regions",
+   "impact": "minor",
+   "start": "2024-09-06T20:43Z",
+   "end": "2024-09-06T23:32Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "0d2rb60v2gsv",
+   "title": "Issues displaying images from GIF picker",
+   "impact": "minor",
+   "start": "2024-09-06T16:01Z",
+   "end": "2024-09-06T17:04Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "wlf7gks7nb1m",
+   "title": "Increased API Latency",
+   "impact": "minor",
+   "start": "2024-08-27T20:15Z",
+   "end": "2024-08-28T01:11Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "cc5gchpvgyhh",
+   "title": "Issue with Polls Ending Properly",
+   "impact": "minor",
+   "start": "2024-08-16T22:18Z",
+   "end": "2024-08-16T22:37Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "98pg486zr2mm",
+   "title": "Discord marketing site unavailable",
+   "impact": "minor",
+   "start": "2024-08-12T22:58Z",
+   "end": "2024-08-12T23:34Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "779mthsx9zx2",
+   "title": "Issue with session starts",
+   "impact": "major",
+   "start": "2024-07-29T23:10Z",
+   "end": "2024-07-29T23:48Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "nls9yk96p826",
+   "title": "Video attachment thumbnails distorted on mobile",
+   "impact": "minor",
+   "start": "2024-07-17T21:41Z",
+   "end": "2024-07-17T22:29Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "mtjpw0kw39n0",
+   "title": "Issues with Spotify integration",
+   "impact": "minor",
+   "start": "2024-07-17T12:09Z",
+   "end": "2024-07-17T12:54Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "1dznfwp4q812",
+   "title": "New stickers failing to load",
+   "impact": "minor",
+   "start": "2024-07-16T20:35Z",
+   "end": "2024-07-16T21:39Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "9jsfqjk8tc47",
+   "title": "errors starting sessions, sending messages, and other api endpoints",
+   "impact": "critical",
+   "start": "2024-06-12T01:53Z",
+   "end": "2024-06-12T02:18Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "dnl722gtxdkw",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2024-06-11T21:16Z",
+   "end": "2024-06-11T22:48Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "056qg48nzk74",
+   "title": "Voice server issues in sydney",
+   "impact": "major",
+   "start": "2024-05-31T14:47Z",
+   "end": "2024-05-31T15:00Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "2l9rx3lvc6j8",
+   "title": "Issues starting new sessions",
+   "impact": "minor",
+   "start": "2024-05-28T10:14Z",
+   "end": "2024-05-28T11:41Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "4z88xmn4qxxc",
+   "title": "General issues with Discord service availability and API",
+   "impact": "major",
+   "start": "2024-05-03T22:22Z",
+   "end": "2024-05-03T23:16Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "1vlhvhz07l6q",
+   "title": "Bots unable to send messages",
+   "impact": "major",
+   "start": "2024-04-08T20:26Z",
+   "end": "2024-04-08T21:30Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "hk1qfrdr4944",
+   "title": "Issues with deleting guilds",
+   "impact": "major",
+   "start": "2024-03-28T18:54Z",
+   "end": "2024-03-28T20:08Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "j002tth56xzr",
+   "title": "Ongoing voice capacity incident in Brazil voice region",
+   "impact": "major",
+   "start": "2024-03-20T00:19Z",
+   "end": "2024-03-20T00:46Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "v1vvlw7rvt6b",
+   "title": "Media unable to load",
+   "impact": "major",
+   "start": "2024-03-15T16:09Z",
+   "end": "2024-03-15T16:57Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "xhrzjw2bdrlj",
+   "title": "degraded voice quality in rotterdam",
+   "impact": "minor",
+   "start": "2024-03-07T22:27Z",
+   "end": "2024-03-08T01:46Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "qg86chss85f8",
+   "title": "Issue starting sessions, loading guilds",
+   "impact": "minor",
+   "start": "2024-03-05T15:53Z",
+   "end": "2024-03-05T16:27Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "701r5l3ms6fv",
+   "title": "Connectivity and quality issues for some ISPs and voice regions",
+   "impact": "minor",
+   "start": "2024-02-28T01:21Z",
+   "end": "2024-02-28T05:56Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "rq6gkjd91qnj",
+   "title": "Elevated errors adding payment sources",
+   "impact": "major",
+   "start": "2024-02-12T14:48Z",
+   "end": "2024-02-12T18:26Z",
+   "minutes": 218,
+   "approx": false
+  },
+  {
+   "code": "2m51vghvkmw9",
+   "title": "Bot API interactions degraded",
+   "impact": "minor",
+   "start": "2024-02-11T23:16Z",
+   "end": "2024-02-12T00:37Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "r18d823cq6h8",
+   "title": "Elevated API Latency",
+   "impact": "minor",
+   "start": "2024-01-30T21:01Z",
+   "end": "2024-01-30T21:18Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "nj071pkmp8j4",
+   "title": "Elevated error rates for iOS purchases",
+   "impact": "minor",
+   "start": "2024-01-29T18:34Z",
+   "end": "2024-01-29T19:00Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "0603hv8mtk20",
+   "title": "Discord iOS in-app purchase error rates elevated",
+   "impact": "major",
+   "start": "2024-01-27T00:44Z",
+   "end": "2024-01-27T00:53Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "fk1j1k37l9mt",
+   "title": "Media unable to load",
+   "impact": "critical",
+   "start": "2024-01-13T14:18Z",
+   "end": "2024-01-13T16:12Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "yt5kcp8wlch7",
+   "title": "Voice issues in Europe",
+   "impact": "critical",
+   "start": "2023-12-28T21:43Z",
+   "end": "2023-12-29T00:34Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "g1wscdngpyx9",
+   "title": "Degraded and Unavailable Servers",
+   "impact": "major",
+   "start": "2023-12-15T23:47Z",
+   "end": "2023-12-16T02:21Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "8xs1y3krt156",
+   "title": "Elevated API Latency",
+   "impact": "minor",
+   "start": "2023-12-13T13:39Z",
+   "end": "2023-12-13T14:37Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "ftt97ph2523n",
+   "title": "Elevated Clients Crashes and Partial Connection Issue",
+   "impact": "major",
+   "start": "2023-11-16T01:27Z",
+   "end": "2023-11-16T02:25Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "gzt8hgglpf3x",
+   "title": "Errors logging in to Discord",
+   "impact": "minor",
+   "start": "2023-11-10T23:40Z",
+   "end": "2023-11-11T02:01Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "xv4m0q74pbqj",
+   "title": "Voice connection issues in US Central",
+   "impact": "major",
+   "start": "2023-11-10T02:50Z",
+   "end": "2023-11-10T21:10Z",
+   "minutes": 1100,
+   "approx": false
+  },
+  {
+   "code": "gg98mhfdl7t6",
+   "title": "Elevated API Latency and Errors",
+   "impact": "major",
+   "start": "2023-11-07T12:13Z",
+   "end": "2023-11-07T13:20Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "npfvk6918qff",
+   "title": "Elevated errors adding payment sources",
+   "impact": "minor",
+   "start": "2023-11-01T22:56Z",
+   "end": "2023-11-01T23:12Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "r714745zfd9f",
+   "title": "Elevated Push Notifications Errors (Android)",
+   "impact": "minor",
+   "start": "2023-10-31T17:16Z",
+   "end": "2023-10-31T17:49Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "9mnpddv7jtl4",
+   "title": "Discord MacOS Desktop Client Crashing",
+   "impact": "critical",
+   "start": "2023-10-05T17:44Z",
+   "end": "2023-10-05T19:12Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "1jy7cx1bndkg",
+   "title": "Google Play Purchases Broken",
+   "impact": "minor",
+   "start": "2023-10-04T03:47Z",
+   "end": "2023-10-04T04:31Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "5pljbg4lrxh2",
+   "title": "Voice Channel Awaiting Endpoint",
+   "impact": "major",
+   "start": "2023-09-27T22:51Z",
+   "end": "2023-09-27T23:11Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "gl709h62q6xm",
+   "title": "Increased API Errors",
+   "impact": "minor",
+   "start": "2023-09-13T21:46Z",
+   "end": "2023-09-13T22:00Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "ftw4h5yhp31v",
+   "title": "Desktop client update/download failures in some regions",
+   "impact": "minor",
+   "start": "2023-09-13T15:05Z",
+   "end": "2023-09-13T18:48Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "2mp3z17hjt6s",
+   "title": "Apple push timeouts",
+   "impact": "major",
+   "start": "2023-09-13T07:58Z",
+   "end": "2023-09-13T08:08Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "5xr5245wwrcb",
+   "title": "Elevated errors adding payment sources",
+   "impact": "major",
+   "start": "2023-08-24T22:15Z",
+   "end": "2023-08-24T22:18Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "lz6y7k3865n8",
+   "title": "Increased API latency",
+   "impact": "minor",
+   "start": "2023-08-20T19:16Z",
+   "end": "2023-08-20T19:54Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "51ynnr1jwjg8",
+   "title": "Increased API Latency",
+   "impact": "minor",
+   "start": "2023-08-19T15:21Z",
+   "end": "2023-08-19T20:04Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "ybp1q8gw4wsg",
+   "title": "API Errors",
+   "impact": "minor",
+   "start": "2023-08-18T08:35Z",
+   "end": "2023-08-18T09:08Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "grpkp6zm5jrl",
+   "title": "Increased API latency",
+   "impact": "minor",
+   "start": "2023-07-28T01:19Z",
+   "end": "2023-07-28T01:32Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "5lt736f2nmgw",
+   "title": "Guilds Unavailable",
+   "impact": "major",
+   "start": "2023-07-11T22:31Z",
+   "end": "2023-07-11T23:27Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "f57h9xmtgqrw",
+   "title": "Elevated errors adding payment sources",
+   "impact": "minor",
+   "start": "2023-07-11T01:34Z",
+   "end": "2023-07-11T01:39Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "2zb6fq933mhm",
+   "title": "API Service Disruption",
+   "impact": "major",
+   "start": "2023-07-09T08:30Z",
+   "end": "2023-07-09T08:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "078dpkg00wcw",
+   "title": "Login issues for non-MFA users",
+   "impact": "major",
+   "start": "2023-06-20T17:36Z",
+   "end": "2023-06-20T20:34Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "xbmd97zcdj83",
+   "title": "Elevated API error rates and latency",
+   "impact": "major",
+   "start": "2023-06-04T13:14Z",
+   "end": "2023-06-04T16:33Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "5xycpkzntbr2",
+   "title": "Images are not loaded inside embeds",
+   "impact": "minor",
+   "start": "2023-06-01T23:36Z",
+   "end": "2023-06-02T00:06Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "2dfv0c6tfcp3",
+   "title": "Slash Commands in DM not working for sharded bots",
+   "impact": "minor",
+   "start": "2023-05-30T23:00Z",
+   "end": "2023-05-30T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "6xgts6fdwnr7",
+   "title": "Some types of updates not delivered to clients / bots",
+   "impact": "minor",
+   "start": "2023-05-10T04:38Z",
+   "end": "2023-05-10T08:02Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "tjkrqhjsl16p",
+   "title": "Increased API Latency",
+   "impact": "minor",
+   "start": "2023-04-02T19:26Z",
+   "end": "2023-04-02T20:54Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "wf6zdrt1y5r9",
+   "title": "Search indexing falling behind",
+   "impact": "minor",
+   "start": "2023-03-29T18:18Z",
+   "end": "2023-03-29T18:54Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "9b30p7184m8g",
+   "title": "Search Errors in DM/GDMs",
+   "impact": "major",
+   "start": "2023-03-25T18:52Z",
+   "end": "2023-03-26T00:40Z",
+   "minutes": 348,
+   "approx": false
+  },
+  {
+   "code": "p3rcn0qg49zn",
+   "title": "Issues starting Discord sessions",
+   "impact": "minor",
+   "start": "2023-03-06T12:00Z",
+   "end": "2023-03-06T18:46Z",
+   "minutes": 406,
+   "approx": false
+  },
+  {
+   "code": "5h5vb0nwyvc7",
+   "title": "Search Errors",
+   "impact": "minor",
+   "start": "2023-03-02T00:19Z",
+   "end": "2023-03-02T11:48Z",
+   "minutes": 689,
+   "approx": false
+  },
+  {
+   "code": "3hnnd9j68hgv",
+   "title": "Search Errors",
+   "impact": "major",
+   "start": "2023-02-28T23:45Z",
+   "end": "2023-03-01T05:16Z",
+   "minutes": 331,
+   "approx": false
+  },
+  {
+   "code": "3fw24ftffw1z",
+   "title": "Increased error rates when processing PayPal and Venmo payments",
+   "impact": "minor",
+   "start": "2023-02-03T17:38Z",
+   "end": "2023-02-03T18:15Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "x3m2td08j2zr",
+   "title": "Disruption in Message Read statuses",
+   "impact": "minor",
+   "start": "2022-12-18T17:57Z",
+   "end": "2022-12-18T18:10Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "jxhjmrkkcsw8",
+   "title": "Server Web Pages are restricted",
+   "impact": "minor",
+   "start": "2022-12-15T16:44Z",
+   "end": "2022-12-15T19:50Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "7l152w3wd5jd",
+   "title": "Third Party Outage",
+   "impact": "major",
+   "start": "2022-12-15T00:14Z",
+   "end": "2022-12-15T01:20Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "stm3fr0lv4pd",
+   "title": "Elevated error rates and latency",
+   "impact": "minor",
+   "start": "2022-12-14T13:02Z",
+   "end": "2022-12-14T13:14Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "x1b9dnl6qwwx",
+   "title": "Creator Payout accounts in restricted/degraded state",
+   "impact": "minor",
+   "start": "2022-12-11T19:23Z",
+   "end": "2022-12-12T00:06Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "pbh7sg2ds2dd",
+   "title": "API Latency",
+   "impact": "minor",
+   "start": "2022-12-06T22:26Z",
+   "end": "2022-12-06T23:27Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "xr5pph9cg7qp",
+   "title": "Increased API Errors",
+   "impact": "minor",
+   "start": "2022-12-06T14:33Z",
+   "end": "2022-12-06T15:09Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "93ktl3nkp1z4",
+   "title": "Elevated Errors on Updating Guilds",
+   "impact": "minor",
+   "start": "2022-12-06T01:04Z",
+   "end": "2022-12-06T01:22Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "g4sdylljnh9c",
+   "title": "Message and Sessions Availability Degraded",
+   "impact": "major",
+   "start": "2022-12-05T22:24Z",
+   "end": "2022-12-06T01:19Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "d854c6d1h3ps",
+   "title": "Paypal and Venmo payments for Nitro and other products are not functioning",
+   "impact": "major",
+   "start": "2022-12-02T11:13Z",
+   "end": "2022-12-02T17:10Z",
+   "minutes": 357,
+   "approx": false
+  },
+  {
+   "code": "w1fzkqpsjjk9",
+   "title": "Error saving server settings",
+   "impact": "minor",
+   "start": "2022-11-17T00:10Z",
+   "end": "2022-11-17T01:28Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "n7d9dnhgc2hr",
+   "title": "Increased errors in loading guilds",
+   "impact": "minor",
+   "start": "2022-11-14T22:22Z",
+   "end": "2022-11-14T22:36Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "phph2ll1gn7m",
+   "title": "Increased API latency",
+   "impact": "minor",
+   "start": "2022-10-26T21:18Z",
+   "end": "2022-10-26T23:21Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "qy49lzpdls49",
+   "title": "High error rate across API",
+   "impact": "minor",
+   "start": "2022-09-29T16:10Z",
+   "end": "2022-09-29T17:52Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "2mm2d6z4ptdv",
+   "title": "Increased latency loading media attachments",
+   "impact": "minor",
+   "start": "2022-09-24T05:39Z",
+   "end": "2022-09-24T05:58Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "4s0wh61zk9ld",
+   "title": "Elevated media attachment latency",
+   "impact": "minor",
+   "start": "2022-09-21T17:26Z",
+   "end": "2022-09-21T18:56Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "4c6r71rq3vmj",
+   "title": "Media/embeds Not Available",
+   "impact": "minor",
+   "start": "2022-09-15T22:57Z",
+   "end": "2022-09-16T02:22Z",
+   "minutes": 205,
+   "approx": false
+  },
+  {
+   "code": "p0mf6hdctp4x",
+   "title": "Discord API Availability",
+   "impact": "major",
+   "start": "2022-08-10T17:39Z",
+   "end": "2022-08-10T18:27Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "v79f2fd8kfd7",
+   "title": "Message Send Unavailability",
+   "impact": "minor",
+   "start": "2022-08-09T02:16Z",
+   "end": "2022-08-09T02:40Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "sf3pmc708fbw",
+   "title": "Errors with interaction edits, deletes, and followups",
+   "impact": "minor",
+   "start": "2022-07-22T15:01Z",
+   "end": "2022-07-22T16:48Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "b0978tyfv35v",
+   "title": "Increased latency and errors across API",
+   "impact": "major",
+   "start": "2022-07-19T18:27Z",
+   "end": "2022-07-19T22:48Z",
+   "minutes": 261,
+   "approx": false
+  },
+  {
+   "code": "s86zgp2bpw3f",
+   "title": "Increased API Errors",
+   "impact": "minor",
+   "start": "2022-06-22T16:09Z",
+   "end": "2022-06-22T18:17Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "dwgc1t4f56h1",
+   "title": "Increased API latency for a subset of users",
+   "impact": "minor",
+   "start": "2022-06-21T17:44Z",
+   "end": "2022-06-21T21:02Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "cfghw8fhccn5",
+   "title": "Ongoing errors",
+   "impact": "major",
+   "start": "2022-06-09T11:35Z",
+   "end": "2022-06-09T12:21Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "qnf63136d0z5",
+   "title": "Rotterdam voice region offline",
+   "impact": "critical",
+   "start": "2022-06-02T14:16Z",
+   "end": "2022-06-02T16:02Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "t5jbf33037ft",
+   "title": "API errors and latency",
+   "impact": "minor",
+   "start": "2022-05-30T18:59Z",
+   "end": "2022-05-30T20:09Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "yjt5p14klh1v",
+   "title": "Slow and failing API requests",
+   "impact": "minor",
+   "start": "2022-05-11T16:24Z",
+   "end": "2022-05-11T23:42Z",
+   "minutes": 438,
+   "approx": false
+  },
+  {
+   "code": "jf5wbd9hrgyp",
+   "title": "Some user requests failing",
+   "impact": "minor",
+   "start": "2022-04-29T21:10Z",
+   "end": "2022-04-29T22:05Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "zrbh2611vdwk",
+   "title": "Elevated error rates for purchases and subscription renewals",
+   "impact": "major",
+   "start": "2022-04-29T01:58Z",
+   "end": "2022-04-29T02:30Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "4ydgbzm1mghq",
+   "title": "Issues starting new voice calls in Europe & US",
+   "impact": "minor",
+   "start": "2022-04-27T06:11Z",
+   "end": "2022-04-27T07:29Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "spzyl9yb72hj",
+   "title": "Change in channel field causing bots to crash",
+   "impact": "minor",
+   "start": "2022-04-26T02:31Z",
+   "end": "2022-04-26T06:58Z",
+   "minutes": 267,
+   "approx": false
+  },
+  {
+   "code": "bb7fhdhys9rn",
+   "title": "Errors affecting role changes",
+   "impact": "minor",
+   "start": "2022-04-19T23:20Z",
+   "end": "2022-04-20T00:09Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "jkzc5hdgsgqx",
+   "title": "Image Uploads Failing in Some Regions",
+   "impact": "minor",
+   "start": "2022-04-13T19:24Z",
+   "end": "2022-04-13T20:46Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "hf9g6054hg20",
+   "title": "Guild Updates Failing",
+   "impact": "major",
+   "start": "2022-03-21T22:11Z",
+   "end": "2022-03-21T22:40Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "7b4bn5hm1656",
+   "title": "API Latency and Message Send Issues",
+   "impact": "minor",
+   "start": "2022-03-12T08:22Z",
+   "end": "2022-03-12T08:38Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "cjdx9txnrv03",
+   "title": "Increase API Error Rate and Push Error Rate",
+   "impact": "critical",
+   "start": "2022-03-08T17:16Z",
+   "end": "2022-03-08T21:01Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "6gvvz9w7p58k",
+   "title": "Discord server \"unavailable\" spikes",
+   "impact": "minor",
+   "start": "2022-03-05T06:52Z",
+   "end": "2022-03-05T08:05Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "q2zg2chhkjxz",
+   "title": "Increased latency across Discord",
+   "impact": "minor",
+   "start": "2022-03-04T19:55Z",
+   "end": "2022-03-04T23:42Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "qtrlftgt2q1y",
+   "title": "Low message send and API availability",
+   "impact": "major",
+   "start": "2022-03-02T20:11Z",
+   "end": "2022-03-02T20:42Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "b9hppkjmbsz6",
+   "title": "Asynchronous tasks delayed",
+   "impact": "minor",
+   "start": "2022-03-01T23:36Z",
+   "end": "2022-03-01T23:56Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "n4njzfn1mqy0",
+   "title": "Messaging issues",
+   "impact": "minor",
+   "start": "2022-02-15T21:14Z",
+   "end": "2022-02-15T21:37Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "rn7lfvwzvzvh",
+   "title": "General API and session issues",
+   "impact": "major",
+   "start": "2022-02-15T19:25Z",
+   "end": "2022-02-15T19:57Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "pllv57603svq",
+   "title": "API Outage",
+   "impact": "critical",
+   "start": "2022-01-26T19:49Z",
+   "end": "2022-01-26T23:37Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "bcqpwv2cvn06",
+   "title": "Connection and Send Message issues",
+   "impact": "major",
+   "start": "2022-01-26T17:41Z",
+   "end": "2022-01-26T18:21Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "ncgz6tlbl5jb",
+   "title": "Search message indexing behind",
+   "impact": "minor",
+   "start": "2022-01-11T20:00Z",
+   "end": "2022-01-11T22:51Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "7ztcrjdtcx3v",
+   "title": "Search indexing is behind",
+   "impact": "minor",
+   "start": "2022-01-03T22:55Z",
+   "end": "2022-01-04T03:44Z",
+   "minutes": 289,
+   "approx": false
+  },
+  {
+   "code": "vw58d9vkdvh5",
+   "title": "Increased API Latency",
+   "impact": "minor",
+   "start": "2021-12-16T20:27Z",
+   "end": "2021-12-16T20:48Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "f18fd7fggx0g",
+   "title": "Degraded Voice experience in Spain/Portugal",
+   "impact": "minor",
+   "start": "2021-12-04T00:19Z",
+   "end": "2021-12-04T00:55Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "dvvmy5dhjz08",
+   "title": "Some push notifications are being dropped",
+   "impact": "minor",
+   "start": "2021-11-02T16:00Z",
+   "end": "2021-11-02T17:49Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "r50dqsfl0qbj",
+   "title": "Embeds not unfurling. Assorted task-based operations may fail.",
+   "impact": "major",
+   "start": "2021-10-06T16:59Z",
+   "end": "2021-10-06T19:21Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "ms40tjdmrwg3",
+   "title": "Embeds not unfurling",
+   "impact": "minor",
+   "start": "2021-10-05T17:30Z",
+   "end": "2021-10-05T17:53Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "9rmr95d4kz3w",
+   "title": "Elevated messages error rate and latency",
+   "impact": "minor",
+   "start": "2021-09-30T21:39Z",
+   "end": "2021-10-01T00:55Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "g05b4xcpsm6f",
+   "title": "High messages error rate and latency",
+   "impact": "minor",
+   "start": "2021-09-30T15:52Z",
+   "end": "2021-09-30T16:10Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "9z9m6fhchm1n",
+   "title": "Slow message sends and failed API requests",
+   "impact": "major",
+   "start": "2021-09-15T17:33Z",
+   "end": "2021-09-15T18:37Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "mymbx5gvln0p",
+   "title": "Ongoing intermittent issues with message sends",
+   "impact": "critical",
+   "start": "2021-09-01T06:21Z",
+   "end": "2021-09-01T07:45Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "bwbvt12rc401",
+   "title": "Voice server issues in Europe",
+   "impact": "minor",
+   "start": "2021-08-26T10:30Z",
+   "end": "2021-08-26T12:47Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "cczcmw7wpxcb",
+   "title": "Increase API Latency",
+   "impact": "minor",
+   "start": "2021-08-11T00:29Z",
+   "end": "2021-08-11T02:25Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "1hk153xzvdyq",
+   "title": "Problems logging in and sending messages",
+   "impact": "minor",
+   "start": "2021-08-06T14:49Z",
+   "end": "2021-08-06T16:02Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "v8mkpyfyyw83",
+   "title": "Direct Messages possible degradation",
+   "impact": "minor",
+   "start": "2021-07-12T23:33Z",
+   "end": "2021-07-13T00:22Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "wwg1bsmyvyy3",
+   "title": "High API error rate and latency",
+   "impact": "major",
+   "start": "2021-07-11T22:33Z",
+   "end": "2021-07-11T23:09Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "wfbt39xmfys9",
+   "title": "Connection issues in US East",
+   "impact": "major",
+   "start": "2021-06-11T16:37Z",
+   "end": "2021-06-11T17:17Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "7v4lx19b6qc9",
+   "title": "Connection issues in ORD",
+   "impact": "major",
+   "start": "2021-06-11T16:17Z",
+   "end": "2021-06-11T16:25Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "p6j1tdxyqt2c",
+   "title": "We're currently experiencing difficulty with processing payments/bot verification due to increased volume",
+   "impact": "minor",
+   "start": "2021-06-10T18:30Z",
+   "end": "2021-06-10T19:18Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "g4d8qp9blcpk",
+   "title": "Delay in indexing messages in search",
+   "impact": "minor",
+   "start": "2021-06-10T01:49Z",
+   "end": "2021-06-10T05:06Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "7zw5gn9hvh31",
+   "title": "Problems logging in to Discord",
+   "impact": "minor",
+   "start": "2021-06-04T15:21Z",
+   "end": "2021-06-04T15:56Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "b0901298pw6h",
+   "title": "Problems with messages",
+   "impact": "major",
+   "start": "2021-06-02T21:39Z",
+   "end": "2021-06-02T22:07Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "sdqlyt2zcwdt",
+   "title": "Problems logging in to Discord",
+   "impact": "major",
+   "start": "2021-06-02T21:01Z",
+   "end": "2021-06-02T21:57Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "h22r6d1ch9cl",
+   "title": "Connection issues in US East",
+   "impact": "major",
+   "start": "2021-06-02T17:52Z",
+   "end": "2021-06-02T20:43Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "f3kp7myv4r66",
+   "title": "Push Notifications Delayed or Missing",
+   "impact": "major",
+   "start": "2021-05-16T19:09Z",
+   "end": "2021-05-16T19:28Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "45s17tdfsdtn",
+   "title": "Issues connecting to Discord",
+   "impact": "critical",
+   "start": "2021-05-07T23:58Z",
+   "end": "2021-05-08T00:15Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "dx46xxt9h18v",
+   "title": "Large guilds intermittently unavailable.",
+   "impact": "major",
+   "start": "2021-05-04T02:36Z",
+   "end": "2021-05-04T03:15Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "f65q1bj5qp4h",
+   "title": "Issues connecting to Discord",
+   "impact": "critical",
+   "start": "2021-05-03T23:16Z",
+   "end": "2021-05-03T23:29Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "gl4j21rcfq3d",
+   "title": "Servers Unavailable",
+   "impact": "minor",
+   "start": "2021-04-20T23:18Z",
+   "end": "2021-04-21T00:09Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "9xqgmrmd3rmn",
+   "title": "User Reactions not returning",
+   "impact": "minor",
+   "start": "2021-03-30T05:06Z",
+   "end": "2021-03-30T07:00Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "2bgqhrd1bzfp",
+   "title": "Apple push notifications dropped",
+   "impact": "major",
+   "start": "2021-03-29T17:34Z",
+   "end": "2021-03-29T17:38Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "nqzlv4gllhk0",
+   "title": "Increase Webhook Error Rates",
+   "impact": "minor",
+   "start": "2021-03-26T23:00Z",
+   "end": "2021-03-27T02:07Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "h26j21cxxhfr",
+   "title": "Voice servers down in us-east",
+   "impact": "minor",
+   "start": "2021-03-24T02:37Z",
+   "end": "2021-03-24T03:34Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "33dpw57cjh14",
+   "title": "Voice Server Outage in us-east",
+   "impact": "critical",
+   "start": "2021-03-24T00:24Z",
+   "end": "2021-03-24T01:25Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "qb2s362xt1zx",
+   "title": "Potential Upstream Internet Connection Issues",
+   "impact": "minor",
+   "start": "2021-03-23T23:31Z",
+   "end": "2021-03-24T01:25Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "8ssy1lbpm7nr",
+   "title": "Delay in indexing messages and elevated error rate in search",
+   "impact": "minor",
+   "start": "2021-03-10T21:34Z",
+   "end": "2021-03-10T21:52Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "f4qycwqksb57",
+   "title": "Android push notifications getting dropped",
+   "impact": "major",
+   "start": "2021-03-09T05:59Z",
+   "end": "2021-03-09T06:23Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "ls953q6yk8wb",
+   "title": "Problems loading Discord and elevated API error rate",
+   "impact": "minor",
+   "start": "2021-02-26T01:31Z",
+   "end": "2021-02-26T02:15Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "gmp1qtx9y3fk",
+   "title": "Potential Upstream Internet Connection Issues",
+   "impact": "minor",
+   "start": "2021-02-19T03:29Z",
+   "end": "2021-02-19T03:45Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "08pfsnqs87cv",
+   "title": "Elevated API errors and latency",
+   "impact": "minor",
+   "start": "2021-02-17T18:14Z",
+   "end": "2021-02-17T19:46Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "gg83vgqrhqxz",
+   "title": "send message errors for a small percentage of channels",
+   "impact": "major",
+   "start": "2021-02-17T14:34Z",
+   "end": "2021-02-17T14:34Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7szyy9whzj9c",
+   "title": "Some media is failing to unfurl",
+   "impact": "minor",
+   "start": "2021-02-13T01:13Z",
+   "end": "2021-02-13T01:53Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "dg51sh61wb44",
+   "title": "Increased API errors and latency",
+   "impact": "minor",
+   "start": "2021-02-10T04:09Z",
+   "end": "2021-02-10T04:17Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "pkcg94j967dr",
+   "title": "Message Embeds Degraded",
+   "impact": "minor",
+   "start": "2021-02-03T20:19Z",
+   "end": "2021-02-03T20:51Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "4ylv6l1g10v6",
+   "title": "Increased API Latency and Slow Message Sends",
+   "impact": "minor",
+   "start": "2021-02-02T01:08Z",
+   "end": "2021-02-02T01:42Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "4zvmkt914hqn",
+   "title": "Connectivity issues in Europe voice region",
+   "impact": "minor",
+   "start": "2021-01-28T22:31Z",
+   "end": "2021-01-29T00:12Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "x1m9v876txlx",
+   "title": "Sporadic problems with messages",
+   "impact": "major",
+   "start": "2021-01-25T18:33Z",
+   "end": "2021-01-25T22:07Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "m6gvqlw89ntj",
+   "title": "Sporadic Degradation of Message Sending",
+   "impact": "minor",
+   "start": "2021-01-25T05:27Z",
+   "end": "2021-01-25T07:55Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "js328xs6yhnm",
+   "title": "Increased API Error Rate",
+   "impact": "minor",
+   "start": "2021-01-21T03:26Z",
+   "end": "2021-01-21T03:44Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "bb24hmznr0n1",
+   "title": "Increased API latency",
+   "impact": "minor",
+   "start": "2021-01-20T21:22Z",
+   "end": "2021-01-20T23:59Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "4bhmnznzh9cl",
+   "title": "Slow API and failing messages",
+   "impact": "major",
+   "start": "2021-01-19T18:35Z",
+   "end": "2021-01-19T20:06Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "tvvngcv1k3t6",
+   "title": "Some Mobile Push Notifications are currently failing",
+   "impact": "major",
+   "start": "2021-01-18T05:38Z",
+   "end": "2021-01-18T05:53Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "w8cmytzlz430",
+   "title": "Slow Message Sends",
+   "impact": "minor",
+   "start": "2021-01-07T01:04Z",
+   "end": "2021-01-07T01:34Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "4mqnr3zkzx05",
+   "title": "Elevated API Latency",
+   "impact": "minor",
+   "start": "2020-12-19T18:09Z",
+   "end": "2020-12-19T18:21Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "9hcyj1v9qft9",
+   "title": "Elevated Errors Across the Platform",
+   "impact": "minor",
+   "start": "2020-12-14T12:33Z",
+   "end": "2020-12-14T15:11Z",
+   "minutes": 158,
+   "approx": false
+  },
+  {
+   "code": "9p6scj99c6fj",
+   "title": "Slow Message Sends",
+   "impact": "major",
+   "start": "2020-12-04T09:58Z",
+   "end": "2020-12-04T10:33Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "h22zw3cshbz7",
+   "title": "High API error rates and slow message sends",
+   "impact": "minor",
+   "start": "2020-12-03T18:13Z",
+   "end": "2020-12-03T18:59Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "xx5y4gmvqrkd",
+   "title": "Reduced push notification volume",
+   "impact": "minor",
+   "start": "2020-11-30T20:32Z",
+   "end": "2020-11-30T20:57Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "21b3s0pvbszf",
+   "title": "Elevated Reports of Connection Issues in parts of Europe",
+   "impact": "minor",
+   "start": "2020-11-27T22:10Z",
+   "end": "2020-11-28T00:02Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "1j6ttn9rq365",
+   "title": "Embeds Failing",
+   "impact": "major",
+   "start": "2020-11-18T19:07Z",
+   "end": "2020-11-18T23:36Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "7q5czpsr1n0d",
+   "title": "Image embeds not loading",
+   "impact": "minor",
+   "start": "2020-11-13T03:58Z",
+   "end": "2020-11-13T04:09Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "b6r3pryfrb7t",
+   "title": "Search indexing degradation",
+   "impact": "major",
+   "start": "2020-11-11T04:51Z",
+   "end": "2020-11-11T09:39Z",
+   "minutes": 288,
+   "approx": false
+  },
+  {
+   "code": "50cx6qf66k8d",
+   "title": "Issue with External Media Embed",
+   "impact": "critical",
+   "start": "2020-11-10T18:12Z",
+   "end": "2020-11-10T18:59Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "y0sbjf9tmsgd",
+   "title": "External Media Proxying",
+   "impact": "minor",
+   "start": "2020-11-06T23:51Z",
+   "end": "2020-11-07T00:14Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "h8sx000r0hrx",
+   "title": "latency loading servers",
+   "impact": "minor",
+   "start": "2020-10-27T12:02Z",
+   "end": "2020-10-27T12:49Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "65bmhj6ckf45",
+   "title": "Push notifications are not being sent",
+   "impact": "critical",
+   "start": "2020-10-26T19:14Z",
+   "end": "2020-10-26T19:29Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "ddckpggb1wjt",
+   "title": "Elevated Rates of Voice Disconnect in Europe",
+   "impact": "minor",
+   "start": "2020-10-22T08:38Z",
+   "end": "2020-10-22T10:09Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "8ymn209kf2bw",
+   "title": "Search Degraded",
+   "impact": "major",
+   "start": "2020-10-16T16:50Z",
+   "end": "2020-10-16T19:31Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "tkqzjkx555pc",
+   "title": "Increased API Error Rates / Message Send Delays",
+   "impact": "major",
+   "start": "2020-10-16T16:39Z",
+   "end": "2020-10-16T20:02Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "yh6z8rjm4xvm",
+   "title": "Regression in Webhook API",
+   "impact": "minor",
+   "start": "2020-10-14T22:20Z",
+   "end": "2020-10-14T23:33Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "w2058z52q8mp",
+   "title": "Investigating Issues with Push and DMs",
+   "impact": "minor",
+   "start": "2020-10-13T21:45Z",
+   "end": "2020-10-13T22:00Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "f6df96b54dnz",
+   "title": "message send latency and message fetch latency",
+   "impact": "minor",
+   "start": "2020-10-13T17:43Z",
+   "end": "2020-10-13T18:06Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "jtsgtn2wp8q8",
+   "title": "Bots In Large Servers - No Events.",
+   "impact": "major",
+   "start": "2020-10-11T11:07Z",
+   "end": "2020-10-11T12:09Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "jf1vbszgk8b1",
+   "title": "Slow Image Loads",
+   "impact": "minor",
+   "start": "2020-09-17T17:38Z",
+   "end": "2020-09-17T23:05Z",
+   "minutes": 327,
+   "approx": false
+  },
+  {
+   "code": "kn9yb9lmrtzx",
+   "title": "Sporadic Latency in Sending Messages",
+   "impact": "minor",
+   "start": "2020-09-08T17:23Z",
+   "end": "2020-09-08T23:41Z",
+   "minutes": 378,
+   "approx": false
+  },
+  {
+   "code": "ww1403twnxdw",
+   "title": "API errors and latency in sending and fetching messages",
+   "impact": "major",
+   "start": "2020-09-07T19:52Z",
+   "end": "2020-09-07T21:11Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "nhlygqxytth8",
+   "title": "elevated API errors and latency",
+   "impact": "major",
+   "start": "2020-09-07T16:02Z",
+   "end": "2020-09-07T16:09Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "69h3f4yt0z3l",
+   "title": "API Errors and Latency",
+   "impact": "minor",
+   "start": "2020-09-03T19:40Z",
+   "end": "2020-09-03T20:32Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "85dq181fqsrq",
+   "title": "Images/Embeds Not Loading",
+   "impact": "critical",
+   "start": "2020-09-01T15:42Z",
+   "end": "2020-09-01T17:15Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "ffs2n2ns7n45",
+   "title": "Slow Messages Sends",
+   "impact": "minor",
+   "start": "2020-08-20T21:20Z",
+   "end": "2020-08-20T23:44Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "50g7ln3w6b1x",
+   "title": "Connection Issues in US Central",
+   "impact": "major",
+   "start": "2020-08-17T22:19Z",
+   "end": "2020-08-17T23:44Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "ylnlc42p0ysw",
+   "title": "Connection Issues in Northeast US",
+   "impact": "major",
+   "start": "2020-08-12T02:03Z",
+   "end": "2020-08-12T05:19Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "0h1sl2bz0f3x",
+   "title": "Elevated Latency and Issues Creating Invites",
+   "impact": "minor",
+   "start": "2020-08-08T05:53Z",
+   "end": "2020-08-08T06:30Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "f1k5dzts736c",
+   "title": "Cloudflare outage",
+   "impact": "critical",
+   "start": "2020-07-17T21:31Z",
+   "end": "2020-07-17T22:42Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "0kxsn02vbzsf",
+   "title": "Slowness and failure sending messages",
+   "impact": "major",
+   "start": "2020-07-02T19:20Z",
+   "end": "2020-07-02T19:40Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "vt51gx49vyhp",
+   "title": "Latency leading to Discord slowness and failed messages",
+   "impact": "major",
+   "start": "2020-06-18T04:42Z",
+   "end": "2020-06-18T05:18Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "vmncthl9kp8g",
+   "title": "Issues connecting, sending messages, joining voice, etc",
+   "impact": "major",
+   "start": "2020-05-21T00:10Z",
+   "end": "2020-05-21T00:42Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "01mpgfvv9htg",
+   "title": "Some push notifications are not being delivered to Android devices",
+   "impact": "major",
+   "start": "2020-05-11T18:32Z",
+   "end": "2020-05-11T21:21Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "4rzccyktzsmh",
+   "title": "Push notifications not being sent",
+   "impact": "major",
+   "start": "2020-05-01T00:42Z",
+   "end": "2020-05-01T01:52Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "dxvs4hns61y5",
+   "title": "Messaging Outage",
+   "impact": "major",
+   "start": "2020-05-01T00:03Z",
+   "end": "2020-05-01T00:12Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "9q8z43q7grnf",
+   "title": "Payments Outage",
+   "impact": "major",
+   "start": "2020-04-30T20:06Z",
+   "end": "2020-04-30T21:56Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "hgw14916kjhn",
+   "title": "Increased Latency for Image Loading",
+   "impact": "minor",
+   "start": "2020-04-30T17:15Z",
+   "end": "2020-04-30T17:41Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "r9gkjfv9m2n9",
+   "title": "message sends and connects impacted",
+   "impact": "critical",
+   "start": "2020-04-25T15:18Z",
+   "end": "2020-04-25T15:26Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "2j8kg8fpzrpk",
+   "title": "Presences Cluster Maintenance",
+   "impact": "minor",
+   "start": "2020-04-15T04:43Z",
+   "end": "2020-04-15T05:04Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "973dl05s81jm",
+   "title": "Stuck on Connecting",
+   "impact": "minor",
+   "start": "2020-04-14T00:32Z",
+   "end": "2020-04-14T01:10Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "8rd547z46yt5",
+   "title": "High API / Messaging Latency",
+   "impact": "major",
+   "start": "2020-03-30T22:41Z",
+   "end": "2020-03-31T01:09Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "jnv270v5lxvw",
+   "title": "Users unable to connect",
+   "impact": "critical",
+   "start": "2020-03-23T18:42Z",
+   "end": "2020-03-23T19:04Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "s82jt2jrdff5",
+   "title": "Long connection times for Brazil voice servers",
+   "impact": "minor",
+   "start": "2020-03-21T02:56Z",
+   "end": "2020-03-21T03:16Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "z6pz1cjtg1hd",
+   "title": "API Errors and Latency",
+   "impact": "minor",
+   "start": "2020-03-20T20:00Z",
+   "end": "2020-03-20T20:45Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "62gt9cgjwdgf",
+   "title": "Server Outages and Increased API Errors",
+   "impact": "major",
+   "start": "2020-03-16T21:24Z",
+   "end": "2020-03-16T22:32Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "8lqdtgs99vbs",
+   "title": "Root site availability",
+   "impact": "critical",
+   "start": "2020-03-04T18:14Z",
+   "end": "2020-03-04T18:45Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "s3d95f9ffw51",
+   "title": "Elevated API Error Rates",
+   "impact": "minor",
+   "start": "2020-02-21T00:06Z",
+   "end": "2020-02-21T00:54Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "87fx3r91zt46",
+   "title": "API errors and latency",
+   "impact": "major",
+   "start": "2020-02-18T23:31Z",
+   "end": "2020-02-19T00:25Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "l8h1w0xbz669",
+   "title": "Elevated Connection Issues",
+   "impact": "major",
+   "start": "2020-02-10T22:56Z",
+   "end": "2020-02-10T23:38Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "4ckxc1yczk3m",
+   "title": "Lowered Voice Server Availability in USA",
+   "impact": "major",
+   "start": "2020-02-05T06:40Z",
+   "end": "2020-02-05T07:08Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "z77b1wc9jbsm",
+   "title": "Image Previews are Loading Slowly",
+   "impact": "minor",
+   "start": "2020-01-31T23:52Z",
+   "end": "2020-02-01T00:21Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "ffqswkyxrn5l",
+   "title": "Image Previews are Loading Slowly",
+   "impact": "major",
+   "start": "2020-01-31T23:19Z",
+   "end": "2020-01-31T23:43Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "6q0hnggt4xdk",
+   "title": "General slowness and small rate of errors",
+   "impact": "minor",
+   "start": "2020-01-29T18:45Z",
+   "end": "2020-01-29T22:10Z",
+   "minutes": 205,
+   "approx": false
+  },
+  {
+   "code": "ww6vdyy6jtrp",
+   "title": "General slowness and small rate of errors",
+   "impact": "minor",
+   "start": "2020-01-28T20:30Z",
+   "end": "2020-01-28T20:42Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "vdylychy57qg",
+   "title": "API latency",
+   "impact": "minor",
+   "start": "2020-01-19T21:03Z",
+   "end": "2020-01-19T21:34Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "55sq896mh1vr",
+   "title": "Connection and message send issues",
+   "impact": "major",
+   "start": "2020-01-14T01:12Z",
+   "end": "2020-01-14T01:25Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "wv11ztzstchc",
+   "title": "guild messages and guild service disruption",
+   "impact": "minor",
+   "start": "2020-01-02T22:29Z",
+   "end": "2020-01-02T22:54Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "5hzp5577dgfy",
+   "title": "Experiencing Disruption with DMs",
+   "impact": "minor",
+   "start": "2019-12-29T21:40Z",
+   "end": "2019-12-29T22:06Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "vhqg2zvx9chb",
+   "title": "DMs and message sends impacted",
+   "impact": "minor",
+   "start": "2019-12-22T07:31Z",
+   "end": "2019-12-22T08:35Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "v37l730p1dc2",
+   "title": "Experience Disruption with DMs",
+   "impact": "minor",
+   "start": "2019-12-20T18:13Z",
+   "end": "2019-12-20T19:09Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "qp5gcbr76985",
+   "title": "Elevated Latency / API Errors",
+   "impact": "minor",
+   "start": "2019-12-19T02:10Z",
+   "end": "2019-12-19T02:25Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "4dyhrgw3njyy",
+   "title": "elevated API errors and latency",
+   "impact": "minor",
+   "start": "2019-12-17T21:41Z",
+   "end": "2019-12-17T21:59Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "01tts8x5ymhd",
+   "title": "Issues connecting and sending messages",
+   "impact": "major",
+   "start": "2019-12-15T18:18Z",
+   "end": "2019-12-15T19:08Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "qgt8wkc2x24c",
+   "title": "Intermittent Connection Errors / Elevated Latency",
+   "impact": "minor",
+   "start": "2019-12-13T20:27Z",
+   "end": "2019-12-14T01:31Z",
+   "minutes": 304,
+   "approx": false
+  },
+  {
+   "code": "j4tqwdq910nb",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2019-12-08T13:03Z",
+   "end": "2019-12-08T15:43Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "vs0q8cvycg46",
+   "title": "API Errors / Latency",
+   "impact": "major",
+   "start": "2019-12-07T18:22Z",
+   "end": "2019-12-07T22:35Z",
+   "minutes": 253,
+   "approx": false
+  },
+  {
+   "code": "10w5hzfrp7cr",
+   "title": "API Errors / Latency",
+   "impact": "critical",
+   "start": "2019-11-23T23:18Z",
+   "end": "2019-11-23T23:40Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "81tpfy8h5x65",
+   "title": "Degraded Direct Message Availability",
+   "impact": "minor",
+   "start": "2019-11-12T03:01Z",
+   "end": "2019-11-12T03:33Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "8hktpccs950q",
+   "title": "Elevated API Errors",
+   "impact": "major",
+   "start": "2019-11-11T10:57Z",
+   "end": "2019-11-11T12:13Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "v54zvjjwx189",
+   "title": "Degraded API",
+   "impact": "major",
+   "start": "2019-10-19T13:36Z",
+   "end": "2019-10-19T13:59Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "gtvzqy8b2plz",
+   "title": "Elevated Error Rate Connecting and Sending Messages",
+   "impact": "major",
+   "start": "2019-09-28T17:12Z",
+   "end": "2019-09-28T18:46Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "hpdyc5qw8zfq",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2019-09-27T00:46Z",
+   "end": "2019-09-27T00:56Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "5w0cq5l8f8xc",
+   "title": "Elevated Errors when Sending Direct Messages",
+   "impact": "minor",
+   "start": "2019-08-20T06:33Z",
+   "end": "2019-08-20T07:03Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "93thrbvlfwrr",
+   "title": "Cloudflare Outage",
+   "impact": "major",
+   "start": "2019-07-02T14:17Z",
+   "end": "2019-07-02T15:35Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "cbfsnb034hx4",
+   "title": "Elevated API Errors and Latency",
+   "impact": "minor",
+   "start": "2019-05-31T17:30Z",
+   "end": "2019-05-31T23:02Z",
+   "minutes": 332,
+   "approx": false
+  },
+  {
+   "code": "j13tlh8g4hkq",
+   "title": "Increased Error Rate and Latency for API",
+   "impact": "minor",
+   "start": "2019-02-12T20:41Z",
+   "end": "2019-02-13T01:11Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "cg7y5gbl80pg",
+   "title": "Users unable to connect to Discord.",
+   "impact": "critical",
+   "start": "2019-01-12T18:49Z",
+   "end": "2019-01-12T21:08Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "pk3xzk54p7ch",
+   "title": "Connection Issues / API Latency",
+   "impact": "major",
+   "start": "2019-01-09T20:01Z",
+   "end": "2019-01-09T20:48Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "gmf185nk4ttm",
+   "title": "Regional Connection Issue",
+   "impact": "major",
+   "start": "2018-12-31T08:52Z",
+   "end": "2018-12-31T08:58Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "lrrd168glk11",
+   "title": "Sending Messages Degraded",
+   "impact": "minor",
+   "start": "2018-12-29T14:54Z",
+   "end": "2018-12-29T15:16Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "fhmw9xp2f326",
+   "title": "Increased API Latency & Failed Message Sends",
+   "impact": "major",
+   "start": "2018-12-04T18:42Z",
+   "end": "2018-12-04T19:41Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "sz116hqvqj6s",
+   "title": "Connection Issues",
+   "impact": "major",
+   "start": "2018-12-03T17:09Z",
+   "end": "2018-12-03T17:58Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "nsc2bnb6tpj9",
+   "title": "Increased API Latency & Failed Message Sends",
+   "impact": "minor",
+   "start": "2018-10-04T18:28Z",
+   "end": "2018-10-04T18:35Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "r2q2pr6fjr0j",
+   "title": "DMs / Friends List Issues",
+   "impact": "minor",
+   "start": "2018-09-28T23:07Z",
+   "end": "2018-09-28T23:16Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "5dp7vj37y02z",
+   "title": "Connection Issues",
+   "impact": "major",
+   "start": "2018-09-28T22:07Z",
+   "end": "2018-09-28T22:20Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "2qf09g3zgbz5",
+   "title": "API Latency / Connection Issues",
+   "impact": "major",
+   "start": "2018-08-12T14:28Z",
+   "end": "2018-08-12T15:20Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "7f1sz45wyrdr",
+   "title": "Service Outage",
+   "impact": "major",
+   "start": "2018-08-10T02:06Z",
+   "end": "2018-08-10T05:41Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "624vf01bm5yv",
+   "title": "Issues connecting/loading",
+   "impact": "critical",
+   "start": "2018-07-17T19:18Z",
+   "end": "2018-07-17T21:08Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "rkj7rx8f4865",
+   "title": "Connection and Latency issues",
+   "impact": "major",
+   "start": "2018-07-12T18:15Z",
+   "end": "2018-07-12T21:27Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "qqrll9syj0vc",
+   "title": "Issues Connecting / Sending Messages",
+   "impact": "major",
+   "start": "2018-07-11T14:03Z",
+   "end": "2018-07-11T14:20Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "b93yk5w986ry",
+   "title": "Friends Lists out of Sync",
+   "impact": "minor",
+   "start": "2018-05-16T07:31Z",
+   "end": "2018-05-16T07:47Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "8ny23zc6bvpy",
+   "title": "Connection / Message Issues",
+   "impact": "minor",
+   "start": "2017-12-21T00:00Z",
+   "end": "2017-12-21T01:43Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "mpzkz7m4fzpt",
+   "title": "Major Outage",
+   "impact": "major",
+   "start": "2017-11-18T19:42Z",
+   "end": "2017-11-19T20:38Z",
+   "minutes": 1496,
+   "approx": false
+  },
+  {
+   "code": "xth8xthnv31q",
+   "title": "Major Outage",
+   "impact": "major",
+   "start": "2017-11-17T22:31Z",
+   "end": "2017-11-18T09:14Z",
+   "minutes": 643,
+   "approx": false
+  },
+  {
+   "code": "nvlyxs89g5l4",
+   "title": "Connection Issues",
+   "impact": "major",
+   "start": "2017-11-17T22:14Z",
+   "end": "2017-11-17T23:14Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "8jl04tsl9d3h",
+   "title": "Unavailable Guilds",
+   "impact": "minor",
+   "start": "2017-11-17T00:21Z",
+   "end": "2017-11-17T01:09Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "dymd4ctbtlcb",
+   "title": "Direct Messages Not Sending",
+   "impact": "minor",
+   "start": "2017-11-12T19:41Z",
+   "end": "2017-11-12T19:47Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "qk9cdgnqnhcn",
+   "title": "Unavailable Guilds & Connection Issues",
+   "impact": "major",
+   "start": "2017-10-13T22:54Z",
+   "end": "2017-10-14T00:30Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "f02gcs49zpz6",
+   "title": "High API Latency",
+   "impact": "minor",
+   "start": "2017-09-29T13:28Z",
+   "end": "2017-09-29T15:30Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "3n4tfvh4tlk0",
+   "title": "Message Sending/Loading Latency and Failures",
+   "impact": "minor",
+   "start": "2017-07-21T04:36Z",
+   "end": "2017-07-21T05:07Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "5wxm1x4q2b12",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-06-22T19:58Z",
+   "end": "2017-06-23T01:59Z",
+   "minutes": 361,
+   "approx": false
+  },
+  {
+   "code": "4xb7y2hrlp8v",
+   "title": "Major routing issues on the Internet",
+   "impact": "minor",
+   "start": "2017-05-02T15:32Z",
+   "end": "2017-05-02T16:11Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "dj3l6lw926kl",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-03-20T18:51Z",
+   "end": "2017-03-20T23:54Z",
+   "minutes": 303,
+   "approx": false
+  },
+  {
+   "code": "7pvb93mcl165",
+   "title": "Connectivity Issues",
+   "impact": "major",
+   "start": "2017-03-17T17:48Z",
+   "end": "2017-03-17T19:11Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "93kyyctg0wf3",
+   "title": "Messages Repeating",
+   "impact": "minor",
+   "start": "2017-01-06T12:32Z",
+   "end": "2017-01-06T13:25Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "k8kxnpn4pd1x",
+   "title": "API Latency",
+   "impact": "minor",
+   "start": "2017-01-04T21:17Z",
+   "end": "2017-01-05T03:41Z",
+   "minutes": 384,
+   "approx": false
+  },
+  {
+   "code": "hvy49rzjnfcr",
+   "title": "API Latency",
+   "impact": "minor",
+   "start": "2016-12-23T00:01Z",
+   "end": "2016-12-23T03:18Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "c06k13b3qjdh",
+   "title": "We're getting reports that some people are unable to connect.",
+   "impact": "minor",
+   "start": "2016-10-14T03:53Z",
+   "end": "2016-10-14T03:58Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "rhvp2tn7g0zc",
+   "title": "502 Errors - API Unavailability",
+   "impact": "critical",
+   "start": "2016-10-13T23:04Z",
+   "end": "2016-10-14T01:01Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "ss950h2r6w8r",
+   "title": "Brazil - Connectivity Issues.",
+   "impact": "minor",
+   "start": "2016-09-30T21:06Z",
+   "end": "2016-09-30T21:21Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "9r8fqf7z5c6r",
+   "title": "Guilds Unavailable",
+   "impact": "minor",
+   "start": "2016-09-24T09:42Z",
+   "end": "2016-09-24T10:26Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "17zyg7398yj4",
+   "title": "Connectivity Issues/Unavailable Guilds",
+   "impact": "major",
+   "start": "2016-09-23T09:33Z",
+   "end": "2016-09-23T11:11Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "gxbxvhsxthgq",
+   "title": "Packet loss in US East for Comcast customers",
+   "impact": "minor",
+   "start": "2016-08-21T23:08Z",
+   "end": "2016-08-22T00:00Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "yvkhyxs5bqlk",
+   "title": "Voice Server Performance Issues - EU Regions",
+   "impact": "minor",
+   "start": "2016-08-21T20:40Z",
+   "end": "2016-08-21T23:05Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "sddyvl0mkkz5",
+   "title": "Messages not loading/sending",
+   "impact": "minor",
+   "start": "2016-08-10T08:20Z",
+   "end": "2016-08-10T09:51Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "3gr99wmv6c77",
+   "title": "Failed message sends",
+   "impact": "minor",
+   "start": "2016-08-08T17:40Z",
+   "end": "2016-08-08T22:57Z",
+   "minutes": 317,
+   "approx": false
+  },
+  {
+   "code": "13z2pklz3074",
+   "title": "A wild connectivity issue has appeared.",
+   "impact": "major",
+   "start": "2016-08-01T16:42Z",
+   "end": "2016-08-01T17:35Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "793fyl1yy0mg",
+   "title": "Connectivity Issues to Discord",
+   "impact": "minor",
+   "start": "2016-07-31T16:59Z",
+   "end": "2016-07-31T18:18Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "wkvbt90czfvk",
+   "title": "API Issues",
+   "impact": "minor",
+   "start": "2016-07-10T21:46Z",
+   "end": "2016-07-10T21:54Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "j09308nq8zjf",
+   "title": "We're looking into slow API response times.",
+   "impact": "minor",
+   "start": "2016-07-09T00:22Z",
+   "end": "2016-07-09T00:43Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "cf06b31b045v",
+   "title": "US-East - Disconnection Issues",
+   "impact": "minor",
+   "start": "2016-06-29T08:04Z",
+   "end": "2016-06-29T09:51Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "qxllnjf3cbzb",
+   "title": "US-East - Disconnection Issues",
+   "impact": "minor",
+   "start": "2016-06-29T03:25Z",
+   "end": "2016-06-29T05:51Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "hhywp4q23bvc",
+   "title": "US-East - Disconnection Issues",
+   "impact": "minor",
+   "start": "2016-06-29T03:08Z",
+   "end": "2016-06-29T03:22Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "vl8kn7cchp0h",
+   "title": "Degraded Performance - US East & US West",
+   "impact": "minor",
+   "start": "2016-06-26T21:12Z",
+   "end": "2016-06-26T22:00Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "jxgbn76n0qs2",
+   "title": "Connectivity Issues to Discord",
+   "impact": "minor",
+   "start": "2016-06-11T11:14Z",
+   "end": "2016-06-11T12:05Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "tq066sclvmf5",
+   "title": "EU Regions - Degraded Performance",
+   "impact": "minor",
+   "start": "2016-06-07T00:18Z",
+   "end": "2016-06-07T02:45Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "ghptwt738bcd",
+   "title": "Major API Outage",
+   "impact": "major",
+   "start": "2016-06-01T21:43Z",
+   "end": "2016-06-02T00:09Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "f6xzvp0dksz5",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2016-05-24T06:51Z",
+   "end": "2016-05-24T07:42Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "rjpc26qd0gcc",
+   "title": "Unavailable Servers",
+   "impact": "minor",
+   "start": "2016-05-17T21:23Z",
+   "end": "2016-05-17T23:25Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "9q7tdvgqkppf",
+   "title": "Limited Connection Issues",
+   "impact": "minor",
+   "start": "2016-05-17T18:56Z",
+   "end": "2016-05-17T23:26Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "vkybkkjbwttg",
+   "title": "US Central Degraded Performance",
+   "impact": "minor",
+   "start": "2016-05-07T02:04Z",
+   "end": "2016-05-07T05:01Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "l4csk8mr3k5z",
+   "title": "A Broken Link",
+   "impact": "minor",
+   "start": "2016-05-06T07:01Z",
+   "end": "2016-05-06T07:24Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "vptsmr5832sc",
+   "title": "Temporary Server Outages",
+   "impact": "minor",
+   "start": "2016-05-03T23:18Z",
+   "end": "2016-05-04T00:20Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "42sz2wg2z995",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2016-04-26T04:46Z",
+   "end": "2016-04-26T06:24Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "539c2jr8yz4b",
+   "title": "Unavailable Servers",
+   "impact": "major",
+   "start": "2016-04-23T12:28Z",
+   "end": "2016-04-23T12:50Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "k1vm8vfhw8p7",
+   "title": "US Central Degraded Performance",
+   "impact": "minor",
+   "start": "2016-04-20T03:13Z",
+   "end": "2016-04-20T04:55Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "lbq263nw1ph6",
+   "title": "Limited Server Outage",
+   "impact": "minor",
+   "start": "2016-04-17T09:16Z",
+   "end": "2016-04-17T11:12Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "mw09nfrbp0mv",
+   "title": "Data Center Outage",
+   "impact": "major",
+   "start": "2016-04-12T02:24Z",
+   "end": "2016-04-12T03:15Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "c4t4sw2j7yjv",
+   "title": "API Latency issues",
+   "impact": "minor",
+   "start": "2016-04-08T22:19Z",
+   "end": "2016-04-08T22:30Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "xrly69qxydbg",
+   "title": "US West ISP connectivity issues",
+   "impact": "minor",
+   "start": "2016-04-07T00:46Z",
+   "end": "2016-04-07T03:14Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "h0mf1w8y379y",
+   "title": "Connectivity Issues",
+   "impact": "minor",
+   "start": "2016-03-23T23:04Z",
+   "end": "2016-03-23T23:42Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "bct480s3rrk3",
+   "title": "We're aware of the current connectivity issues.",
+   "impact": "minor",
+   "start": "2016-03-17T21:46Z",
+   "end": "2016-03-17T21:55Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "5fxb5rghqx3d",
+   "title": "We're aware of the current connectivity issues.",
+   "impact": "minor",
+   "start": "2016-03-17T19:34Z",
+   "end": "2016-03-17T19:51Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "6sydkfztp7t5",
+   "title": "US servers are currently experiencing connectivity issues.",
+   "impact": "minor",
+   "start": "2016-03-14T20:54Z",
+   "end": "2016-03-14T22:19Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "8n45y9drgpgm",
+   "title": "One of our data centers are currently experiencing issues.",
+   "impact": "minor",
+   "start": "2016-03-13T06:22Z",
+   "end": "2016-03-13T06:45Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "mh9n0h9yjgb5",
+   "title": "We're aware of the current connectivity issues.",
+   "impact": "minor",
+   "start": "2016-03-09T20:08Z",
+   "end": "2016-03-09T22:14Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "xb2125zrclk3",
+   "title": "Frankfurt and London are experiencing voice connectivity issues.",
+   "impact": "major",
+   "start": "2016-02-24T19:37Z",
+   "end": "2016-02-24T20:55Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "kbgbpppjfhnb",
+   "title": "Partial outage on servers due to infrastructure hotfix.",
+   "impact": "minor",
+   "start": "2016-02-13T00:30Z",
+   "end": "2016-02-13T01:04Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "gfcdfdbhhhgh",
+   "title": "Frankfurt server region experiencing connectivity issues",
+   "impact": "minor",
+   "start": "2016-01-30T17:01Z",
+   "end": "2016-01-31T04:26Z",
+   "minutes": 685,
+   "approx": false
+  },
+  {
+   "code": "gfcjjllcncnm",
+   "title": "We're aware of connectivity and send failure messages.",
+   "impact": "minor",
+   "start": "2016-01-11T22:48Z",
+   "end": "2016-01-11T23:39Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "bppmkbjflhkc",
+   "title": "Frankfurt is experiencing voice connectivity issues",
+   "impact": "minor",
+   "start": "2016-01-11T20:24Z",
+   "end": "2016-01-11T21:31Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "klnfknfbpkjc",
+   "title": "Frankfurt voice servers are experiencing connectivity Issues",
+   "impact": "minor",
+   "start": "2016-01-08T23:05Z",
+   "end": "2016-01-09T00:00Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "bckmkpdkclgh",
+   "title": "Oh Noes",
+   "impact": "major",
+   "start": "2016-01-03T05:15Z",
+   "end": "2016-01-03T07:36Z",
+   "minutes": 141,
+   "approx": false
+  }
+ ]
+}

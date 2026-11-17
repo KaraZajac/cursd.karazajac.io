@@ -1,0 +1,1994 @@
+{
+ "id": "dropbox",
+ "name": "Dropbox",
+ "page_name": "Dropbox",
+ "host": "status.dropbox.com",
+ "sector": "workplace",
+ "page_created": "2015-09-14",
+ "since": "2016-01-01",
+ "first_incident": "2016-04-15",
+ "collected": "2026-11-17T18:43:25Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "n7nms5rwjl3x",
+   "title": "Elevated Latency on help.dropbox.com",
+   "impact": "minor",
+   "start": "2026-11-12T22:20Z",
+   "end": "2026-11-12T22:33Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "vv8tcb8dzh16",
+   "title": "Some customers are unable to access certain website routes and features.",
+   "impact": "major",
+   "start": "2026-09-09T21:36Z",
+   "end": "2026-09-09T22:35Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "9pw2xsg6vsr6",
+   "title": "Customer support via telephone may be unavailable for some users",
+   "impact": "minor",
+   "start": "2026-09-03T22:13Z",
+   "end": "2026-09-04T05:02Z",
+   "minutes": 409,
+   "approx": false
+  },
+  {
+   "code": "t5y9w8skf214",
+   "title": "Some Dropbox Protect features are not working correctly",
+   "impact": "minor",
+   "start": "2026-08-25T23:14Z",
+   "end": "2026-08-26T11:01Z",
+   "minutes": 707,
+   "approx": false
+  },
+  {
+   "code": "q9v98cvgfbms",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2026-08-21T13:18Z",
+   "end": "2026-08-21T15:12Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "pczflzc6zgnh",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2026-07-23T15:12Z",
+   "end": "2026-07-23T15:36Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "hdg94pq9kwgb",
+   "title": "Shared content downloads are degraded",
+   "impact": "minor",
+   "start": "2026-06-08T19:43Z",
+   "end": "2026-06-12T16:54Z",
+   "minutes": 5591,
+   "approx": false
+  },
+  {
+   "code": "0yf2tzsb2dkt",
+   "title": "Opening a video or audio file might not be working for users",
+   "impact": "minor",
+   "start": "2026-05-27T20:05Z",
+   "end": "2026-05-27T22:31Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "c2332s4s59qc",
+   "title": "Dropbox may be unavailable for some users",
+   "impact": "major",
+   "start": "2026-04-15T03:51Z",
+   "end": "2026-04-15T04:16Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "x0pz71gj2kt2",
+   "title": "Dash Chat might not be working for some users",
+   "impact": "minor",
+   "start": "2026-04-09T21:32Z",
+   "end": "2026-04-10T00:54Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "7sk6tmhjntkq",
+   "title": "Dropbox.com is not working for some users",
+   "impact": "minor",
+   "start": "2026-01-22T01:30Z",
+   "end": "2026-01-22T10:00Z",
+   "minutes": 510,
+   "approx": false
+  },
+  {
+   "code": "dw73q8991lbx",
+   "title": "We’re having some trouble with our payment page",
+   "impact": "minor",
+   "start": "2026-01-15T06:59Z",
+   "end": "2026-01-15T08:19Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "rv4s502gjxt6",
+   "title": "DocSend impacted by ongoing Cloudflare outage",
+   "impact": "major",
+   "start": "2025-11-18T14:38Z",
+   "end": "2025-11-18T14:53Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "ygpccbh12mmn",
+   "title": "Dropbox Chat unavailable",
+   "impact": "major",
+   "start": "2025-11-14T20:00Z",
+   "end": "2025-11-14T21:11Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "ysdnz99hhbf4",
+   "title": "Google Drive and One Drive Dash connectors are not working for some users",
+   "impact": "minor",
+   "start": "2025-10-21T14:32Z",
+   "end": "2025-10-21T21:13Z",
+   "minutes": 401,
+   "approx": false
+  },
+  {
+   "code": "54wwj5295j7p",
+   "title": "Images not loading in Dropbox Paper",
+   "impact": "minor",
+   "start": "2025-10-14T09:06Z",
+   "end": "2025-10-14T12:49Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "j26kng7dqvrb",
+   "title": "Dropbox is not working as expected for some users.",
+   "impact": "minor",
+   "start": "2025-09-23T18:55Z",
+   "end": "2025-09-23T19:17Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "5x2hj7pd5vyl",
+   "title": "Dropbox.com is not working for some users",
+   "impact": "minor",
+   "start": "2025-09-02T13:16Z",
+   "end": "2025-09-02T13:48Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "qw2zcbx56cg8",
+   "title": "Pop up to sign in On Microsoft Office Files",
+   "impact": "minor",
+   "start": "2025-08-29T19:17Z",
+   "end": "2025-08-30T10:01Z",
+   "minutes": 884,
+   "approx": false
+  },
+  {
+   "code": "rfhwycp3mdfw",
+   "title": "Intermittent Loading Issues on Dropbox Website",
+   "impact": "minor",
+   "start": "2025-05-23T19:31Z",
+   "end": "2025-05-23T20:24Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "j47qrn8xzbgs",
+   "title": "The Dash Confluence connector may be unavailable for some users.",
+   "impact": "minor",
+   "start": "2025-05-15T16:35Z",
+   "end": "2025-05-16T19:15Z",
+   "minutes": 1600,
+   "approx": false
+  },
+  {
+   "code": "4l8htd2016pf",
+   "title": "Dropbox may be unavailable for some users.",
+   "impact": "minor",
+   "start": "2025-05-14T18:24Z",
+   "end": "2025-05-14T19:24Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "qg0zdcd545j2",
+   "title": "Dash Search might not be working for some users.",
+   "impact": "minor",
+   "start": "2025-05-05T21:38Z",
+   "end": "2025-05-06T03:40Z",
+   "minutes": 362,
+   "approx": false
+  },
+  {
+   "code": "819myyd174x1",
+   "title": "Dash Chat might not be working for some users",
+   "impact": "minor",
+   "start": "2025-05-05T18:26Z",
+   "end": "2025-05-05T21:30Z",
+   "minutes": 184,
+   "approx": false
+  },
+  {
+   "code": "m4vmngw5nrm5",
+   "title": "Dropbox may be unavailable for some users",
+   "impact": "minor",
+   "start": "2025-05-01T21:57Z",
+   "end": "2025-05-02T02:07Z",
+   "minutes": 250,
+   "approx": false
+  },
+  {
+   "code": "6lcm24ynztty",
+   "title": "Some Windows users may not be able to use the online-only functionality",
+   "impact": "minor",
+   "start": "2025-03-20T20:35Z",
+   "end": "2025-04-04T16:22Z",
+   "minutes": 21347,
+   "approx": false
+  },
+  {
+   "code": "np9rsdc10d1m",
+   "title": "DocSend unavailable",
+   "impact": "major",
+   "start": "2025-01-22T15:45Z",
+   "end": "2025-01-22T15:52Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "wqx7s21cr4tf",
+   "title": "Desktop installer failing to download",
+   "impact": "minor",
+   "start": "2024-11-07T23:31Z",
+   "end": "2024-11-12T23:08Z",
+   "minutes": 7177,
+   "approx": false
+  },
+  {
+   "code": "l2m730df1t5p",
+   "title": "Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2024-10-23T18:24Z",
+   "end": "2024-10-23T18:59Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "cgbskdwn7mts",
+   "title": "Creating and opening a File Request might not be working for some users",
+   "impact": "minor",
+   "start": "2024-09-26T21:37Z",
+   "end": "2024-09-27T00:48Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "qxwy7bj9pvcv",
+   "title": "The Desktop App might not be loading for some users",
+   "impact": "minor",
+   "start": "2024-09-25T18:10Z",
+   "end": "2024-09-26T00:01Z",
+   "minutes": 351,
+   "approx": false
+  },
+  {
+   "code": "fpzgmrzltwyj",
+   "title": "Desktop app installer may not be working as expected",
+   "impact": "minor",
+   "start": "2024-07-09T20:54Z",
+   "end": "2024-07-09T21:18Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "91v3cytk9zwy",
+   "title": "Dropbox.com may not be working as expected",
+   "impact": "minor",
+   "start": "2024-07-08T21:43Z",
+   "end": "2024-07-08T21:57Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "0xzfcjfbg6qj",
+   "title": "Phone support may not be working as expected for some Team Admins",
+   "impact": "minor",
+   "start": "2024-06-22T01:47Z",
+   "end": "2024-06-22T05:46Z",
+   "minutes": 239,
+   "approx": false
+  },
+  {
+   "code": "flwvpy8ybj6t",
+   "title": "Photos tab in Android app may not be loading as expected",
+   "impact": "minor",
+   "start": "2024-06-21T18:30Z",
+   "end": "2024-06-25T16:33Z",
+   "minutes": 5643,
+   "approx": false
+  },
+  {
+   "code": "qw9qy8ksfzpn",
+   "title": "Enterprise console may not be working as expected",
+   "impact": "minor",
+   "start": "2024-06-18T14:07Z",
+   "end": "2024-06-18T16:18Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "cvj5nhhgxghg",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2024-05-30T18:43Z",
+   "end": "2024-05-30T20:15Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "rc24b1lgtbr2",
+   "title": "Viewing shared links might not be working for some users",
+   "impact": "minor",
+   "start": "2024-05-29T15:57Z",
+   "end": "2024-05-29T16:24Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "hxfmj9qrw6qr",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2024-05-28T15:46Z",
+   "end": "2024-05-28T17:14Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "g9p0hvdq1n1k",
+   "title": "Degraded experience on mobile Android users",
+   "impact": "minor",
+   "start": "2024-05-24T00:41Z",
+   "end": "2024-06-07T19:40Z",
+   "minutes": 21299,
+   "approx": false
+  },
+  {
+   "code": "p03j81xfbzjq",
+   "title": "Brief intermittent availability issues",
+   "impact": "minor",
+   "start": "2024-05-23T10:43Z",
+   "end": "2024-05-23T11:32Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "p6rsv1fgxhsb",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2024-05-17T16:38Z",
+   "end": "2024-05-17T19:08Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "lx8txvsgp84k",
+   "title": "Audit logs may not be working as expected",
+   "impact": "minor",
+   "start": "2024-04-29T03:30Z",
+   "end": "2024-04-29T04:35Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "rdh07wrx06kc",
+   "title": "Signatures may not be working as expected for new users",
+   "impact": "minor",
+   "start": "2024-04-26T13:46Z",
+   "end": "2024-04-26T15:10Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "gcy31rpylhdm",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2024-04-25T18:47Z",
+   "end": "2024-04-25T19:13Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "fwxx258qmr7b",
+   "title": "Dropbox desktop application may not be working as expected",
+   "impact": "minor",
+   "start": "2024-04-24T15:30Z",
+   "end": "2024-04-27T01:58Z",
+   "minutes": 3508,
+   "approx": false
+  },
+  {
+   "code": "7sw303g0k0pl",
+   "title": "Shared sub-content may be inaccessible",
+   "impact": "minor",
+   "start": "2024-04-24T14:40Z",
+   "end": "2024-04-25T18:18Z",
+   "minutes": 1658,
+   "approx": false
+  },
+  {
+   "code": "4j24qkzbqf01",
+   "title": "Dash may not be working as expected",
+   "impact": "minor",
+   "start": "2024-04-24T01:38Z",
+   "end": "2024-04-24T02:30Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "fng3whcpsv04",
+   "title": "Enterprise console may not be working as expected",
+   "impact": "minor",
+   "start": "2024-04-23T18:53Z",
+   "end": "2024-04-23T22:40Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "q9mwhbbkff7y",
+   "title": "Some features are not working as expected",
+   "impact": "minor",
+   "start": "2024-04-09T17:41Z",
+   "end": "2024-04-09T21:48Z",
+   "minutes": 247,
+   "approx": false
+  },
+  {
+   "code": "8jwthbcfgsr5",
+   "title": "Text editing features in PDF editor might not be working for some users",
+   "impact": "minor",
+   "start": "2024-04-08T21:28Z",
+   "end": "2024-04-09T01:21Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "vvgblbqmz4cg",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2024-03-26T00:37Z",
+   "end": "2024-03-26T01:42Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "wkg5wqdk5kx8",
+   "title": "Uploading files to Dropbox via email might not be working for some users.",
+   "impact": "minor",
+   "start": "2024-03-15T03:03Z",
+   "end": "2024-03-15T13:42Z",
+   "minutes": 639,
+   "approx": false
+  },
+  {
+   "code": "9dftt10x9wpn",
+   "title": "Dropbox Paper may not be working as expected",
+   "impact": "major",
+   "start": "2024-03-13T06:55Z",
+   "end": "2024-03-13T16:02Z",
+   "minutes": 547,
+   "approx": false
+  },
+  {
+   "code": "5g2qgmms04bm",
+   "title": "Dropbox may not be working as expected",
+   "impact": "major",
+   "start": "2024-02-28T00:57Z",
+   "end": "2024-02-28T04:48Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "h1y2cnf32dk4",
+   "title": "Capture may not be working as expected",
+   "impact": "minor",
+   "start": "2024-02-25T23:44Z",
+   "end": "2024-02-26T20:27Z",
+   "minutes": 1243,
+   "approx": false
+  },
+  {
+   "code": "cv0p1q4bwmlc",
+   "title": "Dash and Capture are not working for some users",
+   "impact": "major",
+   "start": "2024-02-20T19:36Z",
+   "end": "2024-02-20T21:21Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "sz1nf4jv0q2s",
+   "title": "Replay is not working for some users",
+   "impact": "major",
+   "start": "2024-02-20T19:28Z",
+   "end": "2024-02-20T21:20Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "1h4ky1glpxfq",
+   "title": "File editing may not be working as expected",
+   "impact": "minor",
+   "start": "2024-02-19T17:47Z",
+   "end": "2024-02-19T18:40Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "2djclv2dbq0m",
+   "title": "Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2024-02-13T20:19Z",
+   "end": "2024-02-15T18:46Z",
+   "minutes": 2787,
+   "approx": false
+  },
+  {
+   "code": "tkzg7pldbnpr",
+   "title": "Dropbox.com may not be working as expected",
+   "impact": "minor",
+   "start": "2024-02-12T16:23Z",
+   "end": "2024-02-12T16:43Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "nqtb3tzxmksj",
+   "title": "Dash results may not be working as expected",
+   "impact": "minor",
+   "start": "2024-02-08T16:39Z",
+   "end": "2024-02-08T17:06Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "n7b6wkkym28d",
+   "title": "Dropbox Desktop app may not be working as expected",
+   "impact": "minor",
+   "start": "2024-02-08T03:58Z",
+   "end": "2024-02-08T04:46Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "f81b028gvwvc",
+   "title": "Viewing files on mobile might not be working for some users",
+   "impact": "minor",
+   "start": "2024-02-03T19:47Z",
+   "end": "2024-02-03T20:24Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "m706w3yxmzgc",
+   "title": "Templates on Signatures page may be failing for some users",
+   "impact": "minor",
+   "start": "2024-01-12T18:46Z",
+   "end": "2024-01-12T19:04Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "mwnqz1mhvdwc",
+   "title": "DocSend was down for some users",
+   "impact": "major",
+   "start": "2024-01-11T19:47Z",
+   "end": "2024-01-11T19:47Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7zc19vrw5tdd",
+   "title": "Paper may not be working as expected",
+   "impact": "minor",
+   "start": "2024-01-10T17:29Z",
+   "end": "2024-01-10T18:39Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "jbpm05vz6q6h",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2023-12-15T21:03Z",
+   "end": "2023-12-16T00:34Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "r72vr4jwb9cj",
+   "title": "DocSend availability issues",
+   "impact": "major",
+   "start": "2023-12-07T16:47Z",
+   "end": "2023-12-07T16:55Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "15hy76rcj8y4",
+   "title": "Dropbox Paper is not working for some users",
+   "impact": "major",
+   "start": "2023-11-10T22:00Z",
+   "end": "2023-11-10T22:28Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "bfv4thm3mp63",
+   "title": "Document scans failing on iOS",
+   "impact": "minor",
+   "start": "2023-11-08T21:31Z",
+   "end": "2023-11-08T21:59Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "fgz2vbclll5w",
+   "title": "Search is not working for some users",
+   "impact": "minor",
+   "start": "2023-11-03T03:17Z",
+   "end": "2023-11-03T15:47Z",
+   "minutes": 750,
+   "approx": false
+  },
+  {
+   "code": "h61v2fdzpnp5",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2023-11-02T16:13Z",
+   "end": "2023-11-02T18:33Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "qgwp9413lwx5",
+   "title": "Option to import directly from Google Drive is not currently functioning",
+   "impact": "minor",
+   "start": "2023-10-23T15:07Z",
+   "end": "2023-10-23T21:11Z",
+   "minutes": 364,
+   "approx": false
+  },
+  {
+   "code": "mdd2ymyg84l0",
+   "title": "Mobile web users may be experiencing errors with some of our web prompts",
+   "impact": "minor",
+   "start": "2023-10-20T20:42Z",
+   "end": "2023-10-20T21:10Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "jg74996xbcb9",
+   "title": "Android users experiencing errors with Dropbox app when using media playback",
+   "impact": "minor",
+   "start": "2023-10-19T21:00Z",
+   "end": "2023-10-20T21:25Z",
+   "minutes": 1465,
+   "approx": false
+  },
+  {
+   "code": "9bblgddfhzgc",
+   "title": "Web left navigation section padding may partially block file scrolling",
+   "impact": "minor",
+   "start": "2023-10-17T17:47Z",
+   "end": "2023-10-17T18:48Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "93z3x5s76j1j",
+   "title": "Issues logging into Dropbox.",
+   "impact": "minor",
+   "start": "2023-09-22T19:42Z",
+   "end": "2023-09-22T20:45Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "g1j15dwz2c1q",
+   "title": "Previewing files may not be working as expected",
+   "impact": "minor",
+   "start": "2023-09-15T20:04Z",
+   "end": "2023-09-16T20:17Z",
+   "minutes": 1453,
+   "approx": false
+  },
+  {
+   "code": "z03200kb3kn7",
+   "title": "Previewing large text files may cause issues in the Dropbox Android app.",
+   "impact": "minor",
+   "start": "2023-09-14T17:15Z",
+   "end": "2023-09-14T23:25Z",
+   "minutes": 370,
+   "approx": false
+  },
+  {
+   "code": "7pcf07k3qgfz",
+   "title": "Uploading images with the iOS mobile app may produce an error message.",
+   "impact": "minor",
+   "start": "2023-09-13T15:17Z",
+   "end": "2023-09-13T23:35Z",
+   "minutes": 498,
+   "approx": false
+  },
+  {
+   "code": "79bngq5trjgn",
+   "title": "Users may experience intermittent issues when accessing files.",
+   "impact": "major",
+   "start": "2023-09-07T19:29Z",
+   "end": "2023-09-07T19:52Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "hbl1d92q34wy",
+   "title": "500 errors when using Paper",
+   "impact": "major",
+   "start": "2023-09-07T16:44Z",
+   "end": "2023-09-07T20:02Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "3m3rytb3m5hq",
+   "title": "Linux users experiencing sign-in errors.",
+   "impact": "minor",
+   "start": "2023-08-10T19:42Z",
+   "end": "2023-08-10T22:17Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "c9gbsgm2txjt",
+   "title": "Users may experience intermittent issues when accessing the website.",
+   "impact": "minor",
+   "start": "2023-08-08T18:30Z",
+   "end": "2023-08-08T21:49Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "djxwcrz020pc",
+   "title": "Uploading files on web may not be working for some users",
+   "impact": "minor",
+   "start": "2023-08-08T12:10Z",
+   "end": "2023-08-08T13:34Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "twxvbh8b9w62",
+   "title": "Copying and deleting actions are timing out for some users.",
+   "impact": "minor",
+   "start": "2023-07-28T18:42Z",
+   "end": "2023-07-28T21:11Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "yyw4vnxvhtb7",
+   "title": "Uploading files on web might not be working for some users",
+   "impact": "minor",
+   "start": "2023-07-01T04:36Z",
+   "end": "2023-07-01T04:56Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "w911kxzj1s2x",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2023-06-30T20:51Z",
+   "end": "2023-06-30T21:00Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "7bnjq3yqtqvm",
+   "title": "Dropbox is not working for some users",
+   "impact": "major",
+   "start": "2023-06-08T21:28Z",
+   "end": "2023-06-08T22:43Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "rw0flsvttscw",
+   "title": "We are aware of a degraded \"Search Results\" experience",
+   "impact": "minor",
+   "start": "2023-06-02T13:26Z",
+   "end": "2023-06-02T18:19Z",
+   "minutes": 293,
+   "approx": false
+  },
+  {
+   "code": "cmsdwhzpr6dp",
+   "title": "Paper is not working as expected for users",
+   "impact": "minor",
+   "start": "2023-06-02T00:15Z",
+   "end": "2023-06-02T05:25Z",
+   "minutes": 310,
+   "approx": false
+  },
+  {
+   "code": "tscf4k2v7gbd",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2023-05-31T14:39Z",
+   "end": "2023-05-31T15:02Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "kgjkq35pr2v9",
+   "title": "We are currently experiencing a partial outage in Google editor",
+   "impact": "minor",
+   "start": "2023-05-30T21:37Z",
+   "end": "2023-05-31T20:14Z",
+   "minutes": 1357,
+   "approx": false
+  },
+  {
+   "code": "1mw3lfckj4kb",
+   "title": "Uploading large files on web is not working for some users",
+   "impact": "minor",
+   "start": "2023-05-30T18:47Z",
+   "end": "2023-06-01T17:07Z",
+   "minutes": 2780,
+   "approx": false
+  },
+  {
+   "code": "s15jtk6fryb6",
+   "title": "Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2023-05-20T12:18Z",
+   "end": "2023-05-20T12:35Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "ksdwyy8wdrpz",
+   "title": "Dropbox.com is not working for some users",
+   "impact": "major",
+   "start": "2023-05-12T23:27Z",
+   "end": "2023-05-12T23:48Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "5hyzsh9tz17v",
+   "title": "Some new content are not appearing in search",
+   "impact": "minor",
+   "start": "2023-05-05T22:57Z",
+   "end": "2023-05-06T00:11Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "g3zgm7ldcs78",
+   "title": "Admin Console buttons may not appear as expected for some users",
+   "impact": "minor",
+   "start": "2023-04-27T12:47Z",
+   "end": "2023-04-27T21:22Z",
+   "minutes": 515,
+   "approx": false
+  },
+  {
+   "code": "psp69nx7294p",
+   "title": "Help Center may not be working as expected",
+   "impact": "major",
+   "start": "2023-04-26T23:08Z",
+   "end": "2023-04-27T07:22Z",
+   "minutes": 494,
+   "approx": false
+  },
+  {
+   "code": "gp968mjw7t4d",
+   "title": "Some content download methods may not be working as expected",
+   "impact": "minor",
+   "start": "2023-04-25T16:10Z",
+   "end": "2023-04-25T20:04Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "fgdz5sjty8z3",
+   "title": "Some services are not working as expected",
+   "impact": "minor",
+   "start": "2023-04-24T17:33Z",
+   "end": "2023-04-24T20:57Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "5fd9d3js4mlq",
+   "title": "Microsoft Office on Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2023-04-20T14:25Z",
+   "end": "2023-04-20T15:11Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "xqlbbfzkz86s",
+   "title": "Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2023-04-11T13:58Z",
+   "end": "2023-04-11T15:06Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "407ngkvqks52",
+   "title": "Dropbox is not working for some users",
+   "impact": "major",
+   "start": "2023-04-06T18:17Z",
+   "end": "2023-04-06T18:39Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "gb1qc13gr2rr",
+   "title": "File request submission page may not be working as expected",
+   "impact": "minor",
+   "start": "2023-04-05T01:33Z",
+   "end": "2023-04-05T03:52Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "m8blc37zwydq",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2023-03-23T14:45Z",
+   "end": "2023-03-23T15:20Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "3df4kxd0l58l",
+   "title": "Dropbox mobile app may not be working as expected",
+   "impact": "minor",
+   "start": "2023-03-22T12:50Z",
+   "end": "2023-03-22T14:26Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "4wtr81nlx0fr",
+   "title": "Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2023-03-10T21:08Z",
+   "end": "2023-03-10T21:22Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "2pcg3xr52h3d",
+   "title": "Folder content is not loading for some users",
+   "impact": "minor",
+   "start": "2023-02-24T15:50Z",
+   "end": "2023-02-24T21:43Z",
+   "minutes": 353,
+   "approx": false
+  },
+  {
+   "code": "zsz8sz684jzh",
+   "title": "Photo previews are not loading for some users",
+   "impact": "minor",
+   "start": "2023-02-23T02:39Z",
+   "end": "2023-02-23T03:13Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "8ddx0jns1jjy",
+   "title": "Uploading files might not be working for some iOS users",
+   "impact": "minor",
+   "start": "2023-02-21T21:10Z",
+   "end": "2023-02-22T01:48Z",
+   "minutes": 278,
+   "approx": false
+  },
+  {
+   "code": "t5ztcgkpb44q",
+   "title": "Some Dropbox pages might not be loading for some users",
+   "impact": "minor",
+   "start": "2023-02-21T18:03Z",
+   "end": "2023-02-22T01:48Z",
+   "minutes": 465,
+   "approx": false
+  },
+  {
+   "code": "q8h2tfg6706f",
+   "title": "Sharing may not be working as expected",
+   "impact": "minor",
+   "start": "2023-02-10T18:11Z",
+   "end": "2023-02-10T21:41Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "bqmsprbrsj3g",
+   "title": "dropbox.com/work  may not be working as expected",
+   "impact": "critical",
+   "start": "2023-02-07T18:00Z",
+   "end": "2023-02-07T19:06Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "b42tgv051bgn",
+   "title": "Shared links to videos on mobile browsers might not be working for some users",
+   "impact": "minor",
+   "start": "2023-01-16T22:05Z",
+   "end": "2023-01-18T00:36Z",
+   "minutes": 1591,
+   "approx": false
+  },
+  {
+   "code": "mf392j4nt124",
+   "title": "Some Dropbox services are not working for some users",
+   "impact": "minor",
+   "start": "2023-01-12T11:42Z",
+   "end": "2023-01-12T13:14Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "3gn72ts5ndq8",
+   "title": "Family Room folder might be inaccessible for some users",
+   "impact": "minor",
+   "start": "2022-12-21T01:28Z",
+   "end": "2022-12-21T05:20Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "r3mwjjc7sx99",
+   "title": "Dropbox website and other services may not be working as expected",
+   "impact": "minor",
+   "start": "2022-12-12T19:09Z",
+   "end": "2022-12-12T19:37Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "bht26t261rnb",
+   "title": "Dropbox may not be working as expected",
+   "impact": "minor",
+   "start": "2022-12-07T16:39Z",
+   "end": "2022-12-07T21:07Z",
+   "minutes": 268,
+   "approx": false
+  },
+  {
+   "code": "bz6h0pzd7mn4",
+   "title": "The sync queue may not be working as expected",
+   "impact": "minor",
+   "start": "2022-11-14T17:34Z",
+   "end": "2022-11-14T23:39Z",
+   "minutes": 365,
+   "approx": false
+  },
+  {
+   "code": "fhywqn6clh4q",
+   "title": "Paper may not be working as expected",
+   "impact": "minor",
+   "start": "2022-11-08T18:23Z",
+   "end": "2022-11-08T19:04Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "mbh9l1cf1y3g",
+   "title": "Dropbox website suffering mild availability issues for some users",
+   "impact": "minor",
+   "start": "2022-11-03T19:51Z",
+   "end": "2022-11-03T19:59Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "wdm4zsjfc5gr",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2022-10-27T18:13Z",
+   "end": "2022-10-27T19:09Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "bx2sttgv93jc",
+   "title": "Dropbox Paper may not be working as expected",
+   "impact": "minor",
+   "start": "2022-10-25T21:14Z",
+   "end": "2022-11-01T15:46Z",
+   "minutes": 9752,
+   "approx": false
+  },
+  {
+   "code": "0gtlfrjd11m8",
+   "title": "Dropbox search may not be working as expected",
+   "impact": "minor",
+   "start": "2022-10-18T17:30Z",
+   "end": "2022-10-20T03:56Z",
+   "minutes": 2066,
+   "approx": false
+  },
+  {
+   "code": "rd0vdmr3kwm7",
+   "title": "Dropbox SSO is not working for some users",
+   "impact": "minor",
+   "start": "2022-10-13T21:21Z",
+   "end": "2022-10-13T22:06Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "g9zl6172gfcb",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2022-09-20T20:08Z",
+   "end": "2022-09-20T20:50Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "88h7jvj173mc",
+   "title": "Functionality for online-only files is unavailable for some users",
+   "impact": "minor",
+   "start": "2022-09-16T22:26Z",
+   "end": "2022-09-19T18:44Z",
+   "minutes": 4098,
+   "approx": false
+  },
+  {
+   "code": "74dfvb9rl335",
+   "title": "Paper might not be working for some users",
+   "impact": "minor",
+   "start": "2022-09-16T15:55Z",
+   "end": "2022-09-16T16:32Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "06byl38xvl03",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2022-09-13T19:14Z",
+   "end": "2022-09-14T01:41Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "4yxrt7plbr3w",
+   "title": "Dropbox is not working for some users",
+   "impact": "major",
+   "start": "2022-08-31T15:33Z",
+   "end": "2022-08-31T16:09Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "x1089ftbxdx5",
+   "title": "Paper may not be working as expected",
+   "impact": "minor",
+   "start": "2022-08-23T14:56Z",
+   "end": "2022-08-23T16:19Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "g5l94ncbczzl",
+   "title": "Dropbox website may not be working as expected",
+   "impact": "minor",
+   "start": "2022-08-18T15:41Z",
+   "end": "2022-08-19T01:51Z",
+   "minutes": 610,
+   "approx": false
+  },
+  {
+   "code": "316l10m12w65",
+   "title": "Dropbox SSO may not be working as expected",
+   "impact": "minor",
+   "start": "2022-08-16T01:18Z",
+   "end": "2022-08-16T17:14Z",
+   "minutes": 956,
+   "approx": false
+  },
+  {
+   "code": "hmw1dx67sr5x",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2022-08-11T20:26Z",
+   "end": "2022-08-11T21:01Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "z47cn7ff0wj5",
+   "title": "Dropbox may be unavailable for some users",
+   "impact": "major",
+   "start": "2022-08-09T16:41Z",
+   "end": "2022-08-09T16:55Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "b2t1vzpwbsfj",
+   "title": "Dropbox may not be working as expected for some users",
+   "impact": "minor",
+   "start": "2022-07-27T15:47Z",
+   "end": "2022-07-27T17:01Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "dwqfwb7lyv7w",
+   "title": "Dropbox is not working for some users",
+   "impact": "minor",
+   "start": "2022-07-27T00:03Z",
+   "end": "2022-07-27T00:27Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "f8vlwxbdvv0t",
+   "title": "Dropbox is not available for some users",
+   "impact": "major",
+   "start": "2022-07-01T15:22Z",
+   "end": "2022-07-01T15:48Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "tbwp2w5xgcdc",
+   "title": "Plans page may not be working as expected for some users on mobile.",
+   "impact": "minor",
+   "start": "2022-06-28T23:10Z",
+   "end": "2022-06-29T04:18Z",
+   "minutes": 308,
+   "approx": false
+  },
+  {
+   "code": "xmbjlyg9jkf3",
+   "title": "Saving files from external apps into the Dropbox Android app might not be working for some users",
+   "impact": "minor",
+   "start": "2022-06-21T20:12Z",
+   "end": "2022-06-23T16:07Z",
+   "minutes": 2635,
+   "approx": false
+  },
+  {
+   "code": "4fqtccdq3jdq",
+   "title": "Dropbox is not working for some users",
+   "impact": "major",
+   "start": "2022-06-09T13:30Z",
+   "end": "2022-06-09T13:41Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "s4ph2fpy1440",
+   "title": "Some features are not working correctly on our website",
+   "impact": "major",
+   "start": "2022-05-20T01:03Z",
+   "end": "2022-05-20T05:37Z",
+   "minutes": 274,
+   "approx": false
+  },
+  {
+   "code": "3j6n7xwb8pn8",
+   "title": "Some Dropbox services may not be working as expected",
+   "impact": "minor",
+   "start": "2022-05-10T22:44Z",
+   "end": "2022-05-10T23:10Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "6439j17m8fhh",
+   "title": "Copying files is not working for some users",
+   "impact": "minor",
+   "start": "2022-05-06T15:03Z",
+   "end": "2022-05-06T16:27Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "tb4fz9drzy3h",
+   "title": "Dropbox is experiencing some issues",
+   "impact": "minor",
+   "start": "2022-04-19T20:28Z",
+   "end": "2022-04-19T21:13Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "3wlmbd5gw8dv",
+   "title": "Some features are not working correctly across Dropbox",
+   "impact": "minor",
+   "start": "2022-04-11T23:09Z",
+   "end": "2022-04-12T08:43Z",
+   "minutes": 574,
+   "approx": false
+  },
+  {
+   "code": "mxytq3g6dz1q",
+   "title": "Search Results may not be working as expected",
+   "impact": "minor",
+   "start": "2022-03-02T21:26Z",
+   "end": "2022-03-03T00:07Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "z955b8226jh2",
+   "title": "Partial outage on Dropbox website",
+   "impact": "major",
+   "start": "2022-02-13T23:52Z",
+   "end": "2022-02-14T00:45Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "szpfxlpp5ngx",
+   "title": "Uploading file folders might not be working for some users",
+   "impact": "minor",
+   "start": "2022-02-02T15:24Z",
+   "end": "2022-02-02T20:23Z",
+   "minutes": 299,
+   "approx": false
+  },
+  {
+   "code": "fwwnzb3fynyb",
+   "title": "Paper is not working for some users",
+   "impact": "minor",
+   "start": "2022-02-01T23:11Z",
+   "end": "2022-02-02T00:32Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "8p9tf4dbqyzk",
+   "title": "Google Cloud integration errors",
+   "impact": "major",
+   "start": "2022-01-12T22:34Z",
+   "end": "2022-01-13T15:41Z",
+   "minutes": 1027,
+   "approx": false
+  },
+  {
+   "code": "87scbb151sp3",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2021-12-25T12:44Z",
+   "end": "2021-12-25T15:53Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "jf9sbd5x4jy5",
+   "title": "Some features are not working correctly on our website",
+   "impact": "minor",
+   "start": "2021-12-08T19:14Z",
+   "end": "2021-12-08T19:32Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "wv3jscpqqr5t",
+   "title": "Some features are not working correctly on our website",
+   "impact": "minor",
+   "start": "2021-12-07T21:26Z",
+   "end": "2021-12-07T22:18Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "3p19x4w0n65m",
+   "title": "Some features are not working correctly across Dropbox",
+   "impact": "minor",
+   "start": "2021-12-07T17:01Z",
+   "end": "2021-12-07T21:39Z",
+   "minutes": 278,
+   "approx": false
+  },
+  {
+   "code": "6m34m22wv3sm",
+   "title": "Dropbox may be unavailable for some users",
+   "impact": "major",
+   "start": "2021-10-28T15:18Z",
+   "end": "2021-10-28T17:22Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "prbknb98xth6",
+   "title": "Some features are not working correctly across Dropbox",
+   "impact": "minor",
+   "start": "2021-10-15T18:49Z",
+   "end": "2021-10-15T19:52Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "mtk3h643rj7y",
+   "title": "Paper is down for some users",
+   "impact": "major",
+   "start": "2021-09-29T03:48Z",
+   "end": "2021-09-29T04:18Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "fjj0lh66yp49",
+   "title": "The Activity page and activity reports are experiencing degraded performance",
+   "impact": "minor",
+   "start": "2021-09-22T14:25Z",
+   "end": "2021-09-22T18:04Z",
+   "minutes": 219,
+   "approx": false
+  },
+  {
+   "code": "0z02phc467v0",
+   "title": "Some features are not working correctly on Paper",
+   "impact": "minor",
+   "start": "2021-09-08T16:34Z",
+   "end": "2021-09-08T17:21Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "h78q273mq2k9",
+   "title": "Some features are not working correctly on the Website",
+   "impact": "minor",
+   "start": "2021-08-09T21:23Z",
+   "end": "2021-08-09T21:41Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "cbv48whhvv9p",
+   "title": "Some features are not working correctly on the Desktop Application",
+   "impact": "major",
+   "start": "2021-08-09T21:19Z",
+   "end": "2021-08-10T00:18Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "yf7bzm10lbm4",
+   "title": "Scheduled maintenance",
+   "impact": "minor",
+   "start": "2021-07-28T23:27Z",
+   "end": "2021-07-29T00:24Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "vq3d0sjf59d7",
+   "title": "Microsoft integrations are not working correctly on Dropbox mobile apps",
+   "impact": "minor",
+   "start": "2021-07-28T16:50Z",
+   "end": "2021-08-12T15:41Z",
+   "minutes": 21531,
+   "approx": false
+  },
+  {
+   "code": "zvt7fggg0w3f",
+   "title": "Paper is down for most users",
+   "impact": "critical",
+   "start": "2021-07-09T21:02Z",
+   "end": "2021-07-09T23:16Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "m8cvnst96rt7",
+   "title": "Some features are not working correctly on Paper",
+   "impact": "major",
+   "start": "2021-06-03T17:06Z",
+   "end": "2021-06-03T17:27Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "zxpbzf4bkqbg",
+   "title": "Dropbox Help Center and Blog are down",
+   "impact": "major",
+   "start": "2021-03-19T15:50Z",
+   "end": "2021-03-19T16:46Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "x9ppn6zmcy57",
+   "title": "Dropbox is experiencing a partial outage on dropbox.com",
+   "impact": "minor",
+   "start": "2021-01-13T17:39Z",
+   "end": "2021-01-13T17:50Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "89qx9lm739pq",
+   "title": "Dropbox is down",
+   "impact": "major",
+   "start": "2020-12-04T21:44Z",
+   "end": "2020-12-04T21:54Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "69x85f6plr45",
+   "title": "Some features are not working correctly on the Dropbox Android app",
+   "impact": "minor",
+   "start": "2020-11-11T18:30Z",
+   "end": "2020-11-11T18:40Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "vsk3q6v4z7yw",
+   "title": "Dropbox may be unavailable",
+   "impact": "major",
+   "start": "2020-10-28T12:48Z",
+   "end": "2020-10-28T13:23Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "bq8c34j1hf7z",
+   "title": "Live support may be unavailable",
+   "impact": "major",
+   "start": "2020-10-27T20:42Z",
+   "end": "2020-10-28T00:06Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "sjv6rtlrp75n",
+   "title": "Paper editor disconnecting/failing to save changes",
+   "impact": "minor",
+   "start": "2020-08-20T00:31Z",
+   "end": "2020-08-20T01:50Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "x9tyn2d99zdv",
+   "title": "Most customers are not able to access Dropbox",
+   "impact": "critical",
+   "start": "2020-08-15T03:28Z",
+   "end": "2020-08-15T03:59Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "tvljwbylzrl7",
+   "title": "Partial outage affecting users in Argentina",
+   "impact": "major",
+   "start": "2020-07-06T17:30Z",
+   "end": "2020-07-06T20:36Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "ym608n558hk1",
+   "title": "Dropbox is performing routine maintenance",
+   "impact": "major",
+   "start": "2020-05-02T00:41Z",
+   "end": "2020-05-02T01:22Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "hvjk51dhnjjc",
+   "title": "Global intermittent connectivity",
+   "impact": "minor",
+   "start": "2020-03-24T17:00Z",
+   "end": "2020-03-24T17:13Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "6l7hs9x2jkyk",
+   "title": "Increased crashes on Dropbox Paper for iOS",
+   "impact": "minor",
+   "start": "2020-01-16T17:39Z",
+   "end": "2020-01-17T22:36Z",
+   "minutes": 1737,
+   "approx": false
+  },
+  {
+   "code": "qkrdmwbbmwbc",
+   "title": "\"Invite\" button not functioning properly",
+   "impact": "minor",
+   "start": "2020-01-08T20:35Z",
+   "end": "2020-01-08T21:37Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "hs56m4k0vkkm",
+   "title": "Increased crashes on desktop application",
+   "impact": "minor",
+   "start": "2020-01-02T21:17Z",
+   "end": "2020-01-04T00:19Z",
+   "minutes": 1622,
+   "approx": false
+  },
+  {
+   "code": "cwmxzg2ydp6m",
+   "title": "Dropbox Paper is down for some users",
+   "impact": "major",
+   "start": "2019-11-12T17:22Z",
+   "end": "2019-11-12T17:53Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "np6gp33gz0fj",
+   "title": "Dropbox Paper is experiencing a partial outage.",
+   "impact": "minor",
+   "start": "2019-10-06T18:46Z",
+   "end": "2019-10-06T18:54Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "jrrwkbn53tqz",
+   "title": "Dropbox is performing routine maintenance",
+   "impact": "minor",
+   "start": "2019-08-03T00:01Z",
+   "end": "2019-08-03T01:15Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "6x78ggsbd96y",
+   "title": "Some users are having issues accessing Dropbox",
+   "impact": "major",
+   "start": "2019-06-18T21:32Z",
+   "end": "2019-06-18T22:35Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "25kllrjm49by",
+   "title": "Dropbox is experiencing an outage",
+   "impact": "major",
+   "start": "2019-06-06T14:30Z",
+   "end": "2019-06-06T16:45Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "qkq39p7pgnzs",
+   "title": "Some users may experience issue signing in with Google Sign On",
+   "impact": "minor",
+   "start": "2019-05-10T22:15Z",
+   "end": "2019-05-11T00:44Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "cv5lwzk10lks",
+   "title": "Users on some internet service providers are unable to connect to Dropbox servers",
+   "impact": "major",
+   "start": "2019-02-27T15:04Z",
+   "end": "2019-02-27T18:51Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "jbvj5n190x4b",
+   "title": "Dropbox is experiencing an outage",
+   "impact": "critical",
+   "start": "2019-01-02T21:15Z",
+   "end": "2019-01-02T21:46Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "pnv3cg1xnfht",
+   "title": "Paper performance issues",
+   "impact": "minor",
+   "start": "2018-12-13T17:04Z",
+   "end": "2018-12-13T19:49Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "xq7mdnbzg83b",
+   "title": "Login functionality on Paper iOS is not working correctly",
+   "impact": "minor",
+   "start": "2018-10-10T22:12Z",
+   "end": "2018-10-11T01:40Z",
+   "minutes": 208,
+   "approx": false
+  },
+  {
+   "code": "tjm6k080gghp",
+   "title": "Dropbox is experiencing an outage",
+   "impact": "critical",
+   "start": "2018-08-25T09:42Z",
+   "end": "2018-08-25T10:04Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "ksbt0jk6y467",
+   "title": "Further issues with Paper",
+   "impact": "major",
+   "start": "2018-06-21T10:34Z",
+   "end": "2018-06-21T11:33Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "0527m726g9hc",
+   "title": "Paper & Showcase performance issues",
+   "impact": "minor",
+   "start": "2018-06-18T16:35Z",
+   "end": "2018-06-21T01:44Z",
+   "minutes": 3429,
+   "approx": false
+  },
+  {
+   "code": "5h325nhvl2ld",
+   "title": "Some mobile features are not working correctly",
+   "impact": "minor",
+   "start": "2018-05-09T19:18Z",
+   "end": "2018-05-10T16:30Z",
+   "minutes": 1272,
+   "approx": false
+  },
+  {
+   "code": "tyqz4ljgslg7",
+   "title": "Dropbox is experiencing an outage",
+   "impact": "major",
+   "start": "2018-03-22T00:16Z",
+   "end": "2018-03-22T00:50Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "j30jwq3z1gyc",
+   "title": "Dropbox is experiencing an outage",
+   "impact": "major",
+   "start": "2018-03-21T23:21Z",
+   "end": "2018-03-21T23:39Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "cn5qfvdw6c6q",
+   "title": "Desktop Application performance issue",
+   "impact": "major",
+   "start": "2018-02-23T06:39Z",
+   "end": "2018-02-23T07:08Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "0qrhdktx5502",
+   "title": "Desktop Application Performance Issue",
+   "impact": "major",
+   "start": "2017-10-17T14:45Z",
+   "end": "2017-10-17T16:19Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "6grhvrjml3mr",
+   "title": "Dropbox is down",
+   "impact": "major",
+   "start": "2017-10-14T11:52Z",
+   "end": "2017-10-14T13:22Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "d3vvjnph7s08",
+   "title": "Admin Console Service Disruption",
+   "impact": "minor",
+   "start": "2017-09-23T14:18Z",
+   "end": "2017-09-23T16:00Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "5tnp2r33st76",
+   "title": "Dropbox Service Disruption",
+   "impact": "major",
+   "start": "2017-09-06T10:01Z",
+   "end": "2017-09-06T10:09Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "whb6f1xrfsbt",
+   "title": "Dropbox Service Disruption",
+   "impact": "major",
+   "start": "2017-09-04T14:49Z",
+   "end": "2017-09-04T15:14Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "3klj7x14mht4",
+   "title": "Paper Service Disruption",
+   "impact": "minor",
+   "start": "2017-08-30T16:31Z",
+   "end": "2017-08-30T22:46Z",
+   "minutes": 375,
+   "approx": false
+  },
+  {
+   "code": "ph6n29pkq8mb",
+   "title": "Web, Client and API Service Disruption",
+   "impact": "minor",
+   "start": "2017-08-29T22:17Z",
+   "end": "2017-08-29T22:21Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "x2flq740k4w8",
+   "title": "Paper Service Disruption",
+   "impact": "minor",
+   "start": "2017-06-13T00:31Z",
+   "end": "2017-06-13T01:05Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "r05brmdtc1wd",
+   "title": "Desktop Application, Website and API Service Disruption",
+   "impact": "major",
+   "start": "2017-05-31T14:06Z",
+   "end": "2017-05-31T14:29Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "7y5fngq8zbkk",
+   "title": "Desktop Client, Mobile and API Service Disruption",
+   "impact": "minor",
+   "start": "2017-05-23T19:40Z",
+   "end": "2017-05-23T20:24Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "zbt6bc6374pb",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2017-03-17T12:54Z",
+   "end": "2017-03-17T14:15Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "qcf26wztcc9b",
+   "title": "Desktop Client Service Disruption",
+   "impact": "minor",
+   "start": "2017-01-10T02:25Z",
+   "end": "2017-01-10T05:41Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "c846v6fb6mff",
+   "title": "Dropbox Service Disruption",
+   "impact": "major",
+   "start": "2016-11-10T22:48Z",
+   "end": "2016-11-10T23:08Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "zvb5d794p4dt",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2016-10-21T17:55Z",
+   "end": "2016-10-21T18:37Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "t95wz8hm5rry",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2016-09-02T22:11Z",
+   "end": "2016-09-02T22:28Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "fh9336fpndsg",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2016-08-25T20:07Z",
+   "end": "2016-08-25T20:29Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "nq0wny8jj11y",
+   "title": "Dropbox Desktop Application Service Disruption",
+   "impact": "minor",
+   "start": "2016-07-21T23:10Z",
+   "end": "2016-07-22T00:47Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "2ztg1my2bkqq",
+   "title": "www.dropbox.com Service Disruption",
+   "impact": "minor",
+   "start": "2016-05-17T14:39Z",
+   "end": "2016-05-17T14:48Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "b7vztx36s2v7",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2016-05-16T15:55Z",
+   "end": "2016-05-16T16:17Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "4sym74wjpyjw",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2016-05-09T15:12Z",
+   "end": "2016-05-09T16:14Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "qs1bc6zxr52k",
+   "title": "Dropbox Service Disruption",
+   "impact": "minor",
+   "start": "2016-04-15T15:05Z",
+   "end": "2016-04-15T15:14Z",
+   "minutes": 9,
+   "approx": false
+  }
+ ]
+}

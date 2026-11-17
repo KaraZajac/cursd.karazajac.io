@@ -1,0 +1,941 @@
+{
+ "id": "dwolla",
+ "name": "Dwolla",
+ "page_name": "Dwolla",
+ "host": "status.dwolla.com",
+ "sector": "finance",
+ "page_created": "2015-06-12",
+ "since": "2016-01-01",
+ "first_incident": "2016-01-21",
+ "collected": "2026-11-17T18:51:50Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "hkgx21b3yj18",
+   "title": "Delay in processing ACH transactions, Instant Payments, and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2026-09-09T11:50Z",
+   "end": "2026-09-09T18:32Z",
+   "minutes": 402,
+   "approx": false
+  },
+  {
+   "code": "zgy0hw38n5yn",
+   "title": "[Sandbox] API and Dashboard Errors",
+   "impact": "critical",
+   "start": "2026-09-01T21:50Z",
+   "end": "2026-09-01T22:14Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "4r527lbw5t77",
+   "title": "Failures in Instant Payments",
+   "impact": "minor",
+   "start": "2026-08-13T14:24Z",
+   "end": "2026-08-13T14:50Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "spq4wnbwdw7s",
+   "title": "Elevated API 500 errors on Customers, Funding Sources, and Mass Payments",
+   "impact": "major",
+   "start": "2026-07-13T17:03Z",
+   "end": "2026-07-13T19:20Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "3vcx8b0sdwn4",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks",
+   "impact": "minor",
+   "start": "2026-06-02T11:38Z",
+   "end": "2026-06-02T13:14Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "n6q8z23w34qx",
+   "title": "Delay in Same-Day ACH Clearing",
+   "impact": "minor",
+   "start": "2026-05-14T15:08Z",
+   "end": "2026-05-14T18:17Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "rhmb6vjw5v37",
+   "title": "Errors on the customers/{accoundId}/transfers endpoint",
+   "impact": "minor",
+   "start": "2026-04-03T21:21Z",
+   "end": "2026-04-03T21:44Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "y3r4t629cl7s",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks",
+   "impact": "minor",
+   "start": "2026-03-26T12:51Z",
+   "end": "2026-03-26T14:34Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "mcv8cws5gmzx",
+   "title": "Sandbox Transfer Searches Degraded",
+   "impact": "minor",
+   "start": "2026-03-25T22:05Z",
+   "end": "2026-03-26T00:14Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "13ncwb8p2kwv",
+   "title": "[Sandbox] Experienced degraded performance",
+   "impact": "minor",
+   "start": "2026-03-18T14:58Z",
+   "end": "2026-03-18T14:58Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "ntg8hr47x8mm",
+   "title": "Instant Payments Status Updates",
+   "impact": "minor",
+   "start": "2026-03-08T18:23Z",
+   "end": "2026-03-08T22:00Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "9whg3bb6fwv1",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks",
+   "impact": "minor",
+   "start": "2026-03-03T13:23Z",
+   "end": "2026-03-03T23:58Z",
+   "minutes": 635,
+   "approx": false
+  },
+  {
+   "code": "07td8xwx25xj",
+   "title": "Issued 1099K forms with inflated amounts",
+   "impact": "minor",
+   "start": "2026-01-29T22:42Z",
+   "end": "2026-02-04T15:51Z",
+   "minutes": 8229,
+   "approx": false
+  },
+  {
+   "code": "8x5y4txxdcp9",
+   "title": "Delay in delivery of webhooks and operational notifications",
+   "impact": "minor",
+   "start": "2026-01-05T17:56Z",
+   "end": "2026-01-06T02:21Z",
+   "minutes": 505,
+   "approx": false
+  },
+  {
+   "code": "lb86q0f97z15",
+   "title": "API Errors from Upstream Provider",
+   "impact": "major",
+   "start": "2025-11-18T13:22Z",
+   "end": "2025-11-18T18:26Z",
+   "minutes": 304,
+   "approx": false
+  },
+  {
+   "code": "ry8njw2w156j",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks",
+   "impact": "minor",
+   "start": "2025-10-27T14:09Z",
+   "end": "2025-10-27T14:43Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "tcndtbbzr7rm",
+   "title": "[Production] Delays in Operational Notifications related to Transfers and Masspays",
+   "impact": "minor",
+   "start": "2025-05-16T22:00Z",
+   "end": "2025-05-17T03:27Z",
+   "minutes": 327,
+   "approx": false
+  },
+  {
+   "code": "syvqpgqp9d7v",
+   "title": "[Production] Secure Exchange, Open Banking, and VAN Creation API Errors",
+   "impact": "minor",
+   "start": "2025-05-13T06:02Z",
+   "end": "2025-05-13T14:42Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "qz2bt7rky2hb",
+   "title": "[Production] Delays in Real-Time Payment (RTP) Status Updates",
+   "impact": "minor",
+   "start": "2025-05-12T15:01Z",
+   "end": "2025-05-12T21:05Z",
+   "minutes": 364,
+   "approx": false
+  },
+  {
+   "code": "09mmnzy2d0fk",
+   "title": "Experiencing elevated HTTP 500 Errors on Customers",
+   "impact": "minor",
+   "start": "2025-04-22T21:30Z",
+   "end": "2025-04-22T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "4m8xnkzbqbbj",
+   "title": "Experiencing issues retrieving some Customer resources",
+   "impact": "minor",
+   "start": "2025-03-27T21:53Z",
+   "end": "2025-03-27T22:27Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "d7qzb3tqk1bt",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2025-03-18T13:15Z",
+   "end": "2025-03-18T14:56Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "bkl5393wxlhf",
+   "title": "[Production] Elevated API Errors",
+   "impact": "minor",
+   "start": "2025-02-07T22:10Z",
+   "end": "2025-02-07T23:42Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "3j9112c76r7x",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2024-12-23T13:54Z",
+   "end": "2024-12-23T16:20Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "282yckz0yq8m",
+   "title": "Experiencing issues processing Real-Time Payment (RTP) transfers",
+   "impact": "minor",
+   "start": "2024-12-16T15:34Z",
+   "end": "2024-12-17T14:59Z",
+   "minutes": 1405,
+   "approx": false
+  },
+  {
+   "code": "zr43dyh26jvb",
+   "title": "Experiencing Intermittent HTTP 500 Errors and Connectivity Issues",
+   "impact": "minor",
+   "start": "2024-12-04T19:03Z",
+   "end": "2024-12-04T22:34Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "dt2h4f14zfz6",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2024-10-30T14:38Z",
+   "end": "2024-10-30T14:38Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nk7lwpzc02x5",
+   "title": "Delay in processing Same-Day ACH transactions",
+   "impact": "minor",
+   "start": "2024-09-27T18:54Z",
+   "end": "2024-09-27T22:30Z",
+   "minutes": 216,
+   "approx": false
+  },
+  {
+   "code": "mv80mrxq62lj",
+   "title": "Intermittent high response times and sporadic timeouts resulting in 500 errors for some API consumers",
+   "impact": "minor",
+   "start": "2024-09-10T00:30Z",
+   "end": "2024-09-10T00:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "lxbcfznnq293",
+   "title": "Delay in exporting of Same-day ACH debit and credit transactions",
+   "impact": "minor",
+   "start": "2024-05-20T15:12Z",
+   "end": "2024-05-20T18:31Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "xfn3cgm3zryc",
+   "title": "[Production] Intermittent issues creating new access tokens",
+   "impact": "minor",
+   "start": "2024-05-16T17:10Z",
+   "end": "2024-05-16T21:30Z",
+   "minutes": 260,
+   "approx": false
+  },
+  {
+   "code": "5l9b0g6dcxjn",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2024-05-01T13:57Z",
+   "end": "2024-05-01T14:00Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "61phk17wkks8",
+   "title": "[Production] Issues creating new Transfers",
+   "impact": "minor",
+   "start": "2023-07-17T15:03Z",
+   "end": "2023-07-17T15:03Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "djndb0rm9pfq",
+   "title": "[Sandbox] Experiencing degraded performance",
+   "impact": "major",
+   "start": "2023-06-26T14:47Z",
+   "end": "2023-06-26T16:29Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "zbwlxx68c5r3",
+   "title": "Delay in exporting of Same-day ACH debit and credit transactions",
+   "impact": "minor",
+   "start": "2023-06-05T14:36Z",
+   "end": "2023-06-05T17:00Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "xk7r6txgtmy7",
+   "title": "Intermittent issues creating and updating Verified Customers",
+   "impact": "minor",
+   "start": "2023-04-19T19:30Z",
+   "end": "2023-04-19T19:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "pnfzvpqyk48y",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2023-04-04T12:38Z",
+   "end": "2023-04-04T17:25Z",
+   "minutes": 287,
+   "approx": false
+  },
+  {
+   "code": "mwyr110rwdhr",
+   "title": "Experiencing issues when retrieving new application token",
+   "impact": "minor",
+   "start": "2023-03-13T16:00Z",
+   "end": "2023-03-13T17:00Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "d550nxzbk163",
+   "title": "Experiencing degraded performance in Sandbox",
+   "impact": "minor",
+   "start": "2022-11-18T18:48Z",
+   "end": "2022-11-18T19:10Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "5jyzy1n4vpsj",
+   "title": "[Production] Dwolla Dashboard and API are facing intermittent issues accessing transfers",
+   "impact": "minor",
+   "start": "2022-11-01T14:30Z",
+   "end": "2022-11-01T20:13Z",
+   "minutes": 343,
+   "approx": false
+  },
+  {
+   "code": "2hs2707q0fw9",
+   "title": "Experiencing degraded performance in Sandbox",
+   "impact": "minor",
+   "start": "2022-09-26T17:34Z",
+   "end": "2022-09-26T17:41Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "63bn01rm2vwt",
+   "title": "Experiencing issues processing Real-Time Payment (RTP) transfers",
+   "impact": "minor",
+   "start": "2022-06-30T19:43Z",
+   "end": "2022-06-30T22:03Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "5ff33p79r1dn",
+   "title": "[Production] High response times and timeouts on searching and retrieving transactions",
+   "impact": "minor",
+   "start": "2022-06-07T16:16Z",
+   "end": "2022-06-07T19:29Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "zjxcsjdfn73z",
+   "title": "Delay in processing ACH transactions and delivery of related webhooks in production",
+   "impact": "minor",
+   "start": "2022-06-07T13:39Z",
+   "end": "2022-06-07T15:23Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "pp6ltx293dny",
+   "title": "Experiencing degraded performance in Sandbox",
+   "impact": "minor",
+   "start": "2022-05-21T06:00Z",
+   "end": "2022-05-21T06:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "skbtgxb39kqg",
+   "title": "Sandbox API degraded performance (endpoints unknown)",
+   "impact": "minor",
+   "start": "2022-05-18T18:48Z",
+   "end": "2022-05-18T20:35Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "xrxwrvsn9f31",
+   "title": "Experiencing issues processing Real-Time Payment (RTP) transfers",
+   "impact": "minor",
+   "start": "2022-05-03T18:16Z",
+   "end": "2022-05-03T19:38Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "lgwy2gsl78t4",
+   "title": "Experiencing degraded performance in Sandbox",
+   "impact": "minor",
+   "start": "2022-04-27T17:55Z",
+   "end": "2022-04-27T23:24Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "p4jjn50ld5p9",
+   "title": "[Sandbox] Experiencing degraded performance in Sandbox",
+   "impact": "minor",
+   "start": "2022-04-27T12:15Z",
+   "end": "2022-04-27T12:15Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "84qwhg0mzksm",
+   "title": "Experiencing issues creating transfers in Production",
+   "impact": "major",
+   "start": "2022-04-21T17:39Z",
+   "end": "2022-04-21T17:59Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "cs8w5j4fd41s",
+   "title": "Experiencing issues processing Real-Time Payment (RTP) transfers",
+   "impact": "minor",
+   "start": "2022-03-28T02:43Z",
+   "end": "2022-03-28T13:59Z",
+   "minutes": 676,
+   "approx": false
+  },
+  {
+   "code": "4frdrm73zwgh",
+   "title": "Intermittent issues creating new Funding Sources",
+   "impact": "minor",
+   "start": "2022-03-17T18:15Z",
+   "end": "2022-03-18T00:43Z",
+   "minutes": 388,
+   "approx": false
+  },
+  {
+   "code": "8y4kdr495pjg",
+   "title": "Experiencing issues processing Real-Time Payment (RTP) transfers",
+   "impact": "minor",
+   "start": "2022-01-24T15:50Z",
+   "end": "2022-01-24T19:27Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "y55sjnq65z14",
+   "title": "Intermittent availability on dwolla.com, api, and dashboard",
+   "impact": "major",
+   "start": "2021-12-15T15:49Z",
+   "end": "2021-12-15T16:25Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "n61wfwbffkck",
+   "title": "Experiencing issues processing Real-Time Payment (RTP) transfers",
+   "impact": "minor",
+   "start": "2021-12-02T22:12Z",
+   "end": "2021-12-02T22:26Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "yl9nr9zm41dh",
+   "title": "Delay in delivery of webhooks in production",
+   "impact": "minor",
+   "start": "2021-08-31T18:44Z",
+   "end": "2021-08-31T21:31Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "275zmggt0q5y",
+   "title": "[API v2] Unable to create resources",
+   "impact": "major",
+   "start": "2021-03-31T20:21Z",
+   "end": "2021-03-31T22:36Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "753dxdrbdlwp",
+   "title": "Experiencing issues creating transfers in Sandbox",
+   "impact": "minor",
+   "start": "2021-02-03T14:46Z",
+   "end": "2021-02-03T16:22Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "6b7scpb1d5qz",
+   "title": "Experiencing issues retrieving Transfers in Production",
+   "impact": "minor",
+   "start": "2020-12-14T17:26Z",
+   "end": "2020-12-14T17:45Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "knnfh5jt76ky",
+   "title": "Experiencing issues updating Customers and retrieving Customers list",
+   "impact": "minor",
+   "start": "2020-11-09T23:01Z",
+   "end": "2020-11-09T23:16Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "fwclg4k8b4cb",
+   "title": "Errors creating resources within UAT // Sandbox Environment",
+   "impact": "major",
+   "start": "2020-06-23T15:56Z",
+   "end": "2020-06-23T17:58Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "x7r8lrg5mcq2",
+   "title": "Developer Portal and API Reference unavailable",
+   "impact": "critical",
+   "start": "2020-04-07T13:31Z",
+   "end": "2020-04-07T13:37Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "xz8rlwkvvtg1",
+   "title": "Experiencing intermittent issues retrieving newly created Transfers and delays in webhooks",
+   "impact": "minor",
+   "start": "2019-11-21T14:57Z",
+   "end": "2019-11-21T15:40Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "3dq7v3cxc55j",
+   "title": "Experiencing intermittent issues retrieving newly created Transfers",
+   "impact": "minor",
+   "start": "2019-11-20T20:26Z",
+   "end": "2019-11-20T21:40Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "ftf8g7hkshmf",
+   "title": "Experiencing intermittent issues creating Customers in Production",
+   "impact": "minor",
+   "start": "2019-11-04T22:10Z",
+   "end": "2019-11-04T22:32Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "yx0wdq7gdbqc",
+   "title": "[API v2] Parts of the API are currently unavailable and the Dwolla Dashboard is experiencing intermittent issues",
+   "impact": "critical",
+   "start": "2019-10-30T18:22Z",
+   "end": "2019-10-30T20:18Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "df78tdght2qc",
+   "title": "Experiencing intermittent issues in Production",
+   "impact": "major",
+   "start": "2019-09-25T14:37Z",
+   "end": "2019-09-25T15:13Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "cjkl4xkpzwfh",
+   "title": "Experiencing intermittent issues creating and updating Customers in Production",
+   "impact": "minor",
+   "start": "2019-07-30T15:54Z",
+   "end": "2019-07-30T16:00Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "5stw7942khjh",
+   "title": "[API v2] Long response times and timeouts creating transfers",
+   "impact": "minor",
+   "start": "2019-07-02T13:51Z",
+   "end": "2019-07-02T15:00Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "vn8zxrgdbzq3",
+   "title": "Experiencing intermittent issues creating Customers in Production",
+   "impact": "minor",
+   "start": "2019-05-16T14:09Z",
+   "end": "2019-05-16T14:39Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "86mqhsx5nhvr",
+   "title": "[API v2] Long response times and timeouts sending Transfers",
+   "impact": "minor",
+   "start": "2018-12-20T19:27Z",
+   "end": "2018-12-20T19:39Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "33xsrmkgjbxs",
+   "title": "[API v2] Long response times and timeouts retrieving Transfers and Customers",
+   "impact": "minor",
+   "start": "2018-12-06T16:30Z",
+   "end": "2018-12-06T16:43Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "bnkp5qrpgglr",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "major",
+   "start": "2018-08-24T14:32Z",
+   "end": "2018-08-24T14:52Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "9t0y5kgll8lc",
+   "title": "Experiencing issues retrieving newly created Transfers",
+   "impact": "minor",
+   "start": "2018-07-24T13:57Z",
+   "end": "2018-07-24T14:10Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "d85wdbv9x49r",
+   "title": "[API v2] Long response times and timeouts creating transfers",
+   "impact": "minor",
+   "start": "2018-05-22T15:05Z",
+   "end": "2018-05-22T15:16Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "qjk2k46xdpbf",
+   "title": "[API v2] Degraded performance across all endpoints",
+   "impact": "minor",
+   "start": "2017-11-30T18:32Z",
+   "end": "2017-11-30T18:59Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "9kgy23r2wp9x",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "minor",
+   "start": "2017-10-18T20:54Z",
+   "end": "2017-10-18T21:37Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "9q2fkrs0k3yp",
+   "title": "502 Errors being returned from Cloudflare",
+   "impact": "minor",
+   "start": "2017-10-17T16:31Z",
+   "end": "2017-10-17T19:29Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "gcfc2f75rx7h",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "minor",
+   "start": "2017-10-08T07:57Z",
+   "end": "2017-10-08T09:04Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "d02pqz85r41w",
+   "title": "Sandbox API and .com are currently unavailable.",
+   "impact": "minor",
+   "start": "2017-07-28T13:36Z",
+   "end": "2017-07-28T13:45Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "dg5jjnsn4mhn",
+   "title": "[API v2 - UAT] Experiencing intermittent issues",
+   "impact": "minor",
+   "start": "2017-02-14T21:44Z",
+   "end": "2017-02-14T22:09Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "vc8pkprrvyq9",
+   "title": "dwolla.com site unavailable",
+   "impact": "minor",
+   "start": "2017-01-09T22:57Z",
+   "end": "2017-01-09T23:03Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "7vlyt763xq69",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "major",
+   "start": "2017-01-06T13:55Z",
+   "end": "2017-01-06T17:14Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "215px4hym0yr",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "major",
+   "start": "2017-01-06T13:47Z",
+   "end": "2017-01-06T17:16Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "fxg64kmg5b20",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "major",
+   "start": "2017-01-06T13:47Z",
+   "end": "2017-01-06T17:16Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "ppkprz8d53vn",
+   "title": "Dwolla.com and APIs are unavailable",
+   "impact": "major",
+   "start": "2017-01-06T13:08Z",
+   "end": "2017-01-06T17:16Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "pk02r8j16w22",
+   "title": "[API v2] Experiencing intermittent issues in Production and UAT",
+   "impact": "minor",
+   "start": "2017-01-01T00:42Z",
+   "end": "2017-01-01T04:03Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "0hwd9ts7c05p",
+   "title": "[API v2] Experiencing intermittent issues",
+   "impact": "minor",
+   "start": "2016-11-22T15:14Z",
+   "end": "2016-11-22T15:33Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "3gvffd539dwz",
+   "title": "Dwolla.com and APIs are unavailable",
+   "impact": "major",
+   "start": "2016-11-15T21:51Z",
+   "end": "2016-11-15T23:42Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "myfhjfjj8t9b",
+   "title": "Dwolla is experiencing intermittent availability",
+   "impact": "minor",
+   "start": "2016-10-21T16:53Z",
+   "end": "2016-10-22T14:52Z",
+   "minutes": 1319,
+   "approx": false
+  },
+  {
+   "code": "pp37hgdjt2pf",
+   "title": "[API v2 - UAT] Creating funding sources is unavailable",
+   "impact": "minor",
+   "start": "2016-10-17T23:44Z",
+   "end": "2016-10-18T00:52Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "3n6xf1r8f213",
+   "title": "Above average response times for API v2",
+   "impact": "minor",
+   "start": "2016-10-03T18:18Z",
+   "end": "2016-10-03T18:48Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "b0p3pkd5jph8",
+   "title": "[API v2 - UAT] Errors creating funding sources",
+   "impact": "minor",
+   "start": "2016-09-19T22:32Z",
+   "end": "2016-09-19T23:09Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "b0j6mlrln5qn",
+   "title": "[API v2 - Production] Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-28T13:00Z",
+   "end": "2016-06-28T14:19Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "1xsqhrzsjj34",
+   "title": "[API v2 - Production] Experiencing high response times on transfers and retrieving funding sources",
+   "impact": "minor",
+   "start": "2016-06-23T14:32Z",
+   "end": "2016-06-23T14:47Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "k9rnjtpxn7xw",
+   "title": "Network issues with Dwolla's Infrastructure provider Cloudflare",
+   "impact": "minor",
+   "start": "2016-06-09T19:35Z",
+   "end": "2016-06-09T20:31Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "tszr3z6mv8jn",
+   "title": "Intermittent API v2 Errors with creating Transfers and Customers",
+   "impact": "minor",
+   "start": "2016-04-25T20:57Z",
+   "end": "2016-04-26T01:41Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "dz067fqhrdx2",
+   "title": "[resolved] The API and dwolla.com site are unavailable.",
+   "impact": "major",
+   "start": "2016-03-26T02:50Z",
+   "end": "2016-03-26T03:26Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "71wx39p0dznw",
+   "title": "[resolved] The API and dwolla.com site are unavailable.",
+   "impact": "major",
+   "start": "2016-03-23T12:00Z",
+   "end": "2016-03-23T13:04Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "bt5n3r4rbgb1",
+   "title": "Degraded performance for Dwolla.com and APIs",
+   "impact": "minor",
+   "start": "2016-02-24T16:09Z",
+   "end": "2016-02-24T19:18Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "fbgjmpkjnjgn",
+   "title": "API V2 experiencing issues in UAT with endpoints that involve Customers",
+   "impact": "minor",
+   "start": "2016-02-22T17:46Z",
+   "end": "2016-02-22T18:12Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "jndglpmhgpbm",
+   "title": "Retrieving transfers in API v2 is currently unavailable",
+   "impact": "minor",
+   "start": "2016-01-25T15:44Z",
+   "end": "2016-01-25T16:30Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "hdcmldfhpckf",
+   "title": "API v2 in UAT is currently unavailable",
+   "impact": "major",
+   "start": "2016-01-21T14:22Z",
+   "end": "2016-01-21T15:46Z",
+   "minutes": 84,
+   "approx": false
+  }
+ ]
+}

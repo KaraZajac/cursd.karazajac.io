@@ -1,0 +1,5531 @@
+{
+ "id": "epicgames",
+ "name": "Epic Games",
+ "page_name": "Epic Games Public",
+ "host": "status.epicgames.com",
+ "sector": "consumer",
+ "page_created": "2018-02-13",
+ "since": "2018-02-13",
+ "first_incident": "2018-02-24",
+ "collected": "2026-11-17T18:55:15Z",
+ "pages_read": 37,
+ "incidents": [
+  {
+   "code": "tz43my3bl0n3",
+   "title": "EOS session search by attribute value may fail for large integer values",
+   "impact": "minor",
+   "start": "2026-11-10T20:26Z",
+   "end": "2026-11-10T22:41Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "8g1qhh25b9s3",
+   "title": "Epic Games Store iOS Issue",
+   "impact": "minor",
+   "start": "2026-10-30T22:10Z",
+   "end": "2026-11-03T23:04Z",
+   "minutes": 5814,
+   "approx": false
+  },
+  {
+   "code": "gkdv8wksf334",
+   "title": "EOS Sessions and Lobbies",
+   "impact": "minor",
+   "start": "2026-10-16T22:20Z",
+   "end": "2026-10-16T23:17Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "3fdnrtkg0nt3",
+   "title": "Matchmaking issues in Fortnite",
+   "impact": "minor",
+   "start": "2026-09-17T17:16Z",
+   "end": "2026-09-17T17:39Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "mzyrl3lh7rhn",
+   "title": "Trader Verification outage",
+   "impact": "major",
+   "start": "2026-09-16T21:10Z",
+   "end": "2026-09-18T14:17Z",
+   "minutes": 2467,
+   "approx": false
+  },
+  {
+   "code": "1db07kjp533m",
+   "title": "Fortnite Login Issues on Xbox",
+   "impact": "major",
+   "start": "2026-09-16T15:09Z",
+   "end": "2026-09-16T15:43Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "tsz8bfd4nyql",
+   "title": "Fortnite Login Issues on PlayStation 4 and PlayStation 5",
+   "impact": "major",
+   "start": "2026-08-28T13:55Z",
+   "end": "2026-08-28T14:32Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "yyzqzftm48n5",
+   "title": "Fab Plugin Issue",
+   "impact": "minor",
+   "start": "2026-08-19T20:07Z",
+   "end": "2026-08-27T13:36Z",
+   "minutes": 11129,
+   "approx": false
+  },
+  {
+   "code": "mxrqg4v602mn",
+   "title": "Error When Installing or Updating on Epic Games Store",
+   "impact": "minor",
+   "start": "2026-08-17T19:16Z",
+   "end": "2026-08-20T19:47Z",
+   "minutes": 4351,
+   "approx": false
+  },
+  {
+   "code": "5khxdqmxls0t",
+   "title": "Fortnite Login Issues",
+   "impact": "minor",
+   "start": "2026-08-14T02:36Z",
+   "end": "2026-08-14T03:10Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "dffr390wc265",
+   "title": "Matchmaking & Parties Fortnite Issue",
+   "impact": "minor",
+   "start": "2026-08-14T00:13Z",
+   "end": "2026-08-14T00:27Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "8cjh34k68h0k",
+   "title": "Mouse Input Issue in Fall Guys and Other Titles",
+   "impact": "minor",
+   "start": "2026-08-10T14:20Z",
+   "end": "2026-08-11T18:13Z",
+   "minutes": 1673,
+   "approx": false
+  },
+  {
+   "code": "k4x7p0rgsxp4",
+   "title": "Fortnite Reload Matchmaking Issues",
+   "impact": "minor",
+   "start": "2026-08-05T22:21Z",
+   "end": "2026-08-05T22:59Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "c7wszqqnnd4p",
+   "title": "Intermittent Fortnite Matchmaking Errors",
+   "impact": "minor",
+   "start": "2026-07-31T00:31Z",
+   "end": "2026-07-31T00:53Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "rqkssj1yb96c",
+   "title": "Fortnite Matchmaking Issue",
+   "impact": "minor",
+   "start": "2026-07-28T22:08Z",
+   "end": "2026-07-28T23:29Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "tslh9qc19m7d",
+   "title": "Matchmaking Issues",
+   "impact": "major",
+   "start": "2026-07-22T19:08Z",
+   "end": "2026-07-22T19:22Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "zpqdcn4jrlt0",
+   "title": "Issues Browsing Sketchfab Content",
+   "impact": "minor",
+   "start": "2026-07-08T17:49Z",
+   "end": "2026-07-15T17:04Z",
+   "minutes": 10035,
+   "approx": false
+  },
+  {
+   "code": "sf1y5y81tm2l",
+   "title": "Fortnite Matchmaking Issue",
+   "impact": "critical",
+   "start": "2026-06-11T01:35Z",
+   "end": "2026-06-11T02:24Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "57lvk1hthmmn",
+   "title": "Facebook Log-in Temporarily Unavailable",
+   "impact": "minor",
+   "start": "2026-06-05T00:57Z",
+   "end": "2026-06-05T04:42Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "gqpnz78jzthx",
+   "title": "Sketchfab Website Outage",
+   "impact": "major",
+   "start": "2026-06-04T18:34Z",
+   "end": "2026-06-04T22:28Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "kjz4qdtdb64b",
+   "title": "Fortnite Matchmaking Issue",
+   "impact": "major",
+   "start": "2026-06-02T21:01Z",
+   "end": "2026-06-02T22:23Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "x2ykfnnw64sr",
+   "title": "Fortnite Matchmaking, Login & Locker Service Errors",
+   "impact": "major",
+   "start": "2026-05-30T13:23Z",
+   "end": "2026-05-30T13:57Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "c3sn5qxln6n4",
+   "title": "Stats Delayed",
+   "impact": "minor",
+   "start": "2026-05-18T23:13Z",
+   "end": "2026-05-18T23:51Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "80mfnt0tjwb2",
+   "title": "V-Bucks Delivery Delayed",
+   "impact": "minor",
+   "start": "2026-05-14T15:22Z",
+   "end": "2026-05-14T17:26Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "c2khw0cqsxfb",
+   "title": "Login and matchmaking issues in Fortnite",
+   "impact": "major",
+   "start": "2026-05-14T11:45Z",
+   "end": "2026-05-14T12:37Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "clw7qg64pgr0",
+   "title": "Rocket League Matchmaking Outage",
+   "impact": "major",
+   "start": "2026-05-12T00:05Z",
+   "end": "2026-05-12T01:01Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "8ppl69cgwlxx",
+   "title": "Login and Matchmaking Errors",
+   "impact": "major",
+   "start": "2026-05-08T00:33Z",
+   "end": "2026-05-08T01:45Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "2n4nrm69w0bw",
+   "title": "Issues with Publishing Tools and Developer Portal",
+   "impact": "major",
+   "start": "2026-04-24T05:45Z",
+   "end": "2026-04-24T06:03Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "xrlnr39bfypl",
+   "title": "Fortnite Matchmaking Issues",
+   "impact": "critical",
+   "start": "2026-04-17T19:04Z",
+   "end": "2026-04-17T20:31Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "85zv3zvtzr6c",
+   "title": "Issue with Unreal Revision Control in UEFN",
+   "impact": "minor",
+   "start": "2026-04-17T10:35Z",
+   "end": "2026-04-17T15:13Z",
+   "minutes": 278,
+   "approx": false
+  },
+  {
+   "code": "50m0prgn4824",
+   "title": "Elevated Error Rates for URC Connections.",
+   "impact": "minor",
+   "start": "2026-04-15T09:51Z",
+   "end": "2026-04-15T12:57Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "28y5kknxkf9w",
+   "title": "Rocket League Log-ins and Matchmaking Issue",
+   "impact": "critical",
+   "start": "2026-04-07T15:39Z",
+   "end": "2026-04-07T16:15Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "7617hz8gl0kc",
+   "title": "Logins & Matchmaking Issue",
+   "impact": "minor",
+   "start": "2026-04-01T05:53Z",
+   "end": "2026-04-01T06:11Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "qr5gq359nqj4",
+   "title": "Login and matchmaking issues in Fortnite",
+   "impact": "major",
+   "start": "2026-03-30T08:43Z",
+   "end": "2026-03-30T09:08Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "km6kz2vdpy0v",
+   "title": "Issue Affecting Twinmotion Cloud Presentations",
+   "impact": "critical",
+   "start": "2026-03-25T17:42Z",
+   "end": "2026-03-25T18:35Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "4ytxd6qcsg3n",
+   "title": "Hyperwallet issue",
+   "impact": "minor",
+   "start": "2026-03-24T18:18Z",
+   "end": "2026-03-30T18:57Z",
+   "minutes": 8679,
+   "approx": false
+  },
+  {
+   "code": "vv988sxlw6bh",
+   "title": "EOS Logins and Achievements Issue",
+   "impact": "minor",
+   "start": "2026-03-22T06:08Z",
+   "end": "2026-03-22T06:26Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "2l81l49pwgfq",
+   "title": "Fall Guys Matchmaking",
+   "impact": "major",
+   "start": "2026-03-22T01:41Z",
+   "end": "2026-03-22T04:55Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "2vmtn4h5rvs4",
+   "title": "Purchasing Issue on Xbox",
+   "impact": "minor",
+   "start": "2026-03-21T15:27Z",
+   "end": "2026-03-21T21:55Z",
+   "minutes": 388,
+   "approx": false
+  },
+  {
+   "code": "1jxzlj33x7pg",
+   "title": "Login and Matchmaking Issues",
+   "impact": "minor",
+   "start": "2026-03-21T04:50Z",
+   "end": "2026-03-21T05:24Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "7j22jbygcbp1",
+   "title": "Rocket League Matchmaking Issues",
+   "impact": "critical",
+   "start": "2026-03-14T01:02Z",
+   "end": "2026-03-14T01:38Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "7tjs6n0z4p2f",
+   "title": "Matchmaking Issues",
+   "impact": "major",
+   "start": "2026-03-02T06:16Z",
+   "end": "2026-03-02T17:20Z",
+   "minutes": 664,
+   "approx": false
+  },
+  {
+   "code": "4bt2sq45vqc3",
+   "title": "Fall Guys Item Shop Purchases Error",
+   "impact": "minor",
+   "start": "2026-02-24T23:16Z",
+   "end": "2026-02-25T00:55Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "2hstc122mll7",
+   "title": "Fab Marketplace Product Detail Page Issues",
+   "impact": "critical",
+   "start": "2026-02-23T23:52Z",
+   "end": "2026-02-24T00:53Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "pc062td7bp67",
+   "title": "Fortnite Matchmaking Outage",
+   "impact": "critical",
+   "start": "2026-01-29T22:38Z",
+   "end": "2026-01-30T01:26Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "1c3bnxk57yf7",
+   "title": "Issues with Player Search, Player Reports and Sanctions in the Developer Portal",
+   "impact": "major",
+   "start": "2026-01-23T03:05Z",
+   "end": "2026-01-23T09:19Z",
+   "minutes": 374,
+   "approx": false
+  },
+  {
+   "code": "kfmz7c8jz8lb",
+   "title": "Issues with Player Search, Player Reports and Sanctions in the Developer Portal",
+   "impact": "major",
+   "start": "2026-01-23T00:24Z",
+   "end": "2026-01-23T02:37Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "5cwpv9qmpqss",
+   "title": "Fortnite Login & Matchmaking Issues",
+   "impact": "major",
+   "start": "2026-01-13T16:37Z",
+   "end": "2026-01-13T19:45Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "sb7knx5ycj65",
+   "title": "Launcher Store & Library Issue",
+   "impact": "minor",
+   "start": "2026-01-01T17:02Z",
+   "end": "2026-01-01T17:51Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "75t6vxgz1gtz",
+   "title": "Fab sellers unable to publish or update listings",
+   "impact": "major",
+   "start": "2025-12-30T14:35Z",
+   "end": "2025-12-30T15:30Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "n9csh1ft7fkq",
+   "title": "Epic Online Services Login Issues",
+   "impact": "major",
+   "start": "2025-12-25T06:48Z",
+   "end": "2025-12-30T14:48Z",
+   "minutes": 7680,
+   "approx": false
+  },
+  {
+   "code": "jt0gysc2dg1t",
+   "title": "Login issues impacting Fortnite, Rocket League, Fall Guys and EOS",
+   "impact": "critical",
+   "start": "2025-12-25T02:01Z",
+   "end": "2025-12-25T05:24Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "y9xmxsrsyfzs",
+   "title": "EOS Matchmaking Issues",
+   "impact": "critical",
+   "start": "2025-12-24T00:56Z",
+   "end": "2025-12-24T01:23Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "sb6n8lrhw2w1",
+   "title": "Epic Online Game Services Authentication issue",
+   "impact": "major",
+   "start": "2025-12-20T19:43Z",
+   "end": "2025-12-21T02:10Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "rsd3m64v3j7m",
+   "title": "Developer Portal - EOS & EGS Configuration Unavailable",
+   "impact": "minor",
+   "start": "2025-12-18T10:20Z",
+   "end": "2025-12-18T11:03Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "x1h17gppcn4m",
+   "title": "Publishing Tools Previous Values Appear Blank",
+   "impact": "minor",
+   "start": "2025-12-15T05:08Z",
+   "end": "2025-12-15T06:09Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "gm587clvmw9b",
+   "title": "Epic Games Store General Issue",
+   "impact": "major",
+   "start": "2025-12-12T03:15Z",
+   "end": "2025-12-12T06:01Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "cd3zsgmq39pv",
+   "title": "Matchmaking issues in Fall Guys",
+   "impact": "major",
+   "start": "2025-12-11T17:29Z",
+   "end": "2025-12-11T20:38Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "x518l7vkc3nc",
+   "title": "Issue with relayed connections in the EU region",
+   "impact": "minor",
+   "start": "2025-12-03T16:30Z",
+   "end": "2025-12-05T13:07Z",
+   "minutes": 2677,
+   "approx": false
+  },
+  {
+   "code": "mc1l8b4mc210",
+   "title": "EOS Login Issues - Epic Games Store, Fortnite, Rocket League, Fall Guys, Developer Portal",
+   "impact": "critical",
+   "start": "2025-11-26T17:54Z",
+   "end": "2025-11-26T20:38Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "zx3byknfyzbv",
+   "title": "Fortnite Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-11-21T16:12Z",
+   "end": "2025-11-21T17:31Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "455ztz7d6lqt",
+   "title": "Rocket League Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-11-19T16:35Z",
+   "end": "2025-11-19T17:16Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "xgc97d1xccc6",
+   "title": "Epic Games Store Login Issues",
+   "impact": "major",
+   "start": "2025-11-01T22:02Z",
+   "end": "2025-11-02T03:19Z",
+   "minutes": 317,
+   "approx": false
+  },
+  {
+   "code": "7y9y5dwtzy9r",
+   "title": "Fall Guys Login Issues",
+   "impact": "major",
+   "start": "2025-11-01T21:35Z",
+   "end": "2025-11-02T03:20Z",
+   "minutes": 345,
+   "approx": false
+  },
+  {
+   "code": "fyyfsxgmrt0m",
+   "title": "Rocket League Login Issues",
+   "impact": "major",
+   "start": "2025-11-01T21:27Z",
+   "end": "2025-11-02T03:19Z",
+   "minutes": 352,
+   "approx": false
+  },
+  {
+   "code": "7ghrc8l4f6ms",
+   "title": "Various Fortnite Functionality Issues",
+   "impact": "major",
+   "start": "2025-11-01T21:07Z",
+   "end": "2025-11-02T03:20Z",
+   "minutes": 373,
+   "approx": false
+  },
+  {
+   "code": "0vj5zxygg1zv",
+   "title": "Fortnite Login Issues",
+   "impact": "major",
+   "start": "2025-11-01T20:45Z",
+   "end": "2025-11-02T03:20Z",
+   "minutes": 395,
+   "approx": false
+  },
+  {
+   "code": "gk7v13180v4t",
+   "title": "Xbox Cloud players experiencing login issues in Fortnite",
+   "impact": "minor",
+   "start": "2025-10-29T17:27Z",
+   "end": "2025-10-29T22:25Z",
+   "minutes": 298,
+   "approx": false
+  },
+  {
+   "code": "r08d0d7y70nj",
+   "title": "Epic Developer Community Partial Outage",
+   "impact": "minor",
+   "start": "2025-10-29T16:48Z",
+   "end": "2025-10-29T18:18Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "cdq2jntn96t3",
+   "title": "Rocket League Log-ins",
+   "impact": "minor",
+   "start": "2025-10-26T18:28Z",
+   "end": "2025-10-30T16:16Z",
+   "minutes": 5628,
+   "approx": false
+  },
+  {
+   "code": "48j6q50l79zy",
+   "title": "EOS Log-Ins Impacted",
+   "impact": "minor",
+   "start": "2025-10-23T08:39Z",
+   "end": "2025-10-23T09:23Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "n0gnn6p73tjb",
+   "title": "Rocket League Matchmaking and Gameplay Issues",
+   "impact": "critical",
+   "start": "2025-10-21T17:32Z",
+   "end": "2025-10-21T19:34Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "fxhlsmfxd183",
+   "title": "Fortnite Website Returns An Error When Logged Into An Epic Games Account",
+   "impact": "major",
+   "start": "2025-10-20T21:17Z",
+   "end": "2025-10-21T15:08Z",
+   "minutes": 1071,
+   "approx": false
+  },
+  {
+   "code": "gwysmmgq36cf",
+   "title": "Epic Online Services Developer Portal Issues",
+   "impact": "critical",
+   "start": "2025-10-20T20:24Z",
+   "end": "2025-10-20T23:46Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "1hskz83kyvgm",
+   "title": "Epic Online Services Developer Portal Issues",
+   "impact": "critical",
+   "start": "2025-10-20T18:00Z",
+   "end": "2025-10-20T18:44Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "bcsnl8tmj23h",
+   "title": "Service Outage Across Several Systems",
+   "impact": "critical",
+   "start": "2025-10-20T09:55Z",
+   "end": "2025-10-20T12:27Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "z964lmw8nvg5",
+   "title": "Long matchmaking queue times in Rocket League",
+   "impact": "major",
+   "start": "2025-10-16T20:29Z",
+   "end": "2025-10-16T21:39Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "xlqn9s80d846",
+   "title": "EOS Game Services login with itchio credentials may fail",
+   "impact": "minor",
+   "start": "2025-10-16T20:19Z",
+   "end": "2025-10-16T22:31Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "sh1w40hr82wr",
+   "title": "Matchmaking issues in Creator-made Islands and LEGO Fortnite",
+   "impact": "critical",
+   "start": "2025-10-11T19:46Z",
+   "end": "2025-10-11T21:09Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "10lwdx35pvff",
+   "title": "Login issues in Fortnite",
+   "impact": "critical",
+   "start": "2025-10-10T13:27Z",
+   "end": "2025-10-10T14:10Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "vrrvdfh4m845",
+   "title": "Fortnite Login Issues",
+   "impact": "major",
+   "start": "2025-10-09T14:25Z",
+   "end": "2025-10-09T15:13Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "y06l97fjymq0",
+   "title": "MetaHuman Creator Web Application is currently unavailable",
+   "impact": "critical",
+   "start": "2025-10-08T13:41Z",
+   "end": "2025-10-08T14:20Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "qjzcwxmqw46z",
+   "title": "EOS Achievements Delayed",
+   "impact": "minor",
+   "start": "2025-09-25T02:00Z",
+   "end": "2025-09-25T05:22Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "d7hnms9lgdqd",
+   "title": "Intermittent issues with the EOS Lobby Service",
+   "impact": "major",
+   "start": "2025-09-24T15:14Z",
+   "end": "2025-09-24T18:41Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "rnw5rzpzy3nj",
+   "title": "Issue with Friends List and Invites in Fall Guys",
+   "impact": "critical",
+   "start": "2025-09-18T14:46Z",
+   "end": "2025-09-19T09:40Z",
+   "minutes": 1134,
+   "approx": false
+  },
+  {
+   "code": "cfwhvjvmp8gc",
+   "title": "GeForce NOW Login Issues in Fortnite",
+   "impact": "major",
+   "start": "2025-09-15T19:20Z",
+   "end": "2025-09-15T21:13Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "v63csf3tpmrd",
+   "title": "Epic Developer Community Forums Partial Outage",
+   "impact": "minor",
+   "start": "2025-09-04T13:56Z",
+   "end": "2025-09-04T15:47Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "xq3w628rknjg",
+   "title": "LEGO Fortnite and UEFN matchmaking issues",
+   "impact": "minor",
+   "start": "2025-09-02T20:25Z",
+   "end": "2025-09-02T22:43Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "d3nxrbr6z2q8",
+   "title": "Fortnite Matchmaking issues",
+   "impact": "major",
+   "start": "2025-08-21T18:21Z",
+   "end": "2025-08-21T22:02Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "q7bjs4d1tm1s",
+   "title": "EOS Sessions Outage",
+   "impact": "critical",
+   "start": "2025-08-20T23:06Z",
+   "end": "2025-08-21T00:01Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "c24qq1zkc560",
+   "title": "Matchmaking issues in LEGO Fortnite Odyssey",
+   "impact": "major",
+   "start": "2025-08-19T17:48Z",
+   "end": "2025-08-19T18:06Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "f3nh59h51trt",
+   "title": "Fortnite Matchmaking Error #1",
+   "impact": "minor",
+   "start": "2025-08-17T18:43Z",
+   "end": "2025-08-17T22:57Z",
+   "minutes": 254,
+   "approx": false
+  },
+  {
+   "code": "mym0v3lk0jyc",
+   "title": "EOS Sessions Error",
+   "impact": "major",
+   "start": "2025-08-15T20:39Z",
+   "end": "2025-08-15T22:54Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "3wdpsx9sgspk",
+   "title": "Log-In Errors Across Several Epic Services",
+   "impact": "minor",
+   "start": "2025-08-14T22:39Z",
+   "end": "2025-08-15T00:52Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "hk95d0pyqphx",
+   "title": "EOS Developer Portal Analytics Not Visible",
+   "impact": "minor",
+   "start": "2025-08-14T08:27Z",
+   "end": "2025-08-14T11:29Z",
+   "minutes": 182,
+   "approx": false
+  },
+  {
+   "code": "tk2p3r7zzgt5",
+   "title": "Epic Games Store Degraded Performance - 7/30/2025",
+   "impact": "minor",
+   "start": "2025-07-30T23:23Z",
+   "end": "2025-07-31T00:42Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "sdf4km3pn8c6",
+   "title": "LEGO Fortnite Odyssey - Matchmaking Issues in Europe",
+   "impact": "major",
+   "start": "2025-07-26T17:08Z",
+   "end": "2025-07-26T20:51Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "wdplgfr2zr8v",
+   "title": "EOS Matchmaking Issues",
+   "impact": "critical",
+   "start": "2025-07-16T16:41Z",
+   "end": "2025-07-16T18:46Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "6x8vmz33b6gv",
+   "title": "Matchmaking issues in Fortnite",
+   "impact": "major",
+   "start": "2025-07-14T20:54Z",
+   "end": "2025-07-14T21:48Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "rfv7ghn75374",
+   "title": "Fall Guys Matchmaking Issue",
+   "impact": "minor",
+   "start": "2025-07-10T14:53Z",
+   "end": "2025-07-10T16:08Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "63wjrlvwsm78",
+   "title": "EOS/Fall Guys Matchmaking Issues",
+   "impact": "critical",
+   "start": "2025-07-06T05:38Z",
+   "end": "2025-07-06T07:25Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "wgbby8p9tly5",
+   "title": "Fortnite Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-06-18T19:58Z",
+   "end": "2025-06-19T14:32Z",
+   "minutes": 1114,
+   "approx": false
+  },
+  {
+   "code": "tt0gqzw7zzs6",
+   "title": "Fortnite Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-06-18T19:21Z",
+   "end": "2025-06-18T19:40Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "7wb8jw47kvrh",
+   "title": "Fortnite Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-06-16T18:14Z",
+   "end": "2025-06-16T19:04Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "d2rd8y893wmd",
+   "title": "Matchmaking and Login Issues",
+   "impact": "critical",
+   "start": "2025-06-13T23:48Z",
+   "end": "2025-06-14T01:28Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "w9n2qc017dl6",
+   "title": "Mobile users unable to view game details pages in the Epic Games Store",
+   "impact": "minor",
+   "start": "2025-06-13T17:42Z",
+   "end": "2025-06-16T12:57Z",
+   "minutes": 4035,
+   "approx": false
+  },
+  {
+   "code": "vtdnbqkswwfq",
+   "title": "EOS Matchmaking Service Degradation",
+   "impact": "minor",
+   "start": "2025-06-13T08:25Z",
+   "end": "2025-06-13T09:03Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "fnm4pgzcb3zb",
+   "title": "EOS Matchmaking Service Degradation",
+   "impact": "minor",
+   "start": "2025-06-11T17:03Z",
+   "end": "2025-06-12T18:19Z",
+   "minutes": 1516,
+   "approx": false
+  },
+  {
+   "code": "hbkjkzy9yxfc",
+   "title": "Fortnite Login Issues",
+   "impact": "major",
+   "start": "2025-06-05T15:22Z",
+   "end": "2025-06-05T16:17Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "fzwghkbl5kdq",
+   "title": "Rocket League Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-06-02T19:46Z",
+   "end": "2025-06-02T20:17Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "lzvpyhgr0kjy",
+   "title": "Rocket League Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-05-27T19:21Z",
+   "end": "2025-05-27T20:14Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "wzypw6107ny9",
+   "title": "Rocket League Matchmaking Issues",
+   "impact": "minor",
+   "start": "2025-05-12T19:18Z",
+   "end": "2025-05-12T19:37Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "369m47p1y86h",
+   "title": "EOS matchmaking services may return a 503 error",
+   "impact": "critical",
+   "start": "2025-05-12T13:00Z",
+   "end": "2025-05-12T19:46Z",
+   "minutes": 406,
+   "approx": false
+  },
+  {
+   "code": "x60lh6564dtn",
+   "title": "Fortnite in-game Shop and Web Item Shop may appear empty.",
+   "impact": "critical",
+   "start": "2025-05-09T17:13Z",
+   "end": "2025-05-09T18:08Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "2814q21z5882",
+   "title": "Rocket League Matchmaking Issues",
+   "impact": "critical",
+   "start": "2025-05-07T19:52Z",
+   "end": "2025-05-07T20:09Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "zx1mm3s1j5jk",
+   "title": "Sideswipe Matchmaking Issues",
+   "impact": "major",
+   "start": "2025-05-06T18:50Z",
+   "end": "2025-05-06T19:08Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "ztm8d2qrq8lh",
+   "title": "Fortnite Matchmaking Outage",
+   "impact": "critical",
+   "start": "2025-04-29T08:22Z",
+   "end": "2025-04-29T10:07Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "rmfzy3z1hfb0",
+   "title": "EOS Stats update delay",
+   "impact": "minor",
+   "start": "2025-04-28T16:19Z",
+   "end": "2025-04-28T19:45Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "3xd6w4pvhss0",
+   "title": "Rocket League and Rocket League Sideswipe Matchmaking and Login Issues",
+   "impact": "critical",
+   "start": "2025-04-22T16:49Z",
+   "end": "2025-04-22T17:58Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "cn6yg0rkxj2k",
+   "title": "Developer Portal Login Issues",
+   "impact": "critical",
+   "start": "2025-04-17T16:18Z",
+   "end": "2025-04-17T17:26Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "45wt5vtl5kys",
+   "title": "Google authentication in game overlay",
+   "impact": "minor",
+   "start": "2025-04-16T19:31Z",
+   "end": "2025-04-16T21:56Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "1bkpcwhn26pl",
+   "title": "Rocket League Matchmaking Outage",
+   "impact": "critical",
+   "start": "2025-04-16T18:45Z",
+   "end": "2025-04-16T19:00Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "7d5y4l46dw42",
+   "title": "Epic Games Store Service Disruption, Mobile and Web",
+   "impact": "critical",
+   "start": "2025-04-11T06:15Z",
+   "end": "2025-04-11T11:03Z",
+   "minutes": 288,
+   "approx": false
+  },
+  {
+   "code": "d7t40pk3mjtd",
+   "title": "Wishlist charts fail to load in the Developer Portal",
+   "impact": "minor",
+   "start": "2025-04-07T19:15Z",
+   "end": "2025-04-07T21:32Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "p3yjphcl2nh9",
+   "title": "Issues with matchmaking and selecting a game in the Discover Lobby",
+   "impact": "critical",
+   "start": "2025-04-03T00:40Z",
+   "end": "2025-04-03T01:56Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "cxv8snjkbdtq",
+   "title": "Login and matchmaking issues in Fall Guys",
+   "impact": "major",
+   "start": "2025-04-01T14:26Z",
+   "end": "2025-04-01T15:23Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "4nmn05ydxwqv",
+   "title": "Login issues in Rocket League",
+   "impact": "major",
+   "start": "2025-03-31T13:55Z",
+   "end": "2025-03-31T16:05Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "btk918x0klf3",
+   "title": "EOS Login Issues",
+   "impact": "major",
+   "start": "2025-03-26T01:29Z",
+   "end": "2025-03-26T02:03Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "x6xkrz9k13xn",
+   "title": "Rocket League Matchmaking and Connection Issues",
+   "impact": "major",
+   "start": "2025-03-25T23:19Z",
+   "end": "2025-03-26T02:37Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "30p1s93dn8f1",
+   "title": "Rocket League Connection Issues",
+   "impact": "critical",
+   "start": "2025-03-14T16:14Z",
+   "end": "2025-03-14T16:37Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "5pp2xwg41f8d",
+   "title": "Rocket League Connection Issues 3/14",
+   "impact": "major",
+   "start": "2025-03-14T14:25Z",
+   "end": "2025-03-14T14:57Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "1h64kv8z8x0s",
+   "title": "EOS Voice Connection Issues",
+   "impact": "major",
+   "start": "2025-03-12T17:24Z",
+   "end": "2025-06-16T16:00Z",
+   "minutes": 138156,
+   "approx": false
+  },
+  {
+   "code": "gw28xj4tjb48",
+   "title": "EOS Matchmaking/Lobby Disruption",
+   "impact": "critical",
+   "start": "2025-03-06T11:11Z",
+   "end": "2025-03-06T12:02Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "fqf0kz6zk3hj",
+   "title": "EOS Matchmaking Issue",
+   "impact": "minor",
+   "start": "2025-03-04T02:34Z",
+   "end": "2025-03-04T04:06Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "4h8bzn12pbhy",
+   "title": "Degraded EOS Matchmaking and Lobbies",
+   "impact": "critical",
+   "start": "2025-02-28T17:08Z",
+   "end": "2025-02-28T20:02Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "1mq9j1f26kc1",
+   "title": "Rocket League Matchmaking Disruption",
+   "impact": "critical",
+   "start": "2025-02-23T20:14Z",
+   "end": "2025-02-23T23:30Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "5jyt8gqjz7jw",
+   "title": "Rocket League Matchmaking Disruption",
+   "impact": "major",
+   "start": "2025-02-23T19:06Z",
+   "end": "2025-02-23T19:19Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "r9n1b7cr3jjx",
+   "title": "Rocket League Connection Issues",
+   "impact": "critical",
+   "start": "2025-02-21T20:26Z",
+   "end": "2025-02-21T21:05Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "h45x1dftqstl",
+   "title": "Rocket League Website Homepage is Unavailable",
+   "impact": "minor",
+   "start": "2025-02-13T21:05Z",
+   "end": "2025-02-13T21:31Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "m0sbgzqvxjhk",
+   "title": "Login and matchmaking issues in Rocket League",
+   "impact": "critical",
+   "start": "2025-02-13T16:26Z",
+   "end": "2025-02-13T17:08Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "ywsh4xl3zzn7",
+   "title": "Degraded EOS Social Feature Functionality",
+   "impact": "minor",
+   "start": "2025-02-08T23:57Z",
+   "end": "2025-02-09T05:50Z",
+   "minutes": 353,
+   "approx": false
+  },
+  {
+   "code": "d1fzhlkyhhvm",
+   "title": "Rocket League matchmaking and general connection issues",
+   "impact": "critical",
+   "start": "2025-02-05T17:17Z",
+   "end": "2025-02-05T17:59Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "smr7wgfl0rg5",
+   "title": "EOS SDK Downloads Unavailable via Developer Portal",
+   "impact": "major",
+   "start": "2025-01-27T10:40Z",
+   "end": "2025-01-27T12:15Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "tg8tdqljzx57",
+   "title": "Rocket League \"Activate\" Website Page Down",
+   "impact": "critical",
+   "start": "2025-01-23T09:18Z",
+   "end": "2025-01-23T10:18Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "lbq2smwc9hw3",
+   "title": "Epic Games Store achievements not received",
+   "impact": "critical",
+   "start": "2025-01-22T08:19Z",
+   "end": "2025-01-22T15:52Z",
+   "minutes": 453,
+   "approx": false
+  },
+  {
+   "code": "ghb1ll67yghc",
+   "title": "Rocket League Matchmaking Disruption",
+   "impact": "critical",
+   "start": "2025-01-15T16:50Z",
+   "end": "2025-01-15T18:05Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "nvdsx5407zbv",
+   "title": "EOS Matchmaking Issue",
+   "impact": "critical",
+   "start": "2025-01-12T16:05Z",
+   "end": "2025-01-12T21:31Z",
+   "minutes": 326,
+   "approx": false
+  },
+  {
+   "code": "t3y1prk62xf3",
+   "title": "Log-In Issues for Fortnite, Rocket League, Fall Guys, and EOS Titles",
+   "impact": "major",
+   "start": "2025-01-09T17:36Z",
+   "end": "2025-01-09T18:17Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "mkh281r20wl0",
+   "title": "Purchase issues in Epic Games Store",
+   "impact": "critical",
+   "start": "2024-12-27T16:59Z",
+   "end": "2024-12-27T18:31Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "twpsc7hhh5l1",
+   "title": "Fortnite Matchmaking Error",
+   "impact": "minor",
+   "start": "2024-12-11T14:26Z",
+   "end": "2024-12-11T16:47Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "sfrn77rsx8q7",
+   "title": "Fab Plugin Installation Error",
+   "impact": "minor",
+   "start": "2024-12-11T02:39Z",
+   "end": "2024-12-11T16:47Z",
+   "minutes": 848,
+   "approx": false
+  },
+  {
+   "code": "y7wcmvbls7mt",
+   "title": "EOS Login and Matchmaking Issues",
+   "impact": "major",
+   "start": "2024-12-04T16:14Z",
+   "end": "2024-12-04T19:59Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "8xg205fvqsmc",
+   "title": "Matchmaking issues in Reload",
+   "impact": "minor",
+   "start": "2024-11-23T19:50Z",
+   "end": "2024-11-23T21:07Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "5x3q7vn5d5nz",
+   "title": "Support-A-Creator Website Temporarily Unavailable",
+   "impact": "minor",
+   "start": "2024-11-19T20:49Z",
+   "end": "2024-11-20T14:07Z",
+   "minutes": 1038,
+   "approx": false
+  },
+  {
+   "code": "7gdpzk2cvzlk",
+   "title": "Rocket League Sideswipe Connection Issues",
+   "impact": "minor",
+   "start": "2024-11-13T22:57Z",
+   "end": "2024-11-13T23:55Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "v34f8ghpbd4g",
+   "title": "Epic Games Launcher Broken UI",
+   "impact": "minor",
+   "start": "2024-11-13T20:00Z",
+   "end": "2024-11-13T20:35Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "12d9ly3k5nz5",
+   "title": "Fortnite + UEFN/Creative Connectivity Disruption",
+   "impact": "major",
+   "start": "2024-11-13T13:13Z",
+   "end": "2024-11-14T00:20Z",
+   "minutes": 667,
+   "approx": false
+  },
+  {
+   "code": "zbhyhslfk8l0",
+   "title": "EOS - Account Authentication Flow Issues",
+   "impact": "minor",
+   "start": "2024-11-11T23:57Z",
+   "end": "2024-11-12T00:36Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "98b0dql17jbd",
+   "title": "UEFN and Creative Connectivity Issues",
+   "impact": "major",
+   "start": "2024-11-02T16:22Z",
+   "end": "2024-11-02T18:22Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "dl090vjdzt0q",
+   "title": "Unable to Log-In Using Facebook Credentials",
+   "impact": "minor",
+   "start": "2024-10-28T15:52Z",
+   "end": "2024-11-04T16:55Z",
+   "minutes": 10143,
+   "approx": false
+  },
+  {
+   "code": "9bl1n3ts30cy",
+   "title": "Twinmotion Cloud Outage - 10/20/2024",
+   "impact": "critical",
+   "start": "2024-10-21T00:58Z",
+   "end": "2024-10-21T18:12Z",
+   "minutes": 1034,
+   "approx": false
+  },
+  {
+   "code": "xz5hw9m6sjnj",
+   "title": "Fortnite Login & Matchmaking Issues",
+   "impact": "major",
+   "start": "2024-10-17T16:41Z",
+   "end": "2024-10-17T17:59Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "75gfs8dx072g",
+   "title": "Fortnite Log-In Errors",
+   "impact": "major",
+   "start": "2024-10-08T16:45Z",
+   "end": "2024-10-08T17:27Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "cjmfjvfkd0x1",
+   "title": "Delayed Email Verification and Account Creation Emails",
+   "impact": "major",
+   "start": "2024-10-08T10:26Z",
+   "end": "2024-10-08T11:13Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "5gv2t1lk17w1",
+   "title": "Delayed Email 2FA Verification",
+   "impact": "minor",
+   "start": "2024-10-07T23:26Z",
+   "end": "2024-10-08T00:51Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "nnwt12q9x859",
+   "title": "Matchmaking and Login Issues 10/5",
+   "impact": "minor",
+   "start": "2024-10-05T19:15Z",
+   "end": "2024-10-05T20:03Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "h4vq3rfx8kzw",
+   "title": "P2P Connection issues in Eastern North America",
+   "impact": "major",
+   "start": "2024-09-25T21:03Z",
+   "end": "2024-09-25T22:58Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "brrqj7j21j8g",
+   "title": "EGS Slow Browsing",
+   "impact": "minor",
+   "start": "2024-09-18T17:22Z",
+   "end": "2024-09-19T08:41Z",
+   "minutes": 919,
+   "approx": false
+  },
+  {
+   "code": "vfqc59d4s4jy",
+   "title": "EOS Network Issue",
+   "impact": "major",
+   "start": "2024-09-14T13:31Z",
+   "end": "2024-09-14T15:14Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "32g6948bbq79",
+   "title": "Fortnite Logins and Matchmaking Issues",
+   "impact": "critical",
+   "start": "2024-09-12T20:01Z",
+   "end": "2024-09-12T20:20Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "zzj2vsgbncjm",
+   "title": "PlayStation 4 & 5 Log-In Issue",
+   "impact": "major",
+   "start": "2024-09-12T05:36Z",
+   "end": "2024-09-12T06:00Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "rm4075wq7zcw",
+   "title": "Login issues",
+   "impact": "critical",
+   "start": "2024-09-10T19:47Z",
+   "end": "2024-09-10T21:15Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "0z9418t8fw8v",
+   "title": "Weekly Networking Stress Tests",
+   "impact": "critical",
+   "start": "2024-09-10T16:19Z",
+   "end": "2024-10-05T20:03Z",
+   "minutes": 36224,
+   "approx": false
+  },
+  {
+   "code": "f5vlg880mf8m",
+   "title": "Epic Online Services: Player Reports",
+   "impact": "minor",
+   "start": "2024-08-27T09:41Z",
+   "end": "2024-08-30T13:06Z",
+   "minutes": 4525,
+   "approx": false
+  },
+  {
+   "code": "3zvm65p3b1pj",
+   "title": "NA Champion Kuno & Renzo the Champion FNCS Cup Issue",
+   "impact": "minor",
+   "start": "2024-08-26T02:17Z",
+   "end": "2024-08-26T18:30Z",
+   "minutes": 973,
+   "approx": false
+  },
+  {
+   "code": "tq0k9zqyvgyv",
+   "title": "Matchmaking Issues for Several Playlists In Asia Server Region",
+   "impact": "minor",
+   "start": "2024-08-24T05:56Z",
+   "end": "2024-08-24T06:58Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "d03wc2vv9f8w",
+   "title": "Lobbies EOS Issue",
+   "impact": "minor",
+   "start": "2024-08-21T08:19Z",
+   "end": "2024-08-21T20:59Z",
+   "minutes": 760,
+   "approx": false
+  },
+  {
+   "code": "m11ppx9z6djq",
+   "title": "Matchmaking Issues in Fortnite and Fall Guys",
+   "impact": "major",
+   "start": "2024-08-17T20:13Z",
+   "end": "2024-08-17T22:15Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "21tkcvzd8sfc",
+   "title": "Fortnite and EOS Voice Chat Issues",
+   "impact": "major",
+   "start": "2024-07-31T23:12Z",
+   "end": "2024-08-01T01:03Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "99t8gpd7gwwd",
+   "title": "EOS Voice Chat Issue",
+   "impact": "critical",
+   "start": "2024-06-25T22:42Z",
+   "end": "2024-06-25T23:38Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "3vgkz1tyg4z3",
+   "title": "EOS Notifications Outage",
+   "impact": "major",
+   "start": "2024-06-25T21:34Z",
+   "end": "2024-06-25T21:54Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "43kh53k2gz8r",
+   "title": "Parental Controls Enabled In EGS",
+   "impact": "minor",
+   "start": "2024-06-22T19:41Z",
+   "end": "2024-06-25T15:31Z",
+   "minutes": 4070,
+   "approx": false
+  },
+  {
+   "code": "h2psvxpp88qd",
+   "title": "Login and Matchmaking Issues",
+   "impact": "critical",
+   "start": "2024-06-18T21:32Z",
+   "end": "2024-06-18T22:22Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "kkctr11mhd57",
+   "title": "Login and Matchmaking issues",
+   "impact": "major",
+   "start": "2024-06-12T13:59Z",
+   "end": "2024-06-12T15:35Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "k2qwh8mbn5kk",
+   "title": "Fortnite Log-In Issue",
+   "impact": "critical",
+   "start": "2024-06-11T20:35Z",
+   "end": "2024-06-11T20:52Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "b8vhc08tkzb9",
+   "title": "Verification emails not being delivered properly.",
+   "impact": "major",
+   "start": "2024-06-06T12:17Z",
+   "end": "2024-06-06T17:50Z",
+   "minutes": 333,
+   "approx": false
+  },
+  {
+   "code": "ns0dt3rynmmh",
+   "title": "Users are getting a 404 when attempting to create an Organization on Dev Portal",
+   "impact": "minor",
+   "start": "2024-06-05T17:48Z",
+   "end": "2024-06-05T19:10Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "51dp3rdf181m",
+   "title": "Rocket League Sideswipe Unavailable to Play 5/29",
+   "impact": "critical",
+   "start": "2024-05-29T21:25Z",
+   "end": "2024-05-29T21:53Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "pzvq3lgzwpd5",
+   "title": "\"OS Unsupported\" Error",
+   "impact": "minor",
+   "start": "2024-05-20T17:48Z",
+   "end": "2024-05-21T14:08Z",
+   "minutes": 1220,
+   "approx": false
+  },
+  {
+   "code": "r950msdrgxh1",
+   "title": "Rocket League Matchmaking and Login Issues - 5/20",
+   "impact": "minor",
+   "start": "2024-05-20T15:50Z",
+   "end": "2024-05-20T16:16Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "6m4crzdwsfgl",
+   "title": "Fortnite Log-In Issue On PlayStation 4",
+   "impact": "minor",
+   "start": "2024-05-03T13:19Z",
+   "end": "2024-05-03T13:53Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "bbbybnngsf9j",
+   "title": "Fortnite Item Shop Missing Offers",
+   "impact": "major",
+   "start": "2024-05-03T02:30Z",
+   "end": "2024-05-03T03:11Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "477wrddg4pcd",
+   "title": "UEFN Slowdown Issue",
+   "impact": "minor",
+   "start": "2024-04-25T16:40Z",
+   "end": "2024-05-07T15:36Z",
+   "minutes": 17216,
+   "approx": false
+  },
+  {
+   "code": "797432h7ljgx",
+   "title": "Fortnite Matchmaking issues",
+   "impact": "critical",
+   "start": "2024-04-23T13:44Z",
+   "end": "2024-04-23T14:11Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "t393yhpnzsw0",
+   "title": "Epic Online Services Developer Portal - Analytics",
+   "impact": "minor",
+   "start": "2024-04-03T13:47Z",
+   "end": "2024-06-05T08:44Z",
+   "minutes": 90417,
+   "approx": false
+  },
+  {
+   "code": "jbkt8r6fl0bn",
+   "title": "Issue Publishing LEGO Islands",
+   "impact": "major",
+   "start": "2024-03-26T19:24Z",
+   "end": "2024-03-26T20:36Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "czbn4kmw0yh5",
+   "title": "EOS Achievements",
+   "impact": "major",
+   "start": "2024-03-26T19:23Z",
+   "end": "2024-03-26T22:51Z",
+   "minutes": 208,
+   "approx": false
+  },
+  {
+   "code": "ljcrlp3vsqwb",
+   "title": "Social Features Experiencing Issues",
+   "impact": "major",
+   "start": "2024-03-18T21:48Z",
+   "end": "2024-03-18T22:17Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "r6z38ckv7jyx",
+   "title": "Matchmaking Issue With UEFN Experiences",
+   "impact": "minor",
+   "start": "2024-03-09T17:08Z",
+   "end": "2024-03-10T00:56Z",
+   "minutes": 468,
+   "approx": false
+  },
+  {
+   "code": "mpy37mrfx206",
+   "title": "Rocket League Server Degradation",
+   "impact": "minor",
+   "start": "2024-03-08T22:06Z",
+   "end": "2024-03-09T04:16Z",
+   "minutes": 370,
+   "approx": false
+  },
+  {
+   "code": "382w52jw3p69",
+   "title": "Rocket League - Matchmaking Issues 3/8/24",
+   "impact": "major",
+   "start": "2024-03-08T18:20Z",
+   "end": "2024-03-08T19:05Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "l4zg1wshvyhq",
+   "title": "RocketLeague.com is Down",
+   "impact": "critical",
+   "start": "2024-03-06T16:46Z",
+   "end": "2024-03-06T17:54Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "jxjn7vr166p1",
+   "title": "Fortnite - Item Shop Degradation",
+   "impact": "minor",
+   "start": "2024-02-22T00:39Z",
+   "end": "2024-02-22T02:01Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "rjxry34znf0r",
+   "title": "Unable to create Applications or modify Brand Settings",
+   "impact": "major",
+   "start": "2024-02-12T11:20Z",
+   "end": "2024-02-12T17:36Z",
+   "minutes": 376,
+   "approx": false
+  },
+  {
+   "code": "zvysflgdl7tj",
+   "title": "Fortnite Matchmaking Error",
+   "impact": "critical",
+   "start": "2024-02-10T18:21Z",
+   "end": "2024-02-10T19:22Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "n3xfqx9tpmhx",
+   "title": "Rocket League - Matchmaking and Latency Issues 2/2",
+   "impact": "minor",
+   "start": "2024-02-02T23:25Z",
+   "end": "2024-02-03T03:47Z",
+   "minutes": 262,
+   "approx": false
+  },
+  {
+   "code": "lcw5bkg6mq7d",
+   "title": "LEGO Fortnite Offline",
+   "impact": "critical",
+   "start": "2024-01-30T20:06Z",
+   "end": "2024-01-30T22:37Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "z51spwxg0fwg",
+   "title": "EOS Leaderboards Issue",
+   "impact": "minor",
+   "start": "2024-01-30T15:36Z",
+   "end": "2024-01-31T14:34Z",
+   "minutes": 1378,
+   "approx": false
+  },
+  {
+   "code": "sh0xwt246h58",
+   "title": "EOS - P2P Networking Services",
+   "impact": "minor",
+   "start": "2024-01-26T18:51Z",
+   "end": "2024-02-02T23:23Z",
+   "minutes": 10352,
+   "approx": false
+  },
+  {
+   "code": "fhl6kbhsn3mh",
+   "title": "Fortnite - CCU, Battle Pass and Player Rank not Updating Correctly",
+   "impact": "minor",
+   "start": "2024-01-25T19:24Z",
+   "end": "2024-01-25T22:06Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "j6jcd2ydfqj7",
+   "title": "EOS: P2P Networking Services Degraded",
+   "impact": "critical",
+   "start": "2024-01-22T23:52Z",
+   "end": "2024-01-25T22:28Z",
+   "minutes": 4236,
+   "approx": false
+  },
+  {
+   "code": "dgtd3tybss62",
+   "title": "Elevated error rates for EOS Lobbies",
+   "impact": "minor",
+   "start": "2024-01-20T05:01Z",
+   "end": "2024-01-20T17:33Z",
+   "minutes": 752,
+   "approx": false
+  },
+  {
+   "code": "9y24gwkdz74t",
+   "title": "Rocket League - Matchmaking Issues and Server Latency",
+   "impact": "minor",
+   "start": "2024-01-12T18:27Z",
+   "end": "2024-01-12T21:41Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "p9fyl1zvgk7q",
+   "title": "Login and EOS Issues",
+   "impact": "major",
+   "start": "2023-12-22T20:41Z",
+   "end": "2023-12-22T21:58Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "vf5kll7nqc97",
+   "title": "Fortnite Log-In Issue",
+   "impact": "major",
+   "start": "2023-11-18T04:53Z",
+   "end": "2023-11-18T06:50Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "njd3cztfkxdk",
+   "title": "MetaHuman Creator and TwinMotion Issue",
+   "impact": "minor",
+   "start": "2023-11-03T16:56Z",
+   "end": "2023-11-03T17:58Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "n8br4gx3p246",
+   "title": "EOS Login Issue",
+   "impact": "minor",
+   "start": "2023-10-27T12:11Z",
+   "end": "2023-10-27T14:58Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "7gz8b8hspzts",
+   "title": "Metahuman and Twinmotion Issue",
+   "impact": "major",
+   "start": "2023-10-11T09:45Z",
+   "end": "2023-10-11T10:19Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "h9047d20llgs",
+   "title": "Matchmaking Error In UEFN Islands",
+   "impact": "minor",
+   "start": "2023-10-10T12:00Z",
+   "end": "2023-10-10T14:43Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "llsm6zws50rb",
+   "title": "Two-Factor Authentication Emails not sent out properly",
+   "impact": "minor",
+   "start": "2023-09-07T11:58Z",
+   "end": "2023-09-07T12:41Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "nz1btltjr18z",
+   "title": "Fortnite Matchmaking Issue",
+   "impact": "minor",
+   "start": "2023-08-16T15:50Z",
+   "end": "2023-08-16T22:07Z",
+   "minutes": 377,
+   "approx": false
+  },
+  {
+   "code": "57cy298j1v47",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2023-08-07T13:22Z",
+   "end": "2023-08-07T13:56Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "nsz0sdqgdzml",
+   "title": "Fortnite Log-In and Matchmaking Outage",
+   "impact": "critical",
+   "start": "2023-07-26T18:16Z",
+   "end": "2023-07-26T20:29Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "pq3392l5brxn",
+   "title": "Rocket League Sideswipe Matchmaking - July 1, 2023",
+   "impact": "critical",
+   "start": "2023-07-02T01:46Z",
+   "end": "2023-07-02T01:58Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "1lg6y6jlv9gl",
+   "title": "Matchmaking and Login issues",
+   "impact": "critical",
+   "start": "2023-06-27T15:46Z",
+   "end": "2023-06-27T16:33Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "s1snn14kv8vh",
+   "title": "Epic Online Services Authentication Partial Outage - 6/25/23",
+   "impact": "major",
+   "start": "2023-06-25T22:54Z",
+   "end": "2023-06-25T23:33Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "0kxbthbk9ypb",
+   "title": "Impact to Matchmaking and Support Site",
+   "impact": "major",
+   "start": "2023-06-13T19:46Z",
+   "end": "2023-06-13T22:32Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "fmp0r8nzhszn",
+   "title": "P2P Networking Degraded",
+   "impact": "minor",
+   "start": "2023-05-18T13:21Z",
+   "end": "2023-05-24T15:53Z",
+   "minutes": 8792,
+   "approx": false
+  },
+  {
+   "code": "tcvncvk7gnrb",
+   "title": "Dev Portal Publishing Issue",
+   "impact": "minor",
+   "start": "2023-05-05T18:42Z",
+   "end": "2023-05-12T15:31Z",
+   "minutes": 9889,
+   "approx": false
+  },
+  {
+   "code": "dl1drdzmqmlb",
+   "title": "Fortnite - Matchmaking issues",
+   "impact": "major",
+   "start": "2023-04-25T11:16Z",
+   "end": "2023-04-25T15:36Z",
+   "minutes": 260,
+   "approx": false
+  },
+  {
+   "code": "mv8cjnr3mvkd",
+   "title": "Sideswipe - Partial Outage",
+   "impact": "major",
+   "start": "2023-04-12T16:36Z",
+   "end": "2023-04-12T19:05Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "jfn3y58nst8g",
+   "title": "Rocket League: Matchmaking Partial Outage - 4/5/2023",
+   "impact": "major",
+   "start": "2023-04-06T00:18Z",
+   "end": "2023-04-06T00:31Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "btr3b29pz6pz",
+   "title": "Rocket League: Matchmaking Partial Outage, 4/4/2023",
+   "impact": "major",
+   "start": "2023-04-04T23:23Z",
+   "end": "2023-04-04T23:39Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "23b7md86qds2",
+   "title": "EOS Stats, EOS Achievements, and EOS leaderboard data delay.",
+   "impact": "minor",
+   "start": "2023-03-29T03:03Z",
+   "end": "2023-03-29T05:50Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "q4gs85hpt7ds",
+   "title": "EOS services degraded",
+   "impact": "minor",
+   "start": "2023-03-07T01:04Z",
+   "end": "2023-03-07T01:08Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "zht66lkbkpv5",
+   "title": "Rocket League: Login Disruption 3/6/2023",
+   "impact": "critical",
+   "start": "2023-03-07T00:56Z",
+   "end": "2023-03-07T01:16Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "b938x6gmz7m7",
+   "title": "Rocket League - Matchmaking Disruption 2/11/2023",
+   "impact": "minor",
+   "start": "2023-02-11T18:46Z",
+   "end": "2023-02-11T19:18Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "5pfttm7njwdb",
+   "title": "AntiCheat EOS Issue",
+   "impact": "minor",
+   "start": "2023-02-07T16:37Z",
+   "end": "2023-02-07T18:12Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "vm854008trcq",
+   "title": "Rocket League - Matchmaking Disruption 1/19/2023",
+   "impact": "major",
+   "start": "2023-01-19T17:30Z",
+   "end": "2023-01-19T22:40Z",
+   "minutes": 310,
+   "approx": false
+  },
+  {
+   "code": "fzb9qmldmym8",
+   "title": "Login Issues - \"Successfully logged out\"",
+   "impact": "major",
+   "start": "2023-01-18T11:09Z",
+   "end": "2023-01-18T14:31Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "gqpj9l774kxx",
+   "title": "Fortnite Log-In Issue",
+   "impact": "major",
+   "start": "2023-01-10T18:36Z",
+   "end": "2023-01-10T20:40Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "ttkb6y02jntq",
+   "title": "EOS Developer Portal",
+   "impact": "major",
+   "start": "2023-01-05T20:25Z",
+   "end": "2023-01-25T21:09Z",
+   "minutes": 28844,
+   "approx": false
+  },
+  {
+   "code": "jpt2l9q06fd1",
+   "title": "Rocket League - Matchmaking Disruption 12/29/2022",
+   "impact": "minor",
+   "start": "2022-12-29T20:39Z",
+   "end": "2022-12-29T22:36Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "7s1w5wmvpptl",
+   "title": "Rocket League - Matchmaking Disruption 12/27/2022",
+   "impact": "major",
+   "start": "2022-12-27T19:24Z",
+   "end": "2022-12-27T22:46Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "jnq99j2hycln",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2022-12-25T17:18Z",
+   "end": "2022-12-25T19:33Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "8rjcf9p8f4v3",
+   "title": "Developer Portal unstable",
+   "impact": "minor",
+   "start": "2022-12-25T17:15Z",
+   "end": "2022-12-25T19:32Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "6zdl0q38c17k",
+   "title": "Rocket League - Matchmaking Disruption 12/22/2022",
+   "impact": "minor",
+   "start": "2022-12-22T19:12Z",
+   "end": "2022-12-22T22:04Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "qr7ynyw1yqkk",
+   "title": "Rocket League - Matchmaking Disruption 12/22/2022",
+   "impact": "minor",
+   "start": "2022-12-22T17:22Z",
+   "end": "2022-12-22T18:22Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "fgv067n9447d",
+   "title": "Rocket League - Matchmaking Disruption 12/16/2022",
+   "impact": "minor",
+   "start": "2022-12-16T20:35Z",
+   "end": "2022-12-16T21:24Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "86v58jg4jy3m",
+   "title": "Rocket League - Matchmaking Disruption 12/15/2022",
+   "impact": "minor",
+   "start": "2022-12-15T20:01Z",
+   "end": "2022-12-16T15:34Z",
+   "minutes": 1173,
+   "approx": false
+  },
+  {
+   "code": "ft77qrq598v1",
+   "title": "Issue with store analytics displaying up-to-date metrics",
+   "impact": "minor",
+   "start": "2022-12-14T16:40Z",
+   "end": "2022-12-16T15:33Z",
+   "minutes": 2813,
+   "approx": false
+  },
+  {
+   "code": "nty6rmkbrflg",
+   "title": "Epic Games Store Response Time Delay",
+   "impact": "minor",
+   "start": "2022-12-08T15:34Z",
+   "end": "2022-12-08T18:44Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "nd2yc65txbr7",
+   "title": "Rocket League - Matchmaking Disruption 12/6/2022",
+   "impact": "critical",
+   "start": "2022-12-06T15:10Z",
+   "end": "2022-12-06T15:28Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "m8z99l1t77ks",
+   "title": "Rocket League - Matchmaking Disruption 12/5/2022",
+   "impact": "major",
+   "start": "2022-12-05T15:49Z",
+   "end": "2022-12-05T19:37Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "rbjfdmhhgv7v",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2022-12-03T21:38Z",
+   "end": "2022-12-03T23:20Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "1yq3m5shhg0w",
+   "title": "Rocket League - Matchmaking Disruption 11/18/2022",
+   "impact": "major",
+   "start": "2022-11-18T19:21Z",
+   "end": "2022-11-18T22:19Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "5k72xp3hysd1",
+   "title": "Fortnite connecting to Epic Servers",
+   "impact": "critical",
+   "start": "2022-10-05T20:05Z",
+   "end": "2022-10-05T23:18Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "xt4vs52nz9hf",
+   "title": "Epic Games Friend Services",
+   "impact": "minor",
+   "start": "2022-10-01T00:10Z",
+   "end": "2022-10-01T01:32Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "bzf485pp783z",
+   "title": "Epic Games Login Issues",
+   "impact": "major",
+   "start": "2022-09-30T21:49Z",
+   "end": "2022-10-01T00:08Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "yql1s50g3zg8",
+   "title": "EOS Documentation for EOS API references",
+   "impact": "major",
+   "start": "2022-09-22T19:39Z",
+   "end": "2022-09-22T19:59Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "mk6mq9j4svv5",
+   "title": "Rocket League Xbox Party Functions Error 09-13-2022",
+   "impact": "minor",
+   "start": "2022-09-13T20:49Z",
+   "end": "2022-11-01T23:38Z",
+   "minutes": 70729,
+   "approx": false
+  },
+  {
+   "code": "wvwctklrx1wj",
+   "title": "Developer Portal Analytics Issue",
+   "impact": "critical",
+   "start": "2022-09-08T23:18Z",
+   "end": "2022-09-09T14:25Z",
+   "minutes": 907,
+   "approx": false
+  },
+  {
+   "code": "kjlv3p7gbf4p",
+   "title": "Fortnite matchmaking error \"Failed to build manifest for Host\"",
+   "impact": "major",
+   "start": "2022-08-26T07:21Z",
+   "end": "2022-08-26T09:23Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "m64d9t06t0rs",
+   "title": "Facebook Login Issue",
+   "impact": "major",
+   "start": "2022-08-17T19:16Z",
+   "end": "2022-08-23T00:08Z",
+   "minutes": 7492,
+   "approx": false
+  },
+  {
+   "code": "qyx86dr8cz2c",
+   "title": "Epic Games Account Login Issues",
+   "impact": "critical",
+   "start": "2022-06-29T20:09Z",
+   "end": "2022-06-29T23:39Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "1q2dsr4tk3jj",
+   "title": "Degraded connectivity to EOS Voice services",
+   "impact": "minor",
+   "start": "2022-06-23T06:00Z",
+   "end": "2022-06-23T12:27Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "1rq0xs9qq5jk",
+   "title": "Epic Game Store Purchase Error",
+   "impact": "minor",
+   "start": "2022-06-21T14:31Z",
+   "end": "2022-06-22T13:12Z",
+   "minutes": 1361,
+   "approx": false
+  },
+  {
+   "code": "mlybjwpbhsdz",
+   "title": "Easy Anti-Cheat Service Disruption",
+   "impact": "major",
+   "start": "2022-06-14T09:42Z",
+   "end": "2022-06-14T16:05Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "cz3zp9g6f51d",
+   "title": "Rocket League - Friends not appearing on Friends List 6/7/2022",
+   "impact": "minor",
+   "start": "2022-06-07T21:49Z",
+   "end": "2022-06-07T23:59Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "d6wh1g7w63x6",
+   "title": "Login Issues",
+   "impact": "critical",
+   "start": "2022-06-03T01:45Z",
+   "end": "2022-06-03T05:29Z",
+   "minutes": 224,
+   "approx": false
+  },
+  {
+   "code": "047hl4m6zjkj",
+   "title": "Issue With Emails Failing To Deliver",
+   "impact": "minor",
+   "start": "2022-04-14T01:02Z",
+   "end": "2022-04-14T02:32Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "3lnz9tgl18rx",
+   "title": "EOS Lobby Issue",
+   "impact": "major",
+   "start": "2022-04-12T21:02Z",
+   "end": "2022-04-12T22:40Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "5mr172s3d152",
+   "title": "Rocket League Major Outage - April 4, 2022",
+   "impact": "critical",
+   "start": "2022-04-04T18:21Z",
+   "end": "2022-04-04T18:41Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "hbwskc33pz3s",
+   "title": "Epic Games Website Degraded",
+   "impact": "minor",
+   "start": "2022-03-23T17:23Z",
+   "end": "2022-03-23T18:40Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "b29r8765wbdc",
+   "title": "Issues with Epic Online Services authentification services",
+   "impact": "minor",
+   "start": "2022-03-10T14:07Z",
+   "end": "2022-03-10T14:44Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "4xjzglyvvwsw",
+   "title": "EOS Achievements and Leaderboard",
+   "impact": "minor",
+   "start": "2022-03-02T21:58Z",
+   "end": "2022-03-02T22:15Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "jvyk1nfp2jpx",
+   "title": "Degraded service performance causing  players to see an error when opening the EOS Social Overlay",
+   "impact": "minor",
+   "start": "2022-02-22T15:36Z",
+   "end": "2022-02-22T22:40Z",
+   "minutes": 424,
+   "approx": false
+  },
+  {
+   "code": "z6bs9k9xqj29",
+   "title": "Login issues",
+   "impact": "minor",
+   "start": "2022-02-17T09:32Z",
+   "end": "2022-02-17T12:01Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "6j2zr45fxrvn",
+   "title": "Rocket League: PC Client Closing Error",
+   "impact": "minor",
+   "start": "2022-02-09T20:12Z",
+   "end": "2022-02-09T22:29Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "dggqw74lkbty",
+   "title": "Achievements not displaying in the Social Overlay",
+   "impact": "minor",
+   "start": "2022-02-03T23:05Z",
+   "end": "2022-02-03T23:20Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "5mbqx9vrg64m",
+   "title": "Server Issues",
+   "impact": "major",
+   "start": "2022-02-03T19:33Z",
+   "end": "2022-02-03T20:03Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "rccwn4z8k4w0",
+   "title": "Fortnite Service Incident",
+   "impact": "critical",
+   "start": "2022-02-01T21:15Z",
+   "end": "2022-02-01T23:35Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "dldkwcr6sryf",
+   "title": "Server Issues",
+   "impact": "major",
+   "start": "2022-01-28T04:43Z",
+   "end": "2022-01-28T10:26Z",
+   "minutes": 343,
+   "approx": false
+  },
+  {
+   "code": "vb0dg0pvsmjf",
+   "title": "Login issues in Fortnite",
+   "impact": "major",
+   "start": "2022-01-13T15:25Z",
+   "end": "2022-01-13T22:34Z",
+   "minutes": 429,
+   "approx": false
+  },
+  {
+   "code": "93m8y5czkcwp",
+   "title": "Epic Games Store Browsing Issue",
+   "impact": "major",
+   "start": "2021-12-30T20:52Z",
+   "end": "2021-12-30T23:46Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "7x73t7f4vdtf",
+   "title": "Issues with logins, purchasing, downloading, installing on the Epic Games Store, Fortnite and Rocket League.",
+   "impact": "minor",
+   "start": "2021-12-30T16:38Z",
+   "end": "2021-12-30T18:30Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "564yjmd5qv54",
+   "title": "Epic Games Store issues",
+   "impact": "minor",
+   "start": "2021-12-29T16:33Z",
+   "end": "2021-12-29T23:57Z",
+   "minutes": 444,
+   "approx": false
+  },
+  {
+   "code": "gfv5zzrn0nv4",
+   "title": "Various issues on Fortnite including login, matchmaking, party...",
+   "impact": "critical",
+   "start": "2021-12-29T16:16Z",
+   "end": "2021-12-29T23:55Z",
+   "minutes": 459,
+   "approx": false
+  },
+  {
+   "code": "y13v7yvsdcpj",
+   "title": "Internet services issues affecting launcher and game services",
+   "impact": "minor",
+   "start": "2021-12-22T12:47Z",
+   "end": "2021-12-22T17:11Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "nbhbx16vt3yw",
+   "title": "Login, matchmaking issues on Fortnite",
+   "impact": "minor",
+   "start": "2021-12-17T14:18Z",
+   "end": "2021-12-17T16:00Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "33dkrdqmqzrq",
+   "title": "Loading and purchasing issues on the Epic Games Store",
+   "impact": "minor",
+   "start": "2021-12-17T14:05Z",
+   "end": "2021-12-17T15:23Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "90f3vxm9gm3g",
+   "title": "EOS degraded performance",
+   "impact": "minor",
+   "start": "2021-12-16T22:19Z",
+   "end": "2021-12-16T23:56Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "25ml0y8zs32t",
+   "title": "EOS Developer Portal",
+   "impact": "minor",
+   "start": "2021-12-16T17:12Z",
+   "end": "2021-12-16T19:07Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "f7j6s2k49794",
+   "title": "EGS High Traffic Issue",
+   "impact": "minor",
+   "start": "2021-12-16T16:43Z",
+   "end": "2021-12-17T00:08Z",
+   "minutes": 445,
+   "approx": false
+  },
+  {
+   "code": "gkwkvptdwx8n",
+   "title": "Fortnite - Issues with logins, matchmaking, parties.",
+   "impact": "minor",
+   "start": "2021-12-11T15:38Z",
+   "end": "2021-12-11T18:19Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "1v0k82j85zh8",
+   "title": "Fortnite Logins",
+   "impact": "minor",
+   "start": "2021-12-07T23:37Z",
+   "end": "2021-12-08T00:13Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "xs15fn020jtw",
+   "title": "Launcher Issues",
+   "impact": "minor",
+   "start": "2021-12-07T23:19Z",
+   "end": "2021-12-08T01:08Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "264cpy13xcj9",
+   "title": "NAE Matchmaking Issues",
+   "impact": "minor",
+   "start": "2021-12-07T21:40Z",
+   "end": "2021-12-08T00:14Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "84jyyp3k8fz7",
+   "title": "White Screen Issue",
+   "impact": "major",
+   "start": "2021-12-05T21:28Z",
+   "end": "2021-12-05T21:59Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "7f4ksdk3h4m6",
+   "title": "Logins, party, matchmaking, purchase issues.",
+   "impact": "minor",
+   "start": "2021-12-05T15:24Z",
+   "end": "2021-12-05T20:49Z",
+   "minutes": 325,
+   "approx": false
+  },
+  {
+   "code": "gszx0rp18467",
+   "title": "Epic Games Launcher Outage",
+   "impact": "critical",
+   "start": "2021-12-04T21:43Z",
+   "end": "2021-12-04T22:45Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "thvcp97s7jf0",
+   "title": "Rocket League Outage",
+   "impact": "critical",
+   "start": "2021-12-04T21:41Z",
+   "end": "2021-12-04T22:38Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "zf407q32zwnk",
+   "title": "Epic Online Services Outage",
+   "impact": "critical",
+   "start": "2021-12-04T21:33Z",
+   "end": "2021-12-04T22:37Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "w07ns0fgqzvw",
+   "title": "Rocket League and Rocket League Sideswipe Service Outage",
+   "impact": "critical",
+   "start": "2021-11-16T17:58Z",
+   "end": "2021-11-16T18:28Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "bbx5pgphq2hx",
+   "title": "EOS Authentication Error",
+   "impact": "minor",
+   "start": "2021-11-16T16:15Z",
+   "end": "2021-11-16T16:47Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "n6ccppgwf1vk",
+   "title": "Degraded P2P Connections for some Users",
+   "impact": "minor",
+   "start": "2021-10-29T21:35Z",
+   "end": "2021-10-29T22:07Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "73ftl75jxdq7",
+   "title": "Epic Games forums are currently offline",
+   "impact": "critical",
+   "start": "2021-10-27T10:10Z",
+   "end": "2021-10-27T16:06Z",
+   "minutes": 356,
+   "approx": false
+  },
+  {
+   "code": "r4p0flv1gwrv",
+   "title": "Login and Authentication Issue",
+   "impact": "minor",
+   "start": "2021-10-23T18:19Z",
+   "end": "2021-10-23T18:40Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "tw7fvzyy7fvl",
+   "title": "Login issues to Epic Games Account through Facebook login",
+   "impact": "major",
+   "start": "2021-10-18T15:16Z",
+   "end": "2021-10-20T16:00Z",
+   "minutes": 2924,
+   "approx": false
+  },
+  {
+   "code": "ykt6h75btqjn",
+   "title": "Voice Chat Issue",
+   "impact": "minor",
+   "start": "2021-10-15T23:13Z",
+   "end": "2021-10-16T00:14Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "m10gjc8xnqw6",
+   "title": "EOS Voice Chat Degraded Performance",
+   "impact": "minor",
+   "start": "2021-10-13T17:21Z",
+   "end": "2021-10-13T23:40Z",
+   "minutes": 379,
+   "approx": false
+  },
+  {
+   "code": "fj5vm1ylxxr6",
+   "title": "Login/connection errors affecting players in certain countries",
+   "impact": "minor",
+   "start": "2021-10-05T12:42Z",
+   "end": "2021-10-05T20:05Z",
+   "minutes": 443,
+   "approx": false
+  },
+  {
+   "code": "y4sdqhbvyx39",
+   "title": "EOS Voice Chat Degraded",
+   "impact": "minor",
+   "start": "2021-10-05T04:31Z",
+   "end": "2021-10-05T04:56Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "01brl1y76n8d",
+   "title": "EOS Developer Portal offline",
+   "impact": "critical",
+   "start": "2021-10-04T12:33Z",
+   "end": "2021-10-04T12:36Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "mjqwhvn43gm8",
+   "title": "Players are unable to receive emails for registration, password reset, and 2FA",
+   "impact": "minor",
+   "start": "2021-10-03T05:41Z",
+   "end": "2021-10-03T09:16Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "yvdxtm7kxgld",
+   "title": "Login/connection errors affecting players in certain countries",
+   "impact": "major",
+   "start": "2021-09-30T14:39Z",
+   "end": "2021-09-30T21:40Z",
+   "minutes": 421,
+   "approx": false
+  },
+  {
+   "code": "lmddlx3w7pzl",
+   "title": "Epic Online Services Issues",
+   "impact": "minor",
+   "start": "2021-09-28T18:16Z",
+   "end": "2021-09-28T19:23Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "2lztwch4bccw",
+   "title": "Rocket League - Degraded PsyNet Performance",
+   "impact": "minor",
+   "start": "2021-09-13T23:26Z",
+   "end": "2021-09-14T01:03Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "lmwc0ndg6s13",
+   "title": "Rocket League - Degraded PsyNet Performance",
+   "impact": "minor",
+   "start": "2021-09-08T17:51Z",
+   "end": "2021-09-08T20:39Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "pk2rzmth3s04",
+   "title": "Voice chats issues",
+   "impact": "minor",
+   "start": "2021-09-07T07:17Z",
+   "end": "2021-09-07T08:16Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "94bsk392n8z4",
+   "title": "Voice chat issues on EOS and Fortnite",
+   "impact": "minor",
+   "start": "2021-08-31T10:59Z",
+   "end": "2021-08-31T19:39Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "3qxrhn75wp70",
+   "title": "Server crashes and hitches ingame",
+   "impact": "minor",
+   "start": "2021-08-19T16:11Z",
+   "end": "2021-08-19T19:16Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "ssx623q3t3tt",
+   "title": "EOS Social Overlay Issue",
+   "impact": "minor",
+   "start": "2021-08-16T19:09Z",
+   "end": "2021-08-16T21:00Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "wr17l2y3wpxg",
+   "title": "Fortnite - Investigating Voice Issues",
+   "impact": "minor",
+   "start": "2021-08-14T23:16Z",
+   "end": "2021-08-15T04:13Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "k7md7gxqjm0y",
+   "title": "Live Users Analytics delay issue in the Support-a-Creator Fortnite Insight dashboard",
+   "impact": "minor",
+   "start": "2021-08-12T16:10Z",
+   "end": "2021-08-12T19:53Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "kqg5f01j8gn0",
+   "title": "Fortnite: Outage of in-Game Services",
+   "impact": "minor",
+   "start": "2021-08-11T01:48Z",
+   "end": "2021-08-11T02:19Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "rs1y5rxs15p2",
+   "title": "EOS - Errors with Achievements service",
+   "impact": "minor",
+   "start": "2021-08-09T16:09Z",
+   "end": "2021-08-09T23:25Z",
+   "minutes": 436,
+   "approx": false
+  },
+  {
+   "code": "j8j4x3qcj5bj",
+   "title": "Fortnite: Stuck at \"Checking for Updates\" Screen",
+   "impact": "critical",
+   "start": "2021-08-06T23:33Z",
+   "end": "2021-08-07T00:07Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "5t1pxdfwhzst",
+   "title": "Fortnite: Errors with Logins and Other Game Services",
+   "impact": "minor",
+   "start": "2021-08-06T22:41Z",
+   "end": "2021-08-06T23:10Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "9txjr4mfpnxl",
+   "title": "Rocket League: Matchmaking and Friends",
+   "impact": "major",
+   "start": "2021-08-04T02:47Z",
+   "end": "2021-08-04T03:11Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "fmnd17hdql2t",
+   "title": "Issue identified with purchasing V-Bucks and Bundles as well as Epic Games Store products.",
+   "impact": "major",
+   "start": "2021-07-28T06:08Z",
+   "end": "2021-07-28T06:27Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "n84yyrrc9x1k",
+   "title": "Fortnite - Unable to Purchase",
+   "impact": "major",
+   "start": "2021-07-23T19:38Z",
+   "end": "2021-07-23T20:24Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "9cdkpk8pdwzr",
+   "title": "Epic Games Store: Unable to Complete Purchases",
+   "impact": "critical",
+   "start": "2021-07-23T18:39Z",
+   "end": "2021-07-23T20:19Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "86547c3h36n9",
+   "title": "Services Impacted by Broader Internet Issue",
+   "impact": "critical",
+   "start": "2021-07-22T16:35Z",
+   "end": "2021-07-22T18:07Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "g8ty457s0ptq",
+   "title": "Rocket League - PsyNet Connection Disruption - 07/22/2021",
+   "impact": "major",
+   "start": "2021-07-22T07:04Z",
+   "end": "2021-07-22T09:13Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "7qtc18s77cc2",
+   "title": "EOS Dev Portal inaccessible",
+   "impact": "major",
+   "start": "2021-06-22T13:33Z",
+   "end": "2021-06-22T13:37Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "544yh1f46rtb",
+   "title": "Fortnite and Epic Games Store: Issues with Logins and Other Services",
+   "impact": "major",
+   "start": "2021-06-10T20:53Z",
+   "end": "2021-06-10T22:33Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "pgn65m85hk6j",
+   "title": "Fortnite: Major Outage of In-Game Services",
+   "impact": "critical",
+   "start": "2021-06-08T14:48Z",
+   "end": "2021-06-08T18:56Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "938bpkh04nvj",
+   "title": "Epic Games Store: Chase Refunds Issue",
+   "impact": "minor",
+   "start": "2021-05-30T22:24Z",
+   "end": "2021-06-08T22:56Z",
+   "minutes": 12992,
+   "approx": false
+  },
+  {
+   "code": "zryg8jt6m1m8",
+   "title": "Display Names With Linked Steam Accounts Issue",
+   "impact": "minor",
+   "start": "2021-05-14T20:36Z",
+   "end": "2021-05-14T21:26Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "rfdt5lpk6qr6",
+   "title": "Fortnite.com - Major Outage",
+   "impact": "major",
+   "start": "2021-05-10T16:43Z",
+   "end": "2021-05-10T19:15Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "n7yqfpwnrqwg",
+   "title": "Fortnite.com - Partial Outage",
+   "impact": "major",
+   "start": "2021-05-06T20:50Z",
+   "end": "2021-05-06T21:11Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "6v4fx1d27lwx",
+   "title": "Epic Online Services: Issue with Purchasing",
+   "impact": "critical",
+   "start": "2021-04-28T00:48Z",
+   "end": "2021-04-28T01:09Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "pdd2rjhjp5pj",
+   "title": "Epic Games Store: Issue with Purchasing and Store Pages",
+   "impact": "critical",
+   "start": "2021-04-28T00:05Z",
+   "end": "2021-04-28T01:08Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "9w0z8r450tw2",
+   "title": "Issue with Login with Facebook",
+   "impact": "minor",
+   "start": "2021-04-24T12:35Z",
+   "end": "2021-04-24T15:55Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "5k4dqg6lk24m",
+   "title": "Performance issues in Creative Mode.",
+   "impact": "minor",
+   "start": "2021-04-19T16:28Z",
+   "end": "2021-04-19T19:05Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "s65dk3599c1h",
+   "title": "Epic Games Store: Code 500 Errors",
+   "impact": "minor",
+   "start": "2021-04-15T19:19Z",
+   "end": "2021-04-15T20:35Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "lgnjt5w133cn",
+   "title": "Metahuman Creator Sign-up Issue",
+   "impact": "minor",
+   "start": "2021-04-14T17:04Z",
+   "end": "2021-04-15T20:42Z",
+   "minutes": 1658,
+   "approx": false
+  },
+  {
+   "code": "zs4qd4d0z28j",
+   "title": "Fortnite Install Failed error message",
+   "impact": "minor",
+   "start": "2021-04-13T20:45Z",
+   "end": "2021-04-13T21:04Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "79nrmhn73fnq",
+   "title": "Twinmotion - Uploaded Cloud Projects are not appearing for some users -  4/8/2021",
+   "impact": "minor",
+   "start": "2021-04-08T13:57Z",
+   "end": "2021-04-08T17:09Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "l07mszhqplxp",
+   "title": "Rocket League - PsyNet Connection Disruption - 4/7/2021",
+   "impact": "minor",
+   "start": "2021-04-07T15:32Z",
+   "end": "2021-04-09T00:52Z",
+   "minutes": 2000,
+   "approx": false
+  },
+  {
+   "code": "rvzz106yn4kn",
+   "title": "Epic Online Services Data Storage Degraded",
+   "impact": "minor",
+   "start": "2021-04-07T00:37Z",
+   "end": "2021-04-07T02:10Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "k6vdhzs3739r",
+   "title": "Authentication issues for Epic Games accounts.",
+   "impact": "major",
+   "start": "2021-04-06T12:28Z",
+   "end": "2021-04-06T18:00Z",
+   "minutes": 332,
+   "approx": false
+  },
+  {
+   "code": "xcrzn88wcknf",
+   "title": "Epic Games Store: Purchases Not Completing in Launcher",
+   "impact": "minor",
+   "start": "2021-04-05T21:37Z",
+   "end": "2021-04-05T21:45Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "tgqcblbcy64m",
+   "title": "Xbox Log-In Issues",
+   "impact": "major",
+   "start": "2021-04-01T22:02Z",
+   "end": "2021-04-02T03:25Z",
+   "minutes": 323,
+   "approx": false
+  },
+  {
+   "code": "bvw6wgjkqzzh",
+   "title": "Fortnite: Voice Chat Issues",
+   "impact": "minor",
+   "start": "2021-03-30T13:38Z",
+   "end": "2021-03-30T17:29Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "yqqqy8tw7zwh",
+   "title": "Fortnite: Voice Chat Issue",
+   "impact": "minor",
+   "start": "2021-03-17T17:50Z",
+   "end": "2021-03-17T18:57Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "7plh9417ygrs",
+   "title": "Fortnite.com is currently down",
+   "impact": "critical",
+   "start": "2021-03-04T20:01Z",
+   "end": "2021-03-04T20:30Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "vfrmfx1033cw",
+   "title": "Xbox Live Log-In Issue",
+   "impact": "minor",
+   "start": "2021-02-25T21:13Z",
+   "end": "2021-02-26T03:11Z",
+   "minutes": 358,
+   "approx": false
+  },
+  {
+   "code": "7bkrn0hyhdkr",
+   "title": "Emails for 2FA and for Resetting Password",
+   "impact": "minor",
+   "start": "2021-02-16T23:56Z",
+   "end": "2021-02-17T03:33Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "l9658kbry2lt",
+   "title": "Rocket League - PsyNet Connection Disruption - 02/12/21",
+   "impact": "minor",
+   "start": "2021-02-12T20:46Z",
+   "end": "2021-02-13T00:25Z",
+   "minutes": 219,
+   "approx": false
+  },
+  {
+   "code": "ng8hqd2l3hrl",
+   "title": "Fortnite Creative - Matchmaking (EU region)",
+   "impact": "minor",
+   "start": "2021-02-05T19:17Z",
+   "end": "2021-02-05T22:38Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "dzngdlyg1nqh",
+   "title": "EOS social overlay unavailable",
+   "impact": "critical",
+   "start": "2021-02-05T13:43Z",
+   "end": "2021-02-05T15:05Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "sfg84myxs9lm",
+   "title": "Rocket League - Matchmaking - 2/1/2021",
+   "impact": "major",
+   "start": "2021-02-02T00:45Z",
+   "end": "2021-02-02T01:15Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "gk7vg99bn4t1",
+   "title": "Rocket League - 1/26/2021",
+   "impact": "minor",
+   "start": "2021-01-27T04:43Z",
+   "end": "2021-01-27T06:47Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "nbswtn83bgxz",
+   "title": "Rocket League - 1/25/2021",
+   "impact": "critical",
+   "start": "2021-01-26T03:48Z",
+   "end": "2021-01-26T04:28Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "g7181gshbmn0",
+   "title": "Login issues on Fortnite, Rocket League and Epic Online Services",
+   "impact": "minor",
+   "start": "2021-01-22T16:15Z",
+   "end": "2021-01-22T17:35Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "q14q8zlmxdn4",
+   "title": "Rocket League - Switch Update",
+   "impact": "major",
+   "start": "2021-01-19T15:15Z",
+   "end": "2021-01-19T18:05Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "hffx0gjf7z9p",
+   "title": "Degraded performance for tournaments and matchmaking",
+   "impact": "major",
+   "start": "2021-01-16T15:05Z",
+   "end": "2021-01-16T18:08Z",
+   "minutes": 183,
+   "approx": false
+  },
+  {
+   "code": "y3vc26lzsy94",
+   "title": "Fortnite: Houseparty Video Chat Service Issue",
+   "impact": "critical",
+   "start": "2021-01-13T16:31Z",
+   "end": "2021-01-13T17:10Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "vt65zrwbd601",
+   "title": "Login Issues - Fortnite and Epic Games Store",
+   "impact": "minor",
+   "start": "2020-12-21T16:59Z",
+   "end": "2020-12-21T17:56Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "9nqk9wb42fsc",
+   "title": "Fortnite and Rocket League - Parties, Friends, and Messaging",
+   "impact": "minor",
+   "start": "2020-12-18T23:45Z",
+   "end": "2020-12-19T01:45Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "n747hbbn0bgp",
+   "title": "EGS High Volume",
+   "impact": "minor",
+   "start": "2020-12-17T16:16Z",
+   "end": "2020-12-18T16:49Z",
+   "minutes": 1473,
+   "approx": false
+  },
+  {
+   "code": "q7vxxrfcxnpz",
+   "title": "Fortnite Creative: Islands Not Loading for Some Players",
+   "impact": "minor",
+   "start": "2020-12-15T22:25Z",
+   "end": "2020-12-17T16:19Z",
+   "minutes": 2514,
+   "approx": false
+  },
+  {
+   "code": "sqzx5t5gl50g",
+   "title": "Fortnite: Issues with Logins, Matchmaking, and Game Services (Update: Fortnite Crew Disabled)",
+   "impact": "critical",
+   "start": "2020-12-15T13:16Z",
+   "end": "2020-12-15T22:18Z",
+   "minutes": 542,
+   "approx": false
+  },
+  {
+   "code": "p3vnzrzkv6ld",
+   "title": "Rocket League Online Services Disruption 12-09-2020",
+   "impact": "critical",
+   "start": "2020-12-10T02:01Z",
+   "end": "2020-12-10T05:27Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "7p7t9fmtz5dn",
+   "title": "Rocket League Online Services Disruption 12-09-2020",
+   "impact": "critical",
+   "start": "2020-12-10T01:10Z",
+   "end": "2020-12-10T01:28Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "jhrsh7cgbcd4",
+   "title": "Fortnite: Login and Matchmaking Errors",
+   "impact": "major",
+   "start": "2020-12-04T19:06Z",
+   "end": "2020-12-04T20:19Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "9bcvttm3gtvd",
+   "title": "Fortnite NAE and EU Matchmaking Issue",
+   "impact": "minor",
+   "start": "2020-12-03T17:47Z",
+   "end": "2020-12-03T18:49Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "vycjvxjzmhl7",
+   "title": "Fortnite: Login Errors",
+   "impact": "major",
+   "start": "2020-12-02T20:21Z",
+   "end": "2020-12-02T20:52Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "zvhk7v7ltkf3",
+   "title": "Rocket League Outage",
+   "impact": "major",
+   "start": "2020-12-01T21:39Z",
+   "end": "2020-12-01T22:13Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "sfh8vl0sm1cn",
+   "title": "EOS Outage Issue",
+   "impact": "major",
+   "start": "2020-12-01T21:19Z",
+   "end": "2020-12-01T22:15Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "0b0nx798h99w",
+   "title": "Epic Online Services - Issues with Authentication",
+   "impact": "minor",
+   "start": "2020-11-23T23:20Z",
+   "end": "2020-11-24T00:01Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "hwjwvz5gh32f",
+   "title": "Rocket League - Matchmaking - 11/18/2020",
+   "impact": "minor",
+   "start": "2020-11-18T16:38Z",
+   "end": "2020-11-18T16:56Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "4s5jkh08vs6d",
+   "title": "Fortnite Matchmaking (Please Read)",
+   "impact": "critical",
+   "start": "2020-11-18T02:20Z",
+   "end": "2020-11-18T12:07Z",
+   "minutes": 587,
+   "approx": false
+  },
+  {
+   "code": "05tjrftgcqrc",
+   "title": "Login Issues - Fortnite/Rocket League/Battle Breakers, Epic Game Store",
+   "impact": "critical",
+   "start": "2020-11-17T03:34Z",
+   "end": "2020-11-17T04:11Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "mvnkhh4ny830",
+   "title": "Rocket League Outage",
+   "impact": "critical",
+   "start": "2020-11-14T17:00Z",
+   "end": "2020-11-14T17:51Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "4qgc2m7rd5nf",
+   "title": "Log-ins and Matchmaking Issue",
+   "impact": "minor",
+   "start": "2020-11-06T20:07Z",
+   "end": "2020-11-06T22:18Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "wq7b6z236p3v",
+   "title": "Creative Islands not loading correctly and difficulties to queue into Creative mode",
+   "impact": "minor",
+   "start": "2020-11-04T22:08Z",
+   "end": "2020-11-05T20:20Z",
+   "minutes": 1332,
+   "approx": false
+  },
+  {
+   "code": "xry9tbkx838l",
+   "title": "EOS Outage Issue",
+   "impact": "minor",
+   "start": "2020-10-30T00:58Z",
+   "end": "2020-10-30T01:23Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "pfy9k0jc4j3d",
+   "title": "Rocket League Outage",
+   "impact": "critical",
+   "start": "2020-10-29T15:11Z",
+   "end": "2020-10-29T15:54Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "cnr0f7yt7v0l",
+   "title": "EOS Developer Portal outage",
+   "impact": "critical",
+   "start": "2020-10-26T11:48Z",
+   "end": "2020-10-26T12:44Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "k1vlvcw7cxng",
+   "title": "Delayed Password Reset & MFA Notifications",
+   "impact": "minor",
+   "start": "2020-09-30T17:36Z",
+   "end": "2020-09-30T21:07Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "qz7gsc47ty5v",
+   "title": "Epic Games Launcher - Installation & Patching Issues",
+   "impact": "minor",
+   "start": "2020-09-30T17:35Z",
+   "end": "2020-10-01T14:58Z",
+   "minutes": 1283,
+   "approx": false
+  },
+  {
+   "code": "3dwn6sq7zxpw",
+   "title": "PlayStation 4 - Unable to purchase V-Bucks in game",
+   "impact": "minor",
+   "start": "2020-09-30T00:14Z",
+   "end": "2020-09-30T02:05Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "ll3n994k8s6b",
+   "title": "Fortnite - Purchasing V-Bucks on PlayStation Store",
+   "impact": "major",
+   "start": "2020-09-29T21:04Z",
+   "end": "2020-09-29T21:45Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "9002mxt5c52g",
+   "title": "EOS: Degradation of Online Services",
+   "impact": "minor",
+   "start": "2020-09-24T18:21Z",
+   "end": "2020-09-24T20:21Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "qyx7z7hmzz5q",
+   "title": "EOS: Degradation of Online Services (Including Rocket League Logins)",
+   "impact": "major",
+   "start": "2020-09-23T16:53Z",
+   "end": "2020-09-23T18:47Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "8z530g8n6n3w",
+   "title": "Degraded Notification Services",
+   "impact": "minor",
+   "start": "2020-09-18T20:03Z",
+   "end": "2020-09-18T21:13Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "mtz2x42ydjw3",
+   "title": "Some Store Pages are not Loading",
+   "impact": "minor",
+   "start": "2020-09-17T16:16Z",
+   "end": "2020-09-17T23:07Z",
+   "minutes": 411,
+   "approx": false
+  },
+  {
+   "code": "3r13jwb58w69",
+   "title": "Issues with Party Services and Friends Lists",
+   "impact": "major",
+   "start": "2020-09-16T21:42Z",
+   "end": "2020-09-16T22:48Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "pjvby3dyn4xd",
+   "title": "Authentication issues for Epic Online Services",
+   "impact": "minor",
+   "start": "2020-09-16T16:42Z",
+   "end": "2020-09-16T22:52Z",
+   "minutes": 370,
+   "approx": false
+  },
+  {
+   "code": "9fywf2njwznt",
+   "title": "Fortnite: Issues Related to Kicks and Logins",
+   "impact": "critical",
+   "start": "2020-09-14T19:50Z",
+   "end": "2020-09-15T13:37Z",
+   "minutes": 1067,
+   "approx": false
+  },
+  {
+   "code": "wlq5d1btmwtt",
+   "title": "Increased Crashing when Loading into STW",
+   "impact": "critical",
+   "start": "2020-09-10T17:30Z",
+   "end": "2020-09-16T19:21Z",
+   "minutes": 8751,
+   "approx": false
+  },
+  {
+   "code": "fzq6f27qn9mv",
+   "title": "Fortnite: Voice Chat Issues on PlayStation 4, Nintendo Switch, and Android",
+   "impact": "minor",
+   "start": "2020-09-02T11:35Z",
+   "end": "2020-09-02T14:18Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "ypgs7lxhm295",
+   "title": "Epic Online Services: Cloud Saving Issue",
+   "impact": "critical",
+   "start": "2020-09-01T14:16Z",
+   "end": "2020-09-01T17:38Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "lf8z7zl4pjhk",
+   "title": "Fortnite Outage Issue",
+   "impact": "critical",
+   "start": "2020-08-27T15:54Z",
+   "end": "2020-08-27T17:00Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "ylt9dfr62wfn",
+   "title": "Epic Games Launcher: Reduced Download Speeds in Certain Regions",
+   "impact": "minor",
+   "start": "2020-08-27T14:19Z",
+   "end": "2020-09-03T12:58Z",
+   "minutes": 9999,
+   "approx": false
+  },
+  {
+   "code": "mdmcdzy50syt",
+   "title": "EGS Coupons Issue",
+   "impact": "minor",
+   "start": "2020-08-26T22:43Z",
+   "end": "2020-08-27T01:54Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "6svmx0n0t9dv",
+   "title": "Matchmaking issues in the EU region",
+   "impact": "minor",
+   "start": "2020-08-25T15:08Z",
+   "end": "2020-08-25T16:27Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "c091w9xgmkl4",
+   "title": "Epic Games Launcher: Game Libraries Not Appearing Correctly",
+   "impact": "minor",
+   "start": "2020-08-23T17:45Z",
+   "end": "2020-08-23T18:27Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "my6tbgkmbwzw",
+   "title": "EOS Leaderboard Display Issue",
+   "impact": "minor",
+   "start": "2020-08-22T17:03Z",
+   "end": "2020-08-23T17:13Z",
+   "minutes": 1450,
+   "approx": false
+  },
+  {
+   "code": "47shgwy4pht0",
+   "title": "Issues with Epic Online Services Authentication",
+   "impact": "minor",
+   "start": "2020-08-18T12:52Z",
+   "end": "2020-08-18T13:51Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "l8vtz6hn8sss",
+   "title": "Matchmaking issues in the NAE region",
+   "impact": "critical",
+   "start": "2020-08-13T23:37Z",
+   "end": "2020-08-14T00:51Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "thz8ftykcw26",
+   "title": "Epic Online Service outage",
+   "impact": "minor",
+   "start": "2020-08-13T17:12Z",
+   "end": "2020-08-13T18:46Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "tm4m6925479q",
+   "title": "Matchmaking issues in the EU region",
+   "impact": "critical",
+   "start": "2020-08-13T14:10Z",
+   "end": "2020-08-13T16:05Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "0xvbcgdbrblh",
+   "title": "Login issue",
+   "impact": "minor",
+   "start": "2020-08-11T00:13Z",
+   "end": "2020-08-11T00:37Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "p1r7fk1qhvqn",
+   "title": "EOS Lobbies: Degraded Performance",
+   "impact": "minor",
+   "start": "2020-08-03T21:52Z",
+   "end": "2020-08-04T01:45Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "djwg3ck13q15",
+   "title": "Fortnite Battle Royale: Matchmaking and Voice Chat Issue in Team Rumble",
+   "impact": "minor",
+   "start": "2020-07-30T11:16Z",
+   "end": "2020-07-31T11:53Z",
+   "minutes": 1477,
+   "approx": false
+  },
+  {
+   "code": "bfcsnj0hrt1v",
+   "title": "Matchmaking and Group issues in Fortnite",
+   "impact": "minor",
+   "start": "2020-07-28T09:19Z",
+   "end": "2020-07-28T13:50Z",
+   "minutes": 271,
+   "approx": false
+  },
+  {
+   "code": "mc1b40xh99vr",
+   "title": "Fortnite: Competitive Matchmaking and Scoring Issues",
+   "impact": "major",
+   "start": "2020-07-14T18:59Z",
+   "end": "2020-07-14T19:39Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "xjh1g2cbnzpg",
+   "title": "Issues with Voice Chat",
+   "impact": "major",
+   "start": "2020-07-09T07:59Z",
+   "end": "2020-07-09T14:08Z",
+   "minutes": 369,
+   "approx": false
+  },
+  {
+   "code": "t2syw4w0r0vx",
+   "title": "EGS Service Issue",
+   "impact": "major",
+   "start": "2020-07-03T19:04Z",
+   "end": "2020-07-03T20:28Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "91r0w02gj5nr",
+   "title": "Fortnite Battle Royale: Server Issues in Middle East Server Region",
+   "impact": "minor",
+   "start": "2020-06-30T16:31Z",
+   "end": "2020-07-01T00:02Z",
+   "minutes": 451,
+   "approx": false
+  },
+  {
+   "code": "92pwh4xr6dnt",
+   "title": "Games are not showing up on the Epic Games Store",
+   "impact": "critical",
+   "start": "2020-06-30T07:50Z",
+   "end": "2020-06-30T08:08Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "bhhgpsvrw1f9",
+   "title": "Login issue on Google Play Store",
+   "impact": "minor",
+   "start": "2020-06-24T17:06Z",
+   "end": "2020-06-24T17:24Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "vqkn5vgvv4v7",
+   "title": "Fortnite: Voice Chat Issues",
+   "impact": "minor",
+   "start": "2020-06-23T23:47Z",
+   "end": "2020-06-24T01:07Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "9mlj8v4hy6pk",
+   "title": "Login and purchasing issues in Fortnite and EGS",
+   "impact": "major",
+   "start": "2020-06-22T13:11Z",
+   "end": "2020-06-22T15:05Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "7q2xkslr3j2k",
+   "title": "Player Data Storage Issue",
+   "impact": "minor",
+   "start": "2020-06-18T21:43Z",
+   "end": "2020-06-19T00:48Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "lnfsqtbws6lr",
+   "title": "Impossible to launch games from the Epic Games Launcher",
+   "impact": "major",
+   "start": "2020-06-15T17:58Z",
+   "end": "2020-06-15T19:53Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "xjg4pwnnclgl",
+   "title": "Voice Chat Issues",
+   "impact": "minor",
+   "start": "2020-06-12T21:10Z",
+   "end": "2020-06-12T22:16Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "0d4fdtkytpnc",
+   "title": "Login Errors: Fortnite, Battle Breakers, Spyjinx",
+   "impact": "major",
+   "start": "2020-05-27T21:00Z",
+   "end": "2020-05-27T22:42Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "6d8y1lgtc3zy",
+   "title": "Epic Online Services Issue",
+   "impact": "minor",
+   "start": "2020-05-23T17:55Z",
+   "end": "2020-05-23T18:12Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "4dd984893qtz",
+   "title": "Epic Online Services Issue",
+   "impact": "minor",
+   "start": "2020-05-23T15:23Z",
+   "end": "2020-05-23T16:15Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "skfdp17ldvyk",
+   "title": "Epic Online Services: Lobby Issues In Civilization VI and Journey",
+   "impact": "major",
+   "start": "2020-05-22T13:57Z",
+   "end": "2020-05-22T23:36Z",
+   "minutes": 579,
+   "approx": false
+  },
+  {
+   "code": "x0z9dhx267wq",
+   "title": "Epic Online Services: Lobby Issues In Civilization VI and Journey",
+   "impact": "minor",
+   "start": "2020-05-21T18:36Z",
+   "end": "2020-05-21T19:41Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "9h7bzvm0yntc",
+   "title": "Intermittent Connectivity Issue",
+   "impact": "minor",
+   "start": "2020-05-18T20:14Z",
+   "end": "2020-05-18T23:31Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "27md9dgp6dwb",
+   "title": "EOS Service Issue",
+   "impact": "major",
+   "start": "2020-05-17T20:15Z",
+   "end": "2020-05-17T22:51Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "tw4fztzxk95h",
+   "title": "Epic Online Services Issue",
+   "impact": "minor",
+   "start": "2020-05-17T17:42Z",
+   "end": "2020-05-17T18:34Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "2s79db0bmz4r",
+   "title": "Epic Games Store: MD-0011 Errors for Some Titles",
+   "impact": "minor",
+   "start": "2020-05-15T20:20Z",
+   "end": "2020-05-15T22:05Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "cwprr6vrz0lq",
+   "title": "Login and Purchasing Issues",
+   "impact": "major",
+   "start": "2020-05-14T15:25Z",
+   "end": "2020-05-15T03:09Z",
+   "minutes": 704,
+   "approx": false
+  },
+  {
+   "code": "qzhdwvpz4m5h",
+   "title": "Epic Online Services: Matchmaking and Stats Degraded for Some Titles",
+   "impact": "minor",
+   "start": "2020-05-12T15:19Z",
+   "end": "2020-05-12T16:25Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "vs2ywytfc7x0",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2020-05-05T16:53Z",
+   "end": "2020-05-05T18:39Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "fxm1y7qc3kwk",
+   "title": "Emails for 2FA and for Resetting Password",
+   "impact": "minor",
+   "start": "2020-05-05T16:23Z",
+   "end": "2020-05-08T20:53Z",
+   "minutes": 4590,
+   "approx": false
+  },
+  {
+   "code": "vg73sgq99tgh",
+   "title": "Degraded services",
+   "impact": "major",
+   "start": "2020-04-01T01:50Z",
+   "end": "2020-04-01T03:51Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "g4hh8cm20130",
+   "title": "Fortnite: \"Add Friends\" Search Issue",
+   "impact": "minor",
+   "start": "2020-03-24T16:55Z",
+   "end": "2020-03-24T20:23Z",
+   "minutes": 208,
+   "approx": false
+  },
+  {
+   "code": "fzkjgrb06f9k",
+   "title": "Friends appear offline",
+   "impact": "minor",
+   "start": "2020-03-20T19:08Z",
+   "end": "2020-03-21T14:32Z",
+   "minutes": 1164,
+   "approx": false
+  },
+  {
+   "code": "b89hwk6xl1tg",
+   "title": "Fortnite Battle Royale: Career Stats and Leaderboards",
+   "impact": "minor",
+   "start": "2020-03-19T18:54Z",
+   "end": "2020-03-21T16:46Z",
+   "minutes": 2752,
+   "approx": false
+  },
+  {
+   "code": "f9y8cfvqww9l",
+   "title": "Fortnite Battle Royale: Operation: Dropzone Issues",
+   "impact": "minor",
+   "start": "2020-03-18T21:22Z",
+   "end": "2020-03-18T21:34Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "x2n7s7bnvhr8",
+   "title": "Fortnite Battle Royale: Team Rumble Matchmaking",
+   "impact": "minor",
+   "start": "2020-03-18T19:59Z",
+   "end": "2020-03-18T21:33Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "mh90f4bt9sfc",
+   "title": "EOS Authentication Issues",
+   "impact": "major",
+   "start": "2020-03-18T19:29Z",
+   "end": "2020-03-18T20:14Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "c8cg39jc9bp8",
+   "title": "Degraded Fortnite Services",
+   "impact": "minor",
+   "start": "2020-03-17T18:46Z",
+   "end": "2020-03-17T21:52Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "7msz2cx50lnv",
+   "title": "Fortnite Battle Royale: Leaderboard Loading",
+   "impact": "minor",
+   "start": "2020-03-16T18:35Z",
+   "end": "2020-03-17T15:38Z",
+   "minutes": 1263,
+   "approx": false
+  },
+  {
+   "code": "jtrzjv9gz5lr",
+   "title": "Player Support Portal Maintenance",
+   "impact": "major",
+   "start": "2020-03-13T22:14Z",
+   "end": "2020-03-13T23:05Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "rn0rtyb1rkpg",
+   "title": "Epic Games Store: Error when logging in or registering.",
+   "impact": "minor",
+   "start": "2020-03-12T23:15Z",
+   "end": "2020-03-13T00:07Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "7h3t9sqckmzm",
+   "title": "Issues with logins, party services and purchases on Epic Games Store",
+   "impact": "minor",
+   "start": "2020-03-04T09:40Z",
+   "end": "2020-03-04T09:45Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "hc874sgxwzcw",
+   "title": "Fortnite Battle Royale: Matchmaking Errors in NA-East Region",
+   "impact": "minor",
+   "start": "2020-03-02T17:50Z",
+   "end": "2020-03-02T18:42Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "v6ys9dgbm5rk",
+   "title": "Fortnite Battle Royale: Matchmaking Errors in NA-East Region",
+   "impact": "minor",
+   "start": "2020-02-24T17:57Z",
+   "end": "2020-02-24T18:35Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "dtbpxp5y1w4d",
+   "title": "Error 500 on Epic Games Store",
+   "impact": "minor",
+   "start": "2020-01-25T13:51Z",
+   "end": "2020-01-25T14:11Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "0gdckvx034g1",
+   "title": "Xbox Log In Issues",
+   "impact": "minor",
+   "start": "2020-01-24T02:10Z",
+   "end": "2020-01-24T02:26Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "qdfdnk3ycr3c",
+   "title": "Long Queue Times for Fortnite in OCE Regions",
+   "impact": "minor",
+   "start": "2020-01-23T02:14Z",
+   "end": "2020-01-23T14:50Z",
+   "minutes": 756,
+   "approx": false
+  },
+  {
+   "code": "wcjd0mgxl1p8",
+   "title": "Fortnite Server Issues",
+   "impact": "minor",
+   "start": "2020-01-15T13:41Z",
+   "end": "2020-01-18T02:56Z",
+   "minutes": 3675,
+   "approx": false
+  },
+  {
+   "code": "drg0vgv7gkhf",
+   "title": "Server Desynchronization Issues",
+   "impact": "minor",
+   "start": "2020-01-04T13:11Z",
+   "end": "2020-01-07T23:55Z",
+   "minutes": 4964,
+   "approx": false
+  },
+  {
+   "code": "bn36f8spx8nd",
+   "title": "Purchasing Failures for PC/Mac/Android",
+   "impact": "major",
+   "start": "2019-12-21T01:01Z",
+   "end": "2019-12-21T04:56Z",
+   "minutes": 235,
+   "approx": false
+  },
+  {
+   "code": "1rk5wnh5bmxq",
+   "title": "Login and Matchmaking Errors",
+   "impact": "major",
+   "start": "2019-12-20T21:14Z",
+   "end": "2019-12-20T22:26Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "53s4vjgq041m",
+   "title": "Post Event Issues",
+   "impact": "major",
+   "start": "2019-12-14T19:39Z",
+   "end": "2019-12-14T23:10Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "wvgz5g1dcrz0",
+   "title": "Fortnite X Star Wars Event Login Issues",
+   "impact": "minor",
+   "start": "2019-12-14T18:53Z",
+   "end": "2019-12-14T19:20Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "n5pysl60j57q",
+   "title": "Degraded Logins, Chat/Party Services",
+   "impact": "minor",
+   "start": "2019-12-05T09:36Z",
+   "end": "2019-12-05T11:01Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "5z100w8wyhw3",
+   "title": "Matchmaking Errors",
+   "impact": "minor",
+   "start": "2019-12-03T17:47Z",
+   "end": "2019-12-03T18:38Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "ymljm95k9d92",
+   "title": "PS4 Redeeming Purchases Issue",
+   "impact": "critical",
+   "start": "2019-12-02T23:23Z",
+   "end": "2019-12-03T01:30Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "n7z83xnry9ky",
+   "title": "Matchmaking Errors in the Middle East Region",
+   "impact": "minor",
+   "start": "2019-11-27T22:50Z",
+   "end": "2019-11-27T23:12Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "rmwgzq269d9h",
+   "title": "Matchmaking Errors",
+   "impact": "minor",
+   "start": "2019-11-01T14:16Z",
+   "end": "2019-11-01T15:00Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "7p9jwmcpg459",
+   "title": "Storm King LTM Disabled",
+   "impact": "minor",
+   "start": "2019-10-29T16:29Z",
+   "end": "2019-10-29T22:37Z",
+   "minutes": 368,
+   "approx": false
+  },
+  {
+   "code": "xpxsq3grjfz0",
+   "title": "Fortnite Party and Matchmaking issue",
+   "impact": "minor",
+   "start": "2019-10-16T16:55Z",
+   "end": "2019-10-16T22:27Z",
+   "minutes": 332,
+   "approx": false
+  },
+  {
+   "code": "pvkr4591tncs",
+   "title": "Players on PlayStation 4 Getting Kicked From Matches",
+   "impact": "minor",
+   "start": "2019-10-15T10:59Z",
+   "end": "2019-10-15T11:17Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "qg215t3jqzp3",
+   "title": "Matchmaking issues for the Zone Wars playlists",
+   "impact": "major",
+   "start": "2019-10-02T09:54Z",
+   "end": "2019-10-02T11:30Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "mtfnlt96hwrr",
+   "title": "PSN Login Issues",
+   "impact": "major",
+   "start": "2019-10-01T15:07Z",
+   "end": "2019-10-01T17:18Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "rrz6f8h73bp8",
+   "title": "Difficulty Queuing Into The Combine",
+   "impact": "minor",
+   "start": "2019-09-25T15:42Z",
+   "end": "2019-10-02T13:07Z",
+   "minutes": 9925,
+   "approx": false
+  },
+  {
+   "code": "9mkzw4f0nrvc",
+   "title": "Stats Not Appearing on The Combine's Leaderboards",
+   "impact": "minor",
+   "start": "2019-09-25T13:07Z",
+   "end": "2019-09-25T15:15Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "l7mdfl5wq1py",
+   "title": "Matchmaking issue in The Combine",
+   "impact": "major",
+   "start": "2019-09-25T11:50Z",
+   "end": "2019-09-25T13:04Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "smlf637d0kd0",
+   "title": "Epic Platform Purchase Issue",
+   "impact": "minor",
+   "start": "2019-09-20T18:45Z",
+   "end": "2019-10-02T15:33Z",
+   "minutes": 17088,
+   "approx": false
+  },
+  {
+   "code": "822gr0hschpy",
+   "title": "Issues with one-time paypal payments",
+   "impact": "major",
+   "start": "2019-09-13T09:35Z",
+   "end": "2019-09-13T12:23Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "9slnc75gvp5v",
+   "title": "High Ping in Creative Mode in Saudi Arabia",
+   "impact": "minor",
+   "start": "2019-09-10T14:02Z",
+   "end": "2019-09-10T19:18Z",
+   "minutes": 316,
+   "approx": false
+  },
+  {
+   "code": "08fg3b4t70j4",
+   "title": "Ziplines Disabled",
+   "impact": "minor",
+   "start": "2019-09-06T20:26Z",
+   "end": "2019-09-18T11:03Z",
+   "minutes": 16717,
+   "approx": false
+  },
+  {
+   "code": "ql37c290c7fc",
+   "title": "Zapper Trap Temporarily Disabled to Address Issue",
+   "impact": "minor",
+   "start": "2019-09-03T14:42Z",
+   "end": "2019-09-04T16:04Z",
+   "minutes": 1522,
+   "approx": false
+  },
+  {
+   "code": "28njpgzynckn",
+   "title": "Fortnite Login Issues",
+   "impact": "minor",
+   "start": "2019-08-31T17:22Z",
+   "end": "2019-08-31T21:55Z",
+   "minutes": 273,
+   "approx": false
+  },
+  {
+   "code": "mpptrr1hxtd3",
+   "title": "Players in Middle East Region Getting Kicked Out of Matches",
+   "impact": "minor",
+   "start": "2019-08-27T14:00Z",
+   "end": "2019-08-28T11:24Z",
+   "minutes": 1284,
+   "approx": false
+  },
+  {
+   "code": "qhn651vr61jk",
+   "title": "Junk Rift Item Disabled",
+   "impact": "minor",
+   "start": "2019-08-25T22:26Z",
+   "end": "2019-08-27T11:14Z",
+   "minutes": 2208,
+   "approx": false
+  },
+  {
+   "code": "0pdwxpj9223y",
+   "title": "Epic Games Store New Account Creation Issue",
+   "impact": "major",
+   "start": "2019-08-23T21:38Z",
+   "end": "2019-08-23T21:56Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "2f6wwhsb7781",
+   "title": "Stats Temporarily Disabled",
+   "impact": "minor",
+   "start": "2019-08-21T17:57Z",
+   "end": "2019-08-23T23:34Z",
+   "minutes": 3217,
+   "approx": false
+  },
+  {
+   "code": "08xygm18rh79",
+   "title": "Errors Occurring Upon the Release of the v10.10 Content Update",
+   "impact": "major",
+   "start": "2019-08-20T13:03Z",
+   "end": "2019-08-20T16:27Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "j6bgxp1x61nz",
+   "title": "Voice Chat Issues",
+   "impact": "critical",
+   "start": "2019-08-20T02:51Z",
+   "end": "2019-08-20T03:31Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "dst88xzbz8jv",
+   "title": "Middle East Connection Timeouts",
+   "impact": "minor",
+   "start": "2019-08-19T20:30Z",
+   "end": "2019-08-19T23:44Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "k1tbv8mkhcsm",
+   "title": "Issues Impacting Logins and Matchmaking",
+   "impact": "major",
+   "start": "2019-08-19T20:04Z",
+   "end": "2019-08-19T20:16Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "q3yb6b8m1w4t",
+   "title": "Stability Issues Upon Closing the Game on Mac Devices",
+   "impact": "minor",
+   "start": "2019-08-14T15:34Z",
+   "end": "2019-08-15T21:59Z",
+   "minutes": 1825,
+   "approx": false
+  },
+  {
+   "code": "dr35rybgcn8k",
+   "title": "Players in certain regions dropped from matches",
+   "impact": "minor",
+   "start": "2019-08-09T22:26Z",
+   "end": "2019-08-10T00:47Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "ydnt796kdv4r",
+   "title": "Players in Certain Regions Getting Kicked Out of Matches",
+   "impact": "major",
+   "start": "2019-08-09T19:41Z",
+   "end": "2019-08-09T21:07Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "m5n1n2vpsjgp",
+   "title": "PSN Login and Purchase Issues",
+   "impact": "major",
+   "start": "2019-08-08T05:40Z",
+   "end": "2019-08-08T07:06Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "tj286gxtg5gq",
+   "title": "Featured Island Portals Are Down",
+   "impact": "minor",
+   "start": "2019-08-07T12:08Z",
+   "end": "2019-08-07T14:40Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "zctnttyb29hy",
+   "title": "Players Getting Kicked Out of Matches",
+   "impact": "major",
+   "start": "2019-07-19T19:37Z",
+   "end": "2019-07-19T21:34Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "jn0j3tb1hmgn",
+   "title": "Ubisoft Title Install Issues",
+   "impact": "major",
+   "start": "2019-07-16T23:12Z",
+   "end": "2019-07-18T00:04Z",
+   "minutes": 1492,
+   "approx": false
+  },
+  {
+   "code": "snmxzqd9flrd",
+   "title": "Voice Chat Issues",
+   "impact": "minor",
+   "start": "2019-07-16T15:02Z",
+   "end": "2019-07-16T16:05Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "m862m3mx6lvr",
+   "title": "Matchmaking Issues",
+   "impact": "critical",
+   "start": "2019-07-11T16:07Z",
+   "end": "2019-07-11T18:52Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "fgvqzrdpxrqv",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2019-07-10T15:51Z",
+   "end": "2019-07-10T17:31Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "zk16g7v91160",
+   "title": "Stability Issues on PS4, Xbox One, and iOS",
+   "impact": "minor",
+   "start": "2019-06-18T16:57Z",
+   "end": "2019-06-19T19:16Z",
+   "minutes": 1579,
+   "approx": false
+  },
+  {
+   "code": "7m8hzx17r0dr",
+   "title": "Matchmaking",
+   "impact": "major",
+   "start": "2019-06-13T15:47Z",
+   "end": "2019-06-13T17:11Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "d99r2rj0flbz",
+   "title": "Players on iOS Devices Unable to Login",
+   "impact": "major",
+   "start": "2019-06-12T13:09Z",
+   "end": "2019-06-13T12:57Z",
+   "minutes": 1428,
+   "approx": false
+  },
+  {
+   "code": "y9d2vx6csqlw",
+   "title": "Store Purchase Loading Errors",
+   "impact": "minor",
+   "start": "2019-06-06T17:16Z",
+   "end": "2019-06-06T21:09Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "5bjgbmbmpcf3",
+   "title": "Matchmaking Failures in Certain Regions Across Multiple Modes",
+   "impact": "major",
+   "start": "2019-06-06T16:52Z",
+   "end": "2019-06-07T01:16Z",
+   "minutes": 504,
+   "approx": false
+  },
+  {
+   "code": "tj84drk4q5qw",
+   "title": "Crashes on All Platforms",
+   "impact": "major",
+   "start": "2019-06-06T13:31Z",
+   "end": "2019-06-12T13:07Z",
+   "minutes": 8616,
+   "approx": false
+  },
+  {
+   "code": "z5w89zdybf3l",
+   "title": "Degraded Matchmaking in Save the World",
+   "impact": "minor",
+   "start": "2019-06-06T12:59Z",
+   "end": "2019-06-06T17:09Z",
+   "minutes": 250,
+   "approx": false
+  },
+  {
+   "code": "0txbxfxgv75k",
+   "title": "Sporadic Matchmaking Failures",
+   "impact": "minor",
+   "start": "2019-05-24T17:11Z",
+   "end": "2019-05-24T20:11Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "cc12c2kf02z8",
+   "title": "Xbox Login Issues - France",
+   "impact": "minor",
+   "start": "2019-05-22T13:00Z",
+   "end": "2019-05-23T01:51Z",
+   "minutes": 771,
+   "approx": false
+  },
+  {
+   "code": "t8k34p5mrs5z",
+   "title": "Wick's Bounty LTM - Server Stability",
+   "impact": "minor",
+   "start": "2019-05-16T15:25Z",
+   "end": "2019-05-16T21:37Z",
+   "minutes": 372,
+   "approx": false
+  },
+  {
+   "code": "jjzvx171rq4d",
+   "title": "Increased Crashes on Mac",
+   "impact": "minor",
+   "start": "2019-05-15T12:29Z",
+   "end": "2019-05-15T20:34Z",
+   "minutes": 485,
+   "approx": false
+  },
+  {
+   "code": "czz1d6g8xsw8",
+   "title": "Epic Game Store Purchases Issue",
+   "impact": "minor",
+   "start": "2019-05-03T18:47Z",
+   "end": "2019-05-03T21:40Z",
+   "minutes": 173,
+   "approx": false
+  },
+  {
+   "code": "ry6g8p22xqg7",
+   "title": "PS4 Connection/Network Issues",
+   "impact": "minor",
+   "start": "2019-04-26T18:06Z",
+   "end": "2019-04-26T19:02Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "h7ls4n3w5ct2",
+   "title": "Incorrect Item Shop Refresh Timer",
+   "impact": "minor",
+   "start": "2019-04-18T00:59Z",
+   "end": "2019-04-24T18:28Z",
+   "minutes": 9689,
+   "approx": false
+  },
+  {
+   "code": "xs57c3pywpxd",
+   "title": "Dev Portal inaccessible",
+   "impact": "minor",
+   "start": "2019-04-02T16:50Z",
+   "end": "2019-04-02T18:11Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "8nph8m4gmmmr",
+   "title": "XboxOne Services Disruptions",
+   "impact": "major",
+   "start": "2019-03-26T22:12Z",
+   "end": "2019-03-27T00:18Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "kydnlx75r10r",
+   "title": "Log in Issues",
+   "impact": "major",
+   "start": "2019-03-15T13:52Z",
+   "end": "2019-03-15T14:25Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "v7tx47w067gw",
+   "title": "PSN Store Services are currently disrupted.",
+   "impact": "major",
+   "start": "2019-03-14T03:24Z",
+   "end": "2019-03-14T03:32Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "44csjzd5y11s",
+   "title": "Xbox Players Unable to Accept Party Invites",
+   "impact": "minor",
+   "start": "2019-03-13T02:20Z",
+   "end": "2019-03-20T11:04Z",
+   "minutes": 10604,
+   "approx": false
+  },
+  {
+   "code": "94z379wtzhyn",
+   "title": "Voice Chat Disabled on iOS",
+   "impact": "major",
+   "start": "2019-03-13T01:33Z",
+   "end": "2019-03-31T14:26Z",
+   "minutes": 26693,
+   "approx": false
+  },
+  {
+   "code": "z37bvbsgwcpd",
+   "title": "In-game Tournaments postponed",
+   "impact": "minor",
+   "start": "2019-02-22T18:40Z",
+   "end": "2019-02-27T19:50Z",
+   "minutes": 7270,
+   "approx": false
+  },
+  {
+   "code": "68sp91pmwds8",
+   "title": "Extended Load Times For Stats/Leaderboards",
+   "impact": "major",
+   "start": "2019-02-21T00:14Z",
+   "end": "2019-02-21T01:05Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "yqjqwgx6zn8x",
+   "title": "Xbox Purchases may be blocked",
+   "impact": "major",
+   "start": "2019-02-20T01:01Z",
+   "end": "2019-02-20T02:30Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "nk1sc4j0rnrf",
+   "title": "Server Stability - Battle Royale & Creative",
+   "impact": "minor",
+   "start": "2019-02-19T20:40Z",
+   "end": "2019-02-20T20:56Z",
+   "minutes": 1456,
+   "approx": false
+  },
+  {
+   "code": "f4g8mft862q1",
+   "title": "Sending and Receiving Friend Request",
+   "impact": "minor",
+   "start": "2019-02-19T01:15Z",
+   "end": "2019-02-19T02:52Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "nnsmtmyhd6mz",
+   "title": "Players Unable to Log In",
+   "impact": "critical",
+   "start": "2019-02-15T18:20Z",
+   "end": "2019-02-15T19:54Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "gsgvhpkn1zk1",
+   "title": "2FA Emails Not Appearing",
+   "impact": "minor",
+   "start": "2019-02-14T21:42Z",
+   "end": "2019-02-15T01:48Z",
+   "minutes": 246,
+   "approx": false
+  },
+  {
+   "code": "tvgw71d66mvz",
+   "title": "2FA Emails Not Appearing",
+   "impact": "minor",
+   "start": "2019-02-14T16:26Z",
+   "end": "2019-02-14T17:17Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "7c1nthh1f5pr",
+   "title": "Degraded Matchmaking Performance",
+   "impact": "major",
+   "start": "2019-02-02T19:42Z",
+   "end": "2019-02-02T22:51Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "5w059rt3xk36",
+   "title": "Login Issues On Xbox",
+   "impact": "minor",
+   "start": "2019-01-30T17:53Z",
+   "end": "2019-01-30T20:58Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "1qgxb3y14t4z",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2019-01-29T01:51Z",
+   "end": "2019-01-29T05:02Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "gd1b6py29fmv",
+   "title": "Degraded Voice Chat Services",
+   "impact": "minor",
+   "start": "2019-01-12T20:40Z",
+   "end": "2019-01-12T20:57Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "2n714l7t5vpl",
+   "title": "Voice Chat Issues",
+   "impact": "minor",
+   "start": "2019-01-01T18:30Z",
+   "end": "2019-01-02T21:58Z",
+   "minutes": 1648,
+   "approx": false
+  },
+  {
+   "code": "ztqmjscb125d",
+   "title": "Server Performance",
+   "impact": "major",
+   "start": "2018-12-21T16:45Z",
+   "end": "2018-12-21T20:02Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "4ncncq1zfn73",
+   "title": "Matchmaking Degraded in Creative Mode",
+   "impact": "minor",
+   "start": "2018-12-19T14:23Z",
+   "end": "2018-12-19T19:17Z",
+   "minutes": 294,
+   "approx": false
+  },
+  {
+   "code": "756yx9fl3hdb",
+   "title": "Save the World Currently Disabled",
+   "impact": "major",
+   "start": "2018-12-18T13:58Z",
+   "end": "2018-12-19T00:03Z",
+   "minutes": 605,
+   "approx": false
+  },
+  {
+   "code": "sm583z637wfj",
+   "title": "Mobile Logins Degraded",
+   "impact": "major",
+   "start": "2018-12-13T18:55Z",
+   "end": "2018-12-13T19:21Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "5w08x7t153kz",
+   "title": "Voice Chat Issues",
+   "impact": "minor",
+   "start": "2018-11-15T18:47Z",
+   "end": "2018-11-15T19:14Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "vh0wgr2mg014",
+   "title": "PlayStation 4 Purchasing Issues",
+   "impact": "minor",
+   "start": "2018-11-15T03:09Z",
+   "end": "2018-11-15T04:01Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "cywpsc7hbbck",
+   "title": "Vbucks Purchasing Issue on Xbox One",
+   "impact": "minor",
+   "start": "2018-11-14T16:36Z",
+   "end": "2018-11-15T03:15Z",
+   "minutes": 639,
+   "approx": false
+  },
+  {
+   "code": "8vj8ljrh6qjj",
+   "title": "Xbox One Purchase Issues",
+   "impact": "major",
+   "start": "2018-11-07T02:31Z",
+   "end": "2018-11-07T04:31Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "y9wwtgy4619r",
+   "title": "Voice Chat Outage",
+   "impact": "major",
+   "start": "2018-11-06T20:22Z",
+   "end": "2018-11-06T21:18Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "dp8d7bskqh1f",
+   "title": "Service Issues - Cube Disappearance",
+   "impact": "minor",
+   "start": "2018-11-04T18:45Z",
+   "end": "2018-11-04T19:36Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "mj1hjkw9ptcm",
+   "title": "NA-West Playgrounds Queue Times",
+   "impact": "minor",
+   "start": "2018-11-01T23:40Z",
+   "end": "2018-11-02T01:08Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "cf1t54bd48g8",
+   "title": "Issues with Matchmaking",
+   "impact": "major",
+   "start": "2018-10-24T10:45Z",
+   "end": "2018-10-24T14:11Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "wvh3bxpr2cqz",
+   "title": "Party Issues",
+   "impact": "major",
+   "start": "2018-10-03T13:24Z",
+   "end": "2018-10-04T19:46Z",
+   "minutes": 1822,
+   "approx": false
+  },
+  {
+   "code": "q8r4p15zs6bj",
+   "title": "Voice Chat Issues",
+   "impact": "minor",
+   "start": "2018-09-06T18:03Z",
+   "end": "2018-09-18T16:25Z",
+   "minutes": 17182,
+   "approx": false
+  },
+  {
+   "code": "jk8kvgd4kqz3",
+   "title": "Chat Service Issues",
+   "impact": "major",
+   "start": "2018-08-26T19:20Z",
+   "end": "2018-08-26T19:49Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "gk8wg3d4ykm5",
+   "title": "PS4 Logins",
+   "impact": "minor",
+   "start": "2018-08-23T04:33Z",
+   "end": "2018-08-23T07:06Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "qm71ztr4x651",
+   "title": "Voice Chat Issues",
+   "impact": "critical",
+   "start": "2018-08-14T00:35Z",
+   "end": "2018-08-14T00:51Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "g5g62pw6bf7w",
+   "title": "epicgames.com - Accounts page outage",
+   "impact": "major",
+   "start": "2018-07-27T12:20Z",
+   "end": "2018-07-27T19:09Z",
+   "minutes": 409,
+   "approx": false
+  },
+  {
+   "code": "9mv4msml8dpc",
+   "title": "Voice Chat Issues",
+   "impact": "major",
+   "start": "2018-07-18T01:55Z",
+   "end": "2018-07-18T02:46Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "ym6vwfr32zx0",
+   "title": "Matchmaking issues",
+   "impact": "minor",
+   "start": "2018-07-17T23:58Z",
+   "end": "2018-07-18T00:49Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "77bbhsp4h9wb",
+   "title": "Game Service Issues",
+   "impact": "critical",
+   "start": "2018-07-13T00:40Z",
+   "end": "2018-07-13T03:49Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "91kgk3hh5zrw",
+   "title": "PlayStation Party Issues",
+   "impact": "major",
+   "start": "2018-07-12T19:20Z",
+   "end": "2018-07-13T16:04Z",
+   "minutes": 1244,
+   "approx": false
+  },
+  {
+   "code": "p8y0x9ysdrcy",
+   "title": "Voice Chat Connectivity",
+   "impact": "minor",
+   "start": "2018-07-12T19:19Z",
+   "end": "2018-07-13T18:15Z",
+   "minutes": 1376,
+   "approx": false
+  },
+  {
+   "code": "p5m52b62kq3z",
+   "title": "MasterCard payment issues",
+   "impact": "minor",
+   "start": "2018-07-12T18:59Z",
+   "end": "2018-07-12T20:13Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "6351qfbpsl4z",
+   "title": "Party Join Failures",
+   "impact": "major",
+   "start": "2018-06-24T22:10Z",
+   "end": "2018-06-25T00:50Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "xjyt5tklhl8h",
+   "title": "Switch Matchmaking",
+   "impact": "minor",
+   "start": "2018-06-12T16:52Z",
+   "end": "2018-06-12T18:53Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "vlhwsz7j0pz9",
+   "title": "Performance issues with 50v50",
+   "impact": "minor",
+   "start": "2018-06-11T14:51Z",
+   "end": "2018-06-12T16:59Z",
+   "minutes": 1568,
+   "approx": false
+  },
+  {
+   "code": "rb2w5gm3c3bw",
+   "title": "Epic Launcher Login Errors",
+   "impact": "minor",
+   "start": "2018-06-11T12:22Z",
+   "end": "2018-06-11T12:53Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "gbcr0jw2lkx9",
+   "title": "Save the World Matchmaking Issues",
+   "impact": "minor",
+   "start": "2018-06-08T03:08Z",
+   "end": "2018-06-08T04:49Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "18t59l2sk5zf",
+   "title": "Matchmaking & Login Issues",
+   "impact": "minor",
+   "start": "2018-06-07T16:17Z",
+   "end": "2018-06-07T16:39Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "cp2h83shjz53",
+   "title": "Matchmaking Maintenance",
+   "impact": "minor",
+   "start": "2018-05-31T12:30Z",
+   "end": "2018-05-31T13:33Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "snz1086zctq8",
+   "title": "[Scheduled] [Scheduled] Infrastructure Improvements | Downtime @ 4:00am ET (0800 GMT)",
+   "impact": "minor",
+   "start": "2018-05-31T09:14Z",
+   "end": "2018-05-31T10:49Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "2ghp63hms7mw",
+   "title": "Console Match Wins Issue",
+   "impact": "minor",
+   "start": "2018-05-30T20:31Z",
+   "end": "2018-05-31T17:46Z",
+   "minutes": 1275,
+   "approx": false
+  },
+  {
+   "code": "st05124mlzv1",
+   "title": "Social/Party Service Issues",
+   "impact": "minor",
+   "start": "2018-05-29T20:24Z",
+   "end": "2018-05-29T22:48Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "j150bfysvxr7",
+   "title": "Matchmaking Delays",
+   "impact": "minor",
+   "start": "2018-05-26T01:18Z",
+   "end": "2018-05-26T02:11Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "yqsl2x6qv8p4",
+   "title": "XboxOne purchasing partially blocked",
+   "impact": "minor",
+   "start": "2018-05-15T18:28Z",
+   "end": "2018-05-15T19:48Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "xpww4tkgb1v5",
+   "title": "Recent Backend Service Update Blocking Some Players",
+   "impact": "minor",
+   "start": "2018-04-25T15:29Z",
+   "end": "2018-04-25T18:37Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "p8y79h9kmnq2",
+   "title": "Increased Match Server Crashes",
+   "impact": "minor",
+   "start": "2018-04-19T11:30Z",
+   "end": "2018-04-20T01:00Z",
+   "minutes": 810,
+   "approx": false
+  },
+  {
+   "code": "jhl0ty9vhnm4",
+   "title": "Account Service Issues",
+   "impact": "major",
+   "start": "2018-04-11T21:03Z",
+   "end": "2018-04-12T19:07Z",
+   "minutes": 1324,
+   "approx": false
+  },
+  {
+   "code": "4wpj9hkwfvkh",
+   "title": "Email backlog",
+   "impact": "major",
+   "start": "2018-04-11T17:56Z",
+   "end": "2018-04-12T19:11Z",
+   "minutes": 1515,
+   "approx": false
+  },
+  {
+   "code": "gn11hkl9lxs7",
+   "title": "Login Issue",
+   "impact": "major",
+   "start": "2018-04-08T19:50Z",
+   "end": "2018-04-08T21:36Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "5j1jjw2z5w2g",
+   "title": "PC V-Bucks Purchase Issues",
+   "impact": "minor",
+   "start": "2018-04-06T00:37Z",
+   "end": "2018-04-06T03:50Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "6ffkql5fvzrp",
+   "title": "Week 7 Challenge",
+   "impact": "minor",
+   "start": "2018-04-05T09:54Z",
+   "end": "2018-04-05T17:50Z",
+   "minutes": 476,
+   "approx": false
+  },
+  {
+   "code": "dwrxmgvbq3lk",
+   "title": "Game service is currently experiencing issues",
+   "impact": "minor",
+   "start": "2018-04-05T01:41Z",
+   "end": "2018-04-05T02:54Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "jv03j5jtzt8r",
+   "title": "Matchmaking Issues",
+   "impact": "major",
+   "start": "2018-04-04T17:56Z",
+   "end": "2018-04-04T19:48Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "x5t6mf1fc7n7",
+   "title": "Matchmaking Issues",
+   "impact": "major",
+   "start": "2018-04-02T19:16Z",
+   "end": "2018-04-02T20:44Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "jztzwjsq32xy",
+   "title": "Matchmaking Issues",
+   "impact": "minor",
+   "start": "2018-04-01T17:45Z",
+   "end": "2018-04-01T19:57Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "s5jbg30btjs9",
+   "title": "Game Services is currently encountering issues.",
+   "impact": "minor",
+   "start": "2018-03-31T20:57Z",
+   "end": "2018-03-31T23:50Z",
+   "minutes": 173,
+   "approx": false
+  },
+  {
+   "code": "ksr4cf7pghdp",
+   "title": "Game Services are currently experiencing issues",
+   "impact": "major",
+   "start": "2018-03-30T16:00Z",
+   "end": "2018-03-31T02:43Z",
+   "minutes": 643,
+   "approx": false
+  },
+  {
+   "code": "v9y80nbz6fwh",
+   "title": "Login Issues + Players Kicked from Start of Match",
+   "impact": "minor",
+   "start": "2018-03-30T14:54Z",
+   "end": "2018-03-30T15:46Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "v5chxj8nq56d",
+   "title": "Login Issue",
+   "impact": "minor",
+   "start": "2018-03-30T12:04Z",
+   "end": "2018-03-30T12:14Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "mqrn9m4ft4gl",
+   "title": "Game Services are currently down.",
+   "impact": "major",
+   "start": "2018-03-30T00:18Z",
+   "end": "2018-03-30T02:23Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "v389pw7lqbwx",
+   "title": "Save The World not granting rewards if difficult is raised",
+   "impact": "minor",
+   "start": "2018-03-29T14:30Z",
+   "end": "2018-03-29T20:34Z",
+   "minutes": 364,
+   "approx": false
+  },
+  {
+   "code": "7w7hz6bzpdh1",
+   "title": "Website Issue",
+   "impact": "minor",
+   "start": "2018-03-28T18:58Z",
+   "end": "2018-03-28T19:37Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "dzc9lm66mnm3",
+   "title": "Degraded Matchmaking",
+   "impact": "minor",
+   "start": "2018-03-28T00:15Z",
+   "end": "2018-03-28T00:51Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "l72021cvvdg1",
+   "title": "Website Issue",
+   "impact": "minor",
+   "start": "2018-03-22T17:34Z",
+   "end": "2018-03-22T18:33Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "zpw85jv9gv45",
+   "title": "Login Issue",
+   "impact": "major",
+   "start": "2018-03-20T12:43Z",
+   "end": "2018-03-20T12:57Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "6g195zy7gzm7",
+   "title": "Matchmaking Issues",
+   "impact": "minor",
+   "start": "2018-03-20T01:18Z",
+   "end": "2018-03-20T02:28Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "fk4njglgzr00",
+   "title": "Matchmaking Issues",
+   "impact": "major",
+   "start": "2018-03-19T19:47Z",
+   "end": "2018-03-19T21:25Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "35gk0zyctg0p",
+   "title": "Login Issue",
+   "impact": "major",
+   "start": "2018-03-17T11:11Z",
+   "end": "2018-03-17T11:37Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "mggh49s1cjnw",
+   "title": "Matchmaking Issues",
+   "impact": "major",
+   "start": "2018-03-16T20:45Z",
+   "end": "2018-03-16T23:21Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "4ww525wndvtm",
+   "title": "Service Issues",
+   "impact": "major",
+   "start": "2018-03-16T19:44Z",
+   "end": "2018-03-16T20:30Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "c0kfdy41977l",
+   "title": "Login Issue",
+   "impact": "major",
+   "start": "2018-03-15T23:04Z",
+   "end": "2018-03-16T01:33Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "cx7chpfkf4n0",
+   "title": "Backend Service Issues",
+   "impact": "minor",
+   "start": "2018-03-15T16:21Z",
+   "end": "2018-03-15T17:06Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "94xs5gk5qp3v",
+   "title": "Degraded Matchmaking",
+   "impact": "minor",
+   "start": "2018-03-15T13:27Z",
+   "end": "2018-03-15T14:52Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "f7tn5vhsbr6s",
+   "title": "Account Service Issue",
+   "impact": "minor",
+   "start": "2018-03-14T18:53Z",
+   "end": "2018-03-14T21:23Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "6263qqg6pwvz",
+   "title": "Server Performance Issue",
+   "impact": "minor",
+   "start": "2018-03-09T17:30Z",
+   "end": "2018-03-09T21:00Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "2f9lrkyyw88h",
+   "title": "Drop in login success rate",
+   "impact": "minor",
+   "start": "2018-03-02T14:35Z",
+   "end": "2018-03-02T15:30Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "1r3r73lr94pj",
+   "title": "Several websites inaccessible",
+   "impact": "minor",
+   "start": "2018-03-02T00:55Z",
+   "end": "2018-03-02T01:58Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "jcz0cx3klwdq",
+   "title": "Login and Purchase Issues for Xbox One Players",
+   "impact": "minor",
+   "start": "2018-03-02T00:53Z",
+   "end": "2018-03-02T01:04Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "dpzwthd194cw",
+   "title": "Launcher Login Issue",
+   "impact": "minor",
+   "start": "2018-03-01T19:05Z",
+   "end": "2018-03-01T22:06Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "vk22vqf9m1z6",
+   "title": "Website Issue",
+   "impact": "major",
+   "start": "2018-02-28T17:12Z",
+   "end": "2018-03-01T00:23Z",
+   "minutes": 431,
+   "approx": false
+  },
+  {
+   "code": "r3bvd0yzxp7y",
+   "title": "EU Players Routing to NAE",
+   "impact": "minor",
+   "start": "2018-02-27T18:00Z",
+   "end": "2018-02-27T21:20Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "nxhvghr38j0d",
+   "title": "Partial service outage",
+   "impact": "minor",
+   "start": "2018-02-26T19:57Z",
+   "end": "2018-02-26T22:20Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "4jl4pnyzzx55",
+   "title": "Voice Chat Maintenance",
+   "impact": "minor",
+   "start": "2018-02-25T17:30Z",
+   "end": "2018-02-25T19:00Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "786n06wgxf11",
+   "title": "'Time Played' Stat temporarily disabled",
+   "impact": "minor",
+   "start": "2018-02-24T18:52Z",
+   "end": "2018-02-27T22:48Z",
+   "minutes": 4556,
+   "approx": false
+  }
+ ]
+}

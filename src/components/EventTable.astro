@@ -1,0 +1,104 @@
+---
+// The outage catalog as a filterable, sortable table. Without JavaScript it is a plain
+// table of everything, newest first.
+import { fmtDate, fmtDuration, fmtCompact, fmtRegion, SEVERITY, CAUSE } from '../lib/format.js';
+import { sectorById, sectors } from '../lib/data.js';
+interface Props { events: any[]; id?: string; filters?: boolean; sectorFilter?: boolean }
+const { events, id = 'outages', filters = true, sectorFilter = true } = Astro.props;
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))].sort().reverse();
+const causes = [...new Set(events.map((e) => e.cause))].sort((a, b) => CAUSE[a].localeCompare(CAUSE[b]));
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+---
+{filters && (
+  <form class="filters" data-filters-for={id} onsubmit="return false" role="search" aria-label="Filter outages">
+    <label>Search<input type="search" name="q" placeholder="Outlook, FAA, ransomware…" autocomplete="off" /></label>
+    {sectorFilter && (
+      <label>Sector
+        <select name="sector">
+          <option value="">All sectors</option>
+          {sectors.map((s) => <option value={s.id}>{s.name}</option>)}
+        </select>
+      </label>
+    )}
+    <label>Severity
+      <select name="sev">
+        <option value="2">All (2–5)</option>
+        <option value="3">3 and up</option>
+        <option value="4">4 and up</option>
+        <option value="5">5 only</option>
+      </select>
+    </label>
+    <label>Year
+      <select name="year">
+        <option value="">All years</option>
+        {years.map((y) => <option value={y}>{y}</option>)}
+      </select>
+    </label>
+    <label>Cause
+      <select name="cause">
+        <option value="">Any cause</option>
+        {causes.map((c) => <option value={c}>{CAUSE[c]}</option>)}
+      </select>
+    </label>
+    <output aria-live="polite">{events.length} outages</output>
+  </form>
+)}
+<div class="card table-card">
+  <div class="scroll-x">
+    <table class="data" id={id} data-filterable>
+      <thead>
+        <tr>
+          <th aria-sort="descending" data-key="date"><button type="button">Date</button></th>
+          <th>Outage</th>
+          <th>Sector</th>
+          <th class="n" data-key="sev"><button type="button">Severity</button></th>
+          <th class="n" data-key="dur"><button type="button">Duration</button></th>
+          <th class="n" data-key="dd"><button type="button">Downdetector peak</button></th>
+          <th>Cause</th>
+        </tr>
+      </thead>
+      <tbody>
+        {events.map((e) => (
+          <tr class="ev-row" id={e.id}
+            data-date={e.date} data-sev={e.severity} data-dur={e.duration_h ?? ''} data-dd={e.dd_peak ?? ''}
+            data-sector={[e.sector, ...e.also].join(' ')} data-year={e.date.slice(0, 4)} data-cause={e.cause}
+            data-text={`${e.title} ${e.orgs.join(' ')} ${e.services.join(' ')} ${e.summary ?? ''} ${e.cause_note ?? ''}`.toLowerCase()}>
+            <td class="num" style="white-space:nowrap">{fmtDate(e.date)}</td>
+            <td style="min-width:18rem">
+              <details>
+                <summary><span class="t-title">{e.title}</span></summary>
+                <div class="ev-more">
+                  {e.summary && <p>{e.summary}</p>}
+                  {e.impact && <p><strong>Impact:</strong> {e.impact}</p>}
+                  <p>
+                    <strong>Who:</strong> {e.orgs.join(', ')}
+                    {e.services.length > 0 && <> · <strong>Services:</strong> {e.services.join(', ')}</>}
+                    · <strong>Where:</strong> {fmtRegion(e.region)}
+                    {e.start_utc && <> · <strong>Began:</strong> {e.start_utc.replace('T', ' ').replace('Z', ' UTC')}</>}
+                  </p>
+                  {e.cause_note && <p><strong>Cause:</strong> {e.cause_note}{e.third_party ? ' (a supplier)' : ''}</p>}
+                  {e.also.length > 0 && <p><strong>Also hit:</strong> {e.also.map((s) => sectorById[s]?.name).join(', ')}</p>}
+                  <p><strong>Sources:</strong></p>
+                  <ul>
+                    {e.sources.map((s) => (
+                      <li><a href={s.url} rel="noopener noreferrer">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>
+                    ))}
+                  </ul>
+                  <p class="muted small">Catalog id <code>{e.id}</code> · <a href={`#${e.id}`}>link to this outage</a></p>
+                </div>
+              </details>
+            </td>
+            <td><span class="tag">{sectorById[e.sector]?.short}</span></td>
+            <td class="n"><span class={`sev sev-${e.severity}`} title={SEVERITY[e.severity].label}>{e.severity}</span></td>
+            <td class="n">{e.duration_h != null ? fmtDuration(e.duration_h) : '–'}</td>
+            <td class="n">{e.dd_peak != null ? fmtCompact(e.dd_peak) : '–'}</td>
+            <td class="small">{CAUSE[e.cause]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</div>
+<script>
+  import '../scripts/table.js';
+</script>

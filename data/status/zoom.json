@@ -1,0 +1,6602 @@
+{
+ "id": "zoom",
+ "name": "Zoom",
+ "page_name": "Zoom",
+ "host": "www.zoomstatus.com",
+ "sector": "workplace",
+ "page_created": "2015-01-26",
+ "since": "2016-01-01",
+ "first_incident": "2016-02-23",
+ "collected": "2026-11-17T18:57:34Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "t0wkzg9j0b08",
+   "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
+   "impact": "minor",
+   "start": "2026-11-17T07:33Z",
+   "end": "2026-11-17T13:03Z",
+   "minutes": 330,
+   "approx": false
+  },
+  {
+   "code": "w32cwc1kp2h9",
+   "title": "Service Degradation Affecting My Files Functionality in Zoom Hub in US Region",
+   "impact": "minor",
+   "start": "2026-11-17T07:08Z",
+   "end": "2026-11-17T08:41Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "6890yrxpf05y",
+   "title": "Service Degradation Affecting Outbound SMS due to an underlying carrier issue in the Australia region.",
+   "impact": "minor",
+   "start": "2026-11-17T01:14Z",
+   "end": "2026-11-17T02:36Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "cpn6krxwf1tn",
+   "title": "Service degradation affecting Zoom Calendar service in US and Europe region",
+   "impact": "minor",
+   "start": "2026-11-16T17:17Z",
+   "end": "2026-11-16T17:39Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "zg1tnj4z21p6",
+   "title": "Service Degradation Affecting Zoom Events custom domain",
+   "impact": "minor",
+   "start": "2026-11-15T09:34Z",
+   "end": "2026-11-15T09:57Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "v1v6675sd988",
+   "title": "Service Degradation Affecting Zoom Workflow Service",
+   "impact": "minor",
+   "start": "2026-11-15T03:36Z",
+   "end": "2026-11-15T06:26Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "n1xq1w9wh418",
+   "title": "Service Degradation Affecting Zoom Phone Calls in China Region",
+   "impact": "minor",
+   "start": "2026-11-13T09:45Z",
+   "end": "2026-11-13T16:53Z",
+   "minutes": 428,
+   "approx": false
+  },
+  {
+   "code": "8n4n9nsqcl33",
+   "title": "Service Degradation Affecting Microsoft Integrations due to an underlying vendor issue.",
+   "impact": "minor",
+   "start": "2026-11-12T19:24Z",
+   "end": "2026-11-14T09:12Z",
+   "minutes": 2268,
+   "approx": false
+  },
+  {
+   "code": "1mgtnfzf421k",
+   "title": "Service Degradation Affecting Outbound SMS Messages for a subset of users in the US region",
+   "impact": "minor",
+   "start": "2026-11-12T02:21Z",
+   "end": "2026-11-12T04:45Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "w90fknmg0pn6",
+   "title": "Service Degradation Affecting Zoom Conference Room Connector Services Endpoints in the AMS region.",
+   "impact": "minor",
+   "start": "2026-11-10T20:25Z",
+   "end": "2026-11-10T23:00Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "24hyksy87wl0",
+   "title": "Service Degradation Affecting Zoom Inbound SMS Service in the AU region",
+   "impact": "minor",
+   "start": "2026-11-09T00:07Z",
+   "end": "2026-11-09T01:08Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "pmmkv8mbtxln",
+   "title": "Service Degradation Affecting Zoom Mail, Calendar and Scheduler.",
+   "impact": "minor",
+   "start": "2026-11-06T03:32Z",
+   "end": "2026-11-06T05:09Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "rbz47jx96k44",
+   "title": "Service Degradation Affecting Outbound MMS Services in the US region",
+   "impact": "minor",
+   "start": "2026-11-03T17:18Z",
+   "end": "2026-11-04T01:10Z",
+   "minutes": 472,
+   "approx": false
+  },
+  {
+   "code": "chd978s7g6p9",
+   "title": "Service Degradation Affecting the Evaluations Acknowledge Button in Zoom Quality Management in the US Region",
+   "impact": "minor",
+   "start": "2026-10-28T14:31Z",
+   "end": "2026-10-29T07:06Z",
+   "minutes": 995,
+   "approx": false
+  },
+  {
+   "code": "gv1zrhmzdw9m",
+   "title": "Service Degradation Affecting Multiple Zoom Services",
+   "impact": "minor",
+   "start": "2026-10-23T16:01Z",
+   "end": "2026-10-23T16:48Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "dl0gnrg0pz68",
+   "title": "Service Degradation Affecting Zoom Meetings Services in the US.",
+   "impact": "minor",
+   "start": "2026-10-22T19:16Z",
+   "end": "2026-10-23T17:35Z",
+   "minutes": 1339,
+   "approx": false
+  },
+  {
+   "code": "27cv8n1w352d",
+   "title": "Service Degradation Affecting Zoom Learning Webpage",
+   "impact": "minor",
+   "start": "2026-10-21T14:43Z",
+   "end": "2026-10-21T16:25Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "bk0hqxnhy3w8",
+   "title": "Service Degradation Affecting Meeting Summaries Via Email.",
+   "impact": "minor",
+   "start": "2026-10-19T23:27Z",
+   "end": "2026-10-20T01:18Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "jbl3clyk91xs",
+   "title": "Service Degradation Affecting Zoom Website in UK region",
+   "impact": "minor",
+   "start": "2026-10-19T13:32Z",
+   "end": "2026-10-19T23:31Z",
+   "minutes": 599,
+   "approx": false
+  },
+  {
+   "code": "6kggw3z5ht7k",
+   "title": "Service Degradation Affecting Zoom Chat Compose and SMS Summarisation with AI Companion",
+   "impact": "minor",
+   "start": "2026-10-17T06:10Z",
+   "end": "2026-10-17T06:56Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "7j0c0s1k4cpv",
+   "title": "Service Degradation Affecting Zoom Clips",
+   "impact": "minor",
+   "start": "2026-10-14T00:20Z",
+   "end": "2026-10-14T19:58Z",
+   "minutes": 1178,
+   "approx": false
+  },
+  {
+   "code": "w91tx12w9scz",
+   "title": "Service Degradation Affecting Zoom Scheduler.",
+   "impact": "minor",
+   "start": "2026-10-11T22:29Z",
+   "end": "2026-10-12T00:42Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "8htxnr17zkfz",
+   "title": "Service Degradation Affecting Zoom Calendar",
+   "impact": "minor",
+   "start": "2026-10-07T02:41Z",
+   "end": "2026-10-07T03:58Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "9xdk3ntx37pr",
+   "title": "Service Degradation Affecting Zoom Slides Generation in US Region",
+   "impact": "minor",
+   "start": "2026-10-07T02:08Z",
+   "end": "2026-10-07T04:47Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "61pdlhyvzb1j",
+   "title": "Service Degradation Affecting ZoomMate",
+   "impact": "minor",
+   "start": "2026-10-05T21:57Z",
+   "end": "2026-10-05T22:21Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "jyxf96kz3q42",
+   "title": "Service Degradation Affecting Zoom Rooms Management and Workspaces Management in SA01.",
+   "impact": "minor",
+   "start": "2026-10-04T23:19Z",
+   "end": "2026-10-05T00:41Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "q8n9qzvl5p5x",
+   "title": "Service degradation affecting Developer Documentation Website",
+   "impact": "minor",
+   "start": "2026-10-03T16:49Z",
+   "end": "2026-10-03T18:43Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "m97ll3p8294p",
+   "title": "Service Degradation Affecting Zoom for Google Workspace Add-On",
+   "impact": "minor",
+   "start": "2026-10-01T11:52Z",
+   "end": "2026-10-01T16:21Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "8jrvd62hmxl2",
+   "title": "Service Degradation Affecting Zoom Canvas, My Notes, Sheets, In App Purchases, Billing Hub, and Clips.",
+   "impact": "minor",
+   "start": "2026-09-28T22:15Z",
+   "end": "2026-09-28T23:35Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "pxxs3nsvn2rx",
+   "title": "Service Degradation Affecting Customer Using Polycom Devices Going Offline",
+   "impact": "minor",
+   "start": "2026-09-25T17:45Z",
+   "end": "2026-10-10T04:41Z",
+   "minutes": 20816,
+   "approx": false
+  },
+  {
+   "code": "xp0ql5vdl4s3",
+   "title": "Service Degradation Affecting Live Transcription Services.",
+   "impact": "minor",
+   "start": "2026-09-24T15:47Z",
+   "end": "2026-09-24T21:57Z",
+   "minutes": 370,
+   "approx": false
+  },
+  {
+   "code": "7141vhn0mb9s",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+   "impact": "minor",
+   "start": "2026-09-24T11:19Z",
+   "end": "2026-09-24T13:42Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "0w2z4s8wp36n",
+   "title": "Service Degradation Affecting Live Transcription Services.",
+   "impact": "minor",
+   "start": "2026-09-23T23:43Z",
+   "end": "2026-09-24T01:47Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "b9qd1hcw1zqk",
+   "title": "Service Degradation Affecting Apple Login for Zoom Sign-in.",
+   "impact": "minor",
+   "start": "2026-09-21T18:17Z",
+   "end": "2026-09-22T17:57Z",
+   "minutes": 1420,
+   "approx": false
+  },
+  {
+   "code": "bx7sj77rnyd5",
+   "title": "Service Degradation Affecting Zoom Virtual Agent and Zoom Contact Center in US region",
+   "impact": "minor",
+   "start": "2026-09-21T15:45Z",
+   "end": "2026-09-21T16:33Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "ytbj8471t5mg",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
+   "impact": "minor",
+   "start": "2026-09-16T04:00Z",
+   "end": "2026-09-16T04:35Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "c9jxqdxh9g8q",
+   "title": "Service Degradation Affecting Zoom AI Companion in US Region",
+   "impact": "minor",
+   "start": "2026-09-06T03:57Z",
+   "end": "2026-09-06T05:20Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "ptq9slypf8wy",
+   "title": "Service Degradation Affecting Zoom for Google Workspace add-on",
+   "impact": "minor",
+   "start": "2026-09-01T18:57Z",
+   "end": "2026-09-01T20:56Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "95y38y5w8b3g",
+   "title": "Service Degradation Affecting Zoom Node.",
+   "impact": "minor",
+   "start": "2026-09-01T00:11Z",
+   "end": "2026-09-01T12:06Z",
+   "minutes": 715,
+   "approx": false
+  },
+  {
+   "code": "t72d605rsz6r",
+   "title": "Service Degradation Affecting Zoom Contact Center Billing and Reporting Service in EU",
+   "impact": "minor",
+   "start": "2026-08-31T04:18Z",
+   "end": "2026-08-31T05:51Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "3xf213dg1plw",
+   "title": "Service Degradation Affecting Zoom Services in Hong Kong",
+   "impact": "minor",
+   "start": "2026-08-27T19:02Z",
+   "end": "2026-08-27T22:10Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "wv4mtgg4khst",
+   "title": "Service Degradation Affecting Meeting Chat Services",
+   "impact": "minor",
+   "start": "2026-08-24T08:56Z",
+   "end": "2026-08-24T09:37Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "dqk9m17ljn7x",
+   "title": "Service Degradation Affecting File Search in Zoom Hub",
+   "impact": "minor",
+   "start": "2026-08-22T09:04Z",
+   "end": "2026-08-22T09:52Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "3fqk6345gq7b",
+   "title": "Service Degradation Affecting Meta integration for Zoom.",
+   "impact": "minor",
+   "start": "2026-08-21T11:04Z",
+   "end": "2026-08-21T20:01Z",
+   "minutes": 537,
+   "approx": false
+  },
+  {
+   "code": "hp2nx7zbtcgl",
+   "title": "Service Degradation Affecting CX Analytics",
+   "impact": "minor",
+   "start": "2026-08-11T18:00Z",
+   "end": "2026-08-11T18:27Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "gdbcf101njpy",
+   "title": "Service degradation affecting Contact Center Analytics Dashboard for Voice Engagements in US Region.",
+   "impact": "minor",
+   "start": "2026-08-05T14:53Z",
+   "end": "2026-08-05T15:52Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "my4rs36dn5tf",
+   "title": "Service Degradation Affecting Zoom Whiteboard and Task Services in US Region.",
+   "impact": "minor",
+   "start": "2026-07-31T12:09Z",
+   "end": "2026-07-31T15:08Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "8jpstr4zml14",
+   "title": "Service Degradation Affecting Offline Meeting transcription in US Region.",
+   "impact": "minor",
+   "start": "2026-07-27T09:08Z",
+   "end": "2026-07-27T17:35Z",
+   "minutes": 507,
+   "approx": false
+  },
+  {
+   "code": "lcyr0zpq6c9k",
+   "title": "Service Degradation Affecting Zoom Healthcare Integration services in US Region",
+   "impact": "minor",
+   "start": "2026-07-23T15:53Z",
+   "end": "2026-07-23T18:30Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "wks91c9nrl2t",
+   "title": "Service Degradation Affecting functionality in Zoom Canvas, Clips, Slides, Sheets, Paper, and Hub.",
+   "impact": "minor",
+   "start": "2026-07-21T18:25Z",
+   "end": "2026-07-21T19:14Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "y24dg8n9t96s",
+   "title": "Service Degradation Affecting Audio Quality of Outbound Calls of Zoom Revenue Accelerator's Auto-Dialer in Japan Region",
+   "impact": "minor",
+   "start": "2026-07-18T14:17Z",
+   "end": "2026-07-18T19:56Z",
+   "minutes": 339,
+   "approx": false
+  },
+  {
+   "code": "zn4rzw901klb",
+   "title": "Service degradation affecting both inbound and outbound calls for a single Provider Exchange partner in the Japan region.",
+   "impact": "minor",
+   "start": "2026-07-18T08:03Z",
+   "end": "2026-07-18T09:11Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "jmswqxlg4zvk",
+   "title": "Service Degradation Affecting My Notes for Third-Party Meetings in Europe and US Region.",
+   "impact": "minor",
+   "start": "2026-07-10T16:18Z",
+   "end": "2026-07-10T19:15Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "l4pfzs5h4kvg",
+   "title": "Service Degradation Affecting Zoom Meeting Summaries for Hebrew language in Europe and US Region",
+   "impact": "minor",
+   "start": "2026-07-10T06:03Z",
+   "end": "2026-07-10T06:34Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "t4pkjmm016rc",
+   "title": "Service Degradation Affecting Zoom Healthcare Integration services in US Region",
+   "impact": "minor",
+   "start": "2026-07-08T15:02Z",
+   "end": "2026-07-08T16:03Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "fjz7bzj079w9",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+   "impact": "minor",
+   "start": "2026-07-07T10:15Z",
+   "end": "2026-07-08T07:14Z",
+   "minutes": 1259,
+   "approx": false
+  },
+  {
+   "code": "d35rsqyq6rdt",
+   "title": "Service Degradation Affecting Live Streaming in Singapore Region.",
+   "impact": "minor",
+   "start": "2026-07-07T07:41Z",
+   "end": "2026-07-08T09:00Z",
+   "minutes": 1519,
+   "approx": false
+  },
+  {
+   "code": "x2fslws5mjtp",
+   "title": "Service Degradation Affecting Real Time Media Streams (RTMS)",
+   "impact": "minor",
+   "start": "2026-07-06T23:42Z",
+   "end": "2026-07-07T03:31Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "dnx4v772fw50",
+   "title": "Service Degradation Affecting Zoom AI Services in Japan.",
+   "impact": "minor",
+   "start": "2026-07-02T10:23Z",
+   "end": "2026-07-02T11:15Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "qhbttyjdcyqr",
+   "title": "Service Degradation Affecting Meta integration for Zoom.",
+   "impact": "minor",
+   "start": "2026-07-02T06:40Z",
+   "end": "2026-07-03T02:35Z",
+   "minutes": 1195,
+   "approx": false
+  },
+  {
+   "code": "7724vxk1512s",
+   "title": "Service Degradation Affecting Meta integration for Zoom.",
+   "impact": "minor",
+   "start": "2026-07-02T02:59Z",
+   "end": "2026-07-02T04:00Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "mnzy8cjs361y",
+   "title": "Service Degradation Affecting ZoomMate Schedule Task",
+   "impact": "minor",
+   "start": "2026-07-01T19:11Z",
+   "end": "2026-07-01T19:28Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "rlzh0q260g4q",
+   "title": "intermittent Service Degradation Affecting ZoomMate in the US Region.",
+   "impact": "minor",
+   "start": "2026-06-29T21:14Z",
+   "end": "2026-06-29T22:11Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "ndxjszdjtj0x",
+   "title": "Service Degradation Affecting Zoom Voice Agent Service.",
+   "impact": "minor",
+   "start": "2026-06-29T06:17Z",
+   "end": "2026-06-29T08:31Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "c97dgv63htkb",
+   "title": "Service Degradation Affecting Zoom Phone Inbound calls in US Region",
+   "impact": "minor",
+   "start": "2026-06-27T13:11Z",
+   "end": "2026-06-27T13:41Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "36hs3bryww30",
+   "title": "Service Degradation Affecting Zoom Web Service in Philippines.",
+   "impact": "minor",
+   "start": "2026-06-25T06:10Z",
+   "end": "2026-06-25T11:15Z",
+   "minutes": 305,
+   "approx": false
+  },
+  {
+   "code": "lqgrnr6k9jld",
+   "title": "Service Degradation Affecting Zoom Contact Center Services and Incorrect Offline Status Display for Zoom Rooms Scheduling in U.S Region.",
+   "impact": "minor",
+   "start": "2026-06-23T06:57Z",
+   "end": "2026-06-23T15:45Z",
+   "minutes": 528,
+   "approx": false
+  },
+  {
+   "code": "zht2q38n9rz2",
+   "title": "Service Degradation Affecting ZoomMate and Zoom AI services in US Region.",
+   "impact": "minor",
+   "start": "2026-06-22T16:31Z",
+   "end": "2026-06-22T17:33Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "l2fft0vnwxq5",
+   "title": "Service Degradation Affecting Zoom Meetings in US Region",
+   "impact": "minor",
+   "start": "2026-06-22T14:25Z",
+   "end": "2026-06-22T15:16Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "pnqq19zb8cvy",
+   "title": "Service Degradation Affecting Zoom Mail, Calendar and Scheduler services in US Region.",
+   "impact": "minor",
+   "start": "2026-06-21T14:43Z",
+   "end": "2026-06-21T22:55Z",
+   "minutes": 492,
+   "approx": false
+  },
+  {
+   "code": "f0553sqlfyrp",
+   "title": "Service Degradation Affecting Zoom Mail, Calendar and Scheduler services in US Region",
+   "impact": "minor",
+   "start": "2026-06-21T11:17Z",
+   "end": "2026-06-21T12:16Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "xt41k7sy4s2m",
+   "title": "Incorrect offline status display for Zoom Rooms Scheduling Displays",
+   "impact": "minor",
+   "start": "2026-06-15T17:05Z",
+   "end": "2026-06-16T01:04Z",
+   "minutes": 479,
+   "approx": false
+  },
+  {
+   "code": "dhb870jxn030",
+   "title": "Service Degradation Affecting Zoom Meeting Recordings",
+   "impact": "minor",
+   "start": "2026-06-15T16:07Z",
+   "end": "2026-06-20T04:42Z",
+   "minutes": 6515,
+   "approx": false
+  },
+  {
+   "code": "5vv2lq0pfzjp",
+   "title": "Service Degradation Affecting Zoom Web AIC Docs creation.",
+   "impact": "minor",
+   "start": "2026-06-15T11:03Z",
+   "end": "2026-06-15T13:07Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "f0lj585jpfj0",
+   "title": "Service Degradation Affecting My Notes",
+   "impact": "minor",
+   "start": "2026-06-15T04:31Z",
+   "end": "2026-06-15T06:35Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "hw6b9z9wgvrl",
+   "title": "Service Degradation Affecting Zoom Whiteboard and Notes in Saudi Arabia.",
+   "impact": "minor",
+   "start": "2026-06-13T03:08Z",
+   "end": "2026-06-13T03:40Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "4qdtfswjx2z9",
+   "title": "Service degradation affecting Learning Center Webpages",
+   "impact": "minor",
+   "start": "2026-06-11T13:17Z",
+   "end": "2026-06-11T13:52Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "1qzbf7378jzw",
+   "title": "Service Degradation Affecting Zoom Meeting Recordings in Australia and Japan",
+   "impact": "minor",
+   "start": "2026-06-11T09:23Z",
+   "end": "2026-06-11T10:35Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "7dkqvzqsy64j",
+   "title": "A Subset of users experiencing Issues with Inbound and Outbound Calls for Zoom Phone and Zoom Contact Center in Singapore region",
+   "impact": "minor",
+   "start": "2026-06-08T08:06Z",
+   "end": "2026-06-08T08:55Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "wbgthk3djvr7",
+   "title": "Service Degradation Affecting Slides and Sheets",
+   "impact": "minor",
+   "start": "2026-06-04T01:12Z",
+   "end": "2026-06-04T02:08Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "hr2rj3t7mhh7",
+   "title": "Service Degradation Affecting Zoom Support Website",
+   "impact": "minor",
+   "start": "2026-05-29T17:28Z",
+   "end": "2026-05-29T18:52Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "bn0l1717v9pk",
+   "title": "Service Degradation Affecting Zoom Support Website",
+   "impact": "minor",
+   "start": "2026-05-28T15:20Z",
+   "end": "2026-05-28T16:54Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "094fjr4jhcjr",
+   "title": "Service Degradation Affecting Zoom Contact Center’s AI Companion, Zoom Virtual Agent's Chat and Voice AI Engagements.",
+   "impact": "minor",
+   "start": "2026-05-27T15:33Z",
+   "end": "2026-05-27T20:28Z",
+   "minutes": 295,
+   "approx": false
+  },
+  {
+   "code": "d877fy0zpl77",
+   "title": "Service Degradation Affecting Giphy In Zoom Chat and Zoom In-Meeting Chat.",
+   "impact": "minor",
+   "start": "2026-05-26T18:22Z",
+   "end": "2026-06-05T02:44Z",
+   "minutes": 13462,
+   "approx": false
+  },
+  {
+   "code": "v3f1v15mldyn",
+   "title": "Service Degradation Affected Zoom Revenue Accelerator's Outbound Calls in Japan Region.",
+   "impact": "minor",
+   "start": "2026-05-25T10:59Z",
+   "end": "2026-05-25T11:12Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "l756vzbl52tk",
+   "title": "Service Degradation Affecting Translations and Transcriptions of Zoom Rooms in Japan Region.",
+   "impact": "minor",
+   "start": "2026-05-25T10:51Z",
+   "end": "2026-05-25T11:37Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "l53sg6rc8skj",
+   "title": "Service Degradation affecting Presence Interoperability Feature for a subset of users in North America region",
+   "impact": "minor",
+   "start": "2026-05-22T19:31Z",
+   "end": "2026-05-23T04:15Z",
+   "minutes": 524,
+   "approx": false
+  },
+  {
+   "code": "1frj41djbrjy",
+   "title": "Service Degradation Affecting Zoom Contact Center SMS in US Region",
+   "impact": "minor",
+   "start": "2026-05-21T08:38Z",
+   "end": "2026-05-21T08:49Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "gz6q80sjhmmj",
+   "title": "Service Degradation affecting multiple Services in the North America region",
+   "impact": "minor",
+   "start": "2026-05-20T20:33Z",
+   "end": "2026-05-20T21:45Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "7f58bvr9wy6l",
+   "title": "Intermittent Issue Affecting MMS Inbound and Outbound Service with Zoom Phone and Zoom Contact Center in United States and Canada Regions.",
+   "impact": "minor",
+   "start": "2026-05-19T03:56Z",
+   "end": "2026-05-22T23:27Z",
+   "minutes": 5491,
+   "approx": false
+  },
+  {
+   "code": "225nzczn6v86",
+   "title": "Service Degradation Affecting Web Zoom Mail and Web Calendar Services.",
+   "impact": "minor",
+   "start": "2026-05-18T18:08Z",
+   "end": "2026-05-24T00:08Z",
+   "minutes": 7560,
+   "approx": false
+  },
+  {
+   "code": "cgfq4shkv358",
+   "title": "Service Degradation Affecting Zoom Mail, Scheduler and Calendar Services.",
+   "impact": "minor",
+   "start": "2026-05-16T14:24Z",
+   "end": "2026-05-16T16:03Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "78xw6l1k6s63",
+   "title": "Service Degradation Affecting a Subset of Users in Web Mail and Calendar",
+   "impact": "minor",
+   "start": "2026-05-12T23:01Z",
+   "end": "2026-05-17T08:39Z",
+   "minutes": 6338,
+   "approx": false
+  },
+  {
+   "code": "g3h9bzm7cqsw",
+   "title": "Service Degradation Affecting Inbound and Outbound SMS Messages for a Subset of users in Australia",
+   "impact": "minor",
+   "start": "2026-05-11T23:19Z",
+   "end": "2026-05-12T00:48Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "5pzjq6bfqx7v",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+   "impact": "minor",
+   "start": "2026-05-11T06:04Z",
+   "end": "2026-05-11T06:45Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "c6774wj54fdc",
+   "title": "Service Degradation Affecting Zoom Healthcare Integration in North America Region.",
+   "impact": "minor",
+   "start": "2026-05-09T10:36Z",
+   "end": "2026-05-09T20:53Z",
+   "minutes": 617,
+   "approx": false
+  },
+  {
+   "code": "7pxv1zmwq4lm",
+   "title": "Service Degradation Affecting Zoom Doc Services in United States",
+   "impact": "minor",
+   "start": "2026-05-08T14:47Z",
+   "end": "2026-05-08T16:29Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "4fzgzm1vwcz4",
+   "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
+   "impact": "minor",
+   "start": "2026-04-29T15:45Z",
+   "end": "2026-04-29T18:56Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "q2ms9cz89zg7",
+   "title": "Service Degradation Affecting Zoom Phone Services in North America.",
+   "impact": "minor",
+   "start": "2026-04-23T04:11Z",
+   "end": "2026-04-23T04:42Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "hr12c94fbvwy",
+   "title": "Service Degradation Affecting Live Transcriptions in Zoom Client 7.0.0 and Above",
+   "impact": "minor",
+   "start": "2026-04-20T06:05Z",
+   "end": "2026-04-20T10:06Z",
+   "minutes": 241,
+   "approx": false
+  },
+  {
+   "code": "1gr3tzmbxd4d",
+   "title": "Service Degradation Affecting SMS Delivery in North America Region.",
+   "impact": "minor",
+   "start": "2026-04-18T02:29Z",
+   "end": "2026-04-18T07:22Z",
+   "minutes": 293,
+   "approx": false
+  },
+  {
+   "code": "9rs3400czbxx",
+   "title": "Service Degradation Affecting Zoom Rooms Microsoft Teams Meeting Direct Guest join feature.",
+   "impact": "minor",
+   "start": "2026-04-16T16:24Z",
+   "end": "2026-04-16T20:54Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "6529jcjv5v9m",
+   "title": "Service Degradation Affecting Meeting Joins for Users with WEBRTC 2.0 feature in Amsterdam and Germany.",
+   "impact": "minor",
+   "start": "2026-04-16T07:12Z",
+   "end": "2026-04-16T11:37Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "n3mj61ypgx1q",
+   "title": "Service degradation affecting Trimming Meeting Recording in Europe Region",
+   "impact": "minor",
+   "start": "2026-04-14T16:18Z",
+   "end": "2026-04-14T18:26Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "6f4142rf8cry",
+   "title": "Service Degradation Affecting Zoom Blog and Contact Us Webpages.",
+   "impact": "minor",
+   "start": "2026-04-11T09:01Z",
+   "end": "2026-04-11T09:51Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "163dqwlrmgbx",
+   "title": "Service Degradation Affecting Zoom Meetings via Web Client in Saudi Arabia.",
+   "impact": "minor",
+   "start": "2026-04-09T04:19Z",
+   "end": "2026-04-09T05:05Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "bpjv2mznm75b",
+   "title": "Service Degradation Affecting A Subset of Users with Zoom Chat in the North America Region",
+   "impact": "minor",
+   "start": "2026-04-01T21:24Z",
+   "end": "2026-04-04T05:21Z",
+   "minutes": 3357,
+   "approx": false
+  },
+  {
+   "code": "gskbcqw2ntlb",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls in India.",
+   "impact": "minor",
+   "start": "2026-03-31T13:38Z",
+   "end": "2026-03-31T15:56Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "mlysrh4rslwp",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center PCI Integration",
+   "impact": "minor",
+   "start": "2026-03-30T16:55Z",
+   "end": "2026-03-30T17:55Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "vs33l53sj9jz",
+   "title": "Service degradation affecting a subset of admins using Workspace Reservation Dashboard",
+   "impact": "minor",
+   "start": "2026-03-27T03:53Z",
+   "end": "2026-03-27T10:35Z",
+   "minutes": 402,
+   "approx": false
+  },
+  {
+   "code": "jlhf1846lwlc",
+   "title": "Service Degradation Affecting Zoom Virtual Agent - Voice bot  in North America",
+   "impact": "minor",
+   "start": "2026-03-26T21:42Z",
+   "end": "2026-03-26T22:41Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "hqhvxh0n39qr",
+   "title": "Service Degradation with Meeting Conversations Missing in ZRA (Zoom Revenue Accelerator) Conversation List Across US Regions",
+   "impact": "minor",
+   "start": "2026-03-19T21:39Z",
+   "end": "2026-03-19T22:11Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "5x7r36y6ty1g",
+   "title": "Service Degradation Affecting Zoom AIC and Zoom Virtual Agent in US region.",
+   "impact": "minor",
+   "start": "2026-03-17T02:30Z",
+   "end": "2026-03-17T08:08Z",
+   "minutes": 338,
+   "approx": false
+  },
+  {
+   "code": "r5swflw3b537",
+   "title": "Service Degradation Affecting Real Time Media Streams (RTMS)",
+   "impact": "minor",
+   "start": "2026-03-16T17:37Z",
+   "end": "2026-03-16T19:56Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "9rjpt7djgq3d",
+   "title": "Service Degradation Affecting Zoom Services in Saudi Arabia",
+   "impact": "minor",
+   "start": "2026-03-13T17:13Z",
+   "end": "2026-03-13T17:41Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "335vjlh0x798",
+   "title": "Service Degradation Affecting 3rd Party Integration with Zoom AI Companion.",
+   "impact": "minor",
+   "start": "2026-03-12T15:10Z",
+   "end": "2026-03-12T16:13Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "y02m1x9q1qsw",
+   "title": "Issues Affecting Zoom Phone and Zoom Contact Center Inbound and Outbound SMS in Australia",
+   "impact": "minor",
+   "start": "2026-03-12T01:14Z",
+   "end": "2026-03-12T04:14Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "3616s8cwycbt",
+   "title": "Service Degradation for a Subset of Users Affecting the Offline Status in Zoom Rooms",
+   "impact": "minor",
+   "start": "2026-03-05T21:16Z",
+   "end": "2026-03-05T23:09Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "y5vsnvf1wj19",
+   "title": "Issue where Zoom Rooms are not able to join Microsoft Teams Meetings.",
+   "impact": "minor",
+   "start": "2026-03-05T20:43Z",
+   "end": "2026-03-06T14:25Z",
+   "minutes": 1062,
+   "approx": false
+  },
+  {
+   "code": "9w7z40fbpggr",
+   "title": "A subset of customers globally are observing messages being delayed for delivery.",
+   "impact": "minor",
+   "start": "2026-03-05T17:12Z",
+   "end": "2026-03-05T18:19Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "mspvc4jjl2mb",
+   "title": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "impact": "minor",
+   "start": "2026-03-05T14:42Z",
+   "end": "2026-03-05T20:45Z",
+   "minutes": 363,
+   "approx": false
+  },
+  {
+   "code": "nqdln2k9yt9z",
+   "title": "Service Degradation Affecting Zoom Meeting SDK",
+   "impact": "minor",
+   "start": "2026-03-04T16:41Z",
+   "end": "2026-03-04T17:40Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "yst7r7lh53dq",
+   "title": "Service degradation affecting report generation on the Zoom Dashboard.",
+   "impact": "minor",
+   "start": "2026-02-27T03:52Z",
+   "end": "2026-02-27T17:26Z",
+   "minutes": 814,
+   "approx": false
+  },
+  {
+   "code": "spgg8gcjy061",
+   "title": "A subset of customers experiencing search delay for Zoom Docs/Zoom Hub/Zmail/File Service/Whiteboard Services/Zoom Marketplace/Shared Notes/Zoom Rooms/Zoom Workspace Reservation",
+   "impact": "minor",
+   "start": "2026-02-26T17:20Z",
+   "end": "2026-02-27T17:24Z",
+   "minutes": 1444,
+   "approx": false
+  },
+  {
+   "code": "kzw0ll8mwc6r",
+   "title": "Service degradation with Hebrew offline transcription for ZRA and Zoom Phone",
+   "impact": "minor",
+   "start": "2026-02-26T16:20Z",
+   "end": "2026-02-27T10:22Z",
+   "minutes": 1082,
+   "approx": false
+  },
+  {
+   "code": "s62xdxljxjq0",
+   "title": "Service Degradation with Zoom Virtual Agent.",
+   "impact": "minor",
+   "start": "2026-02-25T15:00Z",
+   "end": "2026-02-25T20:06Z",
+   "minutes": 306,
+   "approx": false
+  },
+  {
+   "code": "nl1gbhzyzjqh",
+   "title": "Service Degradation Affecting Zoom Services in Sao Paulo",
+   "impact": "minor",
+   "start": "2026-02-20T18:31Z",
+   "end": "2026-02-20T20:02Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "fn0250d7z7yx",
+   "title": "Service Degradation Affecting AIC Web Search for a subset of users in US Region",
+   "impact": "minor",
+   "start": "2026-02-16T22:02Z",
+   "end": "2026-02-16T22:41Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "kw1q4tm4bzvd",
+   "title": "Service degradation with clinical notes service.",
+   "impact": "minor",
+   "start": "2026-02-10T13:53Z",
+   "end": "2026-02-10T19:08Z",
+   "minutes": 315,
+   "approx": false
+  },
+  {
+   "code": "yn59wjrs0fkt",
+   "title": "A subset of users are experiencing a glitch in sharing Zoom Docs via Zoom Meetings in USA, Canada and Singapore regions.",
+   "impact": "minor",
+   "start": "2026-02-09T10:58Z",
+   "end": "2026-02-09T12:50Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "f3ck7fz3s9nj",
+   "title": "Service Degradation Affecting Zoom Virtual Agent in Saudi Arabia region",
+   "impact": "minor",
+   "start": "2026-02-04T01:12Z",
+   "end": "2026-02-04T01:48Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "yz0lr5qzbfps",
+   "title": "Service Degradation affecting some Inbound and Outbound calls for Zoom Phone and Zoom Contact Center in the Japan Region",
+   "impact": "minor",
+   "start": "2026-02-03T00:45Z",
+   "end": "2026-02-03T02:34Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "7kn5dvy8jnzq",
+   "title": "Service Degradation Affecting Pardot Integration",
+   "impact": "minor",
+   "start": "2026-01-31T00:57Z",
+   "end": "2026-01-31T04:08Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "mstmdjqnj57d",
+   "title": "Service Degradation Affecting Zoom Contact Center in the Saudi Arabia region.",
+   "impact": "minor",
+   "start": "2026-01-30T19:52Z",
+   "end": "2026-01-30T20:45Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "2zz9x4y4j0mn",
+   "title": "Issue affecting a subset of Zoom Phone outbound calls in United Kingdom.",
+   "impact": "minor",
+   "start": "2026-01-30T12:39Z",
+   "end": "2026-01-31T06:29Z",
+   "minutes": 1070,
+   "approx": false
+  },
+  {
+   "code": "xt0pf3zd42pq",
+   "title": "Partial Outage Affecting WhatsApp Integration",
+   "impact": "major",
+   "start": "2026-01-28T18:27Z",
+   "end": "2026-01-28T22:00Z",
+   "minutes": 213,
+   "approx": false
+  },
+  {
+   "code": "k6rgfx08r8ct",
+   "title": "Intermittent service degradation impacting Zoom AI Companion meeting summaries in the India region.",
+   "impact": "minor",
+   "start": "2026-01-28T16:41Z",
+   "end": "2026-01-28T17:37Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "69hfb67p0zyb",
+   "title": "Service Degradation Affecting Zoom Services",
+   "impact": "minor",
+   "start": "2026-01-27T19:10Z",
+   "end": "2026-01-27T19:43Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "g4m39jnl53v2",
+   "title": "Intermittent issue affecting Zoom AI Companion in US and AU region",
+   "impact": "minor",
+   "start": "2026-01-27T08:48Z",
+   "end": "2026-01-27T09:16Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "yctwpxf4yt3f",
+   "title": "Zoom Phone Service Degradation in Japan",
+   "impact": "minor",
+   "start": "2026-01-27T02:08Z",
+   "end": "2026-01-27T03:55Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "6jhtggk5sgqq",
+   "title": "Service Degradation Affecting MeetingAIC and Transcript failures in the UK Region",
+   "impact": "minor",
+   "start": "2026-01-23T23:39Z",
+   "end": "2026-01-24T01:22Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "mqtqly4krgh1",
+   "title": "Service Degradation Affecting Zoom App Integration",
+   "impact": "minor",
+   "start": "2026-01-22T03:49Z",
+   "end": "2026-01-22T04:04Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "8xd6tcw6yz12",
+   "title": "Service Degradation Affecting Zoom Meeting Recording transcript for Hebrew language in US and Europe Region.",
+   "impact": "minor",
+   "start": "2026-01-18T08:31Z",
+   "end": "2026-01-18T08:50Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "3zj83f18y8f8",
+   "title": "A subset of users may experience short delay in email delivery in US region.",
+   "impact": "minor",
+   "start": "2026-01-18T07:58Z",
+   "end": "2026-01-19T06:26Z",
+   "minutes": 1348,
+   "approx": false
+  },
+  {
+   "code": "lpknpwktr75s",
+   "title": "A subset of users may experience an issue with sharing feature for Zoom Web Clips and Notes in Europe Region.",
+   "impact": "minor",
+   "start": "2026-01-17T03:04Z",
+   "end": "2026-01-17T03:46Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "xzjnqhyptk4f",
+   "title": "Service Degradation Affecting Zoom Phone - North America",
+   "impact": "minor",
+   "start": "2026-01-15T21:08Z",
+   "end": "2026-01-15T21:19Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "gyzbf25wrl0t",
+   "title": "Service Degradation Affecting outbound SMS service in Australia Region.",
+   "impact": "minor",
+   "start": "2026-01-14T05:52Z",
+   "end": "2026-01-14T07:40Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "b9s9j3zfqgyp",
+   "title": "Service degradation affecting Zoom integration for the Google Workspace add-on",
+   "impact": "minor",
+   "start": "2026-01-13T16:33Z",
+   "end": "2026-01-13T17:52Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "gfqysg17bs1x",
+   "title": "A subset of users are experiencing intermittent Zoom Phone and Zoom Contact Center Inbound and Outbound call service degradation in South Africa region.",
+   "impact": "minor",
+   "start": "2026-01-12T11:25Z",
+   "end": "2026-01-12T15:01Z",
+   "minutes": 216,
+   "approx": false
+  },
+  {
+   "code": "h1j41rx2dkpc",
+   "title": "Service Degradation Affecting Zoom Whiteboard and Notes in Europe Region.",
+   "impact": "minor",
+   "start": "2026-01-11T04:46Z",
+   "end": "2026-01-11T05:47Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "01wjhvmgmbsq",
+   "title": "Service degradation with Continuous Meeting Chat Service in Saudi Arabia region impacting a subset of users.",
+   "impact": "minor",
+   "start": "2026-01-10T06:16Z",
+   "end": "2026-01-10T07:29Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "wwm1qljg5vhr",
+   "title": "Service degradation affecting Zoom Services in Saudi Arabia.",
+   "impact": "minor",
+   "start": "2026-01-07T07:23Z",
+   "end": "2026-01-07T11:57Z",
+   "minutes": 274,
+   "approx": false
+  },
+  {
+   "code": "m9vgbk0wq0j5",
+   "title": "Zoom Push Notification Service’s transcription is experiencing timeouts for Zoom Contact Center and Zoom Phone.",
+   "impact": "minor",
+   "start": "2026-01-05T09:25Z",
+   "end": "2026-01-06T13:35Z",
+   "minutes": 1690,
+   "approx": false
+  },
+  {
+   "code": "qnwt9n08nfkq",
+   "title": "Service Degradation Affecting Zoom Outbound SMS in the Australia Region",
+   "impact": "minor",
+   "start": "2025-12-31T08:15Z",
+   "end": "2025-12-31T10:03Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "n63g17dppdmk",
+   "title": "Service Degradation Affecting Zoom Docs Gallery",
+   "impact": "minor",
+   "start": "2025-12-28T19:18Z",
+   "end": "2025-12-28T19:28Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "zf9w1gmvhc8h",
+   "title": "Degraded experience in processing Meeting Recording Transcriptions of Zoom Revenue Accelerator.",
+   "impact": "minor",
+   "start": "2025-12-19T07:32Z",
+   "end": "2025-12-19T15:19Z",
+   "minutes": 467,
+   "approx": false
+  },
+  {
+   "code": "2y6tbz5ryzm0",
+   "title": "Service Degradation Affecting Zoom Clips in the US Region",
+   "impact": "minor",
+   "start": "2025-12-17T23:51Z",
+   "end": "2025-12-18T00:44Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "884p1zssvs3r",
+   "title": "Issue with multiple Zoom Services in multiple regions",
+   "impact": "major",
+   "start": "2025-12-17T00:34Z",
+   "end": "2025-12-17T04:53Z",
+   "minutes": 259,
+   "approx": false
+  },
+  {
+   "code": "9tqc7rqllhs2",
+   "title": "Service Degradation Affecting Zoom Outbound SMS in the AU Region",
+   "impact": "major",
+   "start": "2025-12-16T23:50Z",
+   "end": "2025-12-17T00:53Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "07f8tjt53yw6",
+   "title": "Issue with Zoom Client 6.7 on iOS for subset of Users",
+   "impact": "major",
+   "start": "2025-12-16T20:38Z",
+   "end": "2025-12-17T21:52Z",
+   "minutes": 1514,
+   "approx": false
+  },
+  {
+   "code": "z89r3h8g0tvj",
+   "title": "Issue with Zoom Room Health Dashboard in US region.",
+   "impact": "minor",
+   "start": "2025-12-15T17:00Z",
+   "end": "2025-12-15T21:35Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "b6b2tqjvppyr",
+   "title": "Service Degradation Affecting ZVA Voice Agent for Non-English languages",
+   "impact": "minor",
+   "start": "2025-12-15T07:27Z",
+   "end": "2025-12-15T13:27Z",
+   "minutes": 360,
+   "approx": false
+  },
+  {
+   "code": "8v0ws8vrbppy",
+   "title": "Issue with Quality Management interaction services",
+   "impact": "minor",
+   "start": "2025-12-08T04:04Z",
+   "end": "2025-12-08T05:36Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "r64zxxxpw66m",
+   "title": "Issue with multiple Zoom Services",
+   "impact": "minor",
+   "start": "2025-12-05T09:11Z",
+   "end": "2025-12-05T09:51Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "x0gjqxnnlmkf",
+   "title": "A subset of users are experiencing intermittent audio issues on PSTN calls for Zoom Phone and Zoom Contact Center in Singapore region.",
+   "impact": "minor",
+   "start": "2025-12-02T04:05Z",
+   "end": "2025-12-02T06:30Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "6zz5jv53042s",
+   "title": "A subset of users are experiencing audio issues on PSTN calls for Zoom Phone and Zoom Contact Center in Asia Pacific region.",
+   "impact": "minor",
+   "start": "2025-11-27T02:26Z",
+   "end": "2025-11-27T06:08Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "f6qtr98rsvgf",
+   "title": "Issues Affecting Zoom Phone Outbound Calls in EU region",
+   "impact": "minor",
+   "start": "2025-11-20T11:00Z",
+   "end": "2025-11-20T23:06Z",
+   "minutes": 726,
+   "approx": false
+  },
+  {
+   "code": "wztyn7zkvd9m",
+   "title": "Issue with accessing the webpages of Zoom website.",
+   "impact": "minor",
+   "start": "2025-11-20T07:36Z",
+   "end": "2025-11-20T08:17Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "87xcksgwb7rb",
+   "title": "A subset of users are experiencing delay and issue with joining Zoom Meetings, Rooms, Webinars, Live Streaming, Contact Center's Video Engagement.",
+   "impact": "minor",
+   "start": "2025-11-19T02:56Z",
+   "end": "2025-11-19T14:29Z",
+   "minutes": 693,
+   "approx": false
+  },
+  {
+   "code": "pknb403g3mrt",
+   "title": "A subset of users may experience issues with Meetings PSTN Call out feature.",
+   "impact": "minor",
+   "start": "2025-11-07T04:22Z",
+   "end": "2025-11-07T05:05Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "6vsrlxgt0ncd",
+   "title": "A subset of users are experiencing an issue with Zoom Phone and Zoom Contact Center MMS service in the US region.",
+   "impact": "minor",
+   "start": "2025-11-04T17:38Z",
+   "end": "2025-11-05T01:25Z",
+   "minutes": 467,
+   "approx": false
+  },
+  {
+   "code": "ck695rttlc8b",
+   "title": "A subset of users may experience issues with Inbound and Outbound calls in China region.",
+   "impact": "minor",
+   "start": "2025-10-31T06:10Z",
+   "end": "2025-11-03T09:26Z",
+   "minutes": 4516,
+   "approx": false
+  },
+  {
+   "code": "txk6rt08npx8",
+   "title": "A subset of users may have experienced issues with Team chat and Email compose in Europe region",
+   "impact": "minor",
+   "start": "2025-10-30T10:58Z",
+   "end": "2025-10-30T11:55Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "m1703md3jm6j",
+   "title": "Issue with multiple Zoom services in the Saudi Arabia region.",
+   "impact": "minor",
+   "start": "2025-10-30T07:53Z",
+   "end": "2025-10-30T09:57Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "lf9qhybtn09w",
+   "title": "Microsoft Outage causing scheduling issues through Outlook",
+   "impact": "minor",
+   "start": "2025-10-29T17:17Z",
+   "end": "2025-10-30T01:40Z",
+   "minutes": 503,
+   "approx": false
+  },
+  {
+   "code": "g4ff1dggqt58",
+   "title": "A subset of users may experience issues with Sign in and Zoom Meetings in Europe region.",
+   "impact": "minor",
+   "start": "2025-10-29T12:10Z",
+   "end": "2025-10-29T13:16Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "vrq39ydj58yg",
+   "title": "Issue with 403 errors for multiple services",
+   "impact": "minor",
+   "start": "2025-10-27T22:56Z",
+   "end": "2025-10-28T01:28Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "53fmrd48jlv5",
+   "title": "A subset of users may experience issues with inbound calls in South Africa region",
+   "impact": "minor",
+   "start": "2025-10-25T22:10Z",
+   "end": "2025-10-26T07:35Z",
+   "minutes": 565,
+   "approx": false
+  },
+  {
+   "code": "gmfr2065mwy0",
+   "title": "A subset of users are experiencing issues with Inbound and Outbound calls in Israel region.",
+   "impact": "minor",
+   "start": "2025-10-25T08:36Z",
+   "end": "2025-10-25T10:19Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "7pp05qws153l",
+   "title": "A subset of users are experiencing intermittent issues with inbound and outbound PSTN one way audio calls in Singapore region.",
+   "impact": "minor",
+   "start": "2025-10-24T04:03Z",
+   "end": "2025-10-24T10:12Z",
+   "minutes": 369,
+   "approx": false
+  },
+  {
+   "code": "ypd6gvthb5lv",
+   "title": "Some meeting summaries that were captured during the October 20 outage may be delayed in their delivery",
+   "impact": "minor",
+   "start": "2025-10-21T18:33Z",
+   "end": "2025-10-23T23:27Z",
+   "minutes": 3174,
+   "approx": false
+  },
+  {
+   "code": "stxyjb01rn0n",
+   "title": "Issue with Zoom AIC, Zoom Learning Center & push notifications services",
+   "impact": "minor",
+   "start": "2025-10-20T13:49Z",
+   "end": "2025-10-21T00:06Z",
+   "minutes": 617,
+   "approx": false
+  },
+  {
+   "code": "yy70hmbp61r9",
+   "title": "Issue with Zoom Services",
+   "impact": "minor",
+   "start": "2025-10-20T07:35Z",
+   "end": "2025-10-20T22:22Z",
+   "minutes": 887,
+   "approx": false
+  },
+  {
+   "code": "cxh9gzdn1rnb",
+   "title": "A subset of users are experiencing issues with Workforce Management in certain US regions.",
+   "impact": "minor",
+   "start": "2025-10-19T02:23Z",
+   "end": "2025-10-19T02:41Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "cwrm12ndyzsv",
+   "title": "A subset of users experiencing issues while sending emails through Zoom Mail.",
+   "impact": "minor",
+   "start": "2025-10-18T02:43Z",
+   "end": "2025-10-18T04:05Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "dwmnyxz6slvb",
+   "title": "A subset of users are experiencing delays in sending and receiving Zoom messages.",
+   "impact": "minor",
+   "start": "2025-10-17T06:20Z",
+   "end": "2025-10-17T07:00Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "h711nhxflwm2",
+   "title": "A subset of users may experience issues with Zoom Phone inbound calls in South Africa region",
+   "impact": "minor",
+   "start": "2025-10-15T10:43Z",
+   "end": "2025-10-15T18:10Z",
+   "minutes": 447,
+   "approx": false
+  },
+  {
+   "code": "fzmds6tgsw9s",
+   "title": "Issues with Zoom Meeting AIC services in North America and Europe region.",
+   "impact": "minor",
+   "start": "2025-10-10T08:53Z",
+   "end": "2025-10-10T09:50Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "lccwvkn0gcz0",
+   "title": "Users experiencing login delays through Zoom Client and Web Client on Saudi Arabia, Europe, India regions.",
+   "impact": "minor",
+   "start": "2025-10-07T09:04Z",
+   "end": "2025-10-07T09:51Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "bq6q7lx1kjrg",
+   "title": "Service degradation with AIC chat compose",
+   "impact": "minor",
+   "start": "2025-10-03T02:27Z",
+   "end": "2025-10-03T03:30Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "h3jbgqfgd2d8",
+   "title": "A subset of users may experience issues with inbound calls in UK Region",
+   "impact": "minor",
+   "start": "2025-10-02T13:28Z",
+   "end": "2025-10-02T14:18Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "d59kym8snt5l",
+   "title": "Intermittent issues with Zoom Virtual Agent in Jeddah, Saudi Arabia.",
+   "impact": "minor",
+   "start": "2025-09-24T14:27Z",
+   "end": "2025-09-24T15:10Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "g5ssy5gssmdw",
+   "title": "Issue with Zoom’s external app integration services.",
+   "impact": "minor",
+   "start": "2025-09-19T15:02Z",
+   "end": "2025-09-19T16:33Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "p44rv9fmpgq1",
+   "title": "Users in Hong Kong may be experiencing issues with outbound calls.",
+   "impact": "minor",
+   "start": "2025-09-17T04:00Z",
+   "end": "2025-09-17T06:55Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "46vtpky3kjzv",
+   "title": "A small subset of users may experience issues with SMS(outbound) service in US Region while using Zoom Phone and Zoom Contact Center.",
+   "impact": "minor",
+   "start": "2025-09-14T02:44Z",
+   "end": "2025-09-14T04:03Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "prbd5d248wz1",
+   "title": "A subset of users experiencing connectivity issues with Zoom meetings in the Istanbul region.",
+   "impact": "minor",
+   "start": "2025-09-12T11:19Z",
+   "end": "2025-09-12T14:10Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "b1m7lbjz3c5z",
+   "title": "Users of Google Chrome 140 browser may not hear audio in a meeting",
+   "impact": "minor",
+   "start": "2025-09-11T23:51Z",
+   "end": "2025-09-13T06:18Z",
+   "minutes": 1827,
+   "approx": false
+  },
+  {
+   "code": "nf9xd204dqft",
+   "title": "A subset of users experiencing SMS delivery issues with Zoom Phone in US.",
+   "impact": "minor",
+   "start": "2025-09-03T12:20Z",
+   "end": "2025-09-03T13:31Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "h2m399bqywf2",
+   "title": "Issue with Zoom AI services in Singapore region.",
+   "impact": "minor",
+   "start": "2025-09-02T07:58Z",
+   "end": "2025-09-02T09:13Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "cv8pnxqfw64g",
+   "title": "Issue with Web Mail",
+   "impact": "minor",
+   "start": "2025-08-22T00:47Z",
+   "end": "2025-08-22T05:39Z",
+   "minutes": 292,
+   "approx": false
+  },
+  {
+   "code": "wfrjrpfc41pd",
+   "title": "Intermitent Issue with Zoom Developers Document Web Page",
+   "impact": "minor",
+   "start": "2025-08-21T21:48Z",
+   "end": "2025-08-22T02:15Z",
+   "minutes": 267,
+   "approx": false
+  },
+  {
+   "code": "0xtd0q5n1wwd",
+   "title": "Issue with Zoom Services",
+   "impact": "minor",
+   "start": "2025-08-21T18:18Z",
+   "end": "2025-08-21T20:05Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "dyftn5jxlw8x",
+   "title": "Zoom Phone inbound calls may be failing in Argentina",
+   "impact": "minor",
+   "start": "2025-08-21T17:31Z",
+   "end": "2025-08-21T19:55Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "7br8j25sq00p",
+   "title": "Cloud Recording Processing Delays",
+   "impact": "minor",
+   "start": "2025-08-21T15:56Z",
+   "end": "2025-08-22T09:52Z",
+   "minutes": 1076,
+   "approx": false
+  },
+  {
+   "code": "1q7ch091fq48",
+   "title": "Cloud Recording Processing Delays",
+   "impact": "minor",
+   "start": "2025-08-20T17:22Z",
+   "end": "2025-08-20T20:53Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "d9dpql1lddq3",
+   "title": "A subset of users may experience issues with meetings in Frankfurt region for archiving service",
+   "impact": "minor",
+   "start": "2025-08-20T12:58Z",
+   "end": "2025-08-20T14:29Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "dhkn7x5yqjl9",
+   "title": "A subset of users may experience delays or failures with AI Companion meeting summary, Team Chat and Zoom Docs compose",
+   "impact": "minor",
+   "start": "2025-08-18T21:45Z",
+   "end": "2025-08-18T22:35Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "xfpq2vvymfh8",
+   "title": "A subset of users may not receive e-mail notifications for Whiteboard, Notes and Webinar.",
+   "impact": "minor",
+   "start": "2025-08-18T16:22Z",
+   "end": "2025-08-22T16:18Z",
+   "minutes": 5756,
+   "approx": false
+  },
+  {
+   "code": "p475s38z48ym",
+   "title": "Issue with WFM",
+   "impact": "minor",
+   "start": "2025-08-18T00:04Z",
+   "end": "2025-08-18T00:57Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "rys30m8fwys4",
+   "title": "A subset of users may have experienced issues with ZVA Chat & Voice Agent.",
+   "impact": "minor",
+   "start": "2025-08-16T06:11Z",
+   "end": "2025-08-16T06:27Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "k6cgl9jk5wjb",
+   "title": "A subset of users in the Japan region may experience issues when attempting to connect to the Zoom Technical Support number.",
+   "impact": "minor",
+   "start": "2025-08-15T06:04Z",
+   "end": "2025-08-15T09:43Z",
+   "minutes": 219,
+   "approx": false
+  },
+  {
+   "code": "gpbzv8znnlqy",
+   "title": "A subset of users may experience issues with our underlying carrier in Europe.",
+   "impact": "minor",
+   "start": "2025-08-14T15:32Z",
+   "end": "2025-09-16T15:44Z",
+   "minutes": 47532,
+   "approx": false
+  },
+  {
+   "code": "yc1nk7s0pl7h",
+   "title": "Issue with Zoom Phone inbound calls and outbound affecting a subset of users in Colombia",
+   "impact": "minor",
+   "start": "2025-08-07T04:18Z",
+   "end": "2025-08-08T13:08Z",
+   "minutes": 1970,
+   "approx": false
+  },
+  {
+   "code": "wdx7q3lbxj97",
+   "title": "Latency and issue with Sharing Clips in Saudi Arabia",
+   "impact": "minor",
+   "start": "2025-08-06T21:36Z",
+   "end": "2025-08-06T23:33Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "4hwpd7jtrmk0",
+   "title": "Issue with SMS 2FA messages impacting a subset of users in United States",
+   "impact": "minor",
+   "start": "2025-08-06T04:31Z",
+   "end": "2025-08-06T06:36Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "v2m7r9j738w7",
+   "title": "Issue with file playback for Zoom Clips, Voicemail and Recording",
+   "impact": "minor",
+   "start": "2025-08-04T23:30Z",
+   "end": "2025-08-05T03:46Z",
+   "minutes": 256,
+   "approx": false
+  },
+  {
+   "code": "p385t6dqf89l",
+   "title": "A subset of users experiencing call failures with phone numbers in Guangzhou (area code 20) and Shenzhen (area code 755) in China.",
+   "impact": "minor",
+   "start": "2025-08-01T15:36Z",
+   "end": "2025-08-06T02:02Z",
+   "minutes": 6386,
+   "approx": false
+  },
+  {
+   "code": "ybmckj4sq50s",
+   "title": "A subset of users may experience issues with Meeting Dashboards.",
+   "impact": "minor",
+   "start": "2025-07-31T07:17Z",
+   "end": "2025-07-31T12:40Z",
+   "minutes": 323,
+   "approx": false
+  },
+  {
+   "code": "qr1026pbjq33",
+   "title": "A subset of users are experiencing an issue with Zoom Meetings' Dial-In and Dial-Out features in New York and San Jose regions.",
+   "impact": "minor",
+   "start": "2025-07-29T15:43Z",
+   "end": "2025-07-29T19:15Z",
+   "minutes": 212,
+   "approx": false
+  },
+  {
+   "code": "jxjsq2bnxq6f",
+   "title": "A subset of users may experience issues with multiple services in Saudi Arabia",
+   "impact": "minor",
+   "start": "2025-07-17T04:44Z",
+   "end": "2025-07-17T05:40Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "kps2dyvj7m7m",
+   "title": "A subset of users are experiencing intermittent connectivity issues with Zoom Phone inbound and outbound calling in the Sydney region.",
+   "impact": "major",
+   "start": "2025-07-16T08:15Z",
+   "end": "2025-07-16T09:45Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "l1v85gl4kst2",
+   "title": "A subset of users in Australia experienced issues with Zoom Phone's inbound and outbound calls.",
+   "impact": "minor",
+   "start": "2025-07-14T06:42Z",
+   "end": "2025-07-14T07:15Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "mgy7fngzvj43",
+   "title": "A subset of users in Saudi Arabia is currently experiencing issues with Zoom services.",
+   "impact": "minor",
+   "start": "2025-07-10T12:31Z",
+   "end": "2025-07-10T16:09Z",
+   "minutes": 218,
+   "approx": false
+  },
+  {
+   "code": "qsf51p3mf8gm",
+   "title": "A subset of users in Saudi Arabia may experience issues with voicemail feature is missing from agent’s inbox",
+   "impact": "minor",
+   "start": "2025-07-09T05:21Z",
+   "end": "2025-07-09T05:43Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "h88h2h78z9n0",
+   "title": "Issue with Zoom Phone Integration delays",
+   "impact": "minor",
+   "start": "2025-06-18T19:36Z",
+   "end": "2025-06-18T20:17Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "zny4fcqzsnl0",
+   "title": "Issue with Clinical Notes",
+   "impact": "minor",
+   "start": "2025-06-12T21:28Z",
+   "end": "2025-06-12T22:33Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "rx9cf0gmhbtd",
+   "title": "Issue with Zoom Contact Center service",
+   "impact": "minor",
+   "start": "2025-06-12T20:12Z",
+   "end": "2025-06-12T20:46Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "2x4rqnv79bzk",
+   "title": "Multiple Zoom services impacted by cloud provider incident",
+   "impact": "minor",
+   "start": "2025-06-12T17:30Z",
+   "end": "2025-06-12T17:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "hh3tjy27wv3p",
+   "title": "A subset of users may have experienced issues with File server, Call recording and Mail services.",
+   "impact": "minor",
+   "start": "2025-06-11T13:48Z",
+   "end": "2025-06-11T17:02Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "0w81279kl76p",
+   "title": "Issue with Push notifications for Zoom Phone on Android devices",
+   "impact": "minor",
+   "start": "2025-06-07T11:29Z",
+   "end": "2025-06-07T15:05Z",
+   "minutes": 216,
+   "approx": false
+  },
+  {
+   "code": "gzjglpk7hgvs",
+   "title": "A subset of users might have experienced intermittent timeouts in some of the Zoom AI Companion’s services in Japan region.",
+   "impact": "minor",
+   "start": "2025-05-30T02:57Z",
+   "end": "2025-05-30T02:57Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "skdyjxc22kz2",
+   "title": "Errors with YouTube Live Streaming",
+   "impact": "minor",
+   "start": "2025-05-29T03:43Z",
+   "end": "2025-05-29T15:12Z",
+   "minutes": 689,
+   "approx": false
+  },
+  {
+   "code": "psw545h7wvh1",
+   "title": "A subset of users experiencing issues with multiple Zoom services in Saudi Arabia.",
+   "impact": "minor",
+   "start": "2025-05-27T10:42Z",
+   "end": "2025-05-27T14:05Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "nt4yv5hn60dl",
+   "title": "Service degradation in China region",
+   "impact": "minor",
+   "start": "2025-05-23T20:11Z",
+   "end": "2025-05-23T22:06Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "yxb9rb975b5b",
+   "title": "Issue with Zoom Phone call history display",
+   "impact": "minor",
+   "start": "2025-05-20T16:45Z",
+   "end": "2025-05-20T17:02Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "8q834z2jzv8s",
+   "title": "Issue with Inbound SMS in Australia",
+   "impact": "major",
+   "start": "2025-05-20T00:35Z",
+   "end": "2025-05-20T02:35Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "nbh3l98bxrbl",
+   "title": "Issue with AI companion that requires web search functionality.",
+   "impact": "minor",
+   "start": "2025-05-07T04:31Z",
+   "end": "2025-05-07T06:23Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "5qbxf7t6fhg2",
+   "title": "Service degradation with Zoom's services",
+   "impact": "minor",
+   "start": "2025-05-03T11:44Z",
+   "end": "2025-05-03T16:14Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "tqx24whhdp9n",
+   "title": "Intermittent timeouts with the \"Ask AIC\" function within AI Companion",
+   "impact": "minor",
+   "start": "2025-04-29T00:26Z",
+   "end": "2025-04-29T06:16Z",
+   "minutes": 350,
+   "approx": false
+  },
+  {
+   "code": "vtr553gbym1m",
+   "title": "Issue with AI Companion in EU",
+   "impact": "minor",
+   "start": "2025-04-24T17:40Z",
+   "end": "2025-04-24T18:46Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "fwcfgf5rk6ww",
+   "title": "A subset of users experiencing connectivity issues with Zoom meetings",
+   "impact": "minor",
+   "start": "2025-04-23T11:54Z",
+   "end": "2025-04-23T12:45Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "j9lpqz4vb8wy",
+   "title": "A subset of customers experiencing issues with AIC service, Live Transcription and Voice Recognition",
+   "impact": "minor",
+   "start": "2025-04-21T12:41Z",
+   "end": "2025-04-21T13:46Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "hf19w7gn4nst",
+   "title": "A subset of users experiencing issues in compose and chat summary with Zoom Team Chat using AI Companion.",
+   "impact": "minor",
+   "start": "2025-04-19T03:59Z",
+   "end": "2025-04-19T05:51Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "pw9r9vnq5rvk",
+   "title": "Issue with multiple Zoom Services",
+   "impact": "critical",
+   "start": "2025-04-16T19:17Z",
+   "end": "2025-04-17T00:16Z",
+   "minutes": 299,
+   "approx": false
+  },
+  {
+   "code": "l2w54ymk8hsm",
+   "title": "A subset of users experiencing issues with inbound and outbound Zoom Phone calls in China.",
+   "impact": "minor",
+   "start": "2025-04-14T03:20Z",
+   "end": "2025-04-17T00:30Z",
+   "minutes": 4150,
+   "approx": false
+  },
+  {
+   "code": "0cqllnqql2nl",
+   "title": "A subset of users experiencing connectivity issues with international dial in numbers from Japan.",
+   "impact": "minor",
+   "start": "2025-04-09T04:46Z",
+   "end": "2025-04-09T08:17Z",
+   "minutes": 211,
+   "approx": false
+  },
+  {
+   "code": "2k8n71hkv6xt",
+   "title": "Issue with Zoom Interop for Microsoft Teams",
+   "impact": "minor",
+   "start": "2025-04-08T19:02Z",
+   "end": "2025-04-09T05:57Z",
+   "minutes": 655,
+   "approx": false
+  },
+  {
+   "code": "429pm9cmcl92",
+   "title": "A subset of users would be experiencing connectivity issues with Zoom Rooms.",
+   "impact": "minor",
+   "start": "2025-04-03T06:08Z",
+   "end": "2025-04-03T07:44Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "n3k86rh11j43",
+   "title": "Issue with Zoom Rooms, Workspace and Calendar",
+   "impact": "minor",
+   "start": "2025-04-01T17:20Z",
+   "end": "2025-04-01T18:32Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "h21dspp28l6j",
+   "title": "Connection issue in Melbourne",
+   "impact": "minor",
+   "start": "2025-03-30T15:12Z",
+   "end": "2025-03-30T19:07Z",
+   "minutes": 235,
+   "approx": false
+  },
+  {
+   "code": "7wcwwfpzncs4",
+   "title": "Issue with inbound SMS & MMS traffic",
+   "impact": "minor",
+   "start": "2025-03-26T20:37Z",
+   "end": "2025-03-28T22:49Z",
+   "minutes": 3012,
+   "approx": false
+  },
+  {
+   "code": "tyc485xz01wg",
+   "title": "Issue with English live transcription and translation service in Australia.",
+   "impact": "minor",
+   "start": "2025-03-23T07:14Z",
+   "end": "2025-03-23T07:50Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "6vp5bl2q3p1j",
+   "title": "A subset of users experiencing issue with Zoom Surveys and Zoom Clips in Australia region.",
+   "impact": "minor",
+   "start": "2025-03-22T05:34Z",
+   "end": "2025-03-22T06:40Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "1dztn5bzt7mf",
+   "title": "A subset of users may experience issues with Zoom Phone inbound and outbound calls.",
+   "impact": "minor",
+   "start": "2025-03-15T08:28Z",
+   "end": "2025-03-15T09:03Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "m5ljzvqfdftj",
+   "title": "Issue accessing Zoom from Hong Kong",
+   "impact": "minor",
+   "start": "2025-03-12T01:29Z",
+   "end": "2025-03-12T03:29Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "wmnx0ktnyl9z",
+   "title": "A subset of users would be experiencing slowness when accessing our Web pages in Ohio region.",
+   "impact": "minor",
+   "start": "2025-03-11T06:48Z",
+   "end": "2025-03-11T07:57Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "fbghqjk0h1mk",
+   "title": "Issue with Voicemail Recording delays in Zoom Phone and Zoom Contact Center",
+   "impact": "minor",
+   "start": "2025-03-07T00:56Z",
+   "end": "2025-03-07T01:26Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "r8jrp389h9kq",
+   "title": "A subset of users experienced issue with Zoom Meetings and Zoom Phone for Sydney region.",
+   "impact": "major",
+   "start": "2025-03-05T09:55Z",
+   "end": "2025-03-05T09:55Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "q2cmgzhwjsks",
+   "title": "Issue with Zoom Phone in North America",
+   "impact": "minor",
+   "start": "2025-02-20T21:43Z",
+   "end": "2025-02-20T22:51Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "d4htyx3hb278",
+   "title": "Issue with Zoom Meetings and Room Connector in Singapore",
+   "impact": "minor",
+   "start": "2025-02-20T17:04Z",
+   "end": "2025-02-20T17:28Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "rpdxtlxtb4nx",
+   "title": "A subset of users would be experiencing issues with Zoom meetings in China.",
+   "impact": "minor",
+   "start": "2025-02-18T08:37Z",
+   "end": "2025-02-18T10:05Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "692x0tpj1rj0",
+   "title": "Users are unable to add Zoom meeting through the Zoom add-in for Outlook",
+   "impact": "minor",
+   "start": "2025-02-16T16:19Z",
+   "end": "2025-02-16T17:32Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "c39pxf5xdnvk",
+   "title": "Issue with Zoom CRC in Australia",
+   "impact": "minor",
+   "start": "2025-02-14T11:44Z",
+   "end": "2025-02-14T15:26Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "vwbn0vt1nc38",
+   "title": "Issue with email delivery and flagged as spam impacting a subset of users",
+   "impact": "minor",
+   "start": "2025-02-11T05:03Z",
+   "end": "2025-02-11T19:26Z",
+   "minutes": 863,
+   "approx": false
+  },
+  {
+   "code": "bwwbgb88rs5g",
+   "title": "Issue with Meeting Chat in EU",
+   "impact": "minor",
+   "start": "2025-02-09T18:01Z",
+   "end": "2025-02-09T18:46Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "sq9d4b5864rv",
+   "title": "Zoom Intermittent Service Degradation in Saudi Arabia Region",
+   "impact": "minor",
+   "start": "2025-02-04T15:57Z",
+   "end": "2025-02-04T18:35Z",
+   "minutes": 158,
+   "approx": false
+  },
+  {
+   "code": "whvqs6yrg9z7",
+   "title": "Issue with live meeting dashboard in Saudi Arabia region",
+   "impact": "minor",
+   "start": "2025-02-04T13:11Z",
+   "end": "2025-02-04T14:05Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "s9wtlv4cs58q",
+   "title": "Issue with Live Streaming",
+   "impact": "minor",
+   "start": "2025-02-03T22:52Z",
+   "end": "2025-02-03T23:22Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "5sx9r66htqdf",
+   "title": "Issue with search and dashboard related services.",
+   "impact": "minor",
+   "start": "2025-02-01T16:27Z",
+   "end": "2025-02-01T17:17Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "wpxjv163c86z",
+   "title": "A subset of users would be experiencing issues with Inbound / Outbound calls in UK.",
+   "impact": "minor",
+   "start": "2025-01-23T09:35Z",
+   "end": "2025-01-23T11:11Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "4nm0sccqk9q3",
+   "title": "Issue with inbound call failures for US region",
+   "impact": "minor",
+   "start": "2025-01-22T20:08Z",
+   "end": "2025-01-22T23:26Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "lbg8rcj073bk",
+   "title": "Issue with Zoom Phone One Way Audio Outbound Call Quality in LATAM",
+   "impact": "minor",
+   "start": "2025-01-22T18:57Z",
+   "end": "2025-01-22T22:10Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "zfxfvllzq6hd",
+   "title": "Issue with Enable Nested app authentication for Outlook Add-in SSO",
+   "impact": "minor",
+   "start": "2025-01-17T20:58Z",
+   "end": "2025-01-18T07:37Z",
+   "minutes": 639,
+   "approx": false
+  },
+  {
+   "code": "p4hbvc0kmlnq",
+   "title": "Issue with Live Meeting Dashboard",
+   "impact": "minor",
+   "start": "2025-01-16T23:56Z",
+   "end": "2025-01-17T02:19Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "ptm6k0h8r6b5",
+   "title": "Issue with Live Meeting Dashboard and Webhooks",
+   "impact": "minor",
+   "start": "2025-01-13T15:31Z",
+   "end": "2025-01-13T20:06Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "fh6lx3xfzn9z",
+   "title": "Issue with Zoom Contact Center",
+   "impact": "minor",
+   "start": "2025-01-04T02:19Z",
+   "end": "2025-01-04T02:55Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "8rbl4y898j18",
+   "title": "Issue creating Zoom Whiteboards and Zoom Notes",
+   "impact": "minor",
+   "start": "2024-12-19T16:42Z",
+   "end": "2024-12-19T18:04Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "2bvh83zyc6k0",
+   "title": "Issue with Zoom Portal sign-in and live streaming",
+   "impact": "minor",
+   "start": "2024-12-11T20:40Z",
+   "end": "2024-12-12T00:15Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "vg4skm1zb3bx",
+   "title": "Issue with the Zoom Billing",
+   "impact": "minor",
+   "start": "2024-11-28T09:55Z",
+   "end": "2024-11-28T10:42Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "yp4h61l5gy18",
+   "title": "Login issues with Ellkay Integration Services",
+   "impact": "minor",
+   "start": "2024-11-25T17:05Z",
+   "end": "2024-11-25T21:34Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "r6gc3b6939n3",
+   "title": "Issue with live meeting dashboard",
+   "impact": "minor",
+   "start": "2024-11-23T04:53Z",
+   "end": "2024-11-23T05:54Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "8strc7jdbxzz",
+   "title": "Issue with Zoom AIC",
+   "impact": "minor",
+   "start": "2024-11-20T17:07Z",
+   "end": "2024-11-20T18:10Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "rkk6h6szqfdr",
+   "title": "Issue with Zoom Virtual Agent",
+   "impact": "minor",
+   "start": "2024-11-18T17:17Z",
+   "end": "2024-11-18T18:18Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "rtmw6srlbdk9",
+   "title": "Service degradation with Zoom's services in Saudi Arabia",
+   "impact": "minor",
+   "start": "2024-11-17T14:27Z",
+   "end": "2024-11-17T17:57Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "z5c8ytg6l6sv",
+   "title": "Issue with Zoom Rooms management page, Device Management and  Workspace Reservation",
+   "impact": "minor",
+   "start": "2024-11-12T18:07Z",
+   "end": "2024-11-12T20:22Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "62hcgzj213dc",
+   "title": "Issue with Zoom Phone Inbound and Outbound calls in LATAM",
+   "impact": "minor",
+   "start": "2024-10-17T20:55Z",
+   "end": "2024-10-17T21:37Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "3jlf26kbrgc8",
+   "title": "Issue with Zoom Phone Voicemail and SMS message delays in the US region",
+   "impact": "minor",
+   "start": "2024-10-16T17:15Z",
+   "end": "2024-10-16T22:38Z",
+   "minutes": 323,
+   "approx": false
+  },
+  {
+   "code": "gv03gb2tg8qt",
+   "title": "Issue with Zoom Clips",
+   "impact": "minor",
+   "start": "2024-10-12T05:19Z",
+   "end": "2024-10-12T05:47Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "d1xpl1v4rvt6",
+   "title": "Issue with Zoom billing portal (refund)",
+   "impact": "minor",
+   "start": "2024-10-09T03:30Z",
+   "end": "2024-10-09T06:53Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "jv8ky5331r1y",
+   "title": "A subset of users would be experiencing issues with Customer Dashboards & delay in joining meetings",
+   "impact": "minor",
+   "start": "2024-10-01T09:11Z",
+   "end": "2024-10-01T11:07Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "1lgbkvtjypwm",
+   "title": "Issue with outbound SMS/MMS messages",
+   "impact": "minor",
+   "start": "2024-09-27T23:39Z",
+   "end": "2024-09-28T00:46Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "kln8xtzz3vlr",
+   "title": "A subset of users experiencing issues with AI Chat compose service",
+   "impact": "minor",
+   "start": "2024-09-27T06:32Z",
+   "end": "2024-09-27T08:03Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "5stm09v5yzd1",
+   "title": "Issue with Zoom AIC impacting email compose and virtual background",
+   "impact": "minor",
+   "start": "2024-09-25T08:26Z",
+   "end": "2024-09-25T10:27Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "769ynvxx2f7q",
+   "title": "A subset of users are experiencing issues with Cloud Meetings Recording service in APAC region.",
+   "impact": "minor",
+   "start": "2024-09-21T04:03Z",
+   "end": "2024-09-21T06:32Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "tmh7nlfws9h6",
+   "title": "Issue with AI Companion's Team chat compose and thread summary in USA",
+   "impact": "minor",
+   "start": "2024-09-18T06:00Z",
+   "end": "2024-09-18T08:39Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "wx3cpzltvmfr",
+   "title": "Issue with Zoom CRC and Zoom Phone recordings/call logs in Brazil",
+   "impact": "minor",
+   "start": "2024-09-16T22:49Z",
+   "end": "2024-09-17T00:18Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "v57n1qjwtvsr",
+   "title": "A subset of customers experiencing an issue with Zoom chat and notification service in APAC region",
+   "impact": "minor",
+   "start": "2024-09-10T02:29Z",
+   "end": "2024-09-10T04:14Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "m9q0smscgwjy",
+   "title": "Issue with delayed push notifications",
+   "impact": "minor",
+   "start": "2024-09-07T00:40Z",
+   "end": "2024-09-07T02:47Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "vmgv2w92ghh0",
+   "title": "Issue with Zoom's billing and payment pages",
+   "impact": "minor",
+   "start": "2024-09-04T18:46Z",
+   "end": "2024-09-04T20:27Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "nh8q4gffpq88",
+   "title": "Issue with Zoom Chat in EU",
+   "impact": "minor",
+   "start": "2024-08-26T18:41Z",
+   "end": "2024-08-26T20:20Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "zmhrly6c1ct0",
+   "title": "Issue with Zoom services in Hong Kong",
+   "impact": "minor",
+   "start": "2024-08-21T21:38Z",
+   "end": "2024-08-21T22:19Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "fbl6lsxt8yzp",
+   "title": "Issue with Zoom Live Dashboard",
+   "impact": "minor",
+   "start": "2024-08-19T18:15Z",
+   "end": "2024-08-19T21:47Z",
+   "minutes": 212,
+   "approx": false
+  },
+  {
+   "code": "6xp8x6ntbd50",
+   "title": "Issue with Zoom Support Site",
+   "impact": "minor",
+   "start": "2024-08-15T18:49Z",
+   "end": "2024-08-15T20:56Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "r2mml7tyt8md",
+   "title": "Issue with Smart Notes feature in the Zoom Contact Center",
+   "impact": "minor",
+   "start": "2024-08-13T16:03Z",
+   "end": "2024-08-13T19:24Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "kqwygxf722mp",
+   "title": "Issue with Zoom Contact Center Reporting",
+   "impact": "minor",
+   "start": "2024-08-08T20:06Z",
+   "end": "2024-08-08T22:50Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "m0ym7kjbrlzg",
+   "title": "Issue with Meeting AI Companion",
+   "impact": "minor",
+   "start": "2024-08-02T02:50Z",
+   "end": "2024-08-02T04:27Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "mx0jszm0rpyv",
+   "title": "Issue with billing & payment pages",
+   "impact": "minor",
+   "start": "2024-07-31T19:46Z",
+   "end": "2024-07-31T21:43Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "vskgrpncgy34",
+   "title": "Service degradation with Zoom for Outlook Extension",
+   "impact": "minor",
+   "start": "2024-07-30T14:08Z",
+   "end": "2024-07-30T22:02Z",
+   "minutes": 474,
+   "approx": false
+  },
+  {
+   "code": "szt0mckdh25l",
+   "title": "Issue with 2-Factor Authentication SMS not being received.",
+   "impact": "minor",
+   "start": "2024-07-27T09:27Z",
+   "end": "2024-07-29T06:28Z",
+   "minutes": 2701,
+   "approx": false
+  },
+  {
+   "code": "yfyg6k8zpjx4",
+   "title": "Issue with Web Client Joining Meetings",
+   "impact": "minor",
+   "start": "2024-07-25T17:15Z",
+   "end": "2024-07-25T19:32Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "bdy15gr1l3qz",
+   "title": "Zoom add-on issue syncing scheduled meetings from Google Calendar",
+   "impact": "minor",
+   "start": "2024-07-23T19:00Z",
+   "end": "2024-07-24T05:17Z",
+   "minutes": 617,
+   "approx": false
+  },
+  {
+   "code": "yfnth5glxlz4",
+   "title": "Issue with 2-Factor Authentication SMS not being received.",
+   "impact": "minor",
+   "start": "2024-07-23T07:10Z",
+   "end": "2024-07-23T22:27Z",
+   "minutes": 917,
+   "approx": false
+  },
+  {
+   "code": "7731557dj7lz",
+   "title": "Issue with Zoom Phone",
+   "impact": "minor",
+   "start": "2024-07-12T17:43Z",
+   "end": "2024-07-12T19:00Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "w45hmsjrn0x5",
+   "title": "Issue with Integration Services",
+   "impact": "minor",
+   "start": "2024-07-10T15:58Z",
+   "end": "2024-07-10T18:37Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "7r32f1jmyh52",
+   "title": "Issue with SDK App Meeting Join",
+   "impact": "minor",
+   "start": "2024-07-08T16:50Z",
+   "end": "2024-07-08T19:48Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "bpjb9rr1qf6f",
+   "title": "Unable to add Australian phone numbers in Zoom portal",
+   "impact": "minor",
+   "start": "2024-07-02T04:57Z",
+   "end": "2024-07-02T07:18Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "nrgtvsrr49j4",
+   "title": "Issues with Zoom Meeting in Queretaro region",
+   "impact": "minor",
+   "start": "2024-06-28T03:04Z",
+   "end": "2024-06-28T04:45Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "078pd2ylcwkx",
+   "title": "Issue with Integration services",
+   "impact": "minor",
+   "start": "2024-06-20T22:57Z",
+   "end": "2024-06-21T00:29Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "r8lvvzw4d91g",
+   "title": "Issues with Zoom Website and Zoom Chat",
+   "impact": "minor",
+   "start": "2024-06-20T19:07Z",
+   "end": "2024-06-20T20:17Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "5fg2kzjh8pcl",
+   "title": "Issue with Zoom Phone voicemail and recording transcriptions",
+   "impact": "minor",
+   "start": "2024-06-11T01:15Z",
+   "end": "2024-06-11T02:09Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "44hffghkz048",
+   "title": "Issue with EPIC,MS Teams,Slack,LTI integration service.",
+   "impact": "minor",
+   "start": "2024-06-03T14:32Z",
+   "end": "2024-06-03T16:50Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "9tvb8wkwlpmf",
+   "title": "Issue with Google Workspace",
+   "impact": "minor",
+   "start": "2024-06-03T14:16Z",
+   "end": "2024-06-03T20:22Z",
+   "minutes": 366,
+   "approx": false
+  },
+  {
+   "code": "xt23y1jyhx26",
+   "title": "Users experiencing issues with Zoom Phone recording playbacks.",
+   "impact": "minor",
+   "start": "2024-06-01T06:12Z",
+   "end": "2024-06-01T07:04Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "r2h18r30d283",
+   "title": "Issue accessing Whiteboard and Zoom Phone new audio recordings.",
+   "impact": "minor",
+   "start": "2024-05-21T00:57Z",
+   "end": "2024-05-21T01:33Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "j8jmzp10p36m",
+   "title": "Issue with Call failures in US East (New York) Sip Zone",
+   "impact": "minor",
+   "start": "2024-05-20T17:54Z",
+   "end": "2024-05-20T18:22Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "rz3wj2jmr40r",
+   "title": "Issue with users experiencing issues accessing AI Companion on Zoom Meetings.",
+   "impact": "minor",
+   "start": "2024-05-16T10:46Z",
+   "end": "2024-05-16T12:34Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "p67c44x2fd5d",
+   "title": "Subset of customers are unable to receive 2FA authentication code through SMS.",
+   "impact": "minor",
+   "start": "2024-05-14T06:28Z",
+   "end": "2024-05-14T07:41Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "289z57pc8xvy",
+   "title": "Issue with Captcha pop up",
+   "impact": "minor",
+   "start": "2024-05-12T13:21Z",
+   "end": "2024-05-12T15:13Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "mk2663g6clvl",
+   "title": "Issue with Cloud Recordings",
+   "impact": "minor",
+   "start": "2024-05-12T01:11Z",
+   "end": "2024-05-12T01:45Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "97yvml7jv246",
+   "title": "Issue with Zoom Whiteboard and Zoom Notes.",
+   "impact": "minor",
+   "start": "2024-05-07T06:51Z",
+   "end": "2024-05-07T07:16Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "vwsf1rnff398",
+   "title": "Issue provisioning SMS 10DLC campaigns",
+   "impact": "minor",
+   "start": "2024-05-02T17:00Z",
+   "end": "2024-05-03T20:40Z",
+   "minutes": 1660,
+   "approx": false
+  },
+  {
+   "code": "pvxc7k7t77ts",
+   "title": "Issue with Zoom Phone in North America",
+   "impact": "minor",
+   "start": "2024-04-30T19:12Z",
+   "end": "2024-04-30T19:26Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "r5fbff89fkb0",
+   "title": "Issue with a subset of users experiencing issues accessing Workforce Management",
+   "impact": "minor",
+   "start": "2024-04-21T09:38Z",
+   "end": "2024-04-21T09:57Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "hh94m3rt9r0r",
+   "title": "Delay in Zoom Phone recording within the Canada and Australia regional clusters",
+   "impact": "minor",
+   "start": "2024-04-13T03:15Z",
+   "end": "2024-04-13T03:45Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "m3wq1hqns8hl",
+   "title": "Issues with signing into the Zoom Learning Center",
+   "impact": "minor",
+   "start": "2024-04-10T11:23Z",
+   "end": "2024-04-10T12:23Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "njbtv83n9njb",
+   "title": "Issues with Zoom meeting affecting a subset of users in Hong Kong and Europe",
+   "impact": "minor",
+   "start": "2024-04-08T08:47Z",
+   "end": "2024-04-08T09:30Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "591958jczvp2",
+   "title": "Issue with CRC SIP calling in Mexico",
+   "impact": "minor",
+   "start": "2024-04-02T19:46Z",
+   "end": "2024-04-02T20:28Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "kccb4rk2h1j7",
+   "title": "Issue with AI Compose and Chat Thread Summary",
+   "impact": "minor",
+   "start": "2024-04-01T18:10Z",
+   "end": "2024-04-01T23:29Z",
+   "minutes": 319,
+   "approx": false
+  },
+  {
+   "code": "x78pnvhs452d",
+   "title": "Issue with Facebook Logins",
+   "impact": "minor",
+   "start": "2024-03-29T15:45Z",
+   "end": "2024-03-29T23:07Z",
+   "minutes": 442,
+   "approx": false
+  },
+  {
+   "code": "h99xs28gsrzw",
+   "title": "Issue with delayed push notifications",
+   "impact": "minor",
+   "start": "2024-03-22T21:12Z",
+   "end": "2024-03-22T21:40Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "fdmv7zrg9qyj",
+   "title": "Issues with outbound calls in China from Zoom Phone.",
+   "impact": "minor",
+   "start": "2024-03-22T12:18Z",
+   "end": "2024-03-22T13:11Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "pll3ncq0ygbs",
+   "title": "Issues with Zoom Phone inbound calls in Hungary",
+   "impact": "minor",
+   "start": "2024-03-20T11:54Z",
+   "end": "2024-03-20T13:01Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "39gdyw1tjnlf",
+   "title": "Issue with Zoom Dashboard & Reporting",
+   "impact": "minor",
+   "start": "2024-03-19T23:27Z",
+   "end": "2024-03-20T01:08Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "39m7jnl22bd4",
+   "title": "Zoom Virtual Agent Issue",
+   "impact": "minor",
+   "start": "2024-03-19T16:02Z",
+   "end": "2024-03-19T17:17Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "96xfczsn07sm",
+   "title": "Issue with Zoom Contact Center",
+   "impact": "minor",
+   "start": "2024-03-18T00:08Z",
+   "end": "2024-03-18T00:57Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "7r8gj9k3bq6k",
+   "title": "Issue with a subset of users in Europe, Australia, India & Canada unable to access the profile page in their account",
+   "impact": "minor",
+   "start": "2024-03-17T04:14Z",
+   "end": "2024-03-17T05:46Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "mg1bbzf2m4kc",
+   "title": "Issues with sending and receiving emails in Zoom mail",
+   "impact": "minor",
+   "start": "2024-03-15T14:03Z",
+   "end": "2024-03-15T17:08Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "8ywxgddnxpb5",
+   "title": "A subset of customers in Singapore may have experienced issues with outbound calls",
+   "impact": "minor",
+   "start": "2024-03-08T05:31Z",
+   "end": "2024-03-08T06:50Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "kzkn6v70r1f9",
+   "title": "Issue with joining Teams Meetings from Zoom Rooms (Direct Guest Join).",
+   "impact": "minor",
+   "start": "2024-03-04T10:44Z",
+   "end": "2024-03-04T12:00Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "prwd5qj7nj9k",
+   "title": "Issue with Zoom Phone recording & call queue.",
+   "impact": "minor",
+   "start": "2024-03-01T00:56Z",
+   "end": "2024-03-01T02:46Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "4y1v6pmpn8c4",
+   "title": "Issue with SMS delay",
+   "impact": "minor",
+   "start": "2024-02-28T21:27Z",
+   "end": "2024-02-28T23:26Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "ctlmrj7v0k4y",
+   "title": "Issues with Zoom web pages",
+   "impact": "minor",
+   "start": "2024-02-26T05:03Z",
+   "end": "2024-02-26T05:37Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "kjl924s50r0q",
+   "title": "Issue with SMS delay",
+   "impact": "minor",
+   "start": "2024-02-23T18:08Z",
+   "end": "2024-02-23T21:42Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "qh64jpfjvkh0",
+   "title": "Issue with SMS delivery",
+   "impact": "minor",
+   "start": "2024-02-21T00:14Z",
+   "end": "2024-02-21T01:31Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "gcgsy3tj72zb",
+   "title": "Issue in processing Zoom Phone recordings in Canada - West region.",
+   "impact": "minor",
+   "start": "2024-02-20T13:12Z",
+   "end": "2024-02-20T15:44Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "47ggrfrqbzn3",
+   "title": "Issues with Zoom Phone Registration, Outbound / Inbound calls in Singapore",
+   "impact": "minor",
+   "start": "2024-02-20T08:53Z",
+   "end": "2024-02-20T09:16Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "5mgk9m5dqwbb",
+   "title": "Intermittent errors detected with team chat summary",
+   "impact": "minor",
+   "start": "2024-02-17T21:11Z",
+   "end": "2024-02-17T23:15Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "20wd04r1bbwf",
+   "title": "Intermittent Chat Compose Failure",
+   "impact": "minor",
+   "start": "2024-02-16T17:38Z",
+   "end": "2024-02-16T18:44Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "pr58173dw029",
+   "title": "Issues while loading live and past meeting pages from the dashboard",
+   "impact": "minor",
+   "start": "2024-02-16T04:06Z",
+   "end": "2024-02-16T07:02Z",
+   "minutes": 176,
+   "approx": false
+  },
+  {
+   "code": "dhctz6c4tw7p",
+   "title": "Users unable to join team meetings via direct connect button on Zoom Rooms.",
+   "impact": "minor",
+   "start": "2024-02-14T13:42Z",
+   "end": "2024-02-15T19:30Z",
+   "minutes": 1788,
+   "approx": false
+  },
+  {
+   "code": "rhkqp7lb40fm",
+   "title": "Issue accessing Zoom from Saudi Arabia",
+   "impact": "minor",
+   "start": "2024-02-09T20:23Z",
+   "end": "2024-02-10T02:14Z",
+   "minutes": 351,
+   "approx": false
+  },
+  {
+   "code": "bbvsv4vn7lzl",
+   "title": "Issue with AIC team chat compose",
+   "impact": "minor",
+   "start": "2024-02-07T15:33Z",
+   "end": "2024-02-07T18:02Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "pxd9mn74vlk7",
+   "title": "Issue with CRC in Australia",
+   "impact": "minor",
+   "start": "2024-02-05T05:09Z",
+   "end": "2024-02-05T07:54Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "v35b8dskjc9j",
+   "title": "Issue with Zoom Mail",
+   "impact": "minor",
+   "start": "2024-01-29T23:55Z",
+   "end": "2024-01-30T03:11Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "4g2hrb23yz01",
+   "title": "Issue with live transcription in India",
+   "impact": "minor",
+   "start": "2024-01-26T16:30Z",
+   "end": "2024-01-26T17:03Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "j5dht0nkbrg1",
+   "title": "Intermittent error with AIC chat compose",
+   "impact": "minor",
+   "start": "2024-01-23T16:55Z",
+   "end": "2024-01-23T19:10Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "gc9r69wtw74j",
+   "title": "Issues with Catch Me Up feature of AI Companion",
+   "impact": "minor",
+   "start": "2024-01-20T15:22Z",
+   "end": "2024-01-20T19:41Z",
+   "minutes": 259,
+   "approx": false
+  },
+  {
+   "code": "slrn9kj9mp6v",
+   "title": "Intermittent outbound sms/mms failure in the U.S. and Canada",
+   "impact": "minor",
+   "start": "2024-01-18T23:05Z",
+   "end": "2024-01-19T03:40Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "6sn6359xp64f",
+   "title": "Zoom Phone service degradation for a subset customers in the U.S.",
+   "impact": "minor",
+   "start": "2024-01-17T21:57Z",
+   "end": "2024-01-17T23:09Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "942mvh5qdjdb",
+   "title": "Issues with Zoom Phone Registration, Outbound/Inbound - EMEA Regions",
+   "impact": "minor",
+   "start": "2024-01-17T14:42Z",
+   "end": "2024-01-17T15:18Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "rdlj87jhz5mx",
+   "title": "Issues with Zoom Phone outbound calls - EMEA Regions",
+   "impact": "minor",
+   "start": "2024-01-17T09:46Z",
+   "end": "2024-01-17T14:13Z",
+   "minutes": 267,
+   "approx": false
+  },
+  {
+   "code": "dtjx33zvzf1y",
+   "title": "Issue with support email ID customercare@zoom.us",
+   "impact": "minor",
+   "start": "2024-01-12T07:31Z",
+   "end": "2024-01-12T08:18Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "149k5gwtjlp2",
+   "title": "Issue with meeting summary",
+   "impact": "minor",
+   "start": "2024-01-11T18:52Z",
+   "end": "2024-01-11T21:36Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "6y7l70q34fyt",
+   "title": "Issue with AI Companion",
+   "impact": "minor",
+   "start": "2024-01-10T21:02Z",
+   "end": "2024-01-11T01:58Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "hp7nsh3qpdc2",
+   "title": "Issue with sharing files and upload Emojis",
+   "impact": "minor",
+   "start": "2024-01-09T17:20Z",
+   "end": "2024-01-09T18:18Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "vlk2ndszj6kq",
+   "title": "Issues with Zoom Transcription Service generating duplicate texts",
+   "impact": "minor",
+   "start": "2024-01-09T13:14Z",
+   "end": "2024-01-09T18:51Z",
+   "minutes": 337,
+   "approx": false
+  },
+  {
+   "code": "29lh4g8lrdn2",
+   "title": "Intermittent issues with Zoom Meetings in Germany",
+   "impact": "minor",
+   "start": "2024-01-06T09:13Z",
+   "end": "2024-01-06T14:00Z",
+   "minutes": 287,
+   "approx": false
+  },
+  {
+   "code": "5kt6c0bcn6w7",
+   "title": "Issues with facebook live streaming",
+   "impact": "minor",
+   "start": "2023-12-21T11:37Z",
+   "end": "2023-12-21T13:08Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "n8ds09jpl29q",
+   "title": "Issue with Zoom Clips and Zoom Workspace",
+   "impact": "minor",
+   "start": "2023-12-15T23:32Z",
+   "end": "2023-12-16T00:49Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "p3ztdpgjnd8f",
+   "title": "Issue with scheduling meetings on behalf of others via Google Workspace",
+   "impact": "minor",
+   "start": "2023-11-30T01:58Z",
+   "end": "2023-11-30T02:44Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "0xpyfqz1y46y",
+   "title": "Issue with Zoom Scheduler and Zoom Mail",
+   "impact": "minor",
+   "start": "2023-11-29T18:14Z",
+   "end": "2023-11-29T18:34Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "l32f4hvc0d1g",
+   "title": "A subset of users facing issues with AI Companion meeting query",
+   "impact": "minor",
+   "start": "2023-11-21T03:56Z",
+   "end": "2023-11-21T07:34Z",
+   "minutes": 218,
+   "approx": false
+  },
+  {
+   "code": "pj8ktmz5x9sl",
+   "title": "Issue with audio and video for Zoom Meetings in EU region",
+   "impact": "minor",
+   "start": "2023-11-15T08:00Z",
+   "end": "2023-11-15T10:29Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "cp3dc942yrkh",
+   "title": "Issue with Zoom Clips",
+   "impact": "minor",
+   "start": "2023-11-13T01:51Z",
+   "end": "2023-11-13T02:19Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "7442mtxh96d1",
+   "title": "Issue with Zoom AI Companion for a subset of users",
+   "impact": "minor",
+   "start": "2023-11-08T14:19Z",
+   "end": "2023-11-08T15:49Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "b2y8fdypfsyg",
+   "title": "Issue with AI Smart Summary service",
+   "impact": "minor",
+   "start": "2023-11-06T17:37Z",
+   "end": "2023-11-06T18:23Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "ly3dmg62884b",
+   "title": "AI Chat Composing is Intermittently Available",
+   "impact": "minor",
+   "start": "2023-11-05T20:07Z",
+   "end": "2023-11-05T22:16Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "lf0nt212dy7f",
+   "title": "A subset of users are unable to create support tickets",
+   "impact": "minor",
+   "start": "2023-11-04T10:07Z",
+   "end": "2023-11-04T10:54Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "0jbjct89tjxd",
+   "title": "Issue with AI Smart Summary service",
+   "impact": "minor",
+   "start": "2023-10-29T07:23Z",
+   "end": "2023-10-29T09:31Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "6v22fttvpvld",
+   "title": "Issue with Zoom's Billing Web Pages.",
+   "impact": "minor",
+   "start": "2023-10-23T13:42Z",
+   "end": "2023-10-23T14:43Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "p1vc2p33vs61",
+   "title": "A subset of customers experiencing issue with Zoom Phone (HardPhone)",
+   "impact": "minor",
+   "start": "2023-10-22T04:55Z",
+   "end": "2023-10-22T09:17Z",
+   "minutes": 262,
+   "approx": false
+  },
+  {
+   "code": "dp414spsvwm3",
+   "title": "AI Companion is unavailable issue.",
+   "impact": "minor",
+   "start": "2023-10-20T00:13Z",
+   "end": "2023-10-20T03:39Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "fmvyj8b4vlbh",
+   "title": "A subset of customers are unable to access https://support.zoom.us",
+   "impact": "minor",
+   "start": "2023-10-18T13:08Z",
+   "end": "2023-10-18T13:44Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "25nwmnb9xcns",
+   "title": "A subset of users unable to make outbound calls in Singapore.",
+   "impact": "minor",
+   "start": "2023-10-07T04:36Z",
+   "end": "2023-10-07T04:59Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "r1mp0jc10xnp",
+   "title": "Issue with inbound calls to Brazil numbers",
+   "impact": "minor",
+   "start": "2023-10-04T20:23Z",
+   "end": "2023-10-05T00:10Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "nctskj6xvb4f",
+   "title": "Unable to connect to the Zoom Meetings.",
+   "impact": "minor",
+   "start": "2023-09-25T10:14Z",
+   "end": "2023-09-25T10:40Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "zq6cllhlkyp4",
+   "title": "Issues with Zoom Phone & CRC services in Osaka",
+   "impact": "minor",
+   "start": "2023-09-08T08:40Z",
+   "end": "2023-09-08T10:56Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "0tm88lj8z60r",
+   "title": "Intermittent issues with outbound calls for a subset of users in UK",
+   "impact": "minor",
+   "start": "2023-09-04T12:48Z",
+   "end": "2023-09-05T02:50Z",
+   "minutes": 842,
+   "approx": false
+  },
+  {
+   "code": "yn3l2llrgp0x",
+   "title": "A subset of users experiencing issues with contact centre reports being delayed.",
+   "impact": "minor",
+   "start": "2023-08-29T07:50Z",
+   "end": "2023-08-29T08:35Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "6cc34tv9089s",
+   "title": "Issue with live meeting dashboard",
+   "impact": "minor",
+   "start": "2023-08-26T11:35Z",
+   "end": "2023-08-26T15:47Z",
+   "minutes": 252,
+   "approx": false
+  },
+  {
+   "code": "hf51l92qyhb5",
+   "title": "Issues with incoming calls from one of our carriers in Brazil",
+   "impact": "minor",
+   "start": "2023-08-23T05:27Z",
+   "end": "2023-08-23T08:00Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "cxclqf7ksxd8",
+   "title": "A subset of users may experience issues logging in to Zoom Mail.",
+   "impact": "minor",
+   "start": "2023-08-22T07:15Z",
+   "end": "2023-08-22T08:05Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "zd51915jzjfc",
+   "title": "Issue with interacting with Zoom Chatbot",
+   "impact": "minor",
+   "start": "2023-08-17T01:02Z",
+   "end": "2023-08-17T07:31Z",
+   "minutes": 389,
+   "approx": false
+  },
+  {
+   "code": "87bhjmc2vmvd",
+   "title": "Issue with Zmail",
+   "impact": "minor",
+   "start": "2023-08-11T21:35Z",
+   "end": "2023-08-11T21:49Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "x54k45v4jv8f",
+   "title": "Issue with Zoom Developer Platform Website.",
+   "impact": "minor",
+   "start": "2023-08-10T06:16Z",
+   "end": "2023-08-10T07:33Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "bzkvd9sy0y31",
+   "title": "A subset of customers experiencing issues with Zoom chat sync history.",
+   "impact": "minor",
+   "start": "2023-08-09T11:50Z",
+   "end": "2023-08-09T12:33Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "26jy9d00rbrl",
+   "title": "Issue with Zoom for Intune authorization",
+   "impact": "minor",
+   "start": "2023-08-07T22:17Z",
+   "end": "2023-08-08T21:37Z",
+   "minutes": 1400,
+   "approx": false
+  },
+  {
+   "code": "mb92sygmwj7p",
+   "title": "A subset of users had their messages marked as read.",
+   "impact": "minor",
+   "start": "2023-07-27T02:11Z",
+   "end": "2023-07-27T02:40Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "9j3yyy057d44",
+   "title": "A subset of users experiencing an issue where API calls fail when using email instead of user ID in call",
+   "impact": "minor",
+   "start": "2023-07-18T17:55Z",
+   "end": "2023-07-18T18:16Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "nmjdq2nb81bp",
+   "title": "A subset of users are experiencing an issue with outbound calls in China.",
+   "impact": "minor",
+   "start": "2023-07-09T06:24Z",
+   "end": "2023-07-09T07:54Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "4pqkqwl09p0h",
+   "title": "A subset of users in Bulgaria facing issue with Zoom Phone inbound calls",
+   "impact": "minor",
+   "start": "2023-07-07T09:24Z",
+   "end": "2023-07-07T11:55Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "x49y252q4mvx",
+   "title": "Issue with Zoom meeting dashboard",
+   "impact": "minor",
+   "start": "2023-07-06T18:41Z",
+   "end": "2023-07-06T23:45Z",
+   "minutes": 304,
+   "approx": false
+  },
+  {
+   "code": "mkq6m8b4y1js",
+   "title": "A subset of users are facing issues with Zoom Webinar registration link.",
+   "impact": "minor",
+   "start": "2023-07-05T08:44Z",
+   "end": "2023-07-05T10:22Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "zc3q3scwnvdd",
+   "title": "A subset of users are experiencing issues with installation of Zoom Phone Node Service.",
+   "impact": "minor",
+   "start": "2023-07-03T09:23Z",
+   "end": "2023-07-03T10:30Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "6kmdnd18kd46",
+   "title": "A subset of customers getting intermittent no-data displays on the team chat dashboard.",
+   "impact": "minor",
+   "start": "2023-07-02T22:28Z",
+   "end": "2023-07-02T23:38Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "62fdwwqp1f3y",
+   "title": "Issue with Zoom Contact Center",
+   "impact": "minor",
+   "start": "2023-06-30T16:04Z",
+   "end": "2023-06-30T16:26Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "rmc6973ss89y",
+   "title": "A subset of users experiencing issue with Country code on outbound calls.",
+   "impact": "minor",
+   "start": "2023-06-28T08:50Z",
+   "end": "2023-06-28T09:55Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "1pshh9fkxfyg",
+   "title": "Issue with interacting with Zoom Chatbot",
+   "impact": "minor",
+   "start": "2023-06-26T22:22Z",
+   "end": "2023-06-26T23:06Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "kkz57l2dnh20",
+   "title": "Issue accessing Zoom Learning Center portal",
+   "impact": "minor",
+   "start": "2023-06-26T05:09Z",
+   "end": "2023-06-26T05:25Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "vfnr3x06gd31",
+   "title": "Issue with Zoom IQ Conversation Analytics",
+   "impact": "minor",
+   "start": "2023-06-18T23:14Z",
+   "end": "2023-06-19T05:24Z",
+   "minutes": 370,
+   "approx": false
+  },
+  {
+   "code": "2bzfskstd1wx",
+   "title": "Issue with sending files in Zoom Chat for EMEA users",
+   "impact": "minor",
+   "start": "2023-06-18T01:44Z",
+   "end": "2023-06-18T03:21Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "33976wp3r7t2",
+   "title": "Issue with Zoom Phone",
+   "impact": "minor",
+   "start": "2023-06-14T14:52Z",
+   "end": "2023-06-14T17:27Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "gp4h66dqrjcj",
+   "title": "A subset of users in China are unable to send files in Zoom Chat",
+   "impact": "minor",
+   "start": "2023-06-14T01:47Z",
+   "end": "2023-06-14T02:31Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "hg78whk48krg",
+   "title": "Issue with Zoom Contact Center",
+   "impact": "minor",
+   "start": "2023-06-13T19:49Z",
+   "end": "2023-06-13T21:19Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "syq9wvfxplcd",
+   "title": "Issue with scheduling Zoom meetings through the web portal",
+   "impact": "minor",
+   "start": "2023-06-13T00:11Z",
+   "end": "2023-06-13T01:25Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "thyzk9t8wnsh",
+   "title": "Issues with visiting Zoom blog website",
+   "impact": "minor",
+   "start": "2023-06-12T04:52Z",
+   "end": "2023-06-12T06:14Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "f4sq9lq48lyr",
+   "title": "A subset of users are unable to access zoom API with JWT tokens",
+   "impact": "minor",
+   "start": "2023-06-09T17:13Z",
+   "end": "2023-06-09T19:56Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "v8rq2w8c7bhf",
+   "title": "Issue with Zoom Phone in Peru and Ecuador",
+   "impact": "minor",
+   "start": "2023-06-08T22:14Z",
+   "end": "2023-06-09T04:29Z",
+   "minutes": 375,
+   "approx": false
+  },
+  {
+   "code": "lpmpg08tv47x",
+   "title": "A subset of inbound calls in Singapore are showing caller ID as anonymous",
+   "impact": "minor",
+   "start": "2023-06-07T23:18Z",
+   "end": "2023-06-08T04:52Z",
+   "minutes": 334,
+   "approx": false
+  },
+  {
+   "code": "z9lxvrg9d4z9",
+   "title": "A subset of users experiencing issues in accessing Zoom in Switzerland.",
+   "impact": "minor",
+   "start": "2023-06-07T13:22Z",
+   "end": "2023-06-07T14:08Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "dqg7fblzk6f8",
+   "title": "A subset of users may face issues with offline Audio transcription",
+   "impact": "minor",
+   "start": "2023-06-05T04:39Z",
+   "end": "2023-06-05T08:13Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "n2lcscwbrfmr",
+   "title": "Issue with live transcription in meetings",
+   "impact": "minor",
+   "start": "2023-06-03T12:42Z",
+   "end": "2023-06-03T23:54Z",
+   "minutes": 672,
+   "approx": false
+  },
+  {
+   "code": "jp4rwqp8qcxy",
+   "title": "Intermittent delay with processing Zoom IQ conversations",
+   "impact": "minor",
+   "start": "2023-06-02T18:15Z",
+   "end": "2023-06-02T23:19Z",
+   "minutes": 304,
+   "approx": false
+  },
+  {
+   "code": "3mzz2dr8yqw0",
+   "title": "Issues with Joining Meetings",
+   "impact": "minor",
+   "start": "2023-05-31T19:59Z",
+   "end": "2023-05-31T20:28Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "qz3dkx45836k",
+   "title": "Issue with outbound calls from Zoom Phone users to China.",
+   "impact": "minor",
+   "start": "2023-05-29T07:03Z",
+   "end": "2023-05-29T10:24Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "dvzvmplsrdsx",
+   "title": "Issue displaying live and past meetings",
+   "impact": "minor",
+   "start": "2023-05-28T23:54Z",
+   "end": "2023-05-29T03:43Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "vph1ypc93q8l",
+   "title": "We are investigating an issue with publishing Zoom Events.",
+   "impact": "minor",
+   "start": "2023-05-22T20:53Z",
+   "end": "2023-05-22T23:58Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "qjrkms8q0xhl",
+   "title": "Zoom Phone outbound calling issue in Panama",
+   "impact": "minor",
+   "start": "2023-05-17T18:20Z",
+   "end": "2023-05-17T21:00Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "pd1xqxn0j0v5",
+   "title": "A subset of customers in India are experiencing issues with join meetings.",
+   "impact": "minor",
+   "start": "2023-05-17T11:09Z",
+   "end": "2023-05-17T12:11Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "5krk1fgtd8rj",
+   "title": "SMS Issue in US and Canada",
+   "impact": "minor",
+   "start": "2023-05-12T15:39Z",
+   "end": "2023-05-13T00:52Z",
+   "minutes": 553,
+   "approx": false
+  },
+  {
+   "code": "pmrcg05rmsz4",
+   "title": "Subset of users facing issue while generating reports in Zoom dashboard",
+   "impact": "minor",
+   "start": "2023-05-06T09:18Z",
+   "end": "2023-05-06T15:56Z",
+   "minutes": 398,
+   "approx": false
+  },
+  {
+   "code": "py391jzkh58k",
+   "title": "A subset of third party integrations may experience meeting webhooks delays",
+   "impact": "minor",
+   "start": "2023-05-02T16:11Z",
+   "end": "2023-05-02T18:38Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "bbn4dv3nhtlb",
+   "title": "US customers experiencing an issue displaying live and past meetings in Zoom Dashboard",
+   "impact": "minor",
+   "start": "2023-05-02T15:26Z",
+   "end": "2023-05-02T18:38Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "l4pq7g9gzrwv",
+   "title": "Issue with accessing Zoom Learning Center",
+   "impact": "minor",
+   "start": "2023-04-27T19:25Z",
+   "end": "2023-04-28T02:25Z",
+   "minutes": 420,
+   "approx": false
+  },
+  {
+   "code": "v4g5vclnbfk3",
+   "title": "Issue with Zoom meeting outlook add-in login",
+   "impact": "minor",
+   "start": "2023-04-19T15:38Z",
+   "end": "2023-04-19T17:28Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "zkzs5h4kz98w",
+   "title": "A subset of customers from APAC are unable to access Zoom.",
+   "impact": "minor",
+   "start": "2023-04-18T05:30Z",
+   "end": "2023-04-18T05:58Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "nvpjfdz1q4bm",
+   "title": "Issue with Subscription Service",
+   "impact": "minor",
+   "start": "2023-04-17T15:13Z",
+   "end": "2023-04-17T16:06Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "898p7qg29lgs",
+   "title": "A subset of customers are experiencing issues with join meetings.",
+   "impact": "minor",
+   "start": "2023-04-15T09:13Z",
+   "end": "2023-04-15T12:00Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "j1ykqhdz6r19",
+   "title": "A subset of users may experience issues with Zoom Phone web portal.",
+   "impact": "minor",
+   "start": "2023-04-13T11:39Z",
+   "end": "2023-04-13T12:59Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "csmznbnnz0lz",
+   "title": "A subset of Webex registered endpoint customers are experiencing issues while joining meeting through CRC.",
+   "impact": "minor",
+   "start": "2023-04-13T11:30Z",
+   "end": "2023-04-13T12:30Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "3y7tgq9kw0wz",
+   "title": "Issue joining meetings with Zoom Conference Room Connector",
+   "impact": "minor",
+   "start": "2023-04-11T21:28Z",
+   "end": "2023-04-11T22:50Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "qlqg3gyhn5nr",
+   "title": "Issue with incorrect certificates being shown",
+   "impact": "minor",
+   "start": "2023-04-06T22:45Z",
+   "end": "2023-04-06T23:32Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "y9cy22rw0hb4",
+   "title": "Issue with Zoom chat and Zoom Whiteboard",
+   "impact": "minor",
+   "start": "2023-04-03T20:06Z",
+   "end": "2023-04-03T20:37Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "hfqq5csbwj08",
+   "title": "A subset of users are unable to log into Zoom",
+   "impact": "minor",
+   "start": "2023-04-02T22:32Z",
+   "end": "2023-04-02T23:09Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "95c1ldhrmvsq",
+   "title": "Issue with transcription and translation services in Tokyo",
+   "impact": "minor",
+   "start": "2023-03-31T20:30Z",
+   "end": "2023-03-31T21:20Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "wdz8kqnstclk",
+   "title": "A subset of customers may experience issues with our live transcription.",
+   "impact": "minor",
+   "start": "2023-03-25T13:29Z",
+   "end": "2023-03-25T15:23Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "dt2pzd7k4b9p",
+   "title": "A subset of customers in UK are unable to receive calls.",
+   "impact": "minor",
+   "start": "2023-03-24T10:41Z",
+   "end": "2023-03-24T12:39Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "2shb67wrmhp3",
+   "title": "A subset of customers from Myanmar & Cambodia are unable to access Zoom.",
+   "impact": "minor",
+   "start": "2023-03-24T03:25Z",
+   "end": "2023-03-24T03:39Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "60wzp37pw2w3",
+   "title": "Issue with Singapore Zoom Phone native service",
+   "impact": "minor",
+   "start": "2023-03-24T00:23Z",
+   "end": "2023-03-24T05:46Z",
+   "minutes": 323,
+   "approx": false
+  },
+  {
+   "code": "rywj48ctxfd2",
+   "title": "Issue accessing Zoom mail and calendar",
+   "impact": "minor",
+   "start": "2023-03-23T16:42Z",
+   "end": "2023-03-23T18:05Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "p6w2pyj28pc6",
+   "title": "A subset of customers may not able to send SMS successfully, receiving SMS is working properly",
+   "impact": "minor",
+   "start": "2023-03-20T19:15Z",
+   "end": "2023-03-20T20:41Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "ztrdcz7fx895",
+   "title": "Mac Zoom Rooms users are unable to join Microsoft Teams meetings",
+   "impact": "minor",
+   "start": "2023-03-20T03:31Z",
+   "end": "2023-03-22T02:42Z",
+   "minutes": 2831,
+   "approx": false
+  },
+  {
+   "code": "fjjfn0rgblmv",
+   "title": "Call drops in São Paulo sip zone",
+   "impact": "minor",
+   "start": "2023-03-17T18:29Z",
+   "end": "2023-03-17T21:45Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "s3ngqv21d45p",
+   "title": "A subset of customers are experiencing delay with processing Zoom Meeting recordings",
+   "impact": "minor",
+   "start": "2023-03-15T06:58Z",
+   "end": "2023-03-15T08:56Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "s41lw4r9k9dw",
+   "title": "A subset of customers in China are experiencing an issue accessing Zoom.",
+   "impact": "minor",
+   "start": "2023-03-14T05:59Z",
+   "end": "2023-03-15T03:56Z",
+   "minutes": 1317,
+   "approx": false
+  },
+  {
+   "code": "zdnptpvsplkt",
+   "title": "Subset of users in India experiencing issues with meetings",
+   "impact": "minor",
+   "start": "2023-03-10T20:15Z",
+   "end": "2023-03-10T21:49Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "vnh94j1z5ttf",
+   "title": "A subset of customers in the EMEA region may have experienced degraded performance during Zoom meetings.",
+   "impact": "minor",
+   "start": "2023-03-08T11:24Z",
+   "end": "2023-03-08T13:14Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "fng5tpv2dqvd",
+   "title": "An issue impacting our email services",
+   "impact": "minor",
+   "start": "2023-03-07T21:44Z",
+   "end": "2023-03-07T23:14Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "46xzzzbdyhnd",
+   "title": "Zoom Contact Center - Issue with Call Queue Real Time reporting statistics",
+   "impact": "minor",
+   "start": "2023-02-28T21:35Z",
+   "end": "2023-02-28T22:26Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "37qqrt2wwn82",
+   "title": "Intermittent issue with whiteboard usage",
+   "impact": "minor",
+   "start": "2023-02-27T23:35Z",
+   "end": "2023-02-28T08:21Z",
+   "minutes": 526,
+   "approx": false
+  },
+  {
+   "code": "s8sp06fz0rmw",
+   "title": "Issue accessing Zoom Learning Center",
+   "impact": "minor",
+   "start": "2023-02-27T17:58Z",
+   "end": "2023-02-27T20:40Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "s0vh9lzk9q47",
+   "title": "A subset of Zoom Phone users experiencing issues with inbound calls in China.",
+   "impact": "minor",
+   "start": "2023-02-24T05:24Z",
+   "end": "2023-02-24T05:50Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "pzsxy0w166rb",
+   "title": "We are currently experiencing DTMF issue with underlying carrier in Mexico.",
+   "impact": "minor",
+   "start": "2023-02-20T19:20Z",
+   "end": "2023-02-20T20:06Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "x4rk2t058x4y",
+   "title": "A subset of customers in China are intermittently experiencing an issue accessing Zoom.",
+   "impact": "minor",
+   "start": "2023-02-15T09:19Z",
+   "end": "2023-02-28T16:35Z",
+   "minutes": 19156,
+   "approx": false
+  },
+  {
+   "code": "l3c7h0k59fn7",
+   "title": "A subset of hardware phones not registered after Denver datacenter maintenance",
+   "impact": "minor",
+   "start": "2023-02-12T05:14Z",
+   "end": "2023-02-15T03:00Z",
+   "minutes": 4186,
+   "approx": false
+  },
+  {
+   "code": "5zs7qxkfs33z",
+   "title": "A subset of customers experience degraded performance using Microsoft Team Rooms (MTR)",
+   "impact": "minor",
+   "start": "2023-02-09T21:49Z",
+   "end": "2023-02-10T21:15Z",
+   "minutes": 1406,
+   "approx": false
+  },
+  {
+   "code": "zlrd3xb1rz9t",
+   "title": "A subset of customers are seeing meeting links that are not displayed properly as hyperlinks.",
+   "impact": "minor",
+   "start": "2023-02-06T06:25Z",
+   "end": "2023-02-06T08:05Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "fsvdc55mrcg7",
+   "title": "A subset of users are unable to access Zoom Support Phone channel or submitting Tickets to our Support center",
+   "impact": "minor",
+   "start": "2023-02-06T01:04Z",
+   "end": "2023-02-06T02:28Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "p4nchs8p8hfq",
+   "title": "Zoom Contact Center web portal is not accessible",
+   "impact": "minor",
+   "start": "2023-02-04T02:36Z",
+   "end": "2023-02-04T03:41Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "jjvp6jyysdq6",
+   "title": "Microsoft Teams Rooms experiencing video quality issue when connecting to Zoom Meetings using Direct Guest Join feature",
+   "impact": "minor",
+   "start": "2023-02-01T17:44Z",
+   "end": "2023-02-02T13:55Z",
+   "minutes": 1211,
+   "approx": false
+  },
+  {
+   "code": "12w9bb8ykbtc",
+   "title": "A subset of customers experiencing an issue with Add-in (Outlook).",
+   "impact": "minor",
+   "start": "2023-02-01T05:59Z",
+   "end": "2023-02-02T03:34Z",
+   "minutes": 1295,
+   "approx": false
+  },
+  {
+   "code": "m4zg15m3slby",
+   "title": "A subset of users are experiencing degraded performance due to Network ISP.",
+   "impact": "minor",
+   "start": "2023-01-29T05:48Z",
+   "end": "2023-01-31T01:12Z",
+   "minutes": 2604,
+   "approx": false
+  },
+  {
+   "code": "4n6t908w9b7l",
+   "title": "A subset of users are unable to receive incoming calls from the call queue.",
+   "impact": "minor",
+   "start": "2023-01-27T13:15Z",
+   "end": "2023-01-27T14:40Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "c48nty1n9t1r",
+   "title": "A subset of users not able to use oauth for authentication.",
+   "impact": "minor",
+   "start": "2023-01-23T06:04Z",
+   "end": "2023-01-23T15:43Z",
+   "minutes": 579,
+   "approx": false
+  },
+  {
+   "code": "21p8wjngy7q4",
+   "title": "A subset of customers are unable to access Zoom Contact Center",
+   "impact": "minor",
+   "start": "2023-01-20T18:29Z",
+   "end": "2023-01-20T18:57Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "cygsgfs20y7c",
+   "title": "A subset of users are having issues calling into “US West California 2” sip zone",
+   "impact": "minor",
+   "start": "2023-01-16T00:28Z",
+   "end": "2023-01-16T03:02Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "vgw7p5gbpsgd",
+   "title": "Issues starting and joining meetings for users in China",
+   "impact": "minor",
+   "start": "2023-01-10T02:27Z",
+   "end": "2023-01-10T03:05Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "g4drmb0bd7xv",
+   "title": "Outage in Brazil impacting Zoom Phone Customers inbound calls  for numbers that begin with +5541",
+   "impact": "minor",
+   "start": "2023-01-06T18:02Z",
+   "end": "2023-01-08T00:44Z",
+   "minutes": 1842,
+   "approx": false
+  },
+  {
+   "code": "nb1zh0wdrjxz",
+   "title": "Issue with users being unable to contact India support lines.",
+   "impact": "minor",
+   "start": "2023-01-04T10:20Z",
+   "end": "2023-01-04T11:35Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "fndcjrck31pd",
+   "title": "A subset of users are unable to access Zoom Device Management services.",
+   "impact": "minor",
+   "start": "2022-12-30T17:14Z",
+   "end": "2022-12-30T18:19Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "mbrkmv3fnvrh",
+   "title": "A subset of customers unable to login to Zoom for Intune application from Android.",
+   "impact": "minor",
+   "start": "2022-12-26T12:32Z",
+   "end": "2022-12-26T16:29Z",
+   "minutes": 237,
+   "approx": false
+  },
+  {
+   "code": "v3v773db20cq",
+   "title": "A subset of users are facing intermittent slowness while accessing Zoom phone web page.",
+   "impact": "minor",
+   "start": "2022-12-22T14:42Z",
+   "end": "2022-12-22T17:34Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "01zwwgkx7p5s",
+   "title": "A subset of users in APAC are experiencing slow web page loading and meeting joining issues.",
+   "impact": "minor",
+   "start": "2022-12-22T09:35Z",
+   "end": "2022-12-22T12:35Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "7fvlcg0q7830",
+   "title": "A subset of users are experiencing meeting joining failure with CRC",
+   "impact": "minor",
+   "start": "2022-12-22T01:35Z",
+   "end": "2022-12-22T04:11Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "5kh3p4q8b1ds",
+   "title": "A subset of users are unable to download images from Zoom Whiteboard.",
+   "impact": "minor",
+   "start": "2022-12-17T12:19Z",
+   "end": "2022-12-17T13:43Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "fsgypjbjmmpj",
+   "title": "Issue with 2-Factor Authentication SMS not being received",
+   "impact": "minor",
+   "start": "2022-12-12T15:40Z",
+   "end": "2022-12-12T18:19Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "lpwxxnc53yh5",
+   "title": "Issues with creating and joining Zoom Meetings via API Integration",
+   "impact": "minor",
+   "start": "2022-12-10T23:33Z",
+   "end": "2022-12-11T00:15Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "xfpg6xvzq4qw",
+   "title": "Issue with reporting log with Zoom Contact Center",
+   "impact": "minor",
+   "start": "2022-12-08T18:42Z",
+   "end": "2022-12-09T01:22Z",
+   "minutes": 400,
+   "approx": false
+  },
+  {
+   "code": "8yh6zlf1m48k",
+   "title": "E2EE meetings are unable to be started or joined",
+   "impact": "minor",
+   "start": "2022-12-05T19:59Z",
+   "end": "2022-12-05T21:39Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "63077w1x64gj",
+   "title": "A subset of users having inbound call services impacted in Colombia.",
+   "impact": "minor",
+   "start": "2022-11-28T10:07Z",
+   "end": "2022-11-28T19:39Z",
+   "minutes": 572,
+   "approx": false
+  },
+  {
+   "code": "6bf84dbc58x8",
+   "title": "Intermittent Issue on Billing Page",
+   "impact": "minor",
+   "start": "2022-11-21T15:25Z",
+   "end": "2022-11-21T20:17Z",
+   "minutes": 292,
+   "approx": false
+  },
+  {
+   "code": "j3sydz8xbt72",
+   "title": "Cloud Recording Processing Delays in Canada",
+   "impact": "minor",
+   "start": "2022-11-18T20:59Z",
+   "end": "2022-11-18T22:40Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "qscnrx8ptdn6",
+   "title": "A subset of China customers are intermittently experiencing audio loss from CRC.",
+   "impact": "minor",
+   "start": "2022-11-13T05:57Z",
+   "end": "2022-11-13T08:57Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "ws2c1qwwwc4p",
+   "title": "zoom.com.cn is currently down",
+   "impact": "critical",
+   "start": "2022-11-09T23:51Z",
+   "end": "2022-11-10T01:00Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "yk91svvcvcqj",
+   "title": "A subset of users are being impacted by a network outage",
+   "impact": "minor",
+   "start": "2022-11-08T15:33Z",
+   "end": "2022-11-08T16:49Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "85v3fdhjw27y",
+   "title": "A subset of users are unable to access Marketplace intermittently.",
+   "impact": "minor",
+   "start": "2022-11-07T14:19Z",
+   "end": "2022-11-07T15:46Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "p01lp74t9427",
+   "title": "Zoom.us Not Reachable For a Subset of Customers",
+   "impact": "minor",
+   "start": "2022-11-03T18:15Z",
+   "end": "2022-11-03T19:09Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "pny5y7y6lmy3",
+   "title": "A subset of customers are unable to launch Web Zoom Room Controller.",
+   "impact": "minor",
+   "start": "2022-10-29T10:33Z",
+   "end": "2022-10-29T12:36Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "4yt41jj4x3lk",
+   "title": "Delay Joining Meetings for a Subset of Users in Australia",
+   "impact": "minor",
+   "start": "2022-10-25T22:35Z",
+   "end": "2022-10-26T00:16Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "fn2r6bf36wf1",
+   "title": "Zoom Whiteboard data unavailable for a subset of users",
+   "impact": "minor",
+   "start": "2022-10-01T00:54Z",
+   "end": "2022-10-01T06:31Z",
+   "minutes": 337,
+   "approx": false
+  },
+  {
+   "code": "4fzbnfwmd59p",
+   "title": "Zoom Dashboard - issue with client version details on dashboard",
+   "impact": "minor",
+   "start": "2022-09-28T11:35Z",
+   "end": "2022-09-28T12:14Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "9lwfykljt1dd",
+   "title": "A subset of customers in Japan are unable to access Zoom Phone recordings, voicemail & audio prompts.",
+   "impact": "minor",
+   "start": "2022-09-26T11:48Z",
+   "end": "2022-09-26T13:48Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "g79j2zhlr6fd",
+   "title": "Issue with Zoom conference room connector H.323 calls",
+   "impact": "minor",
+   "start": "2022-09-26T04:53Z",
+   "end": "2022-09-26T13:01Z",
+   "minutes": 488,
+   "approx": false
+  },
+  {
+   "code": "0c9rjs5k8xc1",
+   "title": "Zoom Whiteboard - Service Impacted for global users",
+   "impact": "minor",
+   "start": "2022-09-24T23:52Z",
+   "end": "2022-09-25T03:38Z",
+   "minutes": 226,
+   "approx": false
+  },
+  {
+   "code": "3zvh9f1snvzm",
+   "title": "Issue with calling to Zoom Meetings",
+   "impact": "minor",
+   "start": "2022-09-24T20:14Z",
+   "end": "2022-09-24T23:08Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "536wcqnjtdx9",
+   "title": "Zoom Phone - Service Impacted",
+   "impact": "minor",
+   "start": "2022-09-22T14:18Z",
+   "end": "2022-09-22T15:23Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "yq6w9mx8k9cb",
+   "title": "Intermittent call and meeting quality issues for Denver",
+   "impact": "minor",
+   "start": "2022-09-21T15:13Z",
+   "end": "2022-09-21T16:24Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "jn7d0gvn1sdb",
+   "title": "A subset of customers facing issue with Zoom Workspace Reservation",
+   "impact": "minor",
+   "start": "2022-09-20T06:13Z",
+   "end": "2022-09-20T06:39Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "tpcr96676y6p",
+   "title": "A subset of customers unable to receive Webhook about users unable to join/leave meetings.",
+   "impact": "minor",
+   "start": "2022-09-17T02:06Z",
+   "end": "2022-09-17T07:27Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "k7fm2j5q8lx1",
+   "title": "Issues Starting and Joining Meetings",
+   "impact": "critical",
+   "start": "2022-09-15T15:17Z",
+   "end": "2022-09-15T15:49Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "8dtskcntns8z",
+   "title": "A subset of customers experiencing issue while using Whiteboard template feature.",
+   "impact": "minor",
+   "start": "2022-09-11T05:11Z",
+   "end": "2022-09-11T07:32Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "7kn1j93s1wrl",
+   "title": "A subset of users are unable to access Web Controller for Zoom Rooms",
+   "impact": "minor",
+   "start": "2022-09-08T18:46Z",
+   "end": "2022-09-10T05:39Z",
+   "minutes": 2093,
+   "approx": false
+  },
+  {
+   "code": "qnyg0ffh8k45",
+   "title": "Zoom Dashboard - Unable to search users.",
+   "impact": "minor",
+   "start": "2022-09-07T12:02Z",
+   "end": "2022-09-08T10:00Z",
+   "minutes": 1318,
+   "approx": false
+  },
+  {
+   "code": "75cvb9cklln6",
+   "title": "Zoom Events - Service Impacted",
+   "impact": "minor",
+   "start": "2022-09-03T04:55Z",
+   "end": "2022-09-03T05:48Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "vg2p858kqjtc",
+   "title": "Zoom Webhook - Failed to receive webhook when joining meetings",
+   "impact": "minor",
+   "start": "2022-09-01T11:25Z",
+   "end": "2022-09-01T13:07Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "3m3r6k92g75p",
+   "title": "A subset of users unable to access Zoom.",
+   "impact": "minor",
+   "start": "2022-08-30T13:40Z",
+   "end": "2022-08-30T15:57Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "mmld6mh86vzr",
+   "title": "A subset of customers are unable to find cloud recordings.",
+   "impact": "minor",
+   "start": "2022-08-28T10:37Z",
+   "end": "2022-08-28T12:04Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "zx6279w93z3h",
+   "title": "A subset of Colombia customers are experiencing Caller ID Display issues for inbound calls",
+   "impact": "minor",
+   "start": "2022-08-25T21:41Z",
+   "end": "2022-08-26T05:17Z",
+   "minutes": 456,
+   "approx": false
+  },
+  {
+   "code": "bt4ygwtcwkf9",
+   "title": "A subset of customers are experiencing issue with Zoom Contact Center (Video and Chat).",
+   "impact": "minor",
+   "start": "2022-08-25T13:45Z",
+   "end": "2022-08-25T14:10Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "lfmfkv7m5t7k",
+   "title": "Intermittent issue with agent is unable to answer calls in ZCC",
+   "impact": "minor",
+   "start": "2022-08-22T16:22Z",
+   "end": "2022-08-22T17:06Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "d776wdks4tgd",
+   "title": "Zoom Whiteboard - Service Impacted",
+   "impact": "minor",
+   "start": "2022-08-22T05:23Z",
+   "end": "2022-08-22T09:28Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "9d10w9bp4kvq",
+   "title": "A subset of Singapore customers are experiencing CLI issues with one of the carrier.",
+   "impact": "minor",
+   "start": "2022-08-22T02:41Z",
+   "end": "2022-08-22T09:19Z",
+   "minutes": 398,
+   "approx": false
+  },
+  {
+   "code": "3j5w365jcgq1",
+   "title": "A subset of zoom phone users in Brazil are unable to complete calls.",
+   "impact": "minor",
+   "start": "2022-08-17T15:07Z",
+   "end": "2022-08-17T16:13Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "w721s6g7h13s",
+   "title": "A subset of users are unable to access Zoom Web Portal and Client.",
+   "impact": "minor",
+   "start": "2022-08-16T05:49Z",
+   "end": "2022-08-16T13:41Z",
+   "minutes": 472,
+   "approx": false
+  },
+  {
+   "code": "fddss3klslcp",
+   "title": "A subset of free users experiencing errors while accessing Zoom profile setting page.",
+   "impact": "minor",
+   "start": "2022-08-07T05:45Z",
+   "end": "2022-08-07T06:57Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "fpbdzxmfsck7",
+   "title": "Intermittent Issue on Billing Page",
+   "impact": "minor",
+   "start": "2022-08-05T12:49Z",
+   "end": "2022-08-05T14:49Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "qjlyn7tf373m",
+   "title": "Intermittent Issue on Billing Page",
+   "impact": "minor",
+   "start": "2022-08-04T22:06Z",
+   "end": "2022-08-04T23:57Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "86dzgm6jcrll",
+   "title": "Issues generating a zoom meeting event using the Google Suite",
+   "impact": "minor",
+   "start": "2022-08-02T19:41Z",
+   "end": "2022-08-09T18:29Z",
+   "minutes": 10008,
+   "approx": false
+  },
+  {
+   "code": "bb7v8dc0l2kr",
+   "title": "Issues generating a zoom meeting event using the Google Suite",
+   "impact": "minor",
+   "start": "2022-08-02T15:21Z",
+   "end": "2022-08-02T17:05Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "c9x2v9dx8n2r",
+   "title": "Increased reports of dashboard and call log reporting delays",
+   "impact": "minor",
+   "start": "2022-07-28T19:04Z",
+   "end": "2022-07-28T20:35Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "p3flplk6j7ph",
+   "title": "A subset of users are receiving error 502",
+   "impact": "minor",
+   "start": "2022-07-28T17:26Z",
+   "end": "2022-07-28T18:36Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "6f55k3gzdn3w",
+   "title": "A subset of customers are experiencing issue with user presence status.",
+   "impact": "minor",
+   "start": "2022-07-28T12:34Z",
+   "end": "2022-07-28T14:53Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "s2389wsbg9rw",
+   "title": "Australia dial number connection issue",
+   "impact": "minor",
+   "start": "2022-07-27T23:27Z",
+   "end": "2022-07-28T22:30Z",
+   "minutes": 1383,
+   "approx": false
+  },
+  {
+   "code": "rj55sljcfz82",
+   "title": "A subset of users are unable to view Cloud Recordings",
+   "impact": "minor",
+   "start": "2022-07-17T20:52Z",
+   "end": "2022-07-17T22:42Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "6qrxn4whzsmt",
+   "title": "A subset of calls destined to Canada may not complete",
+   "impact": "minor",
+   "start": "2022-07-08T17:39Z",
+   "end": "2022-07-12T22:18Z",
+   "minutes": 6039,
+   "approx": false
+  },
+  {
+   "code": "dgdgnkssszx6",
+   "title": "Issues with inbound calling to Mexico",
+   "impact": "minor",
+   "start": "2022-07-08T16:28Z",
+   "end": "2022-07-08T18:23Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "4t9mdzhzzlk9",
+   "title": "International regions (other than US) customers have issues connecting to CRC gateways.",
+   "impact": "minor",
+   "start": "2022-07-04T00:02Z",
+   "end": "2022-07-04T05:25Z",
+   "minutes": 323,
+   "approx": false
+  },
+  {
+   "code": "wsvmg8spxl7h",
+   "title": "A subset of customers are unable to reach Zoom support number.",
+   "impact": "minor",
+   "start": "2022-06-30T05:55Z",
+   "end": "2022-06-30T07:24Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "nb8mlrn4l900",
+   "title": "A subset of users are unable to access Zoom Web Portal",
+   "impact": "minor",
+   "start": "2022-06-21T14:38Z",
+   "end": "2022-06-21T16:02Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "n0q2qnn1ly7w",
+   "title": "A subset of Canadian users are unable to join meetings",
+   "impact": "minor",
+   "start": "2022-06-14T18:18Z",
+   "end": "2022-06-14T21:00Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "qcr7pbj60qp2",
+   "title": "A subset of customers are unable to join Zoom meetings.",
+   "impact": "minor",
+   "start": "2022-06-07T14:35Z",
+   "end": "2022-06-07T16:47Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "x7kdfk350nkq",
+   "title": "A subset of customers in Japan are experiencing issues with Zoom meeting.",
+   "impact": "minor",
+   "start": "2022-05-25T11:01Z",
+   "end": "2022-05-26T02:21Z",
+   "minutes": 920,
+   "approx": false
+  },
+  {
+   "code": "yf8s79hvzfb1",
+   "title": "A subset of Cisco Telepresence devices lost registration to Zoom Phone",
+   "impact": "minor",
+   "start": "2022-05-23T08:42Z",
+   "end": "2022-05-23T09:48Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "253nyjhcjzd3",
+   "title": "Issues with Zoom Meetings Audio Conference",
+   "impact": "minor",
+   "start": "2022-05-06T16:20Z",
+   "end": "2022-05-06T16:36Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "f75jqgh9w5w9",
+   "title": "Issue regarding unable to complete inbound calls to Singapore numbers",
+   "impact": "minor",
+   "start": "2022-05-04T04:37Z",
+   "end": "2022-05-04T08:52Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "79s6cx3y4vyx",
+   "title": "Intermittent Live Transcription Issues for Zoom Meetings and Zoom Webinars",
+   "impact": "minor",
+   "start": "2022-04-26T17:38Z",
+   "end": "2022-04-26T19:37Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "vhw6nrml528y",
+   "title": "Issues starting and joining Meetings with LTI Pro Integration",
+   "impact": "minor",
+   "start": "2022-04-24T20:58Z",
+   "end": "2022-04-25T02:20Z",
+   "minutes": 322,
+   "approx": false
+  },
+  {
+   "code": "42t5vhhj50r5",
+   "title": "A subset of users are unable to view active host reports.",
+   "impact": "minor",
+   "start": "2022-03-28T08:55Z",
+   "end": "2022-04-07T04:50Z",
+   "minutes": 14155,
+   "approx": false
+  },
+  {
+   "code": "2tztjs5w1dlf",
+   "title": "Issues Loading Zoom Website",
+   "impact": "minor",
+   "start": "2022-03-24T23:18Z",
+   "end": "2022-03-25T00:52Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "by28mc54rbfz",
+   "title": "Issues with joining Zoom Meetings via Epic Integration",
+   "impact": "minor",
+   "start": "2022-03-21T20:04Z",
+   "end": "2022-03-22T14:15Z",
+   "minutes": 1091,
+   "approx": false
+  },
+  {
+   "code": "0w2xd1y5bz83",
+   "title": "Issues with loading the Zoom website and logging in through the portal from AU",
+   "impact": "minor",
+   "start": "2022-03-13T22:39Z",
+   "end": "2022-03-14T04:36Z",
+   "minutes": 357,
+   "approx": false
+  },
+  {
+   "code": "j30zvlfpq82z",
+   "title": "A subset of customer’s meeting capacity has been downgraded",
+   "impact": "minor",
+   "start": "2022-02-28T10:35Z",
+   "end": "2022-02-28T11:39Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "wyptrc2myzy0",
+   "title": "A subset of users from Europe are unable to make inbound or outbound calls via Zoom Phone.",
+   "impact": "minor",
+   "start": "2022-02-04T11:40Z",
+   "end": "2022-02-04T14:13Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "c3k1lx7yg5rl",
+   "title": "A subset of users are unable to connect to Zoom meetings via conference room connector",
+   "impact": "minor",
+   "start": "2022-02-04T11:01Z",
+   "end": "2022-02-04T13:31Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "hyt5dtxch50n",
+   "title": "A subset of customers are experiencing a subscription issue",
+   "impact": "minor",
+   "start": "2022-01-21T15:02Z",
+   "end": "2022-01-25T03:08Z",
+   "minutes": 5046,
+   "approx": false
+  },
+  {
+   "code": "fjmb3bj60smh",
+   "title": "Reports of Split meetings",
+   "impact": "minor",
+   "start": "2022-01-18T16:42Z",
+   "end": "2022-01-18T17:17Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "1763krm02crw",
+   "title": "SMS 2FA and registration delays",
+   "impact": "minor",
+   "start": "2022-01-14T16:41Z",
+   "end": "2022-01-15T02:04Z",
+   "minutes": 563,
+   "approx": false
+  },
+  {
+   "code": "m1lhxl6v8446",
+   "title": "Cloud Recording Processing Delays",
+   "impact": "minor",
+   "start": "2021-12-22T21:30Z",
+   "end": "2021-12-23T16:36Z",
+   "minutes": 1146,
+   "approx": false
+  },
+  {
+   "code": "87mydhtsshxz",
+   "title": "Issue with push notification service",
+   "impact": "minor",
+   "start": "2021-12-22T06:37Z",
+   "end": "2021-12-22T11:36Z",
+   "minutes": 299,
+   "approx": false
+  },
+  {
+   "code": "6fdmz7nvqgdv",
+   "title": "Issue with Marketplace Invalid Redirect URL Error",
+   "impact": "minor",
+   "start": "2021-12-22T02:40Z",
+   "end": "2021-12-22T07:01Z",
+   "minutes": 261,
+   "approx": false
+  },
+  {
+   "code": "r6yww68mvzr9",
+   "title": "Issue with Epic integration users receiving Zoom Room invitations",
+   "impact": "minor",
+   "start": "2021-12-20T23:54Z",
+   "end": "2021-12-21T08:02Z",
+   "minutes": 488,
+   "approx": false
+  },
+  {
+   "code": "sdmkqb3tfhq3",
+   "title": "Issue with Connection to Epic Integration",
+   "impact": "minor",
+   "start": "2021-12-20T17:59Z",
+   "end": "2021-12-20T20:29Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "0c327j6jzyd9",
+   "title": "A subset of Cisco and Polycom endpoints are showing offline",
+   "impact": "minor",
+   "start": "2021-12-17T04:42Z",
+   "end": "2021-12-17T07:38Z",
+   "minutes": 176,
+   "approx": false
+  },
+  {
+   "code": "3bxbtcjvnnjh",
+   "title": "support.zoom.us page is unavailable.",
+   "impact": "minor",
+   "start": "2021-12-15T15:58Z",
+   "end": "2021-12-15T16:27Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "v7b4yrd86pdn",
+   "title": "A subset of users are unable to register and make zoom phone calls",
+   "impact": "major",
+   "start": "2021-12-14T21:41Z",
+   "end": "2021-12-14T22:51Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "gp6hjr0m7dcx",
+   "title": "Delays sending/receiving SMS and reviewing call logs",
+   "impact": "minor",
+   "start": "2021-12-13T18:26Z",
+   "end": "2021-12-13T21:45Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "8qrjhrqbzsgm",
+   "title": "Notification Delays for Zoom Chat on Mobile App",
+   "impact": "minor",
+   "start": "2021-12-07T21:44Z",
+   "end": "2021-12-08T01:56Z",
+   "minutes": 252,
+   "approx": false
+  },
+  {
+   "code": "b3ymlhy2jhg6",
+   "title": "Messaging Delays and Failures for MMS and SMS",
+   "impact": "minor",
+   "start": "2021-12-07T20:19Z",
+   "end": "2021-12-08T01:50Z",
+   "minutes": 331,
+   "approx": false
+  },
+  {
+   "code": "x369zbzslbr1",
+   "title": "Issue with Zoom Mobile App not Ringing",
+   "impact": "minor",
+   "start": "2021-12-07T19:34Z",
+   "end": "2021-12-08T01:53Z",
+   "minutes": 379,
+   "approx": false
+  },
+  {
+   "code": "298y3pk076t8",
+   "title": "Issues starting and joining Meetings when visiting the Zoom website (Zoom.us)",
+   "impact": "minor",
+   "start": "2021-12-01T16:31Z",
+   "end": "2021-12-01T17:16Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "bkxftkv8l3kg",
+   "title": "Issue with Webhooks notification delays",
+   "impact": "minor",
+   "start": "2021-11-23T18:41Z",
+   "end": "2021-11-23T23:22Z",
+   "minutes": 281,
+   "approx": false
+  },
+  {
+   "code": "90rd8gd38lkq",
+   "title": "Intermittent inbound call issue with a subset of Zoom Phone users with Canadian numbers",
+   "impact": "minor",
+   "start": "2021-11-15T21:54Z",
+   "end": "2021-11-17T18:42Z",
+   "minutes": 2688,
+   "approx": false
+  },
+  {
+   "code": "ph6hjr0v6f9n",
+   "title": "Issues Starting and Joining Meetings",
+   "impact": "minor",
+   "start": "2021-11-12T15:30Z",
+   "end": "2021-11-12T15:53Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "qz7cd8nb3l7r",
+   "title": "A subset of users connecting to the Zoom cloud are experiencing meeting connectivity issues",
+   "impact": "minor",
+   "start": "2021-11-12T08:43Z",
+   "end": "2021-11-12T10:07Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "4hb2ss0dw0s7",
+   "title": "A subset of users in AU region facing downgraded performance with Zoom meeting",
+   "impact": "minor",
+   "start": "2021-10-11T02:33Z",
+   "end": "2021-10-11T07:13Z",
+   "minutes": 280,
+   "approx": false
+  },
+  {
+   "code": "j0dpwbqmy7yr",
+   "title": "A subset of customers using VDI client may experience delayed meeting joins",
+   "impact": "minor",
+   "start": "2021-10-05T12:47Z",
+   "end": "2021-10-05T22:52Z",
+   "minutes": 605,
+   "approx": false
+  },
+  {
+   "code": "2czbh7jkngm9",
+   "title": "A subset of users are unable to view live meeting details in the dashboard",
+   "impact": "minor",
+   "start": "2021-10-01T07:11Z",
+   "end": "2021-10-01T09:53Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "zp6cm4gxxmtx",
+   "title": "A subset of users in Turkey are unable to dial into meetings using the toll numbers.",
+   "impact": "minor",
+   "start": "2021-09-30T07:55Z",
+   "end": "2021-10-14T21:29Z",
+   "minutes": 20974,
+   "approx": false
+  },
+  {
+   "code": "6d8j21d4hlz6",
+   "title": "A subset of Verizon Wireless users are unable to call Zoom Phone numbers",
+   "impact": "minor",
+   "start": "2021-09-29T14:49Z",
+   "end": "2021-09-29T18:35Z",
+   "minutes": 226,
+   "approx": false
+  },
+  {
+   "code": "nrzj0t3t3lrg",
+   "title": "A subset of users in Europe are unable to register hardware phones",
+   "impact": "minor",
+   "start": "2021-09-28T20:20Z",
+   "end": "2021-09-28T20:53Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "32ztdqwmqv4f",
+   "title": "A subset of Zoom Phone users in the US are unable to receive phone calls.",
+   "impact": "minor",
+   "start": "2021-09-28T15:38Z",
+   "end": "2021-09-29T00:40Z",
+   "minutes": 542,
+   "approx": false
+  },
+  {
+   "code": "h4927fcs9mb5",
+   "title": "Zoom Meeting Phone Audio inbound and outbound calling",
+   "impact": "minor",
+   "start": "2021-09-27T18:26Z",
+   "end": "2021-09-28T00:12Z",
+   "minutes": 346,
+   "approx": false
+  },
+  {
+   "code": "h7l8nt7s6bcc",
+   "title": "A subset of Zoom Phone users in the US are unable to make emergency calls",
+   "impact": "minor",
+   "start": "2021-09-27T15:03Z",
+   "end": "2021-09-28T00:14Z",
+   "minutes": 551,
+   "approx": false
+  },
+  {
+   "code": "3ltfytjns1m8",
+   "title": "A subset of users in Hong Kong are unable to make SIP registrations",
+   "impact": "minor",
+   "start": "2021-09-24T19:51Z",
+   "end": "2021-09-25T05:37Z",
+   "minutes": 586,
+   "approx": false
+  },
+  {
+   "code": "pqk8w3fgv94c",
+   "title": "Events.zoom.us is unavailable",
+   "impact": "critical",
+   "start": "2021-09-14T20:35Z",
+   "end": "2021-09-14T21:29Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "dfhl7g75q001",
+   "title": "Intermittent Issues dialing into Zoom Meetings with passcode",
+   "impact": "minor",
+   "start": "2021-09-09T22:28Z",
+   "end": "2021-09-10T02:30Z",
+   "minutes": 242,
+   "approx": false
+  },
+  {
+   "code": "bmylvp560d0z",
+   "title": "Issues receiving Zoom Phone calls in New Orleans",
+   "impact": "minor",
+   "start": "2021-08-31T16:09Z",
+   "end": "2021-08-31T16:57Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "vtfntkqtwndb",
+   "title": "A subset of users using SAML login in Australia are unable to access Zoom",
+   "impact": "minor",
+   "start": "2021-08-24T14:07Z",
+   "end": "2021-08-24T14:59Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "7gpr492t13zw",
+   "title": "Issues with Enhanced API connector",
+   "impact": "critical",
+   "start": "2021-08-23T17:54Z",
+   "end": "2021-08-23T18:39Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "r5pcn7rfbwl1",
+   "title": "A subset of customers experiencing errors while joining a live meeting",
+   "impact": "minor",
+   "start": "2021-08-23T08:40Z",
+   "end": "2021-08-23T11:02Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "2cyb2tnpyj0m",
+   "title": "A subset of users in Australia are unable to access zoom.",
+   "impact": "major",
+   "start": "2021-08-08T23:36Z",
+   "end": "2021-08-09T00:20Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "bmf3j2tnpkc5",
+   "title": "A subset of users are unable to access Zoom Room web controller",
+   "impact": "minor",
+   "start": "2021-08-01T15:47Z",
+   "end": "2021-08-01T21:06Z",
+   "minutes": 319,
+   "approx": false
+  },
+  {
+   "code": "97jpwv4plsb1",
+   "title": "support.zoom.us page is unavailable",
+   "impact": "minor",
+   "start": "2021-07-31T02:22Z",
+   "end": "2021-07-31T03:49Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "8wx8n2b9zqft",
+   "title": "A subset of users are unable to view past meeting details in the dashboard",
+   "impact": "minor",
+   "start": "2021-07-20T12:51Z",
+   "end": "2021-07-20T20:47Z",
+   "minutes": 476,
+   "approx": false
+  },
+  {
+   "code": "d3sht9syrvbx",
+   "title": "A subset of users in Australia are seeing slow meeting joins",
+   "impact": "minor",
+   "start": "2021-07-05T00:09Z",
+   "end": "2021-07-05T02:17Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "l4fsw2ysw06n",
+   "title": "A subset of users from Malawi & Tanzania are unable to access zoom.",
+   "impact": "minor",
+   "start": "2021-07-01T13:56Z",
+   "end": "2021-07-01T21:47Z",
+   "minutes": 471,
+   "approx": false
+  },
+  {
+   "code": "04bnq5rsyhbm",
+   "title": "A subset of customer are unable to reach our support number.",
+   "impact": "minor",
+   "start": "2021-06-30T06:26Z",
+   "end": "2021-06-30T09:30Z",
+   "minutes": 184,
+   "approx": false
+  },
+  {
+   "code": "m0gn05w56t5n",
+   "title": "A subset of users are unable to share files in meetings and chat",
+   "impact": "minor",
+   "start": "2021-06-25T19:59Z",
+   "end": "2021-06-25T20:59Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "13zmpfnghb7p",
+   "title": "A subset of users in Turkey are unable to dial into meetings.",
+   "impact": "minor",
+   "start": "2021-06-17T08:43Z",
+   "end": "2021-07-09T20:20Z",
+   "minutes": 32377,
+   "approx": false
+  },
+  {
+   "code": "4g93zs5nw8ml",
+   "title": "Issues viewing new cloud recordings in Dashboard & Reporting",
+   "impact": "minor",
+   "start": "2021-06-16T23:47Z",
+   "end": "2021-06-17T03:19Z",
+   "minutes": 212,
+   "approx": false
+  },
+  {
+   "code": "00fwt8fxyv0h",
+   "title": "A subset of users from Australia are unable to access the Zoom dashboard/profile page",
+   "impact": "minor",
+   "start": "2021-06-11T03:49Z",
+   "end": "2021-06-11T06:26Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "3xd80q5ngwd1",
+   "title": "Issues Starting and Joining Meetings (Europe)",
+   "impact": "minor",
+   "start": "2021-06-10T21:52Z",
+   "end": "2021-06-11T01:57Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "5grgqsmkc822",
+   "title": "Issues Starting and Joining Meetings",
+   "impact": "minor",
+   "start": "2021-06-09T16:03Z",
+   "end": "2021-06-09T19:45Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "85wwxtmsn42w",
+   "title": "Zoom Customer Support and Sales Phone Numbers Unavailable",
+   "impact": "minor",
+   "start": "2021-06-03T13:53Z",
+   "end": "2021-06-03T15:30Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "jz3jq23v5rgx",
+   "title": "Latency with zoom phone service in web portal.",
+   "impact": "minor",
+   "start": "2021-06-01T14:10Z",
+   "end": "2021-06-02T05:11Z",
+   "minutes": 901,
+   "approx": false
+  },
+  {
+   "code": "ylvl0lr816vz",
+   "title": "A subset of users are unable to view the dashboard for Webinars",
+   "impact": "minor",
+   "start": "2021-05-25T17:30Z",
+   "end": "2021-05-26T08:11Z",
+   "minutes": 881,
+   "approx": false
+  },
+  {
+   "code": "8ss0rxchs20m",
+   "title": "A subset of users are unable to playback or download cloud recordings",
+   "impact": "minor",
+   "start": "2021-05-23T21:41Z",
+   "end": "2021-05-24T08:36Z",
+   "minutes": 655,
+   "approx": false
+  },
+  {
+   "code": "pdsm3d80zb70",
+   "title": "Attendees unable to hear if panelist joined via Dial-in",
+   "impact": "minor",
+   "start": "2021-05-06T22:57Z",
+   "end": "2021-05-07T05:51Z",
+   "minutes": 414,
+   "approx": false
+  },
+  {
+   "code": "58lqnxrt78qx",
+   "title": "Unable to Live Stream Zoom Meetings and Webinars",
+   "impact": "minor",
+   "start": "2021-05-05T15:28Z",
+   "end": "2021-05-05T19:17Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "zs01d0pwqytb",
+   "title": "Canadian customers experiencing Issues receiving calls in Zoom Phone.",
+   "impact": "minor",
+   "start": "2021-04-27T16:08Z",
+   "end": "2021-04-27T18:23Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "s3z2k8sdfstf",
+   "title": "A subset of users are unable to find cloud recordings",
+   "impact": "minor",
+   "start": "2021-04-20T15:48Z",
+   "end": "2021-04-20T18:00Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "l0r2335zm12q",
+   "title": "A subset of users located in Europe are experiencing problems starting/joining meetings.",
+   "impact": "minor",
+   "start": "2021-04-20T08:30Z",
+   "end": "2021-04-20T10:06Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "7hc9pgrzckh7",
+   "title": "Issue with Zoom Phone Service (US Only)",
+   "impact": "minor",
+   "start": "2021-04-08T16:06Z",
+   "end": "2021-04-08T16:36Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "292snrwfhc6b",
+   "title": "A subset of users are unable to Login or start meetings.",
+   "impact": "minor",
+   "start": "2021-04-03T05:43Z",
+   "end": "2021-04-03T07:32Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "0ftmd9l43zyl",
+   "title": "A subset of users are unable to start or join meetings with webhooks.",
+   "impact": "minor",
+   "start": "2021-03-27T07:44Z",
+   "end": "2021-03-27T08:20Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "4dds65s8dl0w",
+   "title": "Live transcription services are unavailable",
+   "impact": "minor",
+   "start": "2021-03-25T20:38Z",
+   "end": "2021-03-26T05:18Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "1qnc4wx7r249",
+   "title": "A subset of users are unable to join meetings/webinars",
+   "impact": "minor",
+   "start": "2021-03-25T18:19Z",
+   "end": "2021-03-25T19:36Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "g1m3232czn4r",
+   "title": "Delays with cloud recording.",
+   "impact": "minor",
+   "start": "2021-03-22T03:22Z",
+   "end": "2021-03-22T16:52Z",
+   "minutes": 810,
+   "approx": false
+  },
+  {
+   "code": "30sk1kykm95x",
+   "title": "Cloud Recording Delays",
+   "impact": "minor",
+   "start": "2021-03-11T15:30Z",
+   "end": "2021-03-12T18:05Z",
+   "minutes": 1595,
+   "approx": false
+  },
+  {
+   "code": "yyfk1m2dky8p",
+   "title": "Epic integrations are currently experiencing connection issues.",
+   "impact": "minor",
+   "start": "2021-03-06T15:51Z",
+   "end": "2021-03-06T17:03Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "4341rdtdbn84",
+   "title": "Localized internet service issue causing meeting connection issues.",
+   "impact": "minor",
+   "start": "2021-03-03T16:15Z",
+   "end": "2021-03-03T23:33Z",
+   "minutes": 438,
+   "approx": false
+  },
+  {
+   "code": "gjf29pjl2ckk",
+   "title": "Cloud Recording Delays",
+   "impact": "minor",
+   "start": "2021-03-01T22:19Z",
+   "end": "2021-03-02T05:43Z",
+   "minutes": 444,
+   "approx": false
+  },
+  {
+   "code": "s1bwmgwj1yyr",
+   "title": "A subset of users within LATAM are unable to make inbound/outbound calls",
+   "impact": "minor",
+   "start": "2021-03-01T17:36Z",
+   "end": "2021-03-01T18:22Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "20try6qz6wny",
+   "title": "A subset of users are unable to send or receive Webhooks",
+   "impact": "minor",
+   "start": "2021-02-02T20:29Z",
+   "end": "2021-02-03T10:57Z",
+   "minutes": 868,
+   "approx": false
+  },
+  {
+   "code": "q5xmpmkyzpkx",
+   "title": "A subset of users are unable to send or receive Webhooks",
+   "impact": "major",
+   "start": "2021-02-02T16:57Z",
+   "end": "2021-02-02T19:14Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "gjmfg21zpbyy",
+   "title": "Zoom phone users in Brazil are unable to dial emergency services",
+   "impact": "minor",
+   "start": "2021-01-29T16:08Z",
+   "end": "2021-02-02T18:15Z",
+   "minutes": 5887,
+   "approx": false
+  },
+  {
+   "code": "c9ycgpsdfzgb",
+   "title": "Reports of website and meeting join issues",
+   "impact": "minor",
+   "start": "2021-01-26T17:55Z",
+   "end": "2021-01-27T03:50Z",
+   "minutes": 595,
+   "approx": false
+  },
+  {
+   "code": "nrzp21cktn4f",
+   "title": "Customers that use the VDI client may experience meeting issues",
+   "impact": "minor",
+   "start": "2021-01-25T17:48Z",
+   "end": "2021-01-25T22:14Z",
+   "minutes": 266,
+   "approx": false
+  },
+  {
+   "code": "cgnj9xvtvt7l",
+   "title": "Issue with Split Meetings",
+   "impact": "minor",
+   "start": "2021-01-25T17:32Z",
+   "end": "2021-01-25T18:17Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "x51v9gpg8xb6",
+   "title": "A subset of European users are unable to sign in to Zoom Native Client",
+   "impact": "minor",
+   "start": "2021-01-19T16:08Z",
+   "end": "2021-01-19T17:06Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "1k7d6kbg9hhr",
+   "title": "Subset of users unable to see cloud recordings",
+   "impact": "minor",
+   "start": "2021-01-11T16:33Z",
+   "end": "2021-01-11T17:49Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "h69lk95p3t9c",
+   "title": "A subset of users are experiencing join/start meeting issues (Europe)",
+   "impact": "minor",
+   "start": "2021-01-07T10:37Z",
+   "end": "2021-01-07T11:03Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "t674dr2j2xhy",
+   "title": "Issue with calling in to an India Premium Toll Number",
+   "impact": "minor",
+   "start": "2020-12-17T04:21Z",
+   "end": "2020-12-17T16:19Z",
+   "minutes": 718,
+   "approx": false
+  },
+  {
+   "code": "khqyxx9k848z",
+   "title": "Issues displaying live meeting information in Dashboard and Reports",
+   "impact": "minor",
+   "start": "2020-11-25T16:15Z",
+   "end": "2020-11-27T05:27Z",
+   "minutes": 2232,
+   "approx": false
+  },
+  {
+   "code": "wvbq5y0wy3wf",
+   "title": "A subset of users are experiencing connectivity issues to zoom integration",
+   "impact": "minor",
+   "start": "2020-11-23T12:01Z",
+   "end": "2020-11-23T12:21Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "k2clkysdcl3t",
+   "title": "Customers may experience Dashboard & API webhook delays",
+   "impact": "minor",
+   "start": "2020-11-20T04:44Z",
+   "end": "2020-11-20T07:01Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "kvc6wp325spk",
+   "title": "A subset of users unable to send and receive audio through Zoom Phone",
+   "impact": "minor",
+   "start": "2020-11-18T19:03Z",
+   "end": "2020-11-18T20:07Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "n6vfqp7mjsvg",
+   "title": "A subset of users are experiencing join meeting issues",
+   "impact": "minor",
+   "start": "2020-11-18T16:47Z",
+   "end": "2020-11-18T17:21Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "12j6ly5x7hc8",
+   "title": "A subset of users are experiencing join meeting issues",
+   "impact": "minor",
+   "start": "2020-11-17T16:51Z",
+   "end": "2020-11-17T17:30Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "cq5plyv46xd9",
+   "title": "Some users are unable to dial into Canada phone numbers",
+   "impact": "minor",
+   "start": "2020-11-14T18:03Z",
+   "end": "2020-11-14T19:00Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "kh3k62sn50h9",
+   "title": "Delays starting and joining meetings from Mac OS clients",
+   "impact": "minor",
+   "start": "2020-11-12T21:34Z",
+   "end": "2020-11-12T22:06Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "l7wbrbf8bv3k",
+   "title": "Issue with joining meetings and webinars",
+   "impact": "major",
+   "start": "2020-11-10T14:00Z",
+   "end": "2020-11-10T15:02Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "rnrhkb8gygl9",
+   "title": "Increased join meeting failures for a subset of customers in Australia",
+   "impact": "major",
+   "start": "2020-11-02T03:03Z",
+   "end": "2020-11-02T05:00Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "fwfp703t1n0c",
+   "title": "A subset of users are unable to download reports and cloud recordings",
+   "impact": "minor",
+   "start": "2020-10-13T20:43Z",
+   "end": "2020-10-13T23:49Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "m8snj595zvr9",
+   "title": "Issue with joining meetings and webinars",
+   "impact": "minor",
+   "start": "2020-10-07T20:33Z",
+   "end": "2020-10-07T21:14Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "4ls6z2r48h78",
+   "title": "Issue with Zoom Phone Service",
+   "impact": "major",
+   "start": "2020-10-05T15:07Z",
+   "end": "2020-10-05T16:49Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "0zmtndzpsl0z",
+   "title": "Issue with Web SDK and Web Client section",
+   "impact": "minor",
+   "start": "2020-10-02T19:33Z",
+   "end": "2020-10-02T21:25Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "hrg3vwnnywmb",
+   "title": "Issue with Split Meetings",
+   "impact": "minor",
+   "start": "2020-09-30T16:20Z",
+   "end": "2020-09-30T20:47Z",
+   "minutes": 267,
+   "approx": false
+  },
+  {
+   "code": "xk1bz73zgbtj",
+   "title": "Issue with Webhook Delays",
+   "impact": "minor",
+   "start": "2020-09-30T14:29Z",
+   "end": "2020-09-30T20:14Z",
+   "minutes": 345,
+   "approx": false
+  },
+  {
+   "code": "rw4jlbd0c8h2",
+   "title": "Issue with Split Meetings",
+   "impact": "minor",
+   "start": "2020-09-29T16:43Z",
+   "end": "2020-09-29T18:17Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "pfp0sbb11jpv",
+   "title": "Intermittent Issues Loading Marketplace",
+   "impact": "minor",
+   "start": "2020-09-04T18:53Z",
+   "end": "2020-09-04T20:17Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "34z21sq0xz5h",
+   "title": "Cloud Recording Processing Delays",
+   "impact": "minor",
+   "start": "2020-09-03T17:21Z",
+   "end": "2020-09-17T16:29Z",
+   "minutes": 20108,
+   "approx": false
+  },
+  {
+   "code": "ctb1557gmsb6",
+   "title": "Facebook and Facebook Workplace live streaming maintenance",
+   "impact": "minor",
+   "start": "2020-09-01T18:12Z",
+   "end": "2020-09-02T04:04Z",
+   "minutes": 592,
+   "approx": false
+  },
+  {
+   "code": "z69923cpwy3q",
+   "title": "Issues displaying meeting information in Dashboard and Reports",
+   "impact": "minor",
+   "start": "2020-09-01T14:54Z",
+   "end": "2020-09-01T15:46Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "v82y0wg5bks1",
+   "title": "Cloud Recording Processing Delays",
+   "impact": "minor",
+   "start": "2020-08-27T19:35Z",
+   "end": "2020-08-30T15:17Z",
+   "minutes": 4062,
+   "approx": false
+  },
+  {
+   "code": "1z2lrf4nrv8p",
+   "title": "Issue with joining meetings and webinars",
+   "impact": "major",
+   "start": "2020-08-24T12:51Z",
+   "end": "2020-08-24T17:10Z",
+   "minutes": 259,
+   "approx": false
+  },
+  {
+   "code": "jm3whj2x9lt5",
+   "title": "Issues joining meetings and webinars with the Zoom Web Client",
+   "impact": "minor",
+   "start": "2020-08-18T19:10Z",
+   "end": "2020-08-19T03:10Z",
+   "minutes": 480,
+   "approx": false
+  },
+  {
+   "code": "shh5q81vmrp9",
+   "title": "Issues making and receiving calls in Zoom Phone",
+   "impact": "critical",
+   "start": "2020-08-17T02:50Z",
+   "end": "2020-08-17T03:47Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "z6ffxnc1c4pn",
+   "title": "Issue with intermittent connection to meetings and webinar",
+   "impact": "minor",
+   "start": "2020-08-13T21:30Z",
+   "end": "2020-08-13T23:31Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "4j2853jbpg63",
+   "title": "Issues with Split Meetings",
+   "impact": "minor",
+   "start": "2020-07-31T18:28Z",
+   "end": "2020-08-04T22:23Z",
+   "minutes": 5995,
+   "approx": false
+  },
+  {
+   "code": "s28wbd2hxc66",
+   "title": "Issue with split meetings",
+   "impact": "minor",
+   "start": "2020-07-28T16:00Z",
+   "end": "2020-07-28T16:21Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "s571dk6fm6wx",
+   "title": "Issue with YouTube Live Streaming",
+   "impact": "minor",
+   "start": "2020-06-15T16:53Z",
+   "end": "2020-06-15T18:24Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "fqfkptw2j7nk",
+   "title": "Issues sending and receiving Zoom Chat Messages",
+   "impact": "major",
+   "start": "2020-06-06T01:44Z",
+   "end": "2020-06-06T02:09Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "dw512bjrv1qz",
+   "title": "PSTN connections dropping",
+   "impact": "major",
+   "start": "2020-06-03T16:45Z",
+   "end": "2020-06-03T23:50Z",
+   "minutes": 425,
+   "approx": false
+  },
+  {
+   "code": "v5y0xlvhg6gl",
+   "title": "Cloud Room Connector certificate verification errors",
+   "impact": "major",
+   "start": "2020-05-26T21:08Z",
+   "end": "2020-05-27T14:21Z",
+   "minutes": 1033,
+   "approx": false
+  },
+  {
+   "code": "hc2dk68vhjyl",
+   "title": "Reports of Issues with Meetings and Webinars",
+   "impact": "minor",
+   "start": "2020-05-17T13:42Z",
+   "end": "2020-05-17T16:15Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "jwc1hmmgm9d6",
+   "title": "Cloud recording and transcription processing delays",
+   "impact": "minor",
+   "start": "2020-05-08T18:56Z",
+   "end": "2020-05-12T17:21Z",
+   "minutes": 5665,
+   "approx": false
+  },
+  {
+   "code": "bnclrx5rx6s1",
+   "title": "Issues displaying meeting information in Dashboard",
+   "impact": "minor",
+   "start": "2020-05-05T16:37Z",
+   "end": "2020-05-31T23:45Z",
+   "minutes": 37868,
+   "approx": false
+  },
+  {
+   "code": "nwh8q2532v9l",
+   "title": "Issue in Japan dial-in numbers",
+   "impact": "minor",
+   "start": "2020-04-23T18:33Z",
+   "end": "2020-04-29T17:32Z",
+   "minutes": 8579,
+   "approx": false
+  },
+  {
+   "code": "pqxx110lsrq5",
+   "title": "Issues making and receiving calls in Zoom Phone (Europe)",
+   "impact": "major",
+   "start": "2020-04-22T15:06Z",
+   "end": "2020-04-22T15:40Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "ljr7b18stc33",
+   "title": "Issues streaming to third-party services",
+   "impact": "major",
+   "start": "2020-04-12T14:18Z",
+   "end": "2020-04-12T19:28Z",
+   "minutes": 310,
+   "approx": false
+  },
+  {
+   "code": "3vpdgl44y2pf",
+   "title": "Issues displaying meeting information in Dashboard",
+   "impact": "minor",
+   "start": "2020-03-27T08:28Z",
+   "end": "2020-03-27T11:05Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "mp2crjxdj9dz",
+   "title": "Issues starting/joining meetings for partial free customers",
+   "impact": "minor",
+   "start": "2020-03-23T10:14Z",
+   "end": "2020-03-23T12:01Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "jb8v8046tl0j",
+   "title": "Issues Live Streaming Zoom Meetings and Webinars to Facebook and YouTube Live",
+   "impact": "minor",
+   "start": "2020-03-22T18:01Z",
+   "end": "2020-03-22T20:26Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "hvg1ynt1h3km",
+   "title": "Issues with Split Meetings",
+   "impact": "minor",
+   "start": "2020-03-19T16:17Z",
+   "end": "2020-03-19T17:32Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "pb24xzqyc1vm",
+   "title": "Issues Sending and Receiving Files in Chat and Meetings",
+   "impact": "minor",
+   "start": "2020-03-18T16:28Z",
+   "end": "2020-03-18T18:59Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "frfmc4wvgg5b",
+   "title": "Issues making and receiving calls in Zoom Phone (US and CAN)",
+   "impact": "major",
+   "start": "2020-03-18T15:09Z",
+   "end": "2020-03-23T15:20Z",
+   "minutes": 7211,
+   "approx": false
+  },
+  {
+   "code": "fx8rk784gdrx",
+   "title": "Issues displaying meeting information in Dashboard and Reports",
+   "impact": "minor",
+   "start": "2020-03-18T06:00Z",
+   "end": "2020-03-19T01:40Z",
+   "minutes": 1180,
+   "approx": false
+  },
+  {
+   "code": "f9st91qfq14c",
+   "title": "Issues making and receiving calls in Zoom Phone (US zones)",
+   "impact": "major",
+   "start": "2020-03-17T15:50Z",
+   "end": "2020-03-17T22:46Z",
+   "minutes": 416,
+   "approx": false
+  },
+  {
+   "code": "zb3j43v65y82",
+   "title": "Issues starting/joining meetings",
+   "impact": "minor",
+   "start": "2020-03-17T09:37Z",
+   "end": "2020-03-17T09:40Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "xgbq4dghxc1h",
+   "title": "Issues starting/joining meetings",
+   "impact": "minor",
+   "start": "2020-03-17T09:34Z",
+   "end": "2020-03-17T09:34Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "nrx07rz3k4tp",
+   "title": "Issue in Australia dial-in number",
+   "impact": "minor",
+   "start": "2020-03-17T04:35Z",
+   "end": "2020-03-20T00:37Z",
+   "minutes": 4082,
+   "approx": false
+  },
+  {
+   "code": "fj5yfbh2vlxn",
+   "title": "Issues making and receiving calls in Zoom Phone",
+   "impact": "major",
+   "start": "2020-03-16T16:16Z",
+   "end": "2020-03-17T03:08Z",
+   "minutes": 652,
+   "approx": false
+  },
+  {
+   "code": "99qchpc90h8w",
+   "title": "Dashboard data delayed",
+   "impact": "minor",
+   "start": "2020-03-16T14:31Z",
+   "end": "2020-03-18T06:47Z",
+   "minutes": 2416,
+   "approx": false
+  },
+  {
+   "code": "199tttd40kt8",
+   "title": "Meeting start and join issues in Europe",
+   "impact": "major",
+   "start": "2020-03-13T10:18Z",
+   "end": "2020-03-13T14:11Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "6dhjq9tvc2sm",
+   "title": "Issue in HK dial-in numbers",
+   "impact": "minor",
+   "start": "2020-03-13T04:32Z",
+   "end": "2020-03-18T23:43Z",
+   "minutes": 8351,
+   "approx": false
+  },
+  {
+   "code": "7mjj90c3yzwf",
+   "title": "Issue in NY dial-in number",
+   "impact": "minor",
+   "start": "2020-03-12T19:36Z",
+   "end": "2020-03-13T16:09Z",
+   "minutes": 1233,
+   "approx": false
+  },
+  {
+   "code": "tm0qc612ktvv",
+   "title": "Live Dashboard data being delayed",
+   "impact": "minor",
+   "start": "2020-03-12T18:17Z",
+   "end": "2020-03-13T04:44Z",
+   "minutes": 627,
+   "approx": false
+  },
+  {
+   "code": "r6btzzh5jhw0",
+   "title": "Issue in Japan dial-in numbers",
+   "impact": "minor",
+   "start": "2020-03-12T00:05Z",
+   "end": "2020-03-20T00:38Z",
+   "minutes": 11553,
+   "approx": false
+  },
+  {
+   "code": "5mgxzzfzxrd3",
+   "title": "Users are unable to log in and access their account",
+   "impact": "minor",
+   "start": "2020-03-05T22:20Z",
+   "end": "2020-03-06T00:34Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "prvwfrstwmt8",
+   "title": "Issue in HK dial-in numbers",
+   "impact": "minor",
+   "start": "2020-02-13T00:44Z",
+   "end": "2020-03-03T10:10Z",
+   "minutes": 27926,
+   "approx": false
+  },
+  {
+   "code": "qq9p9kl71gs1",
+   "title": "Issue with DC in Sao Paulo/Brazil",
+   "impact": "minor",
+   "start": "2020-02-10T11:51Z",
+   "end": "2020-02-10T13:55Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "pfw677k1jh7g",
+   "title": "Zoom Billing Services Unavailable",
+   "impact": "minor",
+   "start": "2019-11-24T05:00Z",
+   "end": "2019-11-24T07:57Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "pjbhk5l1k984",
+   "title": "Issue with Zoom Phone Service (US Only)",
+   "impact": "major",
+   "start": "2019-10-31T21:24Z",
+   "end": "2019-10-31T21:25Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "n7hw1jp9tll8",
+   "title": "Issues starting meetings and webinars",
+   "impact": "major",
+   "start": "2019-10-04T20:01Z",
+   "end": "2019-10-04T20:47Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "xbmxyfpnv4jq",
+   "title": "Issues starting/joining meetings and visiting the Zoom website in China",
+   "impact": "minor",
+   "start": "2019-09-09T01:52Z",
+   "end": "2019-11-17T22:23Z",
+   "minutes": 100591,
+   "approx": false
+  },
+  {
+   "code": "6ll488fjs2rm",
+   "title": "Meeting start and join issues in Canada",
+   "impact": "minor",
+   "start": "2019-07-04T15:06Z",
+   "end": "2019-07-04T16:13Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "v4knpxvwwllk",
+   "title": "Issues starting/joining meetings and visiting the Zoom website",
+   "impact": "minor",
+   "start": "2019-06-24T18:05Z",
+   "end": "2019-06-24T18:48Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "ljw9nb3cdqy3",
+   "title": "Issues with Zoom Telephone Services",
+   "impact": "major",
+   "start": "2019-06-04T19:52Z",
+   "end": "2019-06-04T21:59Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "y20c95kb86hy",
+   "title": "Issues with Zoom Phone service for all IPV6 clients",
+   "impact": "major",
+   "start": "2019-06-03T17:35Z",
+   "end": "2019-06-04T00:10Z",
+   "minutes": 395,
+   "approx": false
+  },
+  {
+   "code": "hymvkx2gss7n",
+   "title": "Issues with Zoom Phone service",
+   "impact": "major",
+   "start": "2019-04-26T19:05Z",
+   "end": "2019-04-26T21:00Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "1czm248b9vmt",
+   "title": "Issues with Zoom Phone service",
+   "impact": "major",
+   "start": "2019-04-12T15:59Z",
+   "end": "2019-04-12T18:35Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "2hj704g294d2",
+   "title": "Inconsistent Chat Behavior for a Subset of Free Users on Zoom Basic Plan",
+   "impact": "minor",
+   "start": "2019-02-10T15:22Z",
+   "end": "2019-02-11T10:19Z",
+   "minutes": 1137,
+   "approx": false
+  },
+  {
+   "code": "xxt1pzd9f1tm",
+   "title": "Unable to start and join a subset of Zoom Meetings",
+   "impact": "minor",
+   "start": "2019-02-05T16:02Z",
+   "end": "2019-02-05T17:39Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "7mcj28xfdhh1",
+   "title": "Significant Meeting Platform Outage",
+   "impact": "critical",
+   "start": "2019-01-09T17:19Z",
+   "end": "2019-01-09T19:30Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "0vktt7r8qm2t",
+   "title": "Intermittent call quality issues on US toll and toll free numbers",
+   "impact": "minor",
+   "start": "2018-09-17T20:55Z",
+   "end": "2018-09-19T20:50Z",
+   "minutes": 2875,
+   "approx": false
+  },
+  {
+   "code": "gtg2crgxgm1z",
+   "title": "Intermittent issues joining meetings through Call Out & PSTN",
+   "impact": "minor",
+   "start": "2018-09-10T15:49Z",
+   "end": "2018-09-10T17:54Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "d4x7wb5gw1hk",
+   "title": "Group Messaging Service Intermittent",
+   "impact": "minor",
+   "start": "2018-08-27T18:58Z",
+   "end": "2018-08-28T15:03Z",
+   "minutes": 1205,
+   "approx": false
+  },
+  {
+   "code": "br2nhnddl68j",
+   "title": "Intermittent issues joining meetings through PSTN",
+   "impact": "minor",
+   "start": "2018-03-19T13:25Z",
+   "end": "2018-03-19T15:11Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "m88r3214blrg",
+   "title": "Issues calling in to the UAE Toll Free number",
+   "impact": "minor",
+   "start": "2018-03-07T16:22Z",
+   "end": "2018-03-12T22:37Z",
+   "minutes": 7575,
+   "approx": false
+  },
+  {
+   "code": "t6ysc9vg2j4h",
+   "title": "Issues calling in to the +1 855 7XX XXXX Canada Tollfree Number.",
+   "impact": "minor",
+   "start": "2017-10-12T14:55Z",
+   "end": "2017-10-12T16:25Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "b35c799hrmy7",
+   "title": "Users having issues calling in to the US Toll and Toll-Free numbers",
+   "impact": "minor",
+   "start": "2017-09-13T18:15Z",
+   "end": "2017-09-13T21:56Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "t9jqtdl0bb1c",
+   "title": "AT&T users having issues calling in to the +1 408 638 0968 and +1 646 558 8656 US Toll",
+   "impact": "minor",
+   "start": "2017-07-17T16:32Z",
+   "end": "2017-07-24T23:21Z",
+   "minutes": 10489,
+   "approx": false
+  },
+  {
+   "code": "5nl5p2676zng",
+   "title": "Issues Dialing Into US Toll-Free Phone Numbers",
+   "impact": "minor",
+   "start": "2017-05-12T18:17Z",
+   "end": "2017-05-13T01:01Z",
+   "minutes": 404,
+   "approx": false
+  },
+  {
+   "code": "6dj9khxlyq24",
+   "title": "Issues with Zoom Services",
+   "impact": "minor",
+   "start": "2017-02-28T18:12Z",
+   "end": "2017-02-28T23:09Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "7703stwk0c76",
+   "title": "Customers experiencing issues logging in, joining, and starting meetings",
+   "impact": "minor",
+   "start": "2016-11-17T21:01Z",
+   "end": "2016-11-17T23:11Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "2jtzwl9jl3tl",
+   "title": "Reports of files and images not being sent or received through IM",
+   "impact": "minor",
+   "start": "2016-07-26T18:43Z",
+   "end": "2016-07-26T19:24Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "fv03wqgjjw3f",
+   "title": "Difficulties joining Meetings and Webinars",
+   "impact": "minor",
+   "start": "2016-07-07T18:07Z",
+   "end": "2016-07-07T19:43Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "8ghx094cqmc3",
+   "title": "Automated Client Install Intermittent",
+   "impact": "minor",
+   "start": "2016-05-18T14:54Z",
+   "end": "2016-05-18T20:18Z",
+   "minutes": 324,
+   "approx": false
+  },
+  {
+   "code": "4sjnmzycp50b",
+   "title": "Difficulties joining Meetings and Webinars",
+   "impact": "minor",
+   "start": "2016-03-29T19:45Z",
+   "end": "2016-03-29T21:15Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "b3bwl63n024j",
+   "title": "Group Messaging Service Intermittent",
+   "impact": "major",
+   "start": "2016-02-23T16:06Z",
+   "end": "2016-02-24T00:08Z",
+   "minutes": 482,
+   "approx": false
+  },
+  {
+   "code": "qwy02wwxtj2p",
+   "title": "Group Messaging Service Intermittent",
+   "impact": "major",
+   "start": "2016-02-23T14:07Z",
+   "end": "2016-02-23T15:27Z",
+   "minutes": 80,
+   "approx": false
+  }
+ ]
+}

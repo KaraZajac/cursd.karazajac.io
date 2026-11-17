@@ -1,0 +1,66 @@
+---
+// Every catalogued outage since 2016, one lane per sector, sized and shaded by severity.
+// Hover shows the outage; the catalog table on /outages/ is the accessible twin.
+import { toDay, START } from '../lib/analysis.js';
+import { fmtDate, fmtDuration, SEVERITY } from '../lib/format.js';
+
+interface Props { events: any[]; sectors: any[]; asOf: string; W: number; label: string }
+const { events, sectors, asOf, W, label } = Astro.props;
+const lane = 36;
+const w = 1000;
+const m = { l: 150, r: 14, t: 8, b: 26 };
+const h = m.t + m.b + lane * sectors.length;
+const d0 = toDay(START), d1 = toDay(asOf);
+const x = (iso: string) => m.l + ((toDay(iso) - d0) / (d1 - d0)) * (w - m.l - m.r);
+const R = { 2: 2.6, 3: 3.6, 4: 5, 5: 7 };
+const years: number[] = [];
+for (let yr = 2017; yr <= Number(asOf.slice(0, 4)); yr++) years.push(yr);
+const laneOf = Object.fromEntries(sectors.map((s, i) => [s.id, i]));
+// Draw small first so big dots sit on top.
+const dots = events
+  .filter((e) => e.date >= START && e.date <= asOf && laneOf[e.sector] != null)
+  .sort((a, b) => a.severity - b.severity || (a.date < b.date ? -1 : 1))
+  .map((e) => ({
+    e,
+    cx: +x(e.date).toFixed(1),
+    cy: m.t + lane * laneOf[e.sector] + lane / 2,
+    r: R[e.severity] ?? 3,
+    tip: JSON.stringify({
+      v: e.title,
+      t: `${fmtDate(e.date)} · ${SEVERITY[e.severity].label} (${e.severity})`,
+      s: [[e.orgs.slice(0, 3).join(', '), e.duration_h != null ? fmtDuration(e.duration_h) : ''].filter(Boolean).join(' · ')],
+    }),
+  }));
+const nowX = m.l + ((d1 - W + 1 - d0) / (d1 - d0)) * (w - m.l - m.r);
+---
+<figure class="chart">
+  <div class="scroll-x">
+    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label} style="min-width:760px">
+      <rect class="now-window" x={nowX} y={m.t} width={Math.max(3, w - m.r - nowX)} height={lane * sectors.length} />
+      <g class="grid">
+        {years.map((yr) => <line x1={x(`${yr}-01-01`)} x2={x(`${yr}-01-01`)} y1={m.t} y2={h - m.b} />)}
+        {sectors.map((_, i) => i > 0 && <line x1={m.l} x2={w - m.r} y1={m.t + lane * i + 0.5} y2={m.t + lane * i + 0.5} />)}
+      </g>
+      <g aria-hidden="true">
+        {sectors.map((s, i) => <text class="lane-label" x={m.l - 10} y={m.t + lane * i + lane / 2 + 4} text-anchor="end">{s.short}</text>)}
+        {years.map((yr) => <text x={x(`${yr}-01-01`)} y={h - 8} text-anchor="middle">{yr}</text>)}
+      </g>
+      <line class="baseline" x1={m.l} x2={w - m.r} y1={h - m.b + 0.5} y2={h - m.b + 0.5} />
+      {dots.map((d) => (
+        <g>
+          <circle class="hit" cx={d.cx} cy={d.cy} r={Math.max(9, d.r + 4)} data-tip={d.tip} />
+          <circle class={`dot s${d.e.severity}`} cx={d.cx} cy={d.cy} r={d.r} style="pointer-events:none" />
+        </g>
+      ))}
+    </svg>
+  </div>
+  <figcaption class="chart-foot">
+    <span class="legend">
+      {[5, 4, 3, 2].map((s) => (
+        <span class="key"><span class="dt" style={`width:${R[s] * 2}px;height:${R[s] * 2}px;background:var(--sev${s})`}></span>{SEVERITY[s].label} ({s})</span>
+      ))}
+      <span class="key"><span class="sw" style="background:var(--window)"></span>The last {W} days</span>
+    </span>
+    <a href="/outages/">Every outage as a table</a>
+  </figcaption>
+</figure>

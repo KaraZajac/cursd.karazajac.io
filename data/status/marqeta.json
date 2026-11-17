@@ -1,0 +1,1436 @@
+{
+ "id": "marqeta",
+ "name": "Marqeta",
+ "page_name": "Marqeta",
+ "host": "status.marqeta.com",
+ "sector": "finance",
+ "page_created": "2021-09-29",
+ "since": "2021-09-29",
+ "first_incident": "2023-04-11",
+ "collected": "2026-11-17T18:52:04Z",
+ "pages_read": 22,
+ "incidents": [
+  {
+   "code": "cfk6nb8vmdty",
+   "title": "Stand in authorization increase",
+   "impact": "minor",
+   "start": "2026-11-16T09:17Z",
+   "end": "2026-11-16T16:17Z",
+   "minutes": 420,
+   "approx": false
+  },
+  {
+   "code": "4z2wdwlk1flm",
+   "title": "Delayed clearing webhooks files from Visa",
+   "impact": "minor",
+   "start": "2026-11-10T13:42Z",
+   "end": "2026-11-10T15:48Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "5v8ctv44l260",
+   "title": "DataVisor Portal Access Issue",
+   "impact": "minor",
+   "start": "2026-10-29T20:58Z",
+   "end": "2026-10-29T22:43Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "dz4p7gjw70ly",
+   "title": "Widgets are Degraded",
+   "impact": "minor",
+   "start": "2026-10-26T21:39Z",
+   "end": "2026-10-26T23:39Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "qdqxcsthhxyj",
+   "title": "Visa Disputes Service Disruption",
+   "impact": "major",
+   "start": "2026-10-24T16:01Z",
+   "end": "2026-10-24T18:35Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "d0nr3dx8hd3y",
+   "title": "3DS Authentication Failure",
+   "impact": "major",
+   "start": "2026-10-14T09:20Z",
+   "end": "2026-10-14T10:24Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "ng1gw86ytxv3",
+   "title": "Visa Outbound API Degraded",
+   "impact": "minor",
+   "start": "2026-10-13T09:01Z",
+   "end": "2026-10-13T10:19Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "3hc0xk2zpfsd",
+   "title": "STIPs On All Card Networks",
+   "impact": "minor",
+   "start": "2026-10-09T22:43Z",
+   "end": "2026-10-10T00:49Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "6zmqhpbq982r",
+   "title": "API Timeouts on Card Issuance and Spend Control",
+   "impact": "minor",
+   "start": "2026-10-08T13:45Z",
+   "end": "2026-10-08T22:55Z",
+   "minutes": 550,
+   "approx": false
+  },
+  {
+   "code": "1j4t2y4hjh08",
+   "title": "Marqeta Dashboard Dispute Detail Page Outage",
+   "impact": "minor",
+   "start": "2026-10-07T14:08Z",
+   "end": "2026-10-07T17:54Z",
+   "minutes": 226,
+   "approx": false
+  },
+  {
+   "code": "chpkgqbh5b57",
+   "title": "STIPs and transaction declines",
+   "impact": "minor",
+   "start": "2026-09-27T01:43Z",
+   "end": "2026-09-28T14:47Z",
+   "minutes": 2224,
+   "approx": false
+  },
+  {
+   "code": "vfth6ltfv7pr",
+   "title": "STIPs on Visa",
+   "impact": "major",
+   "start": "2026-09-25T18:37Z",
+   "end": "2026-09-25T20:55Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "fk096sthcgz8",
+   "title": "STIPs on Mastercard",
+   "impact": "major",
+   "start": "2026-09-24T20:56Z",
+   "end": "2026-09-26T01:28Z",
+   "minutes": 1712,
+   "approx": false
+  },
+  {
+   "code": "8pm8m78rg844",
+   "title": "Visa Duplicate Clearing Files",
+   "impact": "minor",
+   "start": "2026-09-21T12:57Z",
+   "end": "2026-09-22T21:25Z",
+   "minutes": 1948,
+   "approx": false
+  },
+  {
+   "code": "2jfgkpqp6cn9",
+   "title": "Google Pay Outage",
+   "impact": "major",
+   "start": "2026-09-16T16:06Z",
+   "end": "2026-09-16T16:43Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "2zqqpvcwv87t",
+   "title": "STIPs on Pulse Network",
+   "impact": "minor",
+   "start": "2026-09-12T21:12Z",
+   "end": "2026-09-14T21:25Z",
+   "minutes": 2893,
+   "approx": false
+  },
+  {
+   "code": "smr619348s08",
+   "title": "Integration Service Degradation on Master Card",
+   "impact": "major",
+   "start": "2026-09-03T14:33Z",
+   "end": "2026-09-03T21:57Z",
+   "minutes": 444,
+   "approx": false
+  },
+  {
+   "code": "bc968jktlzm9",
+   "title": "Visa Clearing File Processing Delay",
+   "impact": "minor",
+   "start": "2026-08-28T06:51Z",
+   "end": "2026-08-28T08:07Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "9ydl986k9pnx",
+   "title": "STIPs on the Visa Network",
+   "impact": "minor",
+   "start": "2026-08-26T17:53Z",
+   "end": "2026-08-26T18:48Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "zkk9tzdt6x58",
+   "title": "Issue affecting a subset of credit accounts",
+   "impact": "minor",
+   "start": "2026-08-20T22:53Z",
+   "end": "2026-08-21T15:05Z",
+   "minutes": 972,
+   "approx": false
+  },
+  {
+   "code": "mrwdgd9k09k2",
+   "title": "Intermittent STIPs on the Mastercard network",
+   "impact": "minor",
+   "start": "2026-08-18T19:51Z",
+   "end": "2026-08-18T21:46Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "tllg34fbncss",
+   "title": "STIPs across all networks",
+   "impact": "minor",
+   "start": "2026-08-17T15:20Z",
+   "end": "2026-08-17T17:51Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "b07mh1141s86",
+   "title": "Intermittent Service disruptions affecting Visa \"Click to Pay\" API endpoints.",
+   "impact": "minor",
+   "start": "2026-08-13T18:07Z",
+   "end": "2026-08-14T13:18Z",
+   "minutes": 1151,
+   "approx": false
+  },
+  {
+   "code": "4cgd8z665n11",
+   "title": "MQD and Diva Access issue",
+   "impact": "critical",
+   "start": "2026-07-31T17:19Z",
+   "end": "2026-07-31T18:38Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "p0kgsss3ydcj",
+   "title": "Mastercard Digital Wallet Token Outage",
+   "impact": "major",
+   "start": "2026-07-29T12:26Z",
+   "end": "2026-07-29T14:24Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "wnbjp83s455s",
+   "title": "Core API Degraded Traffic",
+   "impact": "major",
+   "start": "2026-07-21T19:41Z",
+   "end": "2026-07-21T22:56Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "bxdp02bjpcpk",
+   "title": "API Endpoint intermittent Connectivity Issues",
+   "impact": "major",
+   "start": "2026-07-21T13:31Z",
+   "end": "2026-07-21T23:07Z",
+   "minutes": 576,
+   "approx": false
+  },
+  {
+   "code": "lsl4ytfpvbsw",
+   "title": "STIPs On Multiple Card Networks",
+   "impact": "minor",
+   "start": "2026-07-20T20:13Z",
+   "end": "2026-07-24T19:34Z",
+   "minutes": 5721,
+   "approx": false
+  },
+  {
+   "code": "8x5mstvhtd59",
+   "title": "Degraded traffic on Mastercard 3DS",
+   "impact": "major",
+   "start": "2026-07-15T20:18Z",
+   "end": "2026-07-17T17:30Z",
+   "minutes": 2712,
+   "approx": false
+  },
+  {
+   "code": "hs4spwsmmf00",
+   "title": "Mastercard 3DS Degraded Traffic",
+   "impact": "critical",
+   "start": "2026-07-15T07:57Z",
+   "end": "2026-07-15T16:28Z",
+   "minutes": 511,
+   "approx": false
+  },
+  {
+   "code": "354wm1fcmjcz",
+   "title": "STIPs on Multiple Card Networks",
+   "impact": "minor",
+   "start": "2026-07-14T20:59Z",
+   "end": "2026-07-15T00:33Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "kczr7cfn98m6",
+   "title": "Visa Settlement Delay",
+   "impact": "minor",
+   "start": "2026-07-09T21:31Z",
+   "end": "2026-07-13T14:52Z",
+   "minutes": 5361,
+   "approx": false
+  },
+  {
+   "code": "2jwj5tt5zvrl",
+   "title": "Misattributed SMS Verification Messages for Australian Cardholders",
+   "impact": "minor",
+   "start": "2026-07-02T05:11Z",
+   "end": "2026-07-03T01:39Z",
+   "minutes": 1228,
+   "approx": false
+  },
+  {
+   "code": "gwlf9f8d7dzk",
+   "title": "Apple Pay Provisioning Stability",
+   "impact": "minor",
+   "start": "2026-06-30T01:45Z",
+   "end": "2026-06-30T17:31Z",
+   "minutes": 946,
+   "approx": false
+  },
+  {
+   "code": "9mqtlwnbk7gf",
+   "title": "Apple Pay Push Provisioning Drops",
+   "impact": "major",
+   "start": "2026-06-29T21:30Z",
+   "end": "2026-06-29T23:07Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "vnckgv9wcng0",
+   "title": "Delay in Receiving Visa Clearing Files",
+   "impact": "minor",
+   "start": "2026-06-29T13:12Z",
+   "end": "2026-06-29T18:21Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "4ft7x3drhxst",
+   "title": "Marqeta Dashboard Outage and Delayed Clearing",
+   "impact": "critical",
+   "start": "2026-06-22T00:32Z",
+   "end": "2026-06-22T08:57Z",
+   "minutes": 505,
+   "approx": false
+  },
+  {
+   "code": "1j5gvlz70534",
+   "title": "API Response Degraded in Sandbox",
+   "impact": "minor",
+   "start": "2026-06-16T17:54Z",
+   "end": "2026-06-17T12:07Z",
+   "minutes": 1093,
+   "approx": false
+  },
+  {
+   "code": "ccr4hxxn7wbp",
+   "title": "Visa SMS File Delay",
+   "impact": "minor",
+   "start": "2026-06-15T15:23Z",
+   "end": "2026-06-15T16:21Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "c4n1nmf6q1wn",
+   "title": "Mastercard Tokenization Disruption",
+   "impact": "minor",
+   "start": "2026-06-13T12:15Z",
+   "end": "2026-06-13T12:15Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "5zjfwb065hq8",
+   "title": "Visa SMS File Delay",
+   "impact": "minor",
+   "start": "2026-06-05T16:34Z",
+   "end": "2026-06-06T02:22Z",
+   "minutes": 588,
+   "approx": false
+  },
+  {
+   "code": "scl37sv834st",
+   "title": "STIPs on Multiple Card Networks",
+   "impact": "minor",
+   "start": "2026-06-03T15:49Z",
+   "end": "2026-06-11T16:48Z",
+   "minutes": 11579,
+   "approx": false
+  },
+  {
+   "code": "jhcwd798m092",
+   "title": "Intermittent Apple Pay Errors",
+   "impact": "minor",
+   "start": "2026-06-01T19:30Z",
+   "end": "2026-06-02T01:49Z",
+   "minutes": 379,
+   "approx": false
+  },
+  {
+   "code": "qwl5lz882tzb",
+   "title": "Elevated STIPs on the Pulse Network",
+   "impact": "minor",
+   "start": "2026-05-12T07:48Z",
+   "end": "2026-05-13T03:10Z",
+   "minutes": 1162,
+   "approx": false
+  },
+  {
+   "code": "mg64kbpvlv25",
+   "title": "AWS Outage Impacting Marqeta Services",
+   "impact": "critical",
+   "start": "2026-05-08T00:46Z",
+   "end": "2026-05-11T22:57Z",
+   "minutes": 5651,
+   "approx": false
+  },
+  {
+   "code": "5k7f68vck5wm",
+   "title": "Delay in Diva reports and MQD endpoints",
+   "impact": "major",
+   "start": "2026-05-05T12:29Z",
+   "end": "2026-05-08T00:40Z",
+   "minutes": 3611,
+   "approx": false
+  },
+  {
+   "code": "zs15s8q0tz1b",
+   "title": "3DS Service Degradation",
+   "impact": "minor",
+   "start": "2026-04-29T17:04Z",
+   "end": "2026-04-30T17:34Z",
+   "minutes": 1470,
+   "approx": false
+  },
+  {
+   "code": "3tl9ccv8by8j",
+   "title": "Increase Rate Of Magstripe Declines",
+   "impact": "minor",
+   "start": "2026-04-03T19:44Z",
+   "end": "2026-04-04T04:15Z",
+   "minutes": 511,
+   "approx": false
+  },
+  {
+   "code": "98ggbtsrcj60",
+   "title": "Intermittent STIPs across multiple networks",
+   "impact": "minor",
+   "start": "2026-04-02T20:31Z",
+   "end": "2026-04-06T18:32Z",
+   "minutes": 5641,
+   "approx": false
+  },
+  {
+   "code": "5rqvsscp9zz3",
+   "title": "Delay in bank file delivery",
+   "impact": "minor",
+   "start": "2026-03-17T16:09Z",
+   "end": "2026-03-17T19:27Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "86n5ty2d9c6k",
+   "title": "FEDACH Processing Delay",
+   "impact": "minor",
+   "start": "2026-03-03T16:16Z",
+   "end": "2026-03-04T17:05Z",
+   "minutes": 1489,
+   "approx": false
+  },
+  {
+   "code": "0mpqydbwl0kp",
+   "title": "Sandbox simulations/cardtransactions/ endpoint is reporting 503",
+   "impact": "minor",
+   "start": "2026-02-11T09:51Z",
+   "end": "2026-02-11T14:21Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "3zrfhrx31xlx",
+   "title": "STIPs across all networks",
+   "impact": "minor",
+   "start": "2026-02-02T19:01Z",
+   "end": "2026-02-02T19:30Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "8298d8cgy8bx",
+   "title": "Tokenmanager EU is Down",
+   "impact": "major",
+   "start": "2026-01-27T17:51Z",
+   "end": "2026-01-27T18:06Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "jp96w1dh9d33",
+   "title": "Clearing files are delayed",
+   "impact": "minor",
+   "start": "2026-01-24T07:12Z",
+   "end": "2026-01-24T15:20Z",
+   "minutes": 488,
+   "approx": false
+  },
+  {
+   "code": "85knq78pb4gc",
+   "title": "Service Impact To Multiple Services",
+   "impact": "critical",
+   "start": "2026-01-22T17:56Z",
+   "end": "2026-01-22T23:12Z",
+   "minutes": 316,
+   "approx": false
+  },
+  {
+   "code": "g3qmmkvy9f42",
+   "title": "3DS authentications impacted, 19th January",
+   "impact": "minor",
+   "start": "2026-01-19T12:50Z",
+   "end": "2026-01-19T17:59Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "zpqysvjw7klv",
+   "title": "Delayed Visa Clearings January 6th",
+   "impact": "minor",
+   "start": "2026-01-06T10:46Z",
+   "end": "2026-01-07T10:01Z",
+   "minutes": 1395,
+   "approx": false
+  },
+  {
+   "code": "z4myhwvg0cdp",
+   "title": "Clearings on Visa and Mastercard Delayed, 16 December",
+   "impact": "major",
+   "start": "2025-12-16T10:51Z",
+   "end": "2025-12-19T00:51Z",
+   "minutes": 3720,
+   "approx": false
+  },
+  {
+   "code": "8y52q9xy2s2v",
+   "title": "Impact on Risk & Disputes services",
+   "impact": "critical",
+   "start": "2025-11-13T19:55Z",
+   "end": "2025-11-14T01:16Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "nrtwx9mxc4x2",
+   "title": "Marqeta customers might observe a delay in settlement and clearing processes in Visa Network",
+   "impact": "minor",
+   "start": "2025-11-12T15:35Z",
+   "end": "2025-11-14T16:13Z",
+   "minutes": 2918,
+   "approx": false
+  },
+  {
+   "code": "pk80jcvg53ln",
+   "title": "Delay in Delivering VISA Detail and SMS Files",
+   "impact": "minor",
+   "start": "2025-11-07T22:59Z",
+   "end": "2025-11-08T00:32Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "g8b5tv69yck6",
+   "title": "Marqeta Dashboard Report Customization Partial Outage",
+   "impact": "minor",
+   "start": "2025-10-28T16:16Z",
+   "end": "2025-10-28T19:31Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "7yfmkrsyzvz6",
+   "title": "Incomplete MQD/DIVA API and Bank Files Data",
+   "impact": "minor",
+   "start": "2025-10-21T12:40Z",
+   "end": "2025-10-22T13:58Z",
+   "minutes": 1518,
+   "approx": false
+  },
+  {
+   "code": "4l7mst42t043",
+   "title": "STIPs on the Visa Network",
+   "impact": "minor",
+   "start": "2025-10-20T14:12Z",
+   "end": "2025-10-30T19:40Z",
+   "minutes": 14728,
+   "approx": false
+  },
+  {
+   "code": "7sv5wm2v2865",
+   "title": "AWS us-east-1 outage",
+   "impact": "major",
+   "start": "2025-10-20T08:02Z",
+   "end": "2025-10-21T11:13Z",
+   "minutes": 1631,
+   "approx": false
+  },
+  {
+   "code": "l8q4mvr6649g",
+   "title": "Missing Data due to Replication Lag",
+   "impact": "minor",
+   "start": "2025-10-16T19:16Z",
+   "end": "2025-10-17T21:03Z",
+   "minutes": 1547,
+   "approx": false
+  },
+  {
+   "code": "bnw2lbmxlg1y",
+   "title": "Data Replication Lag in Snowflake",
+   "impact": "minor",
+   "start": "2025-10-15T14:43Z",
+   "end": "2025-10-16T00:05Z",
+   "minutes": 562,
+   "approx": false
+  },
+  {
+   "code": "k0nb6jwn8t7f",
+   "title": "Intermittent STIPs on the Visa network",
+   "impact": "major",
+   "start": "2025-10-06T04:50Z",
+   "end": "2025-10-06T14:59Z",
+   "minutes": 609,
+   "approx": false
+  },
+  {
+   "code": "28cytmzq57lg",
+   "title": "Mastercard network experiencing challenges resulting in intermittent STIPs",
+   "impact": "minor",
+   "start": "2025-10-05T05:08Z",
+   "end": "2025-10-05T13:37Z",
+   "minutes": 509,
+   "approx": false
+  },
+  {
+   "code": "y55ykdkmrfzk",
+   "title": "Credit System of Record Production Ping Returned a 503",
+   "impact": "major",
+   "start": "2025-08-29T14:33Z",
+   "end": "2025-08-29T14:33Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "m1zgjgxr0p3r",
+   "title": "Marqeta customers experienced brief issue causing STIPs increase on Visa & Pulse Network",
+   "impact": "minor",
+   "start": "2025-08-25T22:54Z",
+   "end": "2025-08-27T23:28Z",
+   "minutes": 2914,
+   "approx": false
+  },
+  {
+   "code": "vv2wdxhs54pc",
+   "title": "Declined transactions history issue",
+   "impact": "minor",
+   "start": "2025-08-25T18:25Z",
+   "end": "2025-09-07T13:30Z",
+   "minutes": 18425,
+   "approx": false
+  },
+  {
+   "code": "83fvr6qftydx",
+   "title": "Some customers may experienced failures reaching APIs",
+   "impact": "minor",
+   "start": "2025-08-15T15:12Z",
+   "end": "2025-08-15T16:37Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "qj4w658d0gxq",
+   "title": "Marqeta customers experienced STIPs on all card Networks",
+   "impact": "major",
+   "start": "2025-08-11T16:40Z",
+   "end": "2025-08-11T22:58Z",
+   "minutes": 378,
+   "approx": false
+  },
+  {
+   "code": "7pn7n3j35htm",
+   "title": "Possible Visa Outage Affecting Digital Wallet Tokens",
+   "impact": "critical",
+   "start": "2025-08-07T20:21Z",
+   "end": "2025-08-08T00:13Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "qh6n63jv7xtt",
+   "title": "Increase in Digital Wallet Tokens Not Found Errors",
+   "impact": "minor",
+   "start": "2025-07-28T22:52Z",
+   "end": "2025-07-30T16:03Z",
+   "minutes": 2471,
+   "approx": false
+  },
+  {
+   "code": "d4103hflvl62",
+   "title": "STIPs for customer on the Visa and Pulse networks",
+   "impact": "major",
+   "start": "2025-07-17T01:46Z",
+   "end": "2025-07-17T17:53Z",
+   "minutes": 967,
+   "approx": false
+  },
+  {
+   "code": "fl9wgzc4ylw8",
+   "title": "Marqeta Dashboard Experiencing Degraded Performance",
+   "impact": "major",
+   "start": "2025-07-14T15:33Z",
+   "end": "2025-07-14T17:10Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "zl7wzgsk1gqm",
+   "title": "Widgets related services are impaired",
+   "impact": "minor",
+   "start": "2025-06-19T01:46Z",
+   "end": "2025-06-19T12:04Z",
+   "minutes": 618,
+   "approx": false
+  },
+  {
+   "code": "4tnbgg0k6w9x",
+   "title": "3DS challenges are impaired",
+   "impact": "major",
+   "start": "2025-06-06T01:41Z",
+   "end": "2025-06-06T02:40Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "vfk60sqjjw6y",
+   "title": "Real Time Decisioning service is impaired",
+   "impact": "critical",
+   "start": "2025-06-05T11:14Z",
+   "end": "2025-06-06T14:18Z",
+   "minutes": 1624,
+   "approx": false
+  },
+  {
+   "code": "185hr38xm0x5",
+   "title": "DV Timeout Errors",
+   "impact": "minor",
+   "start": "2025-06-04T16:00Z",
+   "end": "2025-06-04T16:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "rbm63z4vvx6f",
+   "title": "Drop in Traffic for Apple Pay Token Provisioning",
+   "impact": "minor",
+   "start": "2025-05-16T16:26Z",
+   "end": "2025-05-16T18:04Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "yt588nhsshy0",
+   "title": "Delayed clearing file from Visa in Europe, delayed clearing webhooks.",
+   "impact": "minor",
+   "start": "2025-05-13T10:32Z",
+   "end": "2025-05-13T12:52Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "6pg49qbrqp9q",
+   "title": "Private Sandbox APIs Returning 500 Status",
+   "impact": "major",
+   "start": "2025-05-06T19:31Z",
+   "end": "2025-05-06T20:26Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "svmrykbghx9b",
+   "title": "Pulse Outage Affecting Transaction Processing",
+   "impact": "major",
+   "start": "2025-04-30T23:55Z",
+   "end": "2025-05-01T00:27Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "8d079v20qf9s",
+   "title": "Sandbox API Failures for Cards",
+   "impact": "major",
+   "start": "2025-04-24T21:20Z",
+   "end": "2025-04-24T22:45Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "3grvw92fmfw8",
+   "title": "Tokenization Requests on the Mastercard Network are failing.",
+   "impact": "critical",
+   "start": "2025-04-24T11:22Z",
+   "end": "2025-04-24T17:41Z",
+   "minutes": 379,
+   "approx": false
+  },
+  {
+   "code": "vk2fbvd454q8",
+   "title": "Mastercard Programs Experiencing Degraded Performance",
+   "impact": "minor",
+   "start": "2025-04-10T21:56Z",
+   "end": "2025-04-10T22:18Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "kt7h5szyd5hg",
+   "title": "IVR System Impaired",
+   "impact": "major",
+   "start": "2025-03-31T16:16Z",
+   "end": "2025-04-01T12:53Z",
+   "minutes": 1237,
+   "approx": false
+  },
+  {
+   "code": "nx170yjn6npy",
+   "title": "IVR System Impaired",
+   "impact": "minor",
+   "start": "2025-03-20T23:01Z",
+   "end": "2025-03-20T23:24Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "m2t3gm29r44x",
+   "title": "Reporting API Experiencing Degraded Performance",
+   "impact": "major",
+   "start": "2025-03-19T17:14Z",
+   "end": "2025-03-21T12:39Z",
+   "minutes": 2605,
+   "approx": false
+  },
+  {
+   "code": "gk88r3t88nrz",
+   "title": "Some Bank Files Are Delayed",
+   "impact": "minor",
+   "start": "2025-03-14T13:21Z",
+   "end": "2025-03-16T00:08Z",
+   "minutes": 2087,
+   "approx": false
+  },
+  {
+   "code": "d9yzltf4wbp0",
+   "title": "Marqeta Real Time Decisioning service is impaired",
+   "impact": "major",
+   "start": "2025-03-14T00:35Z",
+   "end": "2025-03-14T03:43Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "3wyxph96nljd",
+   "title": "Intermittent STIPs on all card networks",
+   "impact": "minor",
+   "start": "2025-03-12T18:51Z",
+   "end": "2025-03-12T20:23Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "btwlzk4b8j02",
+   "title": "Mastercard network experiencing challenges",
+   "impact": "major",
+   "start": "2025-03-09T07:23Z",
+   "end": "2025-03-10T04:17Z",
+   "minutes": 1254,
+   "approx": false
+  },
+  {
+   "code": "9ds5r4f9mrqm",
+   "title": "Private Sandbox Experiencing Timeouts",
+   "impact": "minor",
+   "start": "2025-02-05T18:21Z",
+   "end": "2025-02-05T23:27Z",
+   "minutes": 306,
+   "approx": false
+  },
+  {
+   "code": "z9351c648023",
+   "title": "3DS VISA authentication issues",
+   "impact": "major",
+   "start": "2025-01-24T15:12Z",
+   "end": "2025-01-24T18:09Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "x6r9v7xlbyrc",
+   "title": "Some OTP is failing to send in US",
+   "impact": "major",
+   "start": "2025-01-21T19:47Z",
+   "end": "2025-01-21T20:12Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "t4rhgcyh5hz0",
+   "title": "Bankfiles are not sent to the customers",
+   "impact": "critical",
+   "start": "2025-01-16T16:52Z",
+   "end": "2025-01-17T00:21Z",
+   "minutes": 449,
+   "approx": false
+  },
+  {
+   "code": "l2y9ktv6jn37",
+   "title": "EU based customers may experience failures reaching APIs",
+   "impact": "critical",
+   "start": "2025-01-15T19:50Z",
+   "end": "2025-01-15T22:08Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "jvsy28tbjfl3",
+   "title": "STIPs on the Mastercard network",
+   "impact": "minor",
+   "start": "2024-12-24T18:01Z",
+   "end": "2024-12-24T18:49Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "wdhhpphmxwhp",
+   "title": "Marqeta Dashboard Data and Insights Reports are failing",
+   "impact": "minor",
+   "start": "2024-12-13T00:48Z",
+   "end": "2024-12-13T01:00Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "lk6qdb2z3jck",
+   "title": "Elevated error rates in Disputes API",
+   "impact": "minor",
+   "start": "2024-12-05T21:02Z",
+   "end": "2024-12-05T21:36Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "q0t4kvcxchqg",
+   "title": "Intermittent STIPs on the Mastercard network",
+   "impact": "major",
+   "start": "2024-11-25T17:09Z",
+   "end": "2024-11-25T17:36Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "jjz4g30y9tcx",
+   "title": "Pin Debit transactions are failing in error on the Mastercard network",
+   "impact": "major",
+   "start": "2024-11-22T19:11Z",
+   "end": "2024-11-22T21:07Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "gxdbpbz7y677",
+   "title": "No/Low token status changed requests received from Visa",
+   "impact": "minor",
+   "start": "2024-11-20T12:09Z",
+   "end": "2024-11-20T13:37Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "h0dqtrvcc366",
+   "title": "Repeat clearings from June posted only to some MasterCard programs",
+   "impact": "minor",
+   "start": "2024-11-18T10:45Z",
+   "end": "2024-11-19T14:35Z",
+   "minutes": 1670,
+   "approx": false
+  },
+  {
+   "code": "rnvyg135b9h6",
+   "title": "Intermittent STIPs on all card networks",
+   "impact": "major",
+   "start": "2024-11-09T08:17Z",
+   "end": "2024-11-09T14:31Z",
+   "minutes": 374,
+   "approx": false
+  },
+  {
+   "code": "m03kd0r0s8j8",
+   "title": "Intermittent STIPs on the Visa network",
+   "impact": "minor",
+   "start": "2024-10-04T19:24Z",
+   "end": "2024-10-04T22:58Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "zm4t6zwn1x8j",
+   "title": "Intermittent STIPs on the Pulse Network",
+   "impact": "minor",
+   "start": "2024-09-28T00:35Z",
+   "end": "2024-10-01T16:18Z",
+   "minutes": 5263,
+   "approx": false
+  },
+  {
+   "code": "70vvddcnb6xb",
+   "title": "Partial disruption of disputes initiation on Marqeta Dashboard",
+   "impact": "major",
+   "start": "2024-09-18T16:15Z",
+   "end": "2024-09-18T16:29Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "kkx595kl0zr3",
+   "title": "Simulation API 401 errors on some Sandboxes",
+   "impact": "major",
+   "start": "2024-09-13T10:54Z",
+   "end": "2024-09-13T19:47Z",
+   "minutes": 533,
+   "approx": false
+  },
+  {
+   "code": "jpfpbh513p8b",
+   "title": "MQD partial outage",
+   "impact": "minor",
+   "start": "2024-09-12T22:19Z",
+   "end": "2024-09-12T22:37Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "cmd6njj1lcq0",
+   "title": "Tokenization Failures on the Visa Network",
+   "impact": "critical",
+   "start": "2024-09-07T17:00Z",
+   "end": "2024-09-08T00:46Z",
+   "minutes": 466,
+   "approx": false
+  },
+  {
+   "code": "s9d4rbsyrfz6",
+   "title": "marqeta.eu is down",
+   "impact": "major",
+   "start": "2024-08-28T11:05Z",
+   "end": "2024-08-28T11:24Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "hnh46t1jfcwr",
+   "title": "STIPs on the Visa and Pulse Networks",
+   "impact": "major",
+   "start": "2024-08-14T04:23Z",
+   "end": "2024-08-15T01:12Z",
+   "minutes": 1249,
+   "approx": false
+  },
+  {
+   "code": "fb39x3x21fbz",
+   "title": "STIPs on the Visa and Pulse Networks",
+   "impact": "major",
+   "start": "2024-08-14T00:36Z",
+   "end": "2024-08-14T02:24Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "k06rsj1df16r",
+   "title": "VISA network experiencing challenges",
+   "impact": "minor",
+   "start": "2024-08-08T12:56Z",
+   "end": "2024-08-08T18:21Z",
+   "minutes": 325,
+   "approx": false
+  },
+  {
+   "code": "s6xw4tv35gwq",
+   "title": "Mastercard network experiencing challenges",
+   "impact": "major",
+   "start": "2024-08-01T20:11Z",
+   "end": "2024-08-01T22:32Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "wyqg58845bhv",
+   "title": "AWS Service Disruption is impacting Marqeta customers",
+   "impact": "minor",
+   "start": "2024-07-31T02:22Z",
+   "end": "2024-07-31T05:45Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "m0hmcmkmcj28",
+   "title": "Transaction failures on the Visa and Pulse Networks",
+   "impact": "minor",
+   "start": "2024-07-24T19:18Z",
+   "end": "2024-07-24T19:56Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "qtpf6b88ywj6",
+   "title": "Multiple services impacted",
+   "impact": "critical",
+   "start": "2024-07-19T15:52Z",
+   "end": "2024-07-19T23:27Z",
+   "minutes": 455,
+   "approx": false
+  },
+  {
+   "code": "lf5xbn6pqm6c",
+   "title": "Customer APIs Unavailable",
+   "impact": "critical",
+   "start": "2024-07-15T22:18Z",
+   "end": "2024-07-15T22:55Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "hny65fwsxwfm",
+   "title": "Several API endpoints returning HTTP 500/HTTP 403",
+   "impact": "major",
+   "start": "2024-06-24T14:01Z",
+   "end": "2024-06-24T17:02Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "z2k5yczm9y2w",
+   "title": "STIPs on the Visa and Pulse Networks",
+   "impact": "minor",
+   "start": "2024-06-21T19:35Z",
+   "end": "2024-06-21T20:00Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "031dq1r8g0wj",
+   "title": "Marqeta Dashboard is unreachable",
+   "impact": "critical",
+   "start": "2024-06-20T22:39Z",
+   "end": "2024-06-20T22:51Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "r8nd3vh77p7y",
+   "title": "Webhook retries are failing",
+   "impact": "minor",
+   "start": "2024-06-19T20:47Z",
+   "end": "2024-06-19T23:33Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "85tprcf54zps",
+   "title": "DNS issue impacting multiple services",
+   "impact": "critical",
+   "start": "2024-06-03T18:42Z",
+   "end": "2024-06-03T20:50Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "6nqwyx4vj4m6",
+   "title": "Intermittent Transaction Failures on the Mastercard Network",
+   "impact": "minor",
+   "start": "2024-05-10T20:39Z",
+   "end": "2024-05-10T20:47Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "ln9jcssbz8lp",
+   "title": "MQD Reports, Diva API and Bank Files may be incomplete",
+   "impact": "minor",
+   "start": "2024-03-25T18:03Z",
+   "end": "2024-03-26T16:05Z",
+   "minutes": 1322,
+   "approx": false
+  },
+  {
+   "code": "0l13w8s1gmhw",
+   "title": "Some Customers Experiencing Challenges Accessing MQD",
+   "impact": "minor",
+   "start": "2024-03-14T17:25Z",
+   "end": "2024-03-14T19:52Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "vl20bvtsv5gs",
+   "title": "STIPs impacting Visa Programs",
+   "impact": "minor",
+   "start": "2024-03-11T01:44Z",
+   "end": "2024-03-11T02:31Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "txvn2w7bjbxd",
+   "title": "Our Public Sandbox is Currently Unavailable",
+   "impact": "major",
+   "start": "2024-02-13T16:48Z",
+   "end": "2024-02-13T18:45Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "0xfj4wsp0bpf",
+   "title": "Multiple Services are returning errors",
+   "impact": "minor",
+   "start": "2024-02-02T20:36Z",
+   "end": "2024-02-02T20:54Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "cb5ykcdxkm59",
+   "title": "500 errors across endpoints and cardholder declines",
+   "impact": "major",
+   "start": "2023-12-15T12:38Z",
+   "end": "2023-12-15T17:07Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "sxfptw1f60ys",
+   "title": "Intermittent STIPs and Invalid PINs",
+   "impact": "minor",
+   "start": "2023-11-14T20:45Z",
+   "end": "2023-11-14T21:02Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "89b4q9nbyv77",
+   "title": "Pulse Network intermittent failures",
+   "impact": "minor",
+   "start": "2023-10-24T03:33Z",
+   "end": "2023-10-24T05:49Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "smp25nklzlzl",
+   "title": "Visa transaction processing issue identified",
+   "impact": "minor",
+   "start": "2023-10-13T21:50Z",
+   "end": "2023-10-14T00:37Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "vxqwysg3s8y0",
+   "title": "Increase in Digital Wallet Token authorization declines for Mastercard EU customers",
+   "impact": "minor",
+   "start": "2023-10-02T13:09Z",
+   "end": "2023-10-02T18:24Z",
+   "minutes": 315,
+   "approx": false
+  },
+  {
+   "code": "v3lqfn9ygm13",
+   "title": "Mastercard Account Status Inquiry Issue",
+   "impact": "major",
+   "start": "2023-09-30T15:10Z",
+   "end": "2023-09-30T17:12Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "96sc9zz13qgj",
+   "title": "Disputes API service degradation",
+   "impact": "minor",
+   "start": "2023-09-27T16:06Z",
+   "end": "2023-09-27T17:06Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "vd2zc7zxcbzk",
+   "title": "Intermittent impact across Disputes API operations",
+   "impact": "minor",
+   "start": "2023-09-05T20:01Z",
+   "end": "2023-09-05T22:23Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "8zps4m53k751",
+   "title": "Increased payment processing times",
+   "impact": "major",
+   "start": "2023-08-04T16:44Z",
+   "end": "2023-08-04T17:24Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "629bpz9x7czm",
+   "title": "Idemia Issue Identified",
+   "impact": "minor",
+   "start": "2023-07-20T10:43Z",
+   "end": "2023-07-20T11:22Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "1g8rbsyztfkz",
+   "title": "Issue with Pulse traffic",
+   "impact": "minor",
+   "start": "2023-07-19T20:30Z",
+   "end": "2023-07-26T17:31Z",
+   "minutes": 9901,
+   "approx": false
+  },
+  {
+   "code": "hrw23w7shrbp",
+   "title": "Issue with Pulse traffic",
+   "impact": "minor",
+   "start": "2023-07-18T20:09Z",
+   "end": "2023-07-18T21:59Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "67ty72rthqr5",
+   "title": "Issue with Pulse traffic",
+   "impact": "major",
+   "start": "2023-07-17T21:19Z",
+   "end": "2023-07-18T03:29Z",
+   "minutes": 370,
+   "approx": false
+  },
+  {
+   "code": "7cvvrlzrmzq7",
+   "title": "Partial impact to payment processing",
+   "impact": "major",
+   "start": "2023-07-14T02:23Z",
+   "end": "2023-07-14T16:27Z",
+   "minutes": 844,
+   "approx": false
+  },
+  {
+   "code": "q1f5dslw1bmg",
+   "title": "Duplicate Clearings Posting on Visa Programs",
+   "impact": "major",
+   "start": "2023-06-26T22:57Z",
+   "end": "2023-07-01T15:10Z",
+   "minutes": 6733,
+   "approx": false
+  },
+  {
+   "code": "msdzrwsrtpmz",
+   "title": "Connectivity issues caused transactions to decline with Visa and Mastercard",
+   "impact": "major",
+   "start": "2023-06-22T17:20Z",
+   "end": "2023-06-23T00:32Z",
+   "minutes": 432,
+   "approx": false
+  },
+  {
+   "code": "rcp8rht6098p",
+   "title": "Degraded performance across Marqeta services",
+   "impact": "major",
+   "start": "2023-06-13T19:34Z",
+   "end": "2023-06-13T22:22Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "jq3m6fzrn3y3",
+   "title": "Degraded data flow for credit reporting and analysis",
+   "impact": "critical",
+   "start": "2023-06-09T19:15Z",
+   "end": "2023-06-10T00:42Z",
+   "minutes": 327,
+   "approx": false
+  },
+  {
+   "code": "6507057vf4mh",
+   "title": "Token Manager EU Down",
+   "impact": "critical",
+   "start": "2023-06-07T16:47Z",
+   "end": "2023-06-07T17:12Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "9qjkph80h9br",
+   "title": "Marqeta Dashboard Outage",
+   "impact": "major",
+   "start": "2023-05-10T20:13Z",
+   "end": "2023-05-10T20:13Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "y57l8szybh46",
+   "title": "Mastercard API issues",
+   "impact": "minor",
+   "start": "2023-04-23T16:37Z",
+   "end": "2023-04-23T16:53Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "rm6gm02t3f88",
+   "title": "Mastercard no longer sending tokenization data",
+   "impact": "major",
+   "start": "2023-04-11T14:39Z",
+   "end": "2023-04-11T14:56Z",
+   "minutes": 17,
+   "approx": false
+  }
+ ]
+}

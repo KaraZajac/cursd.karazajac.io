@@ -1,0 +1,3191 @@
+{
+ "id": "hubspot",
+ "name": "HubSpot",
+ "page_name": "HubSpot",
+ "host": "status.hubspot.com",
+ "sector": "workplace",
+ "page_created": "2015-01-21",
+ "since": "2016-01-01",
+ "first_incident": "2016-03-29",
+ "collected": "2026-11-17T18:44:24Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "yht5hb5yq4hb",
+   "title": "The HubSpot software is intermittently unavailable for some customers",
+   "impact": "critical",
+   "start": "2022-06-21T07:17Z",
+   "end": "2022-06-21T08:28Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "84kqj1x5xx9m",
+   "title": "Customers or Apps using Workflow information via the API are seeing zero contacts in the list count",
+   "impact": "major",
+   "start": "2022-05-27T16:01Z",
+   "end": "2022-05-27T17:36Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "173p8sk0c5sm",
+   "title": "LinkedIn Ads is unavailable for some customers",
+   "impact": "major",
+   "start": "2022-04-01T12:54Z",
+   "end": "2022-04-01T19:21Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "qhvgvnnj8rjb",
+   "title": "Some deals not showing in dashboard view or reporting",
+   "impact": "minor",
+   "start": "2022-03-30T10:03Z",
+   "end": "2022-03-30T12:30Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "wvxmhntc83yr",
+   "title": "HubSpot Calling is unavailable for some customers",
+   "impact": "major",
+   "start": "2022-03-28T15:57Z",
+   "end": "2022-03-28T16:47Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "bkz93f5gmmmv",
+   "title": "Search is not working for some customers.",
+   "impact": "minor",
+   "start": "2022-02-16T14:59Z",
+   "end": "2022-02-16T17:18Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "58g86kqrzpgf",
+   "title": "HubSpot is slow to load for some customers",
+   "impact": "minor",
+   "start": "2022-02-15T22:28Z",
+   "end": "2022-02-16T00:12Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "c2rfb31j243x",
+   "title": "HubSpot is currently unavailable for some customers",
+   "impact": "major",
+   "start": "2022-02-07T15:17Z",
+   "end": "2022-02-07T17:37Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "2y0cclvtbw53",
+   "title": "HubSpot is currently unavailable for some customers.",
+   "impact": "major",
+   "start": "2021-12-22T12:59Z",
+   "end": "2021-12-22T16:54Z",
+   "minutes": 235,
+   "approx": false
+  },
+  {
+   "code": "nr6bqzwt0lcq",
+   "title": "Google Ads tools are unavailable to all customers",
+   "impact": "major",
+   "start": "2021-12-20T15:41Z",
+   "end": "2021-12-20T18:42Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "5d3d0tkjdmyy",
+   "title": "Google Ads tools are unavailable to all customers",
+   "impact": "major",
+   "start": "2021-12-17T16:06Z",
+   "end": "2021-12-17T22:22Z",
+   "minutes": 376,
+   "approx": false
+  },
+  {
+   "code": "gvz3yl61vlcy",
+   "title": "Some tools are slow to load or timing out",
+   "impact": "minor",
+   "start": "2021-12-16T20:36Z",
+   "end": "2021-12-16T21:09Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "5h8zpgh8g59t",
+   "title": "Calling is not available in HubSpot for all customers.",
+   "impact": "minor",
+   "start": "2021-12-10T21:11Z",
+   "end": "2021-12-10T22:23Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "wv04f52fj9l5",
+   "title": "Workflow processing is delayed for some customers",
+   "impact": "minor",
+   "start": "2021-11-17T16:36Z",
+   "end": "2021-11-17T17:12Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "t9br2j17f3g3",
+   "title": "Some integrations are unavailable in HubSpot",
+   "impact": "minor",
+   "start": "2021-11-04T19:11Z",
+   "end": "2021-11-04T22:32Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "bmwkz70nymrr",
+   "title": "Sidebars on contact records were unavailable for some customers between 10:45 AM and 11:15 AM ET",
+   "impact": "major",
+   "start": "2021-10-28T15:41Z",
+   "end": "2021-10-28T15:41Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "t9f3xm8gytm8",
+   "title": "HubSpot tools that depend on Facebook are unavailable for all customers.",
+   "impact": "minor",
+   "start": "2021-10-04T17:45Z",
+   "end": "2021-10-05T14:19Z",
+   "minutes": 1234,
+   "approx": false
+  },
+  {
+   "code": "0jh5j1cxktrz",
+   "title": "CMS-hosted sites are currently unavailable for some customers.",
+   "impact": "critical",
+   "start": "2021-09-29T23:38Z",
+   "end": "2021-09-30T00:57Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "v3hv6bk5l7d1",
+   "title": "Certain tools in HubSpot are not working for some customers.",
+   "impact": "major",
+   "start": "2021-09-27T09:25Z",
+   "end": "2021-09-27T13:47Z",
+   "minutes": 262,
+   "approx": false
+  },
+  {
+   "code": "hmtg849y7cw4",
+   "title": "Conversations is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2021-09-08T15:45Z",
+   "end": "2021-09-08T15:57Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "8ztgm1qxj792",
+   "title": "Some customers are seeing issues while loading lists and tasks",
+   "impact": "minor",
+   "start": "2021-08-17T15:31Z",
+   "end": "2021-08-17T19:20Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "d5zd1v8sp691",
+   "title": "HubSpot Search is delayed, impacting CRM Filters, Send Size Previews and misleading Workflow errors",
+   "impact": "minor",
+   "start": "2021-08-11T17:43Z",
+   "end": "2021-08-14T13:49Z",
+   "minutes": 4086,
+   "approx": false
+  },
+  {
+   "code": "pd5lctfgfxhm",
+   "title": "HubSpot Default Properties unavailable for some customers",
+   "impact": "major",
+   "start": "2021-08-10T17:05Z",
+   "end": "2021-08-11T00:10Z",
+   "minutes": 425,
+   "approx": false
+  },
+  {
+   "code": "h32g0gbtrnk6",
+   "title": "List Processing is currently delayed for some users",
+   "impact": "minor",
+   "start": "2021-08-09T16:45Z",
+   "end": "2021-08-09T18:57Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "mrf78vw3p898",
+   "title": "Some areas of HubSpot are experiencing delays for some users.",
+   "impact": "major",
+   "start": "2021-08-05T14:46Z",
+   "end": "2021-08-05T18:08Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "7rtgsqtfdrcl",
+   "title": "Some customers experienced intermittent loading issues with the content editors",
+   "impact": "minor",
+   "start": "2021-07-26T14:09Z",
+   "end": "2021-07-26T18:02Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "1wnhfpfz5wz6",
+   "title": "HubSpot is currently unavailable for some customers",
+   "impact": "major",
+   "start": "2021-07-12T12:11Z",
+   "end": "2021-07-12T16:27Z",
+   "minutes": 256,
+   "approx": false
+  },
+  {
+   "code": "xc2mkz53qrkf",
+   "title": "Some HubSpot custom reports are not loading.",
+   "impact": "major",
+   "start": "2021-06-30T19:23Z",
+   "end": "2021-06-30T19:48Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "6brtf2fp2z7q",
+   "title": "Workflows actions are delayed for all customers.",
+   "impact": "minor",
+   "start": "2021-06-21T07:40Z",
+   "end": "2021-06-21T09:25Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "j4nzp2vpptp5",
+   "title": "Object events currently delayed for some customers",
+   "impact": "minor",
+   "start": "2021-05-28T15:14Z",
+   "end": "2021-05-28T16:57Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "c03gb73jx25c",
+   "title": "Cross Object Reports are delayed or failing for some HubSpot users.",
+   "impact": "minor",
+   "start": "2021-05-05T14:11Z",
+   "end": "2021-05-05T18:25Z",
+   "minutes": 254,
+   "approx": false
+  },
+  {
+   "code": "vjt34n9n71by",
+   "title": "List processing and automation are delayed for some customers.",
+   "impact": "minor",
+   "start": "2021-04-26T15:15Z",
+   "end": "2021-04-26T20:15Z",
+   "minutes": 300,
+   "approx": false
+  },
+  {
+   "code": "4q2vqms4td69",
+   "title": "Some customers are experiencing loading issues in HubSpot",
+   "impact": "minor",
+   "start": "2021-04-15T18:22Z",
+   "end": "2021-04-15T20:54Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "gmxbgtrtpq16",
+   "title": "Customers are experiencing delays with HubSpot",
+   "impact": "minor",
+   "start": "2021-04-11T00:01Z",
+   "end": "2021-04-11T01:01Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "3hllz80w973w",
+   "title": "Some recipients of tracked emails are seeing warnings when opening them",
+   "impact": "major",
+   "start": "2021-03-25T18:07Z",
+   "end": "2021-03-25T23:20Z",
+   "minutes": 313,
+   "approx": false
+  },
+  {
+   "code": "n9xc9cqt5qy6",
+   "title": "Workflows are currently delayed for some customers",
+   "impact": "minor",
+   "start": "2021-03-17T16:10Z",
+   "end": "2021-03-17T16:57Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "g2prbwj0v2k4",
+   "title": "Workflows are currently delayed for all customers",
+   "impact": "major",
+   "start": "2021-03-09T13:28Z",
+   "end": "2021-03-09T17:26Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "s65hxscx0bh1",
+   "title": "List updates and automation are delayed for some customers",
+   "impact": "minor",
+   "start": "2021-03-02T19:23Z",
+   "end": "2021-03-03T00:15Z",
+   "minutes": 292,
+   "approx": false
+  },
+  {
+   "code": "wp3lxfbrzrsn",
+   "title": "Some CTA’s in Marketing Emails are not available",
+   "impact": "minor",
+   "start": "2021-02-26T19:42Z",
+   "end": "2021-02-26T21:03Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "zxqcjmy115dt",
+   "title": "List and automation enrollments are delayed for all customers",
+   "impact": "minor",
+   "start": "2021-02-01T18:00Z",
+   "end": "2021-02-01T18:18Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "cmfmncl1x8xl",
+   "title": "Workflows are currently unavailable for all customers.",
+   "impact": "critical",
+   "start": "2021-01-19T16:08Z",
+   "end": "2021-01-19T16:45Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "fp36lhkrb15r",
+   "title": "Some workflows actions are currently unavailable or delayed for customers",
+   "impact": "minor",
+   "start": "2021-01-08T15:38Z",
+   "end": "2021-01-08T16:16Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "10hk1g44spdg",
+   "title": "List processing and automation enrollments are delayed",
+   "impact": "minor",
+   "start": "2021-01-04T17:14Z",
+   "end": "2021-01-05T01:05Z",
+   "minutes": 471,
+   "approx": false
+  },
+  {
+   "code": "zgfgbntr423s",
+   "title": "Some users are seeing Design Manager errors and rendering problems on their web pages",
+   "impact": "major",
+   "start": "2020-12-18T19:45Z",
+   "end": "2020-12-18T20:12Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "36my3gc1zlhk",
+   "title": "Emails sent to Gmail are not being delivered due to issues with Google service availability",
+   "impact": "minor",
+   "start": "2020-12-15T00:24Z",
+   "end": "2020-12-15T02:45Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "6vbf1q1fdtn8",
+   "title": "Issues with Google service availability are causing some HubSpot tools to be unavailable",
+   "impact": "major",
+   "start": "2020-12-14T12:28Z",
+   "end": "2020-12-14T15:49Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "g31myzp0cdpr",
+   "title": "HubSpot preview links currently not loading for some customers from HubSpot editors.",
+   "impact": "major",
+   "start": "2020-12-10T16:02Z",
+   "end": "2020-12-10T19:07Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "28zm13p9zb9x",
+   "title": "Two-factor authentication (2FA) codes delayed to some carriers",
+   "impact": "minor",
+   "start": "2020-12-03T15:58Z",
+   "end": "2020-12-04T01:56Z",
+   "minutes": 598,
+   "approx": false
+  },
+  {
+   "code": "yp3m2zpg4qtt",
+   "title": "Companies, Deals, Tickets, and Custom Objects Failing to Load for all HubSpot Customers",
+   "impact": "major",
+   "start": "2020-12-02T18:02Z",
+   "end": "2020-12-02T19:01Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "r7yg2mcpl395",
+   "title": "Conversations is unavailable for all customers",
+   "impact": "critical",
+   "start": "2020-11-25T16:24Z",
+   "end": "2020-11-26T14:10Z",
+   "minutes": 1306,
+   "approx": false
+  },
+  {
+   "code": "nr16pnc9jmc6",
+   "title": "Contact updates are no longer experiencing delays",
+   "impact": "major",
+   "start": "2020-10-30T20:19Z",
+   "end": "2020-10-30T21:44Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "mmmcg3q57vq7",
+   "title": "Some tracked email links sent from HubSpot are being flagged as malicious",
+   "impact": "minor",
+   "start": "2020-10-21T07:11Z",
+   "end": "2020-10-22T11:58Z",
+   "minutes": 1727,
+   "approx": false
+  },
+  {
+   "code": "pxmqmymxrrt8",
+   "title": "HubSpot is experiencing problems connecting to Office 365",
+   "impact": "major",
+   "start": "2020-10-01T07:26Z",
+   "end": "2020-10-01T10:15Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "5xhqzdlhcrw4",
+   "title": "HubSpot is unable to properly connect to Office 365 inboxes",
+   "impact": "major",
+   "start": "2020-09-28T23:34Z",
+   "end": "2020-09-29T01:39Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "fmnxklp67m2g",
+   "title": "HubSpot is unable to properly connect to Office 365 inboxes",
+   "impact": "major",
+   "start": "2020-09-28T22:33Z",
+   "end": "2020-09-28T22:51Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "hwxj77800ch6",
+   "title": "Workflows were unavailable for viewing and creation between 3:40 pm ET & 4.17 pm ET",
+   "impact": "major",
+   "start": "2020-09-14T20:20Z",
+   "end": "2020-09-14T20:34Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "qjj591zjgtlp",
+   "title": "1:1 email sending from Gmail connected inboxes is delayed",
+   "impact": "minor",
+   "start": "2020-08-20T05:15Z",
+   "end": "2020-08-20T10:26Z",
+   "minutes": 311,
+   "approx": false
+  },
+  {
+   "code": "nqp9snbxqr92",
+   "title": "Some HubSpot features are currently experiencing delays",
+   "impact": "major",
+   "start": "2020-08-14T16:40Z",
+   "end": "2020-08-14T18:05Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "nfpbj9mn3t6c",
+   "title": "Conversations unavailable",
+   "impact": "critical",
+   "start": "2020-08-13T15:03Z",
+   "end": "2020-08-13T21:05Z",
+   "minutes": 362,
+   "approx": false
+  },
+  {
+   "code": "zcj452tbckcc",
+   "title": "Notifications is unavailable for all customers",
+   "impact": "minor",
+   "start": "2020-07-31T11:55Z",
+   "end": "2020-07-31T13:51Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "cjxg5mb00xb1",
+   "title": "Accessing files and templates in the HubSpot navigation is unavailable for some customers",
+   "impact": "minor",
+   "start": "2020-07-30T01:50Z",
+   "end": "2020-07-30T02:34Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "d0z9y3xb8c27",
+   "title": "Workflows are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2020-07-22T21:01Z",
+   "end": "2020-07-23T00:20Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "27yxjf0mg8jx",
+   "title": "Workflows are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2020-07-22T13:32Z",
+   "end": "2020-07-22T16:06Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "4fgk6l9q7gk4",
+   "title": "HubSpot is currently unavailable for customers",
+   "impact": "critical",
+   "start": "2020-07-17T21:27Z",
+   "end": "2020-07-17T22:23Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "cxqznsdklq6z",
+   "title": "Workflow enrollment and cross-object reports are currently delayed for some customers",
+   "impact": "minor",
+   "start": "2020-07-17T12:15Z",
+   "end": "2020-07-17T19:58Z",
+   "minutes": 463,
+   "approx": false
+  },
+  {
+   "code": "9x076dm5jcbx",
+   "title": "Some CMS modules are failing to render on HubSpot hosted websites",
+   "impact": "minor",
+   "start": "2020-07-10T21:03Z",
+   "end": "2020-07-10T21:40Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "prmc6jyjchms",
+   "title": "Gmail inboxes delayed in syncing into HubSpot",
+   "impact": "minor",
+   "start": "2020-07-08T14:38Z",
+   "end": "2020-07-08T15:51Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "352ww2qyv7y0",
+   "title": "Customers are experiencing issues with LinkedIn social posts",
+   "impact": "minor",
+   "start": "2020-07-07T18:20Z",
+   "end": "2020-07-08T03:00Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "dtthwzp8l82s",
+   "title": "Incoming messages in Conversations are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2020-07-07T14:48Z",
+   "end": "2020-07-07T14:58Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "0hhnx6glvchx",
+   "title": "Errors on submission of HubSpot Forms for all customers",
+   "impact": "minor",
+   "start": "2020-07-01T20:37Z",
+   "end": "2020-07-01T21:01Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "t1v88fmqhfv8",
+   "title": "HubSpot app and HubSpot hosted websites are currently unavailable for customers in Sweden",
+   "impact": "major",
+   "start": "2020-06-30T10:09Z",
+   "end": "2020-06-30T13:08Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "lk3npxp5kdzc",
+   "title": "HubSpot is currently unavailable for customers in Denmark, Sweden and others",
+   "impact": "critical",
+   "start": "2020-06-29T09:21Z",
+   "end": "2020-06-29T11:06Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "syjv97mrqcn2",
+   "title": "Dynamic list membership is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2020-06-17T17:47Z",
+   "end": "2020-06-17T18:13Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "59h2q6mdzypr",
+   "title": "Import is currently unavailable for some/all customers",
+   "impact": "major",
+   "start": "2020-06-15T17:18Z",
+   "end": "2020-06-15T17:48Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "ptxtvfclk4n8",
+   "title": "Some parts of HubSpot are loading intermittently",
+   "impact": "major",
+   "start": "2020-06-10T13:33Z",
+   "end": "2020-06-10T16:29Z",
+   "minutes": 176,
+   "approx": false
+  },
+  {
+   "code": "xnxnsnzm35fn",
+   "title": "Email sending delays.",
+   "impact": "major",
+   "start": "2020-06-09T16:43Z",
+   "end": "2020-06-09T18:18Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "6swxcbqj92m6",
+   "title": "Reports and other tools using engagement activity data are lagging or failing to load",
+   "impact": "minor",
+   "start": "2020-06-03T15:12Z",
+   "end": "2020-06-03T21:38Z",
+   "minutes": 386,
+   "approx": false
+  },
+  {
+   "code": "q9ltqs7n2c37",
+   "title": "Some CRM records may not appear in the board or list view",
+   "impact": "minor",
+   "start": "2020-05-27T20:31Z",
+   "end": "2020-05-27T23:08Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "xwc4js2t58pc",
+   "title": "Emojis and other special characters are not displaying properly in some users' content",
+   "impact": "minor",
+   "start": "2020-05-22T21:20Z",
+   "end": "2020-05-24T21:19Z",
+   "minutes": 2879,
+   "approx": false
+  },
+  {
+   "code": "ldy5q5mgyqng",
+   "title": "Conversations is Experiencing Delays",
+   "impact": "minor",
+   "start": "2020-04-28T20:28Z",
+   "end": "2020-04-28T20:56Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "ghzkknrltcgc",
+   "title": "Some HubSpot features are intermittently available",
+   "impact": "major",
+   "start": "2020-04-27T17:07Z",
+   "end": "2020-04-27T19:57Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "z9yjj13fh66r",
+   "title": "Email event data processing is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2020-04-09T12:44Z",
+   "end": "2020-04-09T14:48Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "mrjh85hq3022",
+   "title": "Marketing email sends to Google inboxes are currently delayed for some customers",
+   "impact": "minor",
+   "start": "2020-04-08T16:01Z",
+   "end": "2020-04-08T16:26Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "s8ktr35gc010",
+   "title": "CTAs in emails are not rendering in Gmail",
+   "impact": "minor",
+   "start": "2020-03-18T19:46Z",
+   "end": "2020-03-20T11:58Z",
+   "minutes": 2412,
+   "approx": false
+  },
+  {
+   "code": "7rykfldrgqs9",
+   "title": "HubSpot workflows and cross object reports experiencing delays",
+   "impact": "minor",
+   "start": "2020-03-05T20:39Z",
+   "end": "2020-03-06T00:52Z",
+   "minutes": 253,
+   "approx": false
+  },
+  {
+   "code": "jkcc5fg0qmt5",
+   "title": "HubSpot Login is currently experiencing delays loading",
+   "impact": "minor",
+   "start": "2020-02-06T15:30Z",
+   "end": "2020-02-06T17:03Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "v5z4znn52lql",
+   "title": "HubSpot is currently unavailable for some customers",
+   "impact": "major",
+   "start": "2020-02-06T06:58Z",
+   "end": "2020-02-06T13:59Z",
+   "minutes": 421,
+   "approx": false
+  },
+  {
+   "code": "3k73tssqt12j",
+   "title": "HubSpot is currently unavailable for some customers",
+   "impact": "major",
+   "start": "2020-01-16T04:45Z",
+   "end": "2020-01-16T05:09Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "l8kxpq2w0t2x",
+   "title": "Posting to LinkedIn is currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2020-01-14T12:07Z",
+   "end": "2020-01-14T14:02Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "q63kvc2h6p8v",
+   "title": "HubSpot design manager and content editing tools are unavailable for some users",
+   "impact": "minor",
+   "start": "2019-12-12T22:25Z",
+   "end": "2019-12-13T00:33Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "13z3nq3htxdp",
+   "title": "SMTP Email Sending is Currently Down.",
+   "impact": "minor",
+   "start": "2019-12-11T22:48Z",
+   "end": "2019-12-11T22:58Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "16b9jk4vjz5r",
+   "title": "Facebook Integration unavailable for some users",
+   "impact": "minor",
+   "start": "2019-11-28T16:18Z",
+   "end": "2019-11-28T21:43Z",
+   "minutes": 325,
+   "approx": false
+  },
+  {
+   "code": "8vj7svbh2194",
+   "title": "Contact enrollment in Lists and Workflows is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-11-26T18:14Z",
+   "end": "2019-11-26T18:53Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "2x93b06gk0hh",
+   "title": "Email logging is currently delayed for all users",
+   "impact": "minor",
+   "start": "2019-11-25T18:15Z",
+   "end": "2019-11-25T20:12Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "7kh205280chl",
+   "title": "Viewing form submission file uploads are currently unavailable for some customers",
+   "impact": "minor",
+   "start": "2019-11-21T21:17Z",
+   "end": "2019-11-21T22:07Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "912b7nsw08s8",
+   "title": "HubSpot Calling is currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2019-11-21T17:48Z",
+   "end": "2019-11-21T18:18Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "z05p9vl16ccc",
+   "title": "Meetings tool is unavailable for some customers",
+   "impact": "major",
+   "start": "2019-11-11T11:06Z",
+   "end": "2019-11-11T11:31Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "3t8kpv045t99",
+   "title": "Duplicate meeting invitations are being created for certain Outlook 365 users",
+   "impact": "minor",
+   "start": "2019-11-06T19:19Z",
+   "end": "2019-11-07T15:00Z",
+   "minutes": 1181,
+   "approx": false
+  },
+  {
+   "code": "nl2hqq5xpw95",
+   "title": "Changes to content not displaying on live pages for some customers",
+   "impact": "major",
+   "start": "2019-10-29T16:19Z",
+   "end": "2019-10-29T16:58Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "0r99y5ztgvf5",
+   "title": "Inbound message processing is currently delayed for some customers",
+   "impact": "minor",
+   "start": "2019-10-23T15:18Z",
+   "end": "2019-10-23T21:38Z",
+   "minutes": 380,
+   "approx": false
+  },
+  {
+   "code": "sly766mqrpxd",
+   "title": "List processing and Workflow enrollment are currently delayed",
+   "impact": "minor",
+   "start": "2019-10-09T14:40Z",
+   "end": "2019-10-09T19:59Z",
+   "minutes": 319,
+   "approx": false
+  },
+  {
+   "code": "l86vkfx81nng",
+   "title": "Mention notifications are currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2019-09-24T09:25Z",
+   "end": "2019-09-25T00:46Z",
+   "minutes": 921,
+   "approx": false
+  },
+  {
+   "code": "425hmzqmjxjk",
+   "title": "Facebook lead syncing is unavailable for most customers",
+   "impact": "minor",
+   "start": "2019-09-17T18:26Z",
+   "end": "2019-09-17T20:03Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "828ccppfj1hv",
+   "title": "Several components in HubSpot are experiencing intermittent outages",
+   "impact": "major",
+   "start": "2019-09-09T18:42Z",
+   "end": "2019-09-09T20:27Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "z4qzmhqpfq0p",
+   "title": "Email sending via GSuite inboxes is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-09-02T15:39Z",
+   "end": "2019-09-02T16:33Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "9vgf22wtrg6r",
+   "title": "Workflows is temporarily unavailable to all customers",
+   "impact": "minor",
+   "start": "2019-08-19T16:57Z",
+   "end": "2019-08-19T19:26Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "646yw8txj4l8",
+   "title": "Ads is intermittently unavailable for all customers",
+   "impact": "minor",
+   "start": "2019-07-23T15:36Z",
+   "end": "2019-07-23T16:14Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "bht561q5b9ns",
+   "title": "Delays across several HubSpot tools",
+   "impact": "major",
+   "start": "2019-07-08T12:31Z",
+   "end": "2019-07-08T14:18Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "5bf8066fsgt6",
+   "title": "The HubSpot software and HubSpot hosted websites are currently unavailable for all customers",
+   "impact": "critical",
+   "start": "2019-07-02T13:53Z",
+   "end": "2019-07-02T15:04Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "7k2v5rt47qg3",
+   "title": "The HubSpot application is intermittently unavailable for some customers",
+   "impact": "minor",
+   "start": "2019-06-24T12:50Z",
+   "end": "2019-06-24T13:06Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "wyl0h5ls9g1g",
+   "title": "Calling from the CRM is currently unavailable",
+   "impact": "minor",
+   "start": "2019-06-24T12:01Z",
+   "end": "2019-06-24T12:42Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "035vfj7vrhvw",
+   "title": "HubSpot is currently unavailable for customers in Switzerland",
+   "impact": "minor",
+   "start": "2019-06-19T09:24Z",
+   "end": "2019-06-19T09:37Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "qxsmcqkyl982",
+   "title": "The Meetings tool is in a degraded state for some customers due to a Google Calendar outage",
+   "impact": "minor",
+   "start": "2019-06-18T15:03Z",
+   "end": "2019-06-18T17:30Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "l9gmth2h05tt",
+   "title": "Workflows are currently unavailable",
+   "impact": "minor",
+   "start": "2019-06-12T19:48Z",
+   "end": "2019-06-12T20:27Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "zpwdq5449xfh",
+   "title": "Data Processing Delays - Analytics & Ads Tools Affected",
+   "impact": "minor",
+   "start": "2019-06-03T19:36Z",
+   "end": "2019-06-03T21:56Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "d7dfq0rb8t11",
+   "title": "For HubSpot users using Google services (E.g. Gmail, Google Calendar), HubSpot services such as Ads, Emails(Sequences & Conversations) and Meeting are unavailable due to Google issues.",
+   "impact": "minor",
+   "start": "2019-06-02T20:12Z",
+   "end": "2019-06-03T00:03Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "7s7677ljr83t",
+   "title": "Spain: CRM pages such as Contacts and Company are not loading for some users in Spain.",
+   "impact": "minor",
+   "start": "2019-05-31T11:36Z",
+   "end": "2019-05-31T12:39Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "025bqr1kwd46",
+   "title": "Conversations: Sending, receiving and assigning Conversations (Live Chat, Email) intermittently failing from 3:45AM - 4:08AM EDT",
+   "impact": "minor",
+   "start": "2019-05-27T08:08Z",
+   "end": "2019-05-27T08:08Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "ftz4zwvfbz7w",
+   "title": "CRM Imports initiated between 7 to 8:15pm EDT are delayed",
+   "impact": "minor",
+   "start": "2019-05-25T00:20Z",
+   "end": "2019-05-25T03:22Z",
+   "minutes": 182,
+   "approx": false
+  },
+  {
+   "code": "t1xd2822l2bp",
+   "title": "Australia only: HubSpot application users may be experiencing some performance issues due to internet connectivity issues in the country",
+   "impact": "minor",
+   "start": "2019-05-16T08:25Z",
+   "end": "2019-05-16T14:10Z",
+   "minutes": 345,
+   "approx": false
+  },
+  {
+   "code": "p36n1nd8nsj8",
+   "title": "Facebook lead syncing is failing for some customers' Pages",
+   "impact": "minor",
+   "start": "2019-05-08T14:16Z",
+   "end": "2019-05-08T15:45Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "xhschhz616x9",
+   "title": "Marketing email sending is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-05-07T15:39Z",
+   "end": "2019-05-07T19:41Z",
+   "minutes": 242,
+   "approx": false
+  },
+  {
+   "code": "1stjtf26b0xs",
+   "title": "We are investigating elevated error rates with display of CRM search results and contact records.",
+   "impact": "minor",
+   "start": "2019-05-05T03:14Z",
+   "end": "2019-05-05T06:26Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "y16m4b2sb9f6",
+   "title": "Lists processing, contacts search, imports, and list searching are delayed",
+   "impact": "minor",
+   "start": "2019-05-04T21:30Z",
+   "end": "2019-05-04T22:35Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "l2cmjcp60h22",
+   "title": "Some HubSpot Hosted Files are Unavailable",
+   "impact": "major",
+   "start": "2019-04-29T17:27Z",
+   "end": "2019-04-29T17:48Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "d707mhyxgn9y",
+   "title": "HubSpot services related to Facebook Pages are unavailable for some customers",
+   "impact": "major",
+   "start": "2019-04-26T15:14Z",
+   "end": "2019-04-26T21:09Z",
+   "minutes": 355,
+   "approx": false
+  },
+  {
+   "code": "8pffzp9f6rxm",
+   "title": "Login to HubSpot intermittently unavailable for some customers in the North America - Northeast region",
+   "impact": "minor",
+   "start": "2019-04-24T15:53Z",
+   "end": "2019-04-24T18:40Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "y86hh89q8vwr",
+   "title": "It is not possible to edit notes, call & meeting activity, and tasks on mobile.",
+   "impact": "minor",
+   "start": "2019-04-15T16:20Z",
+   "end": "2019-04-16T15:08Z",
+   "minutes": 1368,
+   "approx": false
+  },
+  {
+   "code": "99dzwhjqwz06",
+   "title": "CMS tools for some portals were temporarily unavailable",
+   "impact": "minor",
+   "start": "2019-04-08T19:14Z",
+   "end": "2019-04-08T19:37Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "df5scsqc2f6p",
+   "title": "Continuing to process data from March 28th & 29th",
+   "impact": "major",
+   "start": "2019-03-28T15:42Z",
+   "end": "2019-04-19T12:29Z",
+   "minutes": 31487,
+   "approx": false
+  },
+  {
+   "code": "sw1f0z2ft2rx",
+   "title": "Products are currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2019-03-22T13:52Z",
+   "end": "2019-03-22T13:59Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "v9pzygfm5gy3",
+   "title": "Issue preventing conversations from being automatically assigned to users has been resolved",
+   "impact": "minor",
+   "start": "2019-03-20T20:33Z",
+   "end": "2019-03-20T20:33Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "5f1cwq5x2fz5",
+   "title": "Updates to the CRM object pages, filtering and reporting are delayed",
+   "impact": "minor",
+   "start": "2019-03-20T15:42Z",
+   "end": "2019-03-20T17:55Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "4bvb1zpc32j4",
+   "title": "Conversations is experiencing delayed messages and actions for some users.",
+   "impact": "minor",
+   "start": "2019-03-18T18:26Z",
+   "end": "2019-03-18T18:42Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "y1hg21jgwzqr",
+   "title": "PayPal integration is currently not available when attempting to purchase CMS assets from the marketplace",
+   "impact": "minor",
+   "start": "2019-03-13T18:00Z",
+   "end": "2019-03-21T20:15Z",
+   "minutes": 11655,
+   "approx": false
+  },
+  {
+   "code": "w34jvn1s309s",
+   "title": "Facebook integration functionality is unavailable for some users",
+   "impact": "major",
+   "start": "2019-03-13T16:30Z",
+   "end": "2019-03-14T20:33Z",
+   "minutes": 1683,
+   "approx": false
+  },
+  {
+   "code": "r9tkp111b79x",
+   "title": "We are currently experiencing a delay when loading CRM data.",
+   "impact": "minor",
+   "start": "2019-03-12T15:25Z",
+   "end": "2019-03-12T15:44Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "2tb5vd535nyt",
+   "title": "Notifications from HubSpot are experiencing delays",
+   "impact": "minor",
+   "start": "2019-03-11T13:03Z",
+   "end": "2019-03-11T14:22Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "zhslzjxvgphm",
+   "title": "Forms, Meetings and Ads cannot be modified",
+   "impact": "major",
+   "start": "2019-03-08T06:06Z",
+   "end": "2019-03-08T06:18Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "q5dkb9c9cpj4",
+   "title": "Chatflows cannot be modified",
+   "impact": "minor",
+   "start": "2019-03-07T17:48Z",
+   "end": "2019-03-07T18:09Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "nphlrhxntlj1",
+   "title": "Contact Records Not Loading",
+   "impact": "major",
+   "start": "2019-03-06T20:15Z",
+   "end": "2019-03-06T20:15Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xymh3nxrwrkv",
+   "title": "List and Workflow creations and refreshes are delayed for some portals.",
+   "impact": "minor",
+   "start": "2019-03-05T17:46Z",
+   "end": "2019-03-05T20:27Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "rqmnf0w9bxyn",
+   "title": "We're experiencing delays across all workflow processing and marketing email sends. The email subscription page and workflow app are not loading for some users.",
+   "impact": "minor",
+   "start": "2019-02-28T22:48Z",
+   "end": "2019-02-28T23:38Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "kqj86gx2rf1k",
+   "title": "CRM Email, Marketing Email, Sequences, & Conversations Email are experiencing delays in sends. Workflows with email actions are also experiencing loading issues as a result.",
+   "impact": "major",
+   "start": "2019-02-28T20:16Z",
+   "end": "2019-02-28T21:27Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "fffsn7k6jmxm",
+   "title": "We're currently experiencing an issue with email sends from Sequences",
+   "impact": "minor",
+   "start": "2019-02-27T10:27Z",
+   "end": "2019-02-27T18:03Z",
+   "minutes": 456,
+   "approx": false
+  },
+  {
+   "code": "sk99g8sw3l6p",
+   "title": "Filtering and searching is delayed for all CRM objects",
+   "impact": "minor",
+   "start": "2019-02-25T22:19Z",
+   "end": "2019-02-25T23:12Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "70qn5gtzz4s0",
+   "title": "Filtering and searching is delayed for all CRM objects",
+   "impact": "minor",
+   "start": "2019-02-25T15:21Z",
+   "end": "2019-02-25T17:56Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "vx8mqq09hjv3",
+   "title": "Workflows and automation not working for some accounts",
+   "impact": "major",
+   "start": "2019-02-20T11:13Z",
+   "end": "2019-02-20T11:26Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "m8v11fmd64l0",
+   "title": "Elevated Error with Gmail Extension Self-Open Notification",
+   "impact": "minor",
+   "start": "2019-02-14T15:10Z",
+   "end": "2019-02-14T22:11Z",
+   "minutes": 421,
+   "approx": false
+  },
+  {
+   "code": "kphzhjvdd6ks",
+   "title": "Some customers in the US eastern region are experiencing intermittent errors when accessing the HubSpot product or hosted website pages due to issues with a downstream vendor.",
+   "impact": "minor",
+   "start": "2019-02-12T20:57Z",
+   "end": "2019-02-12T21:13Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "cdc3lwddvz7m",
+   "title": "Some links in emails sent with HubSpot email tracking are being marked as malicious by Google",
+   "impact": "minor",
+   "start": "2019-02-08T09:00Z",
+   "end": "2019-02-11T15:49Z",
+   "minutes": 4729,
+   "approx": false
+  },
+  {
+   "code": "p4sjk6vk0f02",
+   "title": "Updates to and from Salesforce are currently delayed",
+   "impact": "minor",
+   "start": "2019-02-01T01:30Z",
+   "end": "2019-02-01T06:45Z",
+   "minutes": 315,
+   "approx": false
+  },
+  {
+   "code": "z2k963qs235t",
+   "title": "Outgoing webhooks from HubSpot’s API are currently delayed",
+   "impact": "minor",
+   "start": "2019-01-31T15:23Z",
+   "end": "2019-01-31T16:53Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "ly338szzcxg7",
+   "title": "HubSpot is currently unavailable for some customers",
+   "impact": "major",
+   "start": "2019-01-30T15:43Z",
+   "end": "2019-01-30T16:53Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "l05v23gnb9nf",
+   "title": "Properties that update based on activities are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-01-23T22:15Z",
+   "end": "2019-01-23T23:15Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "wn29gqw8b5j4",
+   "title": "Intermittent delays in verification emails for eSign in HubSpot Quotes",
+   "impact": "minor",
+   "start": "2019-01-23T05:32Z",
+   "end": "2019-01-23T06:03Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "df85fpyy9gt3",
+   "title": "Calculated properties have stopped processing for all customers",
+   "impact": "minor",
+   "start": "2019-01-19T14:52Z",
+   "end": "2019-01-19T19:29Z",
+   "minutes": 277,
+   "approx": false
+  },
+  {
+   "code": "svj1j5920b6l",
+   "title": "Login is unavailable at this time for the HubSpot for O365 add-in",
+   "impact": "minor",
+   "start": "2019-01-18T17:14Z",
+   "end": "2019-01-18T17:44Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "gybh9tbx4jxz",
+   "title": "Connections to Gmail and O365 inboxes and calendars are temporarily unavailable",
+   "impact": "minor",
+   "start": "2019-01-17T21:19Z",
+   "end": "2019-01-18T11:46Z",
+   "minutes": 867,
+   "approx": false
+  },
+  {
+   "code": "sd6f9lhddnlg",
+   "title": "Properties that update based on activities are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-01-17T20:41Z",
+   "end": "2019-01-18T13:47Z",
+   "minutes": 1026,
+   "approx": false
+  },
+  {
+   "code": "glbljf4khyvp",
+   "title": "Intermittent delays processing new Conversations and message history",
+   "impact": "major",
+   "start": "2019-01-14T16:38Z",
+   "end": "2019-01-14T17:01Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "lzv8z2h4pfnj",
+   "title": "Workflows are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-01-05T08:15Z",
+   "end": "2019-01-05T08:32Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "849fqstmdvd7",
+   "title": "HubSpot CRM updates are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2019-01-04T20:21Z",
+   "end": "2019-01-04T21:39Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "zn68g4nb2rfc",
+   "title": "\"HubSpot Team\" property not displaying in the CRM",
+   "impact": "minor",
+   "start": "2018-12-21T21:22Z",
+   "end": "2018-12-21T22:11Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "r93lmh9x5vkt",
+   "title": "eSign within HubSpot Quotes tool is currently unavailable for some customers",
+   "impact": "minor",
+   "start": "2018-12-21T03:18Z",
+   "end": "2018-12-21T13:08Z",
+   "minutes": 590,
+   "approx": false
+  },
+  {
+   "code": "q4z0lq97z5bs",
+   "title": "Marketing Hub Starter emails have been flagged as dangerous by Google",
+   "impact": "minor",
+   "start": "2018-12-17T20:41Z",
+   "end": "2018-12-19T03:48Z",
+   "minutes": 1867,
+   "approx": false
+  },
+  {
+   "code": "zxn9rc1z7lc7",
+   "title": "Messages sent and received through Conversations are experiencing intermittent delays",
+   "impact": "minor",
+   "start": "2018-12-06T16:57Z",
+   "end": "2018-12-06T17:55Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "gvvsvx0cnh96",
+   "title": "Edited default properties not available in CRM",
+   "impact": "minor",
+   "start": "2018-11-26T16:41Z",
+   "end": "2018-11-26T16:49Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "y0nfw0wx98rs",
+   "title": "Files hosted in File Manager are not loading for some customers",
+   "impact": "major",
+   "start": "2018-11-19T14:00Z",
+   "end": "2018-11-19T14:32Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "5w23721ktvc9",
+   "title": "HubSpot CRM is currently intermittently unavailable for all customers",
+   "impact": "major",
+   "start": "2018-11-15T21:50Z",
+   "end": "2018-11-15T22:27Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "n8hhpjskyqyq",
+   "title": "Email replies not logging in the CRM for all portals",
+   "impact": "minor",
+   "start": "2018-11-09T17:11Z",
+   "end": "2018-11-10T12:41Z",
+   "minutes": 1170,
+   "approx": false
+  },
+  {
+   "code": "m6p3smvmtn8t",
+   "title": "Lead Status property not loading on contact profiles for some customers",
+   "impact": "minor",
+   "start": "2018-11-06T18:57Z",
+   "end": "2018-11-06T19:32Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "zl21b0p2jf3w",
+   "title": "Some HubSpot CRM calls are failing or taking longer to connect",
+   "impact": "minor",
+   "start": "2018-11-05T17:40Z",
+   "end": "2018-11-05T20:34Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "66shz5j2q59l",
+   "title": "Knowledge Base pages are not loading for some portals",
+   "impact": "major",
+   "start": "2018-11-02T11:43Z",
+   "end": "2018-11-02T13:18Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "tkbksjrprp06",
+   "title": "Issue saving properties for company, deal and ticket records",
+   "impact": "minor",
+   "start": "2018-10-29T16:59Z",
+   "end": "2018-10-29T17:11Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "lgjrd0vnn92l",
+   "title": "Some emails sent with HubSpot Sales tracking are being marked as malicious by Google",
+   "impact": "minor",
+   "start": "2018-10-25T23:45Z",
+   "end": "2018-10-26T17:25Z",
+   "minutes": 1060,
+   "approx": false
+  },
+  {
+   "code": "7jcpl7p8kwv4",
+   "title": "Some email replies to emails sent from the Contact Record and emails sent and received via Conversations are unavailable in HubSpot",
+   "impact": "minor",
+   "start": "2018-10-16T18:00Z",
+   "end": "2018-10-18T14:49Z",
+   "minutes": 2689,
+   "approx": false
+  },
+  {
+   "code": "7ntbyk37phkg",
+   "title": "Import processing currently delayed",
+   "impact": "minor",
+   "start": "2018-10-15T01:36Z",
+   "end": "2018-10-15T01:46Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "c09rv0g2ks2q",
+   "title": "Sequences users may be unable to enroll contacts from Gmail",
+   "impact": "minor",
+   "start": "2018-10-11T15:41Z",
+   "end": "2018-10-11T19:52Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "85578bcmgb5d",
+   "title": "Some features requiring connected inboxes are unavailable for some users",
+   "impact": "minor",
+   "start": "2018-10-09T16:22Z",
+   "end": "2018-10-09T17:23Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "g9jxdvckt5hd",
+   "title": "Updates to Contacts & Lists are delayed.",
+   "impact": "minor",
+   "start": "2018-10-04T13:25Z",
+   "end": "2018-10-04T13:49Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "sctt5lfg95qd",
+   "title": "Notifications to the iOS HubSpot app are currently delayed.",
+   "impact": "minor",
+   "start": "2018-10-02T17:08Z",
+   "end": "2018-10-02T18:47Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "2ql2kg9ygpqd",
+   "title": "Conversations is currently unavailable for all customers",
+   "impact": "critical",
+   "start": "2018-10-01T16:55Z",
+   "end": "2018-10-01T23:07Z",
+   "minutes": 372,
+   "approx": false
+  },
+  {
+   "code": "t6fvqp5t1fjn",
+   "title": "Some one-to-one emails sent from the CRM along with sequences email are failing to send.",
+   "impact": "minor",
+   "start": "2018-10-01T13:00Z",
+   "end": "2018-10-04T21:35Z",
+   "minutes": 4835,
+   "approx": false
+  },
+  {
+   "code": "ws0zllz1s2gx",
+   "title": "About 0.2% of Facebook posts published between August 20th and September 24th resulted in duplicate posts",
+   "impact": "minor",
+   "start": "2018-09-25T18:40Z",
+   "end": "2018-09-25T18:40Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "lnc3kdj5sg7g",
+   "title": "Some emails sent from HubSpot being flagged as spam in Gmail and G Suite accounts",
+   "impact": "minor",
+   "start": "2018-09-25T11:24Z",
+   "end": "2018-09-25T22:42Z",
+   "minutes": 678,
+   "approx": false
+  },
+  {
+   "code": "d8sn0bqtwrwy",
+   "title": "Forms post-submission actions are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-09-20T17:59Z",
+   "end": "2018-09-20T18:37Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "w5y71wxxf4rb",
+   "title": "List processing is currently delayed by up to 40 minutes for accounts with more than 100,000 contacts",
+   "impact": "minor",
+   "start": "2018-09-20T15:15Z",
+   "end": "2018-09-20T17:29Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "rcj17q7m99bj",
+   "title": "Contacts, Companies and Deal pages are currently unavailable for some customers in South East Asia",
+   "impact": "minor",
+   "start": "2018-09-19T08:50Z",
+   "end": "2018-09-19T10:22Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "4rhn189m0mj1",
+   "title": "Contact Search is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-09-18T22:52Z",
+   "end": "2018-09-18T23:01Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "841qhj8ygtg2",
+   "title": "List processing is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-09-11T17:05Z",
+   "end": "2018-09-11T19:01Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "f8xb4gfgsc5q",
+   "title": "Import Processing Delayed",
+   "impact": "major",
+   "start": "2018-09-10T19:33Z",
+   "end": "2018-09-10T20:16Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "h5bv4s98g34t",
+   "title": "Marketing Enterprise portals unable to access some public pages, workflows, emails, and reporting.",
+   "impact": "critical",
+   "start": "2018-09-06T08:38Z",
+   "end": "2018-09-07T19:07Z",
+   "minutes": 2069,
+   "approx": false
+  },
+  {
+   "code": "bgj8bycmzjsj",
+   "title": "Manually creating records in HubSpot is currently unavailable",
+   "impact": "major",
+   "start": "2018-08-29T21:00Z",
+   "end": "2018-08-29T21:04Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "mzgw9ykyt4hr",
+   "title": "Global search within HubSpot is currently experiencing issues in loading",
+   "impact": "minor",
+   "start": "2018-08-23T09:32Z",
+   "end": "2018-08-23T11:00Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "4x8v5j87phlh",
+   "title": "Imports processing slow for some customers",
+   "impact": "minor",
+   "start": "2018-08-22T15:09Z",
+   "end": "2018-08-22T16:34Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "s3fwwc0pvygr",
+   "title": "Some updates to HubSpot are delayed",
+   "impact": "major",
+   "start": "2018-08-10T15:43Z",
+   "end": "2018-08-10T17:02Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "s732qxkcrgph",
+   "title": "Parts of HubSpot are currently unavailable for some customers",
+   "impact": "major",
+   "start": "2018-08-10T12:29Z",
+   "end": "2018-08-10T13:20Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "bpf5nvg5n65f",
+   "title": "CRM search is intermittently unavailable for all customers",
+   "impact": "major",
+   "start": "2018-08-08T15:58Z",
+   "end": "2018-08-08T17:15Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "1kb7xj4q5x9d",
+   "title": "Contact property updates delayed since 11.35am EDT today.",
+   "impact": "minor",
+   "start": "2018-08-07T16:23Z",
+   "end": "2018-08-07T16:27Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "s8wmwvk7yftt",
+   "title": "List processing is currently delayed",
+   "impact": "major",
+   "start": "2018-08-07T16:00Z",
+   "end": "2018-08-07T22:06Z",
+   "minutes": 366,
+   "approx": false
+  },
+  {
+   "code": "h9qp4n8hh89k",
+   "title": "Instagram Posts Failing",
+   "impact": "major",
+   "start": "2018-08-02T21:35Z",
+   "end": "2018-08-03T01:48Z",
+   "minutes": 253,
+   "approx": false
+  },
+  {
+   "code": "rzq982q8t1k6",
+   "title": "CRM search is intermittently unavailable for all customers",
+   "impact": "minor",
+   "start": "2018-08-02T13:49Z",
+   "end": "2018-08-02T13:57Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "dhq2k82xqn7k",
+   "title": "Calling is currently unavailable for some customers",
+   "impact": "minor",
+   "start": "2018-07-31T19:08Z",
+   "end": "2018-07-31T21:16Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "3h6g6l4ct9hs",
+   "title": "HubSpot is currently unavailable for some customers",
+   "impact": "major",
+   "start": "2018-07-17T19:20Z",
+   "end": "2018-07-17T20:29Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "kpzbl9726m55",
+   "title": "Sequence queues are currently unavailable for some customers",
+   "impact": "minor",
+   "start": "2018-07-13T14:16Z",
+   "end": "2018-07-13T16:06Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "hjhwkg57fxfn",
+   "title": "Data missing from traffic and web analytics reports",
+   "impact": "major",
+   "start": "2018-07-10T16:14Z",
+   "end": "2018-07-10T17:23Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "n4sp4ppjf84d",
+   "title": "Facebook and Instagram tools are currently unavailable for all customers",
+   "impact": "major",
+   "start": "2018-07-05T18:25Z",
+   "end": "2018-07-07T14:10Z",
+   "minutes": 2625,
+   "approx": false
+  },
+  {
+   "code": "wyxrnx7w5hyf",
+   "title": "Since July 4th 3:53AM GMT some mobile push notifications failed to send",
+   "impact": "major",
+   "start": "2018-07-05T15:09Z",
+   "end": "2018-07-05T16:00Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "vr4v0z4nbqw2",
+   "title": "\"Send Later\" failing for email sends from the HubSpot CRM and Gmail",
+   "impact": "minor",
+   "start": "2018-06-19T12:53Z",
+   "end": "2018-06-19T14:34Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "wvf33pmn05j5",
+   "title": "Some Integrations are Unavailable for All/Some Customers",
+   "impact": "minor",
+   "start": "2018-06-15T20:02Z",
+   "end": "2018-06-15T20:16Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "v88n34y7cnt2",
+   "title": "Real time email open and click notifications are unavailable for some HubSpot Sales Chrome extension users",
+   "impact": "minor",
+   "start": "2018-06-14T20:04Z",
+   "end": "2018-06-14T23:20Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "m3gbn9n8xb2k",
+   "title": "Flex column reordering is currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2018-06-07T14:08Z",
+   "end": "2018-06-07T14:13Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "7fyhh294x4ns",
+   "title": "Page creation is currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2018-06-06T21:25Z",
+   "end": "2018-06-06T21:56Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "8pyz0d5gvyt4",
+   "title": "Contacts are currently intermittently unavailable for all customers",
+   "impact": "major",
+   "start": "2018-06-05T14:01Z",
+   "end": "2018-06-05T14:56Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "0n042vsxcz5v",
+   "title": "iOS Mobile App users are unable to create and save deals.",
+   "impact": "minor",
+   "start": "2018-06-01T13:21Z",
+   "end": "2018-06-05T09:58Z",
+   "minutes": 5557,
+   "approx": false
+  },
+  {
+   "code": "lgjmbsvy9hzq",
+   "title": "Analytics processing is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-05-31T23:19Z",
+   "end": "2018-05-31T23:47Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "lwrjxg38hwvn",
+   "title": "HubSpot is currently unavailable for all customers",
+   "impact": "major",
+   "start": "2018-05-31T22:06Z",
+   "end": "2018-05-31T22:43Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "pxf836qvjsjn",
+   "title": "HubSpot Sales Sequences are currently unavailable for some/all customers",
+   "impact": "minor",
+   "start": "2018-05-30T16:11Z",
+   "end": "2018-05-30T16:16Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "7npb07cjbm8l",
+   "title": "Real time email open and click notifications are unavailable for some HubSpot Sales Chrome extension users",
+   "impact": "minor",
+   "start": "2018-05-25T19:48Z",
+   "end": "2018-05-25T20:15Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "fby7mpt2qb9z",
+   "title": "Logging emails through connected inbox is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-05-25T18:10Z",
+   "end": "2018-05-26T02:17Z",
+   "minutes": 487,
+   "approx": false
+  },
+  {
+   "code": "hwbmjffc09pm",
+   "title": "Email statistics are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-05-24T21:52Z",
+   "end": "2018-05-25T01:01Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "2gr1v245knr3",
+   "title": "Marketing email sends are delayed for some customers",
+   "impact": "minor",
+   "start": "2018-05-15T18:03Z",
+   "end": "2018-05-15T18:25Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "805b2g268l2f",
+   "title": "Unable to send emails from a connected account in HubSpot",
+   "impact": "minor",
+   "start": "2018-05-15T14:22Z",
+   "end": "2018-05-15T14:41Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "qyfk7sl8yff4",
+   "title": "Updates to HubSpot CRM are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-05-14T19:08Z",
+   "end": "2018-05-14T19:19Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "k8qtx6z9jsf8",
+   "title": "Messages & Conversations inboxes are not loading and some floating notifications are failing to send in EU region",
+   "impact": "minor",
+   "start": "2018-05-04T10:09Z",
+   "end": "2018-05-04T17:36Z",
+   "minutes": 447,
+   "approx": false
+  },
+  {
+   "code": "zw0tslt4jx4k",
+   "title": "Activities in the timeline removed after a contact update",
+   "impact": "minor",
+   "start": "2018-05-03T00:28Z",
+   "end": "2018-05-03T20:44Z",
+   "minutes": 1216,
+   "approx": false
+  },
+  {
+   "code": "j1l0y0pq3ls3",
+   "title": "Some notifications triggered between approximately 7AM - 9:30AM EST are delayed in sending",
+   "impact": "minor",
+   "start": "2018-04-24T14:45Z",
+   "end": "2018-04-24T15:02Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "znsrm14n78xq",
+   "title": "Some emails from HubSpot are being labeled as phishing by Outlook",
+   "impact": "minor",
+   "start": "2018-04-12T15:20Z",
+   "end": "2018-04-12T18:48Z",
+   "minutes": 208,
+   "approx": false
+  },
+  {
+   "code": "wckhdnv178g3",
+   "title": "\"Send a test email\" is presently experiencing delays or duplicate sends",
+   "impact": "minor",
+   "start": "2018-04-09T23:12Z",
+   "end": "2018-04-09T23:23Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "9kdtshskf981",
+   "title": "HubSpot CRM is currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2018-04-03T18:46Z",
+   "end": "2018-04-04T00:44Z",
+   "minutes": 358,
+   "approx": false
+  },
+  {
+   "code": "rmjygkyq4868",
+   "title": "Contact search experiencing intermittent failures",
+   "impact": "minor",
+   "start": "2018-04-03T14:45Z",
+   "end": "2018-04-03T16:55Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "blc4tvrgr5g9",
+   "title": "Workflows and Email are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2018-03-06T16:30Z",
+   "end": "2018-03-06T18:56Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "tc89ss6ppwdq",
+   "title": "Content editors unavailable for some Nordic customers",
+   "impact": "minor",
+   "start": "2018-03-06T12:25Z",
+   "end": "2018-03-06T12:25Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "r41twfswyhld",
+   "title": "Some marketing email sends are delayed for over two hours",
+   "impact": "minor",
+   "start": "2018-03-05T23:37Z",
+   "end": "2018-03-06T00:43Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "pfnvftgb7jw7",
+   "title": "Salesforce sync times delayed starting at 1:00 AM EST",
+   "impact": "minor",
+   "start": "2018-03-02T12:19Z",
+   "end": "2018-03-02T16:12Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "5wfcfknz6fvn",
+   "title": "Real time email open notifications not appearing for some HubSpot Sales Chrome extension",
+   "impact": "minor",
+   "start": "2018-02-02T21:50Z",
+   "end": "2018-02-02T23:28Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "3wjhjb3gmh2t",
+   "title": "Parts of HubSpot intermittently slow or unavailable for some users",
+   "impact": "minor",
+   "start": "2018-01-31T22:38Z",
+   "end": "2018-02-01T00:12Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "6njb33chw3hm",
+   "title": "The HubSpot Application is currently unavailable in Australia.",
+   "impact": "minor",
+   "start": "2018-01-30T00:56Z",
+   "end": "2018-01-30T01:52Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "dsr2hnnjmnwh",
+   "title": "Google Calendar integration experiencing failures",
+   "impact": "minor",
+   "start": "2018-01-23T06:35Z",
+   "end": "2018-01-23T08:05Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "7cj8fxkp42hm",
+   "title": "HubSpot hosted content not loading for some users",
+   "impact": "minor",
+   "start": "2018-01-05T16:34Z",
+   "end": "2018-01-05T16:34Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "9q3jgnzcct26",
+   "title": "Contact search experiencing intermittent failures",
+   "impact": "minor",
+   "start": "2018-01-04T21:32Z",
+   "end": "2018-01-05T20:57Z",
+   "minutes": 1405,
+   "approx": false
+  },
+  {
+   "code": "67mrmp6h4414",
+   "title": "Embedded CTAs not loading for AdBlock users",
+   "impact": "minor",
+   "start": "2018-01-02T14:42Z",
+   "end": "2018-01-08T21:01Z",
+   "minutes": 9019,
+   "approx": false
+  },
+  {
+   "code": "rdc9ztc8mz71",
+   "title": "Phone numbers previously registered for calling are not displaying for some customers",
+   "impact": "minor",
+   "start": "2018-01-02T11:17Z",
+   "end": "2018-01-02T12:06Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "rq5zj691jljq",
+   "title": "Salesforce sync delayed for all customers",
+   "impact": "minor",
+   "start": "2017-12-07T05:25Z",
+   "end": "2017-12-07T06:30Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "lc8mvg6p35tq",
+   "title": "HubSpot hosted content not loading for some customers",
+   "impact": "minor",
+   "start": "2017-12-05T16:14Z",
+   "end": "2017-12-05T16:42Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "m82cmpvlzr62",
+   "title": "Intermittent issues with workflows, email, analytics, and other tools that rely on contacts",
+   "impact": "minor",
+   "start": "2017-12-04T22:03Z",
+   "end": "2017-12-04T23:46Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "lgq46gfzy4b4",
+   "title": "Forms are currently unavailable for all customers",
+   "impact": "major",
+   "start": "2017-11-29T14:50Z",
+   "end": "2017-11-29T15:18Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "5b24sm6b2yf4",
+   "title": "HubSpot hosted content not loading for some customers",
+   "impact": "minor",
+   "start": "2017-11-15T14:23Z",
+   "end": "2017-11-15T14:45Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "lk540n1j6pqx",
+   "title": "Company and Deal list pages are intermittently unavailable.",
+   "impact": "minor",
+   "start": "2017-11-14T16:50Z",
+   "end": "2017-11-14T17:37Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "xtfnjwk8qhb9",
+   "title": "HubSpot tools that employ connected accounts are currently experiencing issues for all users",
+   "impact": "minor",
+   "start": "2017-11-07T12:18Z",
+   "end": "2017-11-07T12:38Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "h8cynfpcrpxg",
+   "title": "Investigating reports that some emails with HubSpot meetings links are being marked as spam in Gmail",
+   "impact": "minor",
+   "start": "2017-11-01T19:29Z",
+   "end": "2017-11-02T18:42Z",
+   "minutes": 1393,
+   "approx": false
+  },
+  {
+   "code": "d9hmry4spv38",
+   "title": "Intermittent issue loading Contacts, Companies, and Deals in HubSpot CRM",
+   "impact": "minor",
+   "start": "2017-11-01T14:29Z",
+   "end": "2017-11-01T14:55Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "4jbl922l2d5n",
+   "title": "Contacts search is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2017-10-16T15:42Z",
+   "end": "2017-10-16T15:45Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "9wpb4ndvjzq2",
+   "title": "Processing of new lists and bulk enrollments in Workflows are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2017-10-05T22:20Z",
+   "end": "2017-10-06T01:26Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "t2574g7tj4jy",
+   "title": "Unable to send emails from the CRM with a connected inbox",
+   "impact": "minor",
+   "start": "2017-09-21T17:49Z",
+   "end": "2017-09-21T18:55Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "sxnsc73qh0yg",
+   "title": "Sequences emails initiated from the CRM not currently sending",
+   "impact": "major",
+   "start": "2017-09-21T10:38Z",
+   "end": "2017-09-21T13:58Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "g059x6ysnp9r",
+   "title": "Some processes in HubSpot are currently intermittently unavailable",
+   "impact": "minor",
+   "start": "2017-09-14T19:07Z",
+   "end": "2017-09-14T21:22Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "786h8fkxb2r1",
+   "title": "Email sending is currently delayed for some customers",
+   "impact": "minor",
+   "start": "2017-09-13T16:39Z",
+   "end": "2017-09-13T17:40Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "00ck317y83lz",
+   "title": "Email sending is currently delayed for some customers",
+   "impact": "minor",
+   "start": "2017-09-12T16:37Z",
+   "end": "2017-09-12T17:57Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "245j9jcmsvvx",
+   "title": "Email sending is currently delayed for some customers",
+   "impact": "minor",
+   "start": "2017-09-06T21:28Z",
+   "end": "2017-09-06T23:06Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "sg9fg73r17td",
+   "title": "CRM is currently unavailable for some customers",
+   "impact": "minor",
+   "start": "2017-08-04T20:59Z",
+   "end": "2017-08-04T21:04Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "d8248zy9tvsd",
+   "title": "A small subset of contacts are not being de-duplicated correctly in HubSpot.",
+   "impact": "minor",
+   "start": "2017-07-24T19:33Z",
+   "end": "2017-07-25T16:33Z",
+   "minutes": 1260,
+   "approx": false
+  },
+  {
+   "code": "6234fv33t3b9",
+   "title": "HubSpot hosted content not loading for some customers",
+   "impact": "minor",
+   "start": "2017-07-21T07:24Z",
+   "end": "2017-07-21T08:20Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "3177tvk2t1q3",
+   "title": "Marketing Email sending is currently delayed for some customers.",
+   "impact": "minor",
+   "start": "2017-07-10T17:26Z",
+   "end": "2017-07-10T23:59Z",
+   "minutes": 393,
+   "approx": false
+  },
+  {
+   "code": "qyr61khk1xmr",
+   "title": "Report Dashboard emails not fully rendering",
+   "impact": "minor",
+   "start": "2017-07-10T14:58Z",
+   "end": "2017-07-11T15:42Z",
+   "minutes": 1484,
+   "approx": false
+  },
+  {
+   "code": "5plwvf5sdc30",
+   "title": "Several Tools in HubSpot Currently Unavailable for All Customers",
+   "impact": "minor",
+   "start": "2017-07-07T09:56Z",
+   "end": "2017-07-07T14:44Z",
+   "minutes": 288,
+   "approx": false
+  },
+  {
+   "code": "0nxxjq9b7377",
+   "title": "Email click tracking is currently not working for some customers",
+   "impact": "minor",
+   "start": "2017-06-13T20:08Z",
+   "end": "2017-06-13T20:56Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "vscs7bx1gjws",
+   "title": "Contact property updates and contacts search are currently delayed for some customers",
+   "impact": "minor",
+   "start": "2017-06-05T18:13Z",
+   "end": "2017-06-05T18:29Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "lssx4ql7hh7m",
+   "title": "Automatic workflow enrollments are currently delayed for all customers",
+   "impact": "minor",
+   "start": "2017-05-23T18:00Z",
+   "end": "2017-05-23T19:24Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "kp5dg1mj8nrv",
+   "title": "HubSpot CRM/Sales features that use an Office 365 connection are currently unavailable",
+   "impact": "minor",
+   "start": "2017-05-10T19:57Z",
+   "end": "2017-05-10T20:16Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "zdrqzgc7c50m",
+   "title": "Issues creating calls-to-action",
+   "impact": "minor",
+   "start": "2017-04-07T14:08Z",
+   "end": "2017-04-07T14:10Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "lsdlybszzyv2",
+   "title": "Exporting contacts, companies and deals is currently unavailable",
+   "impact": "minor",
+   "start": "2017-04-07T13:27Z",
+   "end": "2017-04-07T13:52Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "bdgdrytn2rx6",
+   "title": "Account and billing page currently unavailable",
+   "impact": "minor",
+   "start": "2017-04-07T10:26Z",
+   "end": "2017-04-07T15:41Z",
+   "minutes": 315,
+   "approx": false
+  },
+  {
+   "code": "j1b2htxlvtlz",
+   "title": "Form submission processing is currently delayed for some customers",
+   "impact": "minor",
+   "start": "2017-03-22T13:15Z",
+   "end": "2017-03-22T16:53Z",
+   "minutes": 218,
+   "approx": false
+  },
+  {
+   "code": "r6y5x2h1ljx0",
+   "title": "Some webhooks are currently delayed for customers using integrations",
+   "impact": "minor",
+   "start": "2017-03-21T23:28Z",
+   "end": "2017-03-22T00:31Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "05vc6br22hkn",
+   "title": "HubSpot content apps and HubSpot hosted content not loading for some customers",
+   "impact": "minor",
+   "start": "2017-03-17T12:23Z",
+   "end": "2017-03-17T12:51Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "hmwfbsmts63b",
+   "title": "HubSpot content apps and some HubSpot hosted content not loading for some customers",
+   "impact": "minor",
+   "start": "2017-03-17T11:17Z",
+   "end": "2017-03-17T11:46Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "41pp06yhy9xv",
+   "title": "Some HubSpot hosted content is failing to load",
+   "impact": "minor",
+   "start": "2017-03-06T16:17Z",
+   "end": "2017-03-06T17:15Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "6v7nf0wgpm1h",
+   "title": "Email delivery is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2017-03-05T03:34Z",
+   "end": "2017-03-05T04:26Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "dc8tj8v7nzlf",
+   "title": "Some HubSpot applications and services are intermittently unavailable for some customers",
+   "impact": "major",
+   "start": "2017-02-28T18:05Z",
+   "end": "2017-03-01T00:45Z",
+   "minutes": 400,
+   "approx": false
+  },
+  {
+   "code": "02tvmnsd6z0w",
+   "title": "Email sends, stats, and list segmentation is currently delayed for some customers",
+   "impact": "minor",
+   "start": "2017-02-15T21:03Z",
+   "end": "2017-02-15T21:16Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "cd628xxbrx4s",
+   "title": "List segmentation lagged",
+   "impact": "minor",
+   "start": "2017-01-26T18:31Z",
+   "end": "2017-01-26T19:09Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "nzxyjyc97jgw",
+   "title": "Lead Flow and Collected Form submission notification emails experiencing delays",
+   "impact": "minor",
+   "start": "2017-01-26T10:57Z",
+   "end": "2017-01-26T15:34Z",
+   "minutes": 277,
+   "approx": false
+  },
+  {
+   "code": "k9fsnfc7w3n6",
+   "title": "Contacts search is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2017-01-20T15:53Z",
+   "end": "2017-01-20T17:22Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "zppxly25c0wh",
+   "title": "Some HubSpot-hosted websites failing to load",
+   "impact": "minor",
+   "start": "2017-01-19T12:50Z",
+   "end": "2017-01-19T15:41Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "sws6jpmgh3kq",
+   "title": "CRM Call Queue Not Loading",
+   "impact": "minor",
+   "start": "2017-01-18T15:40Z",
+   "end": "2017-01-18T16:19Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "bm1jlxjg9jdb",
+   "title": "HubSpot Sales Extension is currently unavailable for some customers",
+   "impact": "minor",
+   "start": "2017-01-04T00:19Z",
+   "end": "2017-01-04T01:08Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "zfp04vv85ysb",
+   "title": "Email Analyze Dashboard is failing to load for some customers",
+   "impact": "minor",
+   "start": "2016-12-20T02:40Z",
+   "end": "2016-12-20T18:07Z",
+   "minutes": 927,
+   "approx": false
+  },
+  {
+   "code": "tryg523n88cn",
+   "title": "Task email reminders not sending for tasks created in HubSpot CRM.",
+   "impact": "minor",
+   "start": "2016-12-06T19:08Z",
+   "end": "2016-12-06T19:40Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "ysxgj5fsr48y",
+   "title": "Marketing and CRM Contacts pages not loading",
+   "impact": "minor",
+   "start": "2016-12-01T14:44Z",
+   "end": "2016-12-01T14:56Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "8ht7wnwt8sps",
+   "title": "Some HubSpot-hosted websites failing to load",
+   "impact": "minor",
+   "start": "2016-11-21T07:28Z",
+   "end": "2016-11-21T08:10Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "2pn2jg97p0l0",
+   "title": "Issue loading HubSpot CRM and Contacts",
+   "impact": "minor",
+   "start": "2016-11-17T17:57Z",
+   "end": "2016-11-17T17:57Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "zp6gcy4lwh49",
+   "title": "Email sending in HubSpot delayed for some customers",
+   "impact": "minor",
+   "start": "2016-11-17T17:31Z",
+   "end": "2016-11-17T19:02Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "l5v0yygmvm00",
+   "title": "Delay in processing HubSpot events (email sending not affected)",
+   "impact": "minor",
+   "start": "2016-11-10T17:57Z",
+   "end": "2016-11-10T18:42Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "fc1z7md41624",
+   "title": "Approximately half of COS websites are not loading",
+   "impact": "minor",
+   "start": "2016-10-28T04:52Z",
+   "end": "2016-10-28T05:34Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "2ckd77dm86vz",
+   "title": "Analytics is currently delayed for all customers",
+   "impact": "minor",
+   "start": "2016-10-27T15:30Z",
+   "end": "2016-10-27T17:59Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "51nlb7s5nv1v",
+   "title": "Issue with HubSpot Marketing, Sales & CRM fully resolved",
+   "impact": "major",
+   "start": "2016-10-26T09:42Z",
+   "end": "2016-10-26T11:20Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "57cc7ctkh048",
+   "title": "Data Processing Delays - Contacts",
+   "impact": "minor",
+   "start": "2016-10-21T00:58Z",
+   "end": "2016-10-21T01:47Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "pd8w5ldj1vc6",
+   "title": "Contacts and CRM pages, including Lists are intermittently failing to load",
+   "impact": "minor",
+   "start": "2016-10-19T16:08Z",
+   "end": "2016-10-19T16:12Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "v0f5xbj0m011",
+   "title": "Email logging in HubSpot CRM and Sales is experiencing delays of up to an hour.",
+   "impact": "minor",
+   "start": "2016-10-17T17:38Z",
+   "end": "2016-10-17T18:01Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "8dbdjk9t5dwb",
+   "title": "Email and Workflows are currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2016-10-06T07:08Z",
+   "end": "2016-10-06T07:54Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "lds3fljlh5st",
+   "title": "Some HubSpot hosted content is failing to load",
+   "impact": "minor",
+   "start": "2016-09-29T04:06Z",
+   "end": "2016-09-29T04:27Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "sf4kqz9ryplk",
+   "title": "Some Email Sends Delayed",
+   "impact": "minor",
+   "start": "2016-09-28T17:22Z",
+   "end": "2016-09-28T17:28Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "wmdpwflsdgr3",
+   "title": "HubSpot Login is currently unavailable for all customers",
+   "impact": "minor",
+   "start": "2016-09-28T17:03Z",
+   "end": "2016-09-28T17:25Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "7jygg218bkhv",
+   "title": "Loading issues for contacts and dashboard in HubSpot Marketing and CRM",
+   "impact": "minor",
+   "start": "2016-09-26T14:19Z",
+   "end": "2016-09-26T18:23Z",
+   "minutes": 244,
+   "approx": false
+  },
+  {
+   "code": "nx36gqqrfc59",
+   "title": "Delays sending email from HubSpot",
+   "impact": "major",
+   "start": "2016-09-26T13:34Z",
+   "end": "2016-09-26T15:07Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "yy0cn4cwcnrc",
+   "title": "Salesforce Sync is currently delayed for all Salesforce integrated customers",
+   "impact": "minor",
+   "start": "2016-09-20T19:23Z",
+   "end": "2016-09-21T04:19Z",
+   "minutes": 536,
+   "approx": false
+  },
+  {
+   "code": "0q78vpbsgl1b",
+   "title": "Analytics Data Processing Delayed",
+   "impact": "minor",
+   "start": "2016-09-15T02:29Z",
+   "end": "2016-09-15T05:00Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "k524tv28z4vf",
+   "title": "Sequences is unavailable",
+   "impact": "minor",
+   "start": "2016-09-08T17:38Z",
+   "end": "2016-09-08T17:41Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "6wt6x75m0451",
+   "title": "Problems logging in & using HubSpot apps",
+   "impact": "major",
+   "start": "2016-09-07T15:33Z",
+   "end": "2016-09-07T17:39Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "ydt42gqgqyr7",
+   "title": "Workflow enrollments delayed",
+   "impact": "minor",
+   "start": "2016-08-31T21:28Z",
+   "end": "2016-08-31T21:38Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "4yrydhcc28vb",
+   "title": "Email deliveries are delayed",
+   "impact": "minor",
+   "start": "2016-08-30T19:30Z",
+   "end": "2016-09-02T20:09Z",
+   "minutes": 4359,
+   "approx": false
+  },
+  {
+   "code": "qh377klzrsmq",
+   "title": "Delayed delivery of emails sent from HubSpot",
+   "impact": "minor",
+   "start": "2016-08-26T15:00Z",
+   "end": "2016-09-02T19:10Z",
+   "minutes": 10330,
+   "approx": false
+  },
+  {
+   "code": "j00wf2qzt674",
+   "title": "Problems loading the HubSpot app",
+   "impact": "major",
+   "start": "2016-08-25T17:45Z",
+   "end": "2016-08-25T20:15Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "2zgfphzr6m04",
+   "title": "Investigating some timeouts in the Contacts/CRM tools",
+   "impact": "minor",
+   "start": "2016-08-12T10:57Z",
+   "end": "2016-08-12T14:31Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "hbxgvk87w8tm",
+   "title": "Loading issues for contacts and dashboard in HubSpot CRM",
+   "impact": "minor",
+   "start": "2016-08-08T13:38Z",
+   "end": "2016-08-08T15:22Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "3zj0lm2qfmrq",
+   "title": "Processing delays in the HubSpot Sales tools",
+   "impact": "minor",
+   "start": "2016-08-04T16:51Z",
+   "end": "2016-08-04T18:45Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "zqwp9rsr1t2j",
+   "title": "Delays in HubSpot's Marketing Product and CRM",
+   "impact": "minor",
+   "start": "2016-08-04T01:09Z",
+   "end": "2016-08-04T05:49Z",
+   "minutes": 280,
+   "approx": false
+  },
+  {
+   "code": "j9dy144v9qsk",
+   "title": "Issues with pages loading in HubSpot",
+   "impact": "major",
+   "start": "2016-07-26T09:58Z",
+   "end": "2016-07-26T10:48Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "97mt02dczbgl",
+   "title": "Delay in HubSpot Marketing Product Forms Processing",
+   "impact": "minor",
+   "start": "2016-07-20T21:44Z",
+   "end": "2016-07-20T22:06Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "dhbv840mbb71",
+   "title": "Lists with email filters are currently delayed",
+   "impact": "minor",
+   "start": "2016-07-07T21:36Z",
+   "end": "2016-07-07T21:50Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "0w0tt76lqqxm",
+   "title": "Leadin form submission notification emails are delayed",
+   "impact": "minor",
+   "start": "2016-07-05T21:09Z",
+   "end": "2016-07-06T20:15Z",
+   "minutes": 1386,
+   "approx": false
+  },
+  {
+   "code": "r9vy2v99nsym",
+   "title": "Some workflows enrollments delayed by up to eight hours",
+   "impact": "minor",
+   "start": "2016-07-05T07:23Z",
+   "end": "2016-07-05T07:36Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "whlvhfr9p97w",
+   "title": "Marketing and Sales products experiencing intermittent failures",
+   "impact": "minor",
+   "start": "2016-06-30T04:37Z",
+   "end": "2016-06-30T05:01Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "1p8jt7s0n38h",
+   "title": "Intermittent delays in some workflow enrollments",
+   "impact": "minor",
+   "start": "2016-06-24T16:12Z",
+   "end": "2016-06-24T16:27Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "8nszqzfhj1vw",
+   "title": "HubSpot hosted content not loading for some customers",
+   "impact": "minor",
+   "start": "2016-06-23T16:27Z",
+   "end": "2016-06-23T16:49Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "h1wm7y8khr1p",
+   "title": "Issues loading contacts, companies, and deals in HubSpot Marketing and CRM",
+   "impact": "minor",
+   "start": "2016-06-13T18:37Z",
+   "end": "2016-06-13T19:43Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "t4yyj2m0fk0s",
+   "title": "Google+ posts and interaction fetching are currently failing due to API limits",
+   "impact": "minor",
+   "start": "2016-06-13T17:50Z",
+   "end": "2016-06-14T12:46Z",
+   "minutes": 1136,
+   "approx": false
+  },
+  {
+   "code": "67q83rfdf0t0",
+   "title": "List segmentation lagged",
+   "impact": "minor",
+   "start": "2016-06-13T10:24Z",
+   "end": "2016-06-14T00:24Z",
+   "minutes": 840,
+   "approx": false
+  },
+  {
+   "code": "z27pg1dkc250",
+   "title": "Google+ posts and interaction fetching are currently failing due to API limits",
+   "impact": "minor",
+   "start": "2016-06-10T18:33Z",
+   "end": "2016-06-11T13:26Z",
+   "minutes": 1133,
+   "approx": false
+  },
+  {
+   "code": "gl1qqrvd0c2m",
+   "title": "Issues loading HubSpot",
+   "impact": "minor",
+   "start": "2016-06-09T18:38Z",
+   "end": "2016-06-09T19:15Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "f3g5wc2bvjs6",
+   "title": "Lag adding and updating Contacts, Companies, and Deals in HubSpot’s marketing product and CRM",
+   "impact": "minor",
+   "start": "2016-06-08T20:05Z",
+   "end": "2016-06-08T22:20Z",
+   "minutes": 135,
+   "approx": false
+  },
+  {
+   "code": "xgbk3zz5292j",
+   "title": "Some Workflow enrollments delayed",
+   "impact": "minor",
+   "start": "2016-06-07T17:56Z",
+   "end": "2016-06-07T20:47Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "lqj7vmd5ht9r",
+   "title": "List segmentation delayed for some HubSpot customers",
+   "impact": "minor",
+   "start": "2016-06-01T15:16Z",
+   "end": "2016-06-01T15:48Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "lsb6yg65hc1d",
+   "title": "List creation and updating is delayed for some HubSpot customers",
+   "impact": "minor",
+   "start": "2016-05-31T22:12Z",
+   "end": "2016-05-31T23:50Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "sn6vm4ysczx7",
+   "title": "Delay updating contact, company and deal properties as well as timeline activiteis and list memberships",
+   "impact": "minor",
+   "start": "2016-05-31T17:49Z",
+   "end": "2016-05-31T22:03Z",
+   "minutes": 254,
+   "approx": false
+  },
+  {
+   "code": "0zrk2wtbnblr",
+   "title": "Some email events are loading slowly",
+   "impact": "minor",
+   "start": "2016-05-26T20:49Z",
+   "end": "2016-05-26T21:04Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "bt09c6l4s7xs",
+   "title": "Sales Email Sync is Delayed",
+   "impact": "minor",
+   "start": "2016-05-25T14:19Z",
+   "end": "2016-05-25T16:25Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "77qt3g7r8fn2",
+   "title": "Email tools not available",
+   "impact": "major",
+   "start": "2016-05-19T12:51Z",
+   "end": "2016-05-19T12:51Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "j8m46h5h3flb",
+   "title": "Delays in Email Sends, Email Engagement Tracking, and Email-based List Segmentation.",
+   "impact": "minor",
+   "start": "2016-05-16T20:47Z",
+   "end": "2016-05-16T21:48Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "p14n52sr1vsn",
+   "title": "Ads Add-on and Prospects not loading properly for all customers",
+   "impact": "major",
+   "start": "2016-05-05T13:08Z",
+   "end": "2016-05-05T14:13Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "xps8h8hyydlv",
+   "title": "Some changes are slow to populate on contacts companies and deals",
+   "impact": "minor",
+   "start": "2016-05-03T15:35Z",
+   "end": "2016-05-04T02:08Z",
+   "minutes": 633,
+   "approx": false
+  },
+  {
+   "code": "npn1ymjx1v9n",
+   "title": "Issues loading contacts and companies in HubSpot CRM and Marketing",
+   "impact": "minor",
+   "start": "2016-04-28T14:53Z",
+   "end": "2016-04-28T15:13Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "h9ws1nx7fhy1",
+   "title": "HubSpot Sales Meetings and Calling Apps were down this morning",
+   "impact": "major",
+   "start": "2016-04-25T19:02Z",
+   "end": "2016-04-25T19:02Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "2kdj65pbmwvb",
+   "title": "AdWords data isn't loading",
+   "impact": "major",
+   "start": "2016-04-25T18:37Z",
+   "end": "2016-04-25T19:53Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "kxbn38nnd5dj",
+   "title": "Email Sending Delayed",
+   "impact": "major",
+   "start": "2016-04-25T18:06Z",
+   "end": "2016-04-25T23:22Z",
+   "minutes": 316,
+   "approx": false
+  },
+  {
+   "code": "5cbrxl79dh4b",
+   "title": "Downtime for HubSpot Marketing, Sales and CRM",
+   "impact": "minor",
+   "start": "2016-04-21T21:09Z",
+   "end": "2016-04-21T22:33Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "v0310xpp5ymf",
+   "title": "Ads add-on is failing to load due to LinkedIn API outage",
+   "impact": "major",
+   "start": "2016-04-19T14:56Z",
+   "end": "2016-04-19T17:15Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "6gywzf5q7v2h",
+   "title": "Contacts and CRM not loading intermittently",
+   "impact": "major",
+   "start": "2016-04-11T15:19Z",
+   "end": "2016-04-11T15:37Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "ltgp89f0421p",
+   "title": "HubSpot Sales Stream Not Loading",
+   "impact": "minor",
+   "start": "2016-04-07T19:29Z",
+   "end": "2016-04-07T20:53Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "gnbv4ct5kr6b",
+   "title": "Social Publishing for Linkedin and Ads Add-on Linkedin functionality not working",
+   "impact": "minor",
+   "start": "2016-04-06T20:16Z",
+   "end": "2016-04-06T21:10Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "rncpbm7ktddl",
+   "title": "Contacts and CRM services experiencing load issues",
+   "impact": "minor",
+   "start": "2016-03-29T17:44Z",
+   "end": "2016-03-29T18:02Z",
+   "minutes": 18,
+   "approx": false
+  }
+ ]
+}

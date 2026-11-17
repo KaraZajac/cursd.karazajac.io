@@ -1,0 +1,581 @@
+{
+ "id": "clover",
+ "name": "Clover (Fiserv)",
+ "page_name": "External Clover Status Page",
+ "host": "status.clover.com",
+ "sector": "commerce",
+ "page_created": "2019-08-22",
+ "since": "2019-08-22",
+ "first_incident": "2019-11-26",
+ "collected": "2026-11-17T18:52:26Z",
+ "pages_read": 31,
+ "incidents": [
+  {
+   "code": "lwcdk2nwyyhn",
+   "title": "Clover EU is experiencing an issue with card payments to fail at checkout",
+   "impact": "minor",
+   "start": "2026-11-07T13:34Z",
+   "end": "2026-11-07T15:06Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "hxw9r0wlbbyy",
+   "title": "Clover is experiencing an issue impacting Ecommerce products",
+   "impact": "major",
+   "start": "2026-10-21T01:54Z",
+   "end": "2026-10-21T04:40Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "wymbq69xqb77",
+   "title": "[NA]Web dashboard login issues for a small subset of merchants on Safari Browsers",
+   "impact": "minor",
+   "start": "2026-09-22T18:01Z",
+   "end": "2026-09-22T18:29Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "j72dngkt8zc5",
+   "title": "Clover in EMEA is experiencing an issue",
+   "impact": "minor",
+   "start": "2026-09-16T12:31Z",
+   "end": "2026-09-16T15:50Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "f3r4330gh0rv",
+   "title": "[NA] Clover merchants experiencing issues with payment processing",
+   "impact": "minor",
+   "start": "2026-08-30T05:49Z",
+   "end": "2026-08-30T07:44Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "4r120qx0h3rm",
+   "title": "Clover in NA is experiencing issues with Cloud Pay Display",
+   "impact": "minor",
+   "start": "2026-08-25T13:16Z",
+   "end": "2026-08-25T14:26Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "zckz996gl14y",
+   "title": "Clover in Latin America is experiencing with Cloud Pay Display",
+   "impact": "major",
+   "start": "2026-07-08T14:46Z",
+   "end": "2026-07-08T17:14Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "ms9kc6zlcwp0",
+   "title": "Telstra Outage in Australia",
+   "impact": "major",
+   "start": "2026-07-07T22:14Z",
+   "end": "2026-07-08T05:42Z",
+   "minutes": 448,
+   "approx": false
+  },
+  {
+   "code": "gjny5qrxrsrs",
+   "title": "Clover in North America is experiencing an issue",
+   "impact": "major",
+   "start": "2026-05-08T19:09Z",
+   "end": "2026-05-08T19:23Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "rg0178yz14zh",
+   "title": "Clover Online Ordering is currently experiencing issues for Australia Region",
+   "impact": "minor",
+   "start": "2026-04-29T03:24Z",
+   "end": "2026-04-29T04:38Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "wgyvcr7v9mzw",
+   "title": "Clover Call Center Phone Issue",
+   "impact": "critical",
+   "start": "2026-04-22T21:24Z",
+   "end": "2026-04-22T22:32Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "pvnj5wtxn857",
+   "title": "Clover is experiencing a batch funding delay",
+   "impact": "minor",
+   "start": "2025-11-22T16:32Z",
+   "end": "2025-11-24T21:47Z",
+   "minutes": 3195,
+   "approx": false
+  },
+  {
+   "code": "4b87bjlkml6x",
+   "title": "Clover is experiencing an issue with post-payment activities.",
+   "impact": "minor",
+   "start": "2025-11-21T20:10Z",
+   "end": "2025-11-22T03:12Z",
+   "minutes": 422,
+   "approx": false
+  },
+  {
+   "code": "gbfzsn2kvnvb",
+   "title": "[NA] Clover is Experiencing an Issue",
+   "impact": "critical",
+   "start": "2025-11-06T06:07Z",
+   "end": "2025-11-06T08:03Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "kvws66nq85yy",
+   "title": "Investigating delays with 2FA Codes and SMS Receipts",
+   "impact": "minor",
+   "start": "2025-10-20T14:58Z",
+   "end": "2025-10-20T21:19Z",
+   "minutes": 381,
+   "approx": false
+  },
+  {
+   "code": "d9qghqd7rcns",
+   "title": "Investigating delays with 2FA Codes and SMS Receipts",
+   "impact": "major",
+   "start": "2025-10-20T10:53Z",
+   "end": "2025-10-20T13:27Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "fnwjjk5j6bl0",
+   "title": "Clover is experiencing an issue with Cloud Pay Display",
+   "impact": "minor",
+   "start": "2025-10-13T15:48Z",
+   "end": "2025-10-13T17:12Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "wfdm278277qp",
+   "title": "Clover EU is experiencing an issue",
+   "impact": "minor",
+   "start": "2025-09-27T15:13Z",
+   "end": "2025-09-27T20:10Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "hl37kdbgh6km",
+   "title": "Clover is experiencing issues with dashboards for APAC Region",
+   "impact": "minor",
+   "start": "2025-09-24T04:20Z",
+   "end": "2025-09-24T04:46Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "b816yd292jcc",
+   "title": "Clover EU is experiencing an issue",
+   "impact": "minor",
+   "start": "2025-09-18T08:19Z",
+   "end": "2025-09-18T12:40Z",
+   "minutes": 261,
+   "approx": false
+  },
+  {
+   "code": "5sxn7mhdt1k6",
+   "title": "Clover E-Commerce Issue",
+   "impact": "minor",
+   "start": "2025-08-15T17:28Z",
+   "end": "2025-08-15T21:39Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "34j1bgs3s2g4",
+   "title": "Clover is experiencing an issue with the reporting for NA",
+   "impact": "minor",
+   "start": "2025-08-11T08:57Z",
+   "end": "2025-08-11T09:56Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "790q504g8ksk",
+   "title": "Clover is experiencing an issue with eCommerce payments and services for NA",
+   "impact": "minor",
+   "start": "2025-07-17T11:21Z",
+   "end": "2025-07-17T11:31Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "qsgl50606mz7",
+   "title": "Clover is experiencing an issue with transactions showing on the Merchant Dashboard",
+   "impact": "minor",
+   "start": "2025-07-08T17:41Z",
+   "end": "2025-07-08T19:48Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "m8rwhdj0030w",
+   "title": "Clover is Experiencing an Issue with Some Kitchen Printers",
+   "impact": "minor",
+   "start": "2025-06-23T18:24Z",
+   "end": "2025-06-24T14:27Z",
+   "minutes": 1203,
+   "approx": false
+  },
+  {
+   "code": "wxpwmy9yq4vg",
+   "title": "Clover EU is experiencing an issue",
+   "impact": "minor",
+   "start": "2025-06-19T21:22Z",
+   "end": "2025-06-19T22:19Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "cw95pxgmby9r",
+   "title": "Investigating delays with 2FA Codes and SMS Receipts",
+   "impact": "minor",
+   "start": "2025-06-14T18:20Z",
+   "end": "2025-06-15T01:57Z",
+   "minutes": 457,
+   "approx": false
+  },
+  {
+   "code": "w0rrg78wz48b",
+   "title": "Clover is Experiencing an Issue",
+   "impact": "minor",
+   "start": "2025-06-13T19:02Z",
+   "end": "2025-06-16T15:15Z",
+   "minutes": 4093,
+   "approx": false
+  },
+  {
+   "code": "907lf9vtky2m",
+   "title": "Clover Developer Sandbox Issue",
+   "impact": "minor",
+   "start": "2025-05-20T21:35Z",
+   "end": "2025-05-20T21:43Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "t0nh146mrz0g",
+   "title": "Modifiers are appearing as \"unavailable\" on the Web Dashboard and on device",
+   "impact": "minor",
+   "start": "2025-05-13T16:05Z",
+   "end": "2025-05-13T20:20Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "szfqyfxtrv55",
+   "title": "Clover Dashboard Two Factor Authentication Issue",
+   "impact": "minor",
+   "start": "2025-05-01T18:43Z",
+   "end": "2025-05-02T00:46Z",
+   "minutes": 363,
+   "approx": false
+  },
+  {
+   "code": "m0zc7d8h0d51",
+   "title": "Clover is experiencing issues with the Web Dashboard",
+   "impact": "minor",
+   "start": "2025-04-22T06:14Z",
+   "end": "2025-04-22T07:15Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "f6w2zl59brw7",
+   "title": "Clover is Experiencing an Issue",
+   "impact": "minor",
+   "start": "2025-03-28T18:52Z",
+   "end": "2025-03-28T19:17Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "3369q4s0qqzj",
+   "title": "Clover EU is experiencing an issue",
+   "impact": "minor",
+   "start": "2025-03-18T18:42Z",
+   "end": "2025-03-19T04:56Z",
+   "minutes": 614,
+   "approx": false
+  },
+  {
+   "code": "96jjwbfkp34r",
+   "title": "Mastercard Card Processing Issue",
+   "impact": "minor",
+   "start": "2025-03-09T10:14Z",
+   "end": "2025-03-09T11:12Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "15c8j1842h18",
+   "title": "Clover is experiencing an issue with Clover Online Ordering",
+   "impact": "major",
+   "start": "2025-02-04T19:21Z",
+   "end": "2025-02-04T20:02Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "6tlqdrpy9d8w",
+   "title": "Clover is Experiencing an Issue with Online Ordering",
+   "impact": "major",
+   "start": "2025-01-31T00:28Z",
+   "end": "2025-01-31T01:54Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "blqzp3py1xvs",
+   "title": "Clover is experiencing an issue with EU Payments",
+   "impact": "major",
+   "start": "2024-09-12T09:07Z",
+   "end": "2024-09-12T13:51Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "bk5crtmbp8m0",
+   "title": ".",
+   "impact": "minor",
+   "start": "2024-08-27T18:16Z",
+   "end": "2024-08-28T16:04Z",
+   "minutes": 1308,
+   "approx": false
+  },
+  {
+   "code": "vhcvd3wxhvml",
+   "title": "Clover is Experiencing an Issue",
+   "impact": "major",
+   "start": "2024-07-10T16:51Z",
+   "end": "2024-07-10T17:37Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "m3m3jq8vq8vr",
+   "title": "Clover is experiencing latency issues with the Web Dashboard, Order synching, and device activation",
+   "impact": "minor",
+   "start": "2024-06-04T17:48Z",
+   "end": "2024-06-04T19:40Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "30vzx8g94f39",
+   "title": "Clover is experiencing an Issue with the web dashboard",
+   "impact": "minor",
+   "start": "2024-02-21T12:09Z",
+   "end": "2024-02-22T03:32Z",
+   "minutes": 923,
+   "approx": false
+  },
+  {
+   "code": "x9lff83f4wqx",
+   "title": "Dashboard Issue",
+   "impact": "major",
+   "start": "2024-02-03T19:48Z",
+   "end": "2024-02-04T05:05Z",
+   "minutes": 557,
+   "approx": false
+  },
+  {
+   "code": "x6lk769h9cbc",
+   "title": "Potential Service Disruption on Clover systems",
+   "impact": "minor",
+   "start": "2023-11-09T23:29Z",
+   "end": "2023-11-10T09:12Z",
+   "minutes": 583,
+   "approx": false
+  },
+  {
+   "code": "dq97rd4238gw",
+   "title": "Clover is experiencing an Issue with the Merchant Dashboard",
+   "impact": "critical",
+   "start": "2023-11-01T15:49Z",
+   "end": "2023-11-01T21:31Z",
+   "minutes": 342,
+   "approx": false
+  },
+  {
+   "code": "k90l2zjvpjcj",
+   "title": "[NA] Clover Go in Limited Mode & Invoice Services Impacted",
+   "impact": "minor",
+   "start": "2023-09-28T13:56Z",
+   "end": "2023-09-28T14:44Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "8zvsr5m4rpl9",
+   "title": "EU region Clover Flex and Mini devices are requiring customer signatures on purchase receipts",
+   "impact": "minor",
+   "start": "2023-08-09T12:30Z",
+   "end": "2023-08-09T14:18Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "qwy74lc3b5xb",
+   "title": "Clover is Experiencing an Issue",
+   "impact": "major",
+   "start": "2023-07-28T20:27Z",
+   "end": "2023-07-28T22:56Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "kw13b22fwpmy",
+   "title": "Customers API Outage",
+   "impact": "minor",
+   "start": "2023-04-05T15:45Z",
+   "end": "2023-04-05T19:45Z",
+   "minutes": 240,
+   "approx": false
+  },
+  {
+   "code": "v57x76x8mmvz",
+   "title": "CloverGo G1 application is in offline mode",
+   "impact": "minor",
+   "start": "2023-03-29T19:13Z",
+   "end": "2023-03-29T21:18Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "tt3gbtfr627j",
+   "title": "Clover merchants may see errors accessing customer data",
+   "impact": "minor",
+   "start": "2023-03-29T18:10Z",
+   "end": "2023-03-29T21:16Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "wqwxdzbrrhcp",
+   "title": "Clover is Experiencing an Issue",
+   "impact": "major",
+   "start": "2023-03-29T15:34Z",
+   "end": "2023-03-29T17:08Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "jrj44bhv45ps",
+   "title": "Intermittent reboots; Clover devices may prompt for reboot",
+   "impact": "minor",
+   "start": "2023-03-11T18:59Z",
+   "end": "2023-03-12T11:06Z",
+   "minutes": 967,
+   "approx": false
+  },
+  {
+   "code": "8n6jrwy24b74",
+   "title": "Partial disruption to services; investigation in progress",
+   "impact": "minor",
+   "start": "2022-11-03T09:30Z",
+   "end": "2022-11-03T20:38Z",
+   "minutes": 668,
+   "approx": false
+  },
+  {
+   "code": "smhbbxz9qvcw",
+   "title": "North America Issue",
+   "impact": "critical",
+   "start": "2022-09-30T23:57Z",
+   "end": "2022-10-01T16:15Z",
+   "minutes": 978,
+   "approx": false
+  },
+  {
+   "code": "y7q64490mwqc",
+   "title": "Degraded Cloud problem",
+   "impact": "minor",
+   "start": "2022-03-10T04:53Z",
+   "end": "2022-03-10T17:25Z",
+   "minutes": 752,
+   "approx": false
+  },
+  {
+   "code": "7mrmfr48q8ql",
+   "title": "Test for training",
+   "impact": "minor",
+   "start": "2022-02-17T22:10Z",
+   "end": "2022-02-17T22:16Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "pz64nqgl2n8s",
+   "title": "Elevated PAKMS service errors",
+   "impact": "minor",
+   "start": "2020-08-14T15:37Z",
+   "end": "2020-08-14T22:58Z",
+   "minutes": 441,
+   "approx": false
+  },
+  {
+   "code": "dz0z1ng5s6sk",
+   "title": "PAKMS endpoint errors",
+   "impact": "major",
+   "start": "2020-07-13T15:42Z",
+   "end": "2020-07-13T16:51Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "pkbw1l316bqs",
+   "title": "Elevated API Errors",
+   "impact": "major",
+   "start": "2020-06-09T22:47Z",
+   "end": "2020-06-10T03:50Z",
+   "minutes": 303,
+   "approx": false
+  },
+  {
+   "code": "6l6f6tjglv59",
+   "title": "5xx errors in Sandbox",
+   "impact": "minor",
+   "start": "2020-05-14T19:04Z",
+   "end": "2020-05-16T21:37Z",
+   "minutes": 3033,
+   "approx": false
+  },
+  {
+   "code": "h1hbdcjfxfvz",
+   "title": "Elevated payment transaction errors",
+   "impact": "major",
+   "start": "2020-03-03T01:00Z",
+   "end": "2020-03-03T02:26Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "m8btb0mn50gc",
+   "title": "Elevated API Errors",
+   "impact": "major",
+   "start": "2019-11-26T18:34Z",
+   "end": "2019-11-26T20:51Z",
+   "minutes": 137,
+   "approx": false
+  }
+ ]
+}

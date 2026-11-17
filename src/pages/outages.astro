@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import EventTable from '../components/EventTable.astro';
+import { events, reviewed } from '../lib/data.js';
+import { fmtDate } from '../lib/format.js';
+const counts = [5, 4, 3, 2].map((s) => [s, events.filter((e) => e.severity === s).length]);
+---
+<Base title="Every outage in the catalog" description={`The CURSD outage catalog: ${events.length} notable IT, cloud, bank, aviation, telecom and consumer-platform outages since 2016, each rated and sourced.`}>
+  <p class="eyebrow">The catalog · reviewed {fmtDate(reviewed, { long: true })}</p>
+  <h1>Every outage in the catalog</h1>
+  <p class="lede" style="margin-top:0.6rem">
+    {events.length} notable outages since January 2016: {counts.map(([s, n], i) => <>{i > 0 && ', '}{n} rated {s}</>)}.
+    Each one was reported by a reputable outlet or an official source; open a row for the summary and the sources.
+    The rules for what gets in and how severity is rated are on the <a href="/method/">method page</a>.
+  </p>
+  <EventTable events={events} />
+</Base>

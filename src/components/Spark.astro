@@ -1,0 +1,28 @@
+---
+// Sparkline of a rolling score for a sector card: the last three years, the bar the
+// current window had to clear to count as Elevated, and the current value.
+import { eventSeries, toDay } from '../lib/analysis.js';
+interface Props { events: any[]; asOf: string; W: number; sector: string | null; threshold?: number | null; label: string }
+const { events, asOf, W, sector, threshold = null, label } = Astro.props;
+const series = eventSeries(events, { asOf, W, sector });
+const d1 = toDay(asOf), d0 = d1 - Math.round(3 * 365.25);
+const pts = series.filter((p) => p.day >= d0);
+const w = 300, h = 46, pad = 3;
+const vmax = Math.max(1, ...pts.map((p) => p.v), threshold ?? 0);
+const x = (d: number) => pad + ((d - d0) / (d1 - d0)) * (w - 2 * pad);
+const y = (v: number) => h - pad - (v / vmax) * (h - 2 * pad);
+const path = pts.map((p, i) => `${i ? 'L' : 'M'}${x(p.day).toFixed(1)},${y(p.v).toFixed(1)}`).join('');
+const area = pts.length ? `${path}L${x(pts.at(-1).day).toFixed(1)},${h - pad}L${x(pts[0].day).toFixed(1)},${h - pad}Z` : '';
+const last = pts.at(-1);
+---
+<div class="chart">
+  <svg class="spark" viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label}>
+    <line class="baseline" x1={pad} x2={w - pad} y1={h - pad + 0.5} y2={h - pad + 0.5} />
+    {threshold != null && threshold > 0 && threshold <= vmax && (
+      <g class="thr thr-elevated"><line x1={pad} x2={w - pad} y1={y(threshold)} y2={y(threshold)} /></g>
+    )}
+    <path class="area" d={area} />
+    <path class="line" d={path} style="stroke-width:1.75" />
+    {last && <circle class="xdot" style="pointer-events:none" cx={x(last.day)} cy={y(last.v)} r="3.5" />}
+  </svg>
+</div>

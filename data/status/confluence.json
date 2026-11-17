@@ -1,0 +1,2831 @@
+{
+ "id": "confluence",
+ "name": "Confluence",
+ "page_name": "Confluence",
+ "host": "confluence.status.atlassian.com",
+ "sector": "workplace",
+ "page_created": "2018-11-12",
+ "since": "2018-11-12",
+ "first_incident": "2019-02-07",
+ "collected": "2026-11-17T18:42:57Z",
+ "pages_read": 34,
+ "incidents": [
+  {
+   "code": "n0kn9r01zyd4",
+   "title": "Job processing and scheduling is degraded affecting multiple Atlassian products",
+   "impact": "major",
+   "start": "2026-10-01T02:55Z",
+   "end": "2026-10-01T07:51Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "qq07180qzmpp",
+   "title": "Issues accessing multiple Atlassian products in some regions",
+   "impact": "critical",
+   "start": "2026-08-27T04:22Z",
+   "end": "2026-08-27T05:16Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "n719bx37vb9h",
+   "title": "Notifications are delayed",
+   "impact": "major",
+   "start": "2026-08-25T08:42Z",
+   "end": "2026-08-25T14:33Z",
+   "minutes": 351,
+   "approx": false
+  },
+  {
+   "code": "zr18p2cv7c14",
+   "title": "Degraded performance of Notifications",
+   "impact": "minor",
+   "start": "2026-08-24T19:22Z",
+   "end": "2026-08-24T23:15Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "k6nf4t8dgd1x",
+   "title": "Marketplace App Macros Not Rendering in Confluence",
+   "impact": "minor",
+   "start": "2026-08-21T07:16Z",
+   "end": "2026-08-21T10:10Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "0x62gw860393",
+   "title": "Confluence intermittent errors",
+   "impact": "minor",
+   "start": "2026-08-12T20:11Z",
+   "end": "2026-08-12T22:13Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "d9dmvhzl0lx4",
+   "title": "Reliability issues with Jira and Confluence",
+   "impact": "critical",
+   "start": "2026-07-06T09:23Z",
+   "end": "2026-07-06T13:04Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "vcf8hmz1l4w2",
+   "title": "Confluence Cloud experiencing degraded viewing experience",
+   "impact": "minor",
+   "start": "2026-06-16T13:46Z",
+   "end": "2026-06-16T15:56Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "6v0066q7rdjx",
+   "title": "Degraded performance with Confluence Cloud",
+   "impact": "minor",
+   "start": "2026-06-12T07:39Z",
+   "end": "2026-06-12T11:15Z",
+   "minutes": 216,
+   "approx": false
+  },
+  {
+   "code": "7lx9dwy4g7gf",
+   "title": "Delays in processing incoming Emails, Work Item notifications, and Scheduled Triggers in Marketplace Apps",
+   "impact": "minor",
+   "start": "2026-06-10T06:14Z",
+   "end": "2026-06-10T06:31Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "f57nlkkxp613",
+   "title": "Users facing errors when attempting to view Calendars in Confluence",
+   "impact": "major",
+   "start": "2026-05-27T06:03Z",
+   "end": "2026-05-27T07:48Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "lyq4q92jc03l",
+   "title": "Some macros failing to load in the Confluence Cloud editor",
+   "impact": "minor",
+   "start": "2026-05-26T10:40Z",
+   "end": "2026-05-26T13:55Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "6d4pspqjz580",
+   "title": "Users experiencing issues accessing multiple Atlassian products",
+   "impact": "critical",
+   "start": "2026-05-14T04:54Z",
+   "end": "2026-05-14T06:48Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "h46z9lwflp2s",
+   "title": "Multiple Atlassian services are experiencing issues",
+   "impact": "minor",
+   "start": "2026-05-08T01:31Z",
+   "end": "2026-05-08T19:45Z",
+   "minutes": 1094,
+   "approx": false
+  },
+  {
+   "code": "4fwvl5sdyz7m",
+   "title": "Disrupted Rovo availability for Automation rules",
+   "impact": "critical",
+   "start": "2026-04-14T12:25Z",
+   "end": "2026-04-14T16:11Z",
+   "minutes": 226,
+   "approx": false
+  },
+  {
+   "code": "h5wxgc6k1rm6",
+   "title": "Users experiencing issues with login across Atlassian products",
+   "impact": "minor",
+   "start": "2026-04-13T07:29Z",
+   "end": "2026-04-13T10:17Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "7g63c08d951j",
+   "title": "Multiple products impacted by search failures",
+   "impact": "critical",
+   "start": "2026-04-08T05:41Z",
+   "end": "2026-04-08T11:43Z",
+   "minutes": 362,
+   "approx": false
+  },
+  {
+   "code": "9xld4vg1mly0",
+   "title": "Static macro rendering is failing in Confluence Cloud",
+   "impact": "major",
+   "start": "2026-03-12T11:42Z",
+   "end": "2026-03-13T00:26Z",
+   "minutes": 764,
+   "approx": false
+  },
+  {
+   "code": "b2n7n1gqx94v",
+   "title": "Automation events delayed for some customers in the APAC region",
+   "impact": "major",
+   "start": "2026-03-10T00:15Z",
+   "end": "2026-03-10T00:59Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "dbslshnqt205",
+   "title": "Degraded performance of Cloud Products when selecting users or teams",
+   "impact": "minor",
+   "start": "2026-02-20T04:14Z",
+   "end": "2026-02-20T12:26Z",
+   "minutes": 492,
+   "approx": false
+  },
+  {
+   "code": "8jb233zdh238",
+   "title": "Disrupted availability of Confluence Cloud in several regions",
+   "impact": "major",
+   "start": "2026-02-19T15:44Z",
+   "end": "2026-02-19T17:47Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "2j81gcygd8bw",
+   "title": "Groups are not clickable from Groups Page in Atlassian Administration",
+   "impact": "major",
+   "start": "2026-02-18T10:57Z",
+   "end": "2026-02-18T11:30Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "0l47s551z0sr",
+   "title": "Confluence, Jira Mobile and Forge users may experience authentication issues",
+   "impact": "minor",
+   "start": "2026-02-03T10:19Z",
+   "end": "2026-02-03T10:50Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "gx34h51ng75m",
+   "title": "Confluence site unreachable for some users",
+   "impact": "major",
+   "start": "2026-01-08T15:27Z",
+   "end": "2026-01-08T19:09Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "1qd7jmm9b6p9",
+   "title": "Outbound Email, Mobile Push Notifications, and Support Ticket Delivery Impacting All Cloud Products",
+   "impact": "critical",
+   "start": "2025-12-27T02:48Z",
+   "end": "2025-12-27T05:20Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "vgrx56b74g14",
+   "title": "Degraded performance of Admin Hub, Atlassian Analytics, Confluence Cloud, Focus, Jira, Jira Product Discovery, Jira Service Management, and Rovo",
+   "impact": "minor",
+   "start": "2025-12-15T16:26Z",
+   "end": "2025-12-15T19:01Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "vdtwv7lfpgmk",
+   "title": "Errors installing Connect on Forge Apps in Confluence",
+   "impact": "critical",
+   "start": "2025-12-11T01:08Z",
+   "end": "2025-12-11T04:37Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "jbg47pt7vlws",
+   "title": "Multiple Atlassian services experiencing degraded performance",
+   "impact": "minor",
+   "start": "2025-11-21T14:55Z",
+   "end": "2025-11-21T16:49Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "g608c79zrf38",
+   "title": "Elevated Errors in Confluence Whiteboards and Databases Due to Cloudflare Outage",
+   "impact": "critical",
+   "start": "2025-11-18T13:32Z",
+   "end": "2025-11-18T16:57Z",
+   "minutes": 205,
+   "approx": false
+  },
+  {
+   "code": "g4m2kyd2ysbf",
+   "title": "Confluence presenting users with lost connection errors when attempting to edit content",
+   "impact": "major",
+   "start": "2025-11-18T02:55Z",
+   "end": "2025-11-18T03:35Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "wwv32cjs3qq9",
+   "title": "Degraded performance and intermittent errors",
+   "impact": "minor",
+   "start": "2025-11-03T16:11Z",
+   "end": "2025-11-03T18:08Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "bqd1yfrhg646",
+   "title": "Degraded performance of Atlassian cloud sites for some customers",
+   "impact": "minor",
+   "start": "2025-10-29T06:47Z",
+   "end": "2025-10-30T02:09Z",
+   "minutes": 1162,
+   "approx": false
+  },
+  {
+   "code": "h9q3mt258bkw",
+   "title": "Interruption to Confluence in APSE region",
+   "impact": "major",
+   "start": "2025-10-24T06:31Z",
+   "end": "2025-10-24T09:18Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "wn25kdl448xp",
+   "title": "Delay in execution of Automation rules",
+   "impact": "minor",
+   "start": "2025-10-22T06:20Z",
+   "end": "2025-10-22T06:47Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "t2nb6klkqxcv",
+   "title": "Unable to perform UI Operations",
+   "impact": "minor",
+   "start": "2025-10-15T13:43Z",
+   "end": "2025-10-15T16:16Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "bjzb4q9ql785",
+   "title": "Degraded performance to multiple Atlassian experiences",
+   "impact": "major",
+   "start": "2025-09-22T05:09Z",
+   "end": "2025-09-22T07:17Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "c3t4vl406lkd",
+   "title": "Degraded performance in Confluence and Jira for Microsoft Edge users",
+   "impact": "minor",
+   "start": "2025-09-09T10:23Z",
+   "end": "2025-09-15T06:40Z",
+   "minutes": 8417,
+   "approx": false
+  },
+  {
+   "code": "t443j14v3q7t",
+   "title": "Product invitation emails not being correctly sent to users",
+   "impact": "minor",
+   "start": "2025-08-04T23:44Z",
+   "end": "2025-08-05T04:19Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "c9z8t8wryl3w",
+   "title": "Degraded experience adding and accessing media attachments",
+   "impact": "minor",
+   "start": "2025-07-30T07:10Z",
+   "end": "2025-07-30T07:31Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "754knbtzdzmc",
+   "title": "Intermittent failure in Forge app invocation",
+   "impact": "major",
+   "start": "2025-07-10T08:32Z",
+   "end": "2025-07-10T08:55Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "nhw1kklrvvtx",
+   "title": "Issues affecting user syncing, Atlassian Administration",
+   "impact": "major",
+   "start": "2025-06-25T09:38Z",
+   "end": "2025-06-25T10:57Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "rwchxb5jx1m6",
+   "title": "Forge invocation errors impacting some instances in Singapore region",
+   "impact": "major",
+   "start": "2025-06-10T21:41Z",
+   "end": "2025-06-10T22:34Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "2kwrqf78w3lv",
+   "title": "Search functionality degradation in Confluence",
+   "impact": "minor",
+   "start": "2025-06-05T08:33Z",
+   "end": "2025-06-05T11:02Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "kqh99qwx9srv",
+   "title": "Customers may experience delays receiving emails",
+   "impact": "major",
+   "start": "2025-06-04T17:17Z",
+   "end": "2025-06-04T20:59Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "w2713mxxb6jw",
+   "title": "Administration is unreachable",
+   "impact": "critical",
+   "start": "2025-05-27T06:53Z",
+   "end": "2025-05-27T07:56Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "3vr8tzg1pvv9",
+   "title": "Issues with authentication across multiple services",
+   "impact": "minor",
+   "start": "2025-05-26T05:19Z",
+   "end": "2025-05-26T06:27Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "4d46fjcwl1vy",
+   "title": "Smart Answers in Search and AI Definitions outage for Atlassian Intelligence customers",
+   "impact": "major",
+   "start": "2025-05-06T01:11Z",
+   "end": "2025-05-06T05:55Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "65w72wcgbdl3",
+   "title": "Automation Rule execution is delayed",
+   "impact": "minor",
+   "start": "2025-04-23T14:18Z",
+   "end": "2025-04-23T23:35Z",
+   "minutes": 557,
+   "approx": false
+  },
+  {
+   "code": "r3lcm4yww2y7",
+   "title": "Confluence page load errors",
+   "impact": "major",
+   "start": "2025-04-15T15:31Z",
+   "end": "2025-04-15T15:31Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "p6mvchhgzmw4",
+   "title": "Confluence Page Load Errors",
+   "impact": "major",
+   "start": "2025-04-14T21:54Z",
+   "end": "2025-04-14T21:54Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "5vbwmlbs0ygb",
+   "title": "Issues loading Administration across Atlassian Products",
+   "impact": "critical",
+   "start": "2025-04-14T00:37Z",
+   "end": "2025-04-14T01:33Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "20ztdwtw2fns",
+   "title": "Issues accessing Jira and Confluence in some regions",
+   "impact": "minor",
+   "start": "2025-04-04T05:52Z",
+   "end": "2025-04-04T13:14Z",
+   "minutes": 442,
+   "approx": false
+  },
+  {
+   "code": "3mrc0bm8wtf7",
+   "title": "Find new apps menu missing from Confluence impacting users ability to open marketplace",
+   "impact": "minor",
+   "start": "2025-03-28T05:08Z",
+   "end": "2025-03-28T07:44Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "jd91s5bkmp4b",
+   "title": "Performance degradation for Jira and Confluence User",
+   "impact": "minor",
+   "start": "2025-03-19T15:07Z",
+   "end": "2025-03-19T16:22Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "6zykdb4kdvfn",
+   "title": "Some users experiencing a 'site maintenance' message when attempting to access Confluence and Jira on some APAC based sites.",
+   "impact": "minor",
+   "start": "2025-03-19T00:04Z",
+   "end": "2025-03-19T13:43Z",
+   "minutes": 819,
+   "approx": false
+  },
+  {
+   "code": "74q8rx3zbqfv",
+   "title": "Automation rule execution are delayed",
+   "impact": "minor",
+   "start": "2025-03-18T15:04Z",
+   "end": "2025-03-18T17:28Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "58z0n7y9vn1y",
+   "title": "Forge app installations failing at an increased rate",
+   "impact": "major",
+   "start": "2025-03-18T08:41Z",
+   "end": "2025-03-18T10:47Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "5t035q116r83",
+   "title": "Service Slowness in Multiple Products",
+   "impact": "major",
+   "start": "2025-03-17T12:43Z",
+   "end": "2025-03-17T22:33Z",
+   "minutes": 590,
+   "approx": false
+  },
+  {
+   "code": "x9qh69k8spsl",
+   "title": "Some users are experiencing errors while creating new Jira and Confluence sites",
+   "impact": "minor",
+   "start": "2025-03-14T18:54Z",
+   "end": "2025-03-14T20:46Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "3h6vnwfz01w5",
+   "title": "Issues with search within Confluence and Compass",
+   "impact": "minor",
+   "start": "2025-03-14T02:18Z",
+   "end": "2025-03-14T03:25Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "r1b2h9t1l1d9",
+   "title": "Page Update delay for single user edits",
+   "impact": "minor",
+   "start": "2025-03-07T19:45Z",
+   "end": "2025-03-11T11:36Z",
+   "minutes": 5271,
+   "approx": false
+  },
+  {
+   "code": "vdpnbrgs11br",
+   "title": "Confluence search not returning results for some customers",
+   "impact": "major",
+   "start": "2025-02-28T17:52Z",
+   "end": "2025-02-28T20:39Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "z7wgsdzmnf4y",
+   "title": "Error in returning some search results in Confluence",
+   "impact": "major",
+   "start": "2025-02-27T20:04Z",
+   "end": "2025-02-27T21:05Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "38ymr91g9sqd",
+   "title": "403 Errors experienced by iOS users when IP Allowlist and Mobile App policy with Allow access from any IP address are enabled",
+   "impact": "minor",
+   "start": "2025-02-26T05:02Z",
+   "end": "2025-02-28T01:46Z",
+   "minutes": 2684,
+   "approx": false
+  },
+  {
+   "code": "1b60nrsg1xk7",
+   "title": "Error in Confluence search",
+   "impact": "major",
+   "start": "2025-02-21T20:10Z",
+   "end": "2025-02-21T22:16Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "mrg2r22znjzn",
+   "title": "Jira and Confluence has degraded performance - scoped to Brazil only",
+   "impact": "minor",
+   "start": "2025-02-10T18:07Z",
+   "end": "2025-02-10T19:26Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "25b0tmzkjkzt",
+   "title": "Pages not loading in Confluence and Knowledge based in Customer Portal",
+   "impact": "critical",
+   "start": "2025-01-31T00:44Z",
+   "end": "2025-01-31T02:17Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "0686pbh1ddvw",
+   "title": "Pages not loading for customers using specific 3rd party app",
+   "impact": "critical",
+   "start": "2025-01-28T14:45Z",
+   "end": "2025-01-28T19:54Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "nf2gm67tt1bf",
+   "title": "Issues linking Confluence spaces to Jira Project",
+   "impact": "minor",
+   "start": "2025-01-23T00:09Z",
+   "end": "2025-01-23T01:15Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "6nnhf8t80ty7",
+   "title": "Confluence search not working",
+   "impact": "minor",
+   "start": "2025-01-14T17:42Z",
+   "end": "2025-01-14T18:38Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "14f5l18qw23f",
+   "title": "Intermittent login failures for Jira, Confluence and JSM customers",
+   "impact": "minor",
+   "start": "2025-01-14T05:34Z",
+   "end": "2025-01-14T07:52Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "wj8x9g7vgl4w",
+   "title": "Unable to manage permissions within the Apps section of Space Settings",
+   "impact": "major",
+   "start": "2024-12-23T15:28Z",
+   "end": "2024-12-23T19:51Z",
+   "minutes": 263,
+   "approx": false
+  },
+  {
+   "code": "syshldxcrw8q",
+   "title": "Smart values not replaced in Automation rules with Send web request action",
+   "impact": "major",
+   "start": "2024-12-23T14:22Z",
+   "end": "2024-12-23T16:27Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "h80llrtdr0yy",
+   "title": "Issues with attachments, including viewing previews, downloading and uploading",
+   "impact": "minor",
+   "start": "2024-12-18T12:50Z",
+   "end": "2024-12-18T13:35Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "dklhk42lhb0p",
+   "title": "App upgrades intermittently failing causing uninstallation with inability to reinstall",
+   "impact": "major",
+   "start": "2024-12-05T06:10Z",
+   "end": "2024-12-06T05:30Z",
+   "minutes": 1400,
+   "approx": false
+  },
+  {
+   "code": "v9bzjvsktkzp",
+   "title": "Automation match() smart value with regex is not working",
+   "impact": "major",
+   "start": "2024-11-28T02:03Z",
+   "end": "2024-11-28T04:44Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "n6cwm0g0pq4s",
+   "title": "previews are not available in some cases",
+   "impact": "minor",
+   "start": "2024-11-22T11:11Z",
+   "end": "2024-11-22T16:22Z",
+   "minutes": 311,
+   "approx": false
+  },
+  {
+   "code": "c7jv4mxjp9xz",
+   "title": "Issue with Macro Returning Empty or with old Content After Edit",
+   "impact": "minor",
+   "start": "2024-11-21T17:00Z",
+   "end": "2024-11-21T17:54Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "jg3qxxnvm29y",
+   "title": "Jira issue macro (legacy) fails to load table view",
+   "impact": "minor",
+   "start": "2024-11-20T23:51Z",
+   "end": "2024-11-21T02:46Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "5jr44jrd33f3",
+   "title": "Confluence License API partial outage",
+   "impact": "major",
+   "start": "2024-11-13T19:50Z",
+   "end": "2024-11-13T21:22Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "ghclsxkfy2cq",
+   "title": "Unable to invite new users due to missing recaptcha token",
+   "impact": "major",
+   "start": "2024-11-04T09:37Z",
+   "end": "2024-11-04T12:02Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "ylk9cdpy33q9",
+   "title": "Issue with Team Fields and User Picker",
+   "impact": "major",
+   "start": "2024-10-29T09:43Z",
+   "end": "2024-10-29T10:25Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "px6y27zyhcg6",
+   "title": "Scheduled automation rules are not triggered",
+   "impact": "minor",
+   "start": "2024-10-07T10:06Z",
+   "end": "2024-10-08T06:56Z",
+   "minutes": 1250,
+   "approx": false
+  },
+  {
+   "code": "dtrmx45qzl93",
+   "title": "Confluence Cloud PDF page and space exports failing",
+   "impact": "major",
+   "start": "2024-10-04T01:50Z",
+   "end": "2024-10-04T23:10Z",
+   "minutes": 1280,
+   "approx": false
+  },
+  {
+   "code": "c80fff9vv98v",
+   "title": "Multiple reports of the cookie acceptance banner reappearing",
+   "impact": "minor",
+   "start": "2024-09-24T18:28Z",
+   "end": "2024-09-24T19:33Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "rxtk5z9hmnkq",
+   "title": "Degraded performance for searching Confluence pages",
+   "impact": "minor",
+   "start": "2024-09-16T17:21Z",
+   "end": "2024-09-16T21:45Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "c0ywl3q8sb04",
+   "title": "Missing Automation Rules",
+   "impact": "major",
+   "start": "2024-09-12T12:25Z",
+   "end": "2024-09-13T00:26Z",
+   "minutes": 721,
+   "approx": false
+  },
+  {
+   "code": "4g2b02fvm291",
+   "title": "Users are experiencing reCaptcha errors while signing up",
+   "impact": "critical",
+   "start": "2024-09-12T02:08Z",
+   "end": "2024-09-12T03:28Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "qxtcw0kq5f98",
+   "title": "Some documents are not appearing in confluence search results",
+   "impact": "major",
+   "start": "2024-09-11T07:24Z",
+   "end": "2024-09-14T04:15Z",
+   "minutes": 4131,
+   "approx": false
+  },
+  {
+   "code": "7y1mrb4xln1v",
+   "title": "Degredaded Experience",
+   "impact": "major",
+   "start": "2024-08-29T09:43Z",
+   "end": "2024-08-29T11:22Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "m97wm8zr69cy",
+   "title": "Degradation on searching users",
+   "impact": "minor",
+   "start": "2024-08-28T20:50Z",
+   "end": "2024-08-29T02:32Z",
+   "minutes": 342,
+   "approx": false
+  },
+  {
+   "code": "76k60crvm5y9",
+   "title": "Atlassian Cloud login is timing out for some customers",
+   "impact": "major",
+   "start": "2024-08-22T18:38Z",
+   "end": "2024-08-22T19:26Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "7p1819hv9ymm",
+   "title": "Mobile notifications on Android - some notifications are not being delivered",
+   "impact": "minor",
+   "start": "2024-08-02T14:25Z",
+   "end": "2024-08-06T07:32Z",
+   "minutes": 5347,
+   "approx": false
+  },
+  {
+   "code": "q08tgjf38x2f",
+   "title": "Some users may experience delays in receiving email notifications",
+   "impact": "major",
+   "start": "2024-07-10T00:49Z",
+   "end": "2024-07-10T08:54Z",
+   "minutes": 485,
+   "approx": false
+  },
+  {
+   "code": "15g32ncjgcl7",
+   "title": "Some products are hard down",
+   "impact": "major",
+   "start": "2024-07-03T20:50Z",
+   "end": "2024-07-04T03:40Z",
+   "minutes": 410,
+   "approx": false
+  },
+  {
+   "code": "wx6ydvrspmbs",
+   "title": "Service Disruptions Affecting Confluence",
+   "impact": "major",
+   "start": "2024-06-26T20:16Z",
+   "end": "2024-06-26T21:11Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "185dm05ppmxm",
+   "title": "Confluence iOS users lost their existing push notification registrations after upgrading to version 3.70",
+   "impact": "minor",
+   "start": "2024-06-12T23:36Z",
+   "end": "2024-06-14T04:46Z",
+   "minutes": 1750,
+   "approx": false
+  },
+  {
+   "code": "2bys7xlp7s3g",
+   "title": "Issue in reactivating paid apps after it has been suspended due to non-payment, after making the payment",
+   "impact": "minor",
+   "start": "2024-06-12T06:45Z",
+   "end": "2024-06-21T06:13Z",
+   "minutes": 12928,
+   "approx": false
+  },
+  {
+   "code": "5stx0l0jqbkg",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2024-06-04T08:15Z",
+   "end": "2024-06-04T09:21Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "0qf80wtzl58m",
+   "title": "Error responses across multiple Cloud products",
+   "impact": "major",
+   "start": "2024-06-03T23:11Z",
+   "end": "2024-06-04T00:34Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "dcb5p8xvd3rh",
+   "title": "Inconsistent search results.",
+   "impact": "minor",
+   "start": "2024-05-13T16:19Z",
+   "end": "2024-05-13T16:19Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "0n9nmrkl283k",
+   "title": "Automation rules not triggered",
+   "impact": "minor",
+   "start": "2024-05-10T08:31Z",
+   "end": "2024-05-10T09:44Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "jr9qszl903fb",
+   "title": "Data residency migrations cannot be scheduled",
+   "impact": "minor",
+   "start": "2024-03-29T07:35Z",
+   "end": "2024-03-29T08:40Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "c3t76n53v2k9",
+   "title": "Confluence Bad gateway error",
+   "impact": "critical",
+   "start": "2024-03-26T14:02Z",
+   "end": "2024-03-26T16:37Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "hgh3djg8dty7",
+   "title": "Configuration data discrepancies in automation rules",
+   "impact": "major",
+   "start": "2024-02-29T08:24Z",
+   "end": "2024-03-06T04:51Z",
+   "minutes": 8427,
+   "approx": false
+  },
+  {
+   "code": "3zzzd4619fhv",
+   "title": "Investigating new product purchasing",
+   "impact": "minor",
+   "start": "2024-02-29T01:27Z",
+   "end": "2024-02-29T02:53Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "g6r170rx03n3",
+   "title": "Issue with Automation and Connect Apps",
+   "impact": "critical",
+   "start": "2024-02-28T13:41Z",
+   "end": "2024-02-28T17:16Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "trj91p0pkbp8",
+   "title": "Increased authentication errors across multiple products",
+   "impact": "major",
+   "start": "2024-02-21T03:41Z",
+   "end": "2024-02-21T04:57Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "pjf02xsdr2mf",
+   "title": "Service Disruptions Affecting Confluence Cloud",
+   "impact": "minor",
+   "start": "2024-02-12T15:27Z",
+   "end": "2024-02-12T20:00Z",
+   "minutes": 273,
+   "approx": false
+  },
+  {
+   "code": "qbj8mj03nqt0",
+   "title": "Service Disruptions Affecting Confluence",
+   "impact": "minor",
+   "start": "2024-02-12T14:24Z",
+   "end": "2024-02-12T15:07Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "725730n69sft",
+   "title": "Editing legacy pages result in the page not loading",
+   "impact": "minor",
+   "start": "2024-02-06T22:23Z",
+   "end": "2024-02-06T23:12Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "f1m74qw3d0kz",
+   "title": "Service Disruptions Affecting Confluence in Asia Pacific region",
+   "impact": "minor",
+   "start": "2024-01-26T01:34Z",
+   "end": "2024-01-26T02:54Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "j3vrk7flfznj",
+   "title": "Copying legacy pages in Confluence times out",
+   "impact": "minor",
+   "start": "2024-01-25T19:24Z",
+   "end": "2024-01-25T20:26Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "315wfj2j99tq",
+   "title": "High number of sandboxes being suspended",
+   "impact": "major",
+   "start": "2024-01-23T14:24Z",
+   "end": "2024-01-24T07:29Z",
+   "minutes": 1025,
+   "approx": false
+  },
+  {
+   "code": "dp0w2yvchxfd",
+   "title": "Service Disruptions Affecting Confluence",
+   "impact": "minor",
+   "start": "2024-01-19T01:51Z",
+   "end": "2024-01-19T03:10Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "0s30ty4b1bxk",
+   "title": "Delayed SCIM provisioning syncs of users and groups from Identity Providers",
+   "impact": "minor",
+   "start": "2024-01-09T22:03Z",
+   "end": "2024-01-12T17:13Z",
+   "minutes": 4030,
+   "approx": false
+  },
+  {
+   "code": "klb0j5wyycq9",
+   "title": "Service Disruptions Affecting Confluence",
+   "impact": "minor",
+   "start": "2023-12-21T01:45Z",
+   "end": "2023-12-21T04:21Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "4f5c61c1z6qv",
+   "title": "Forge Function Invocations outage impacting Smartlinks",
+   "impact": "minor",
+   "start": "2023-11-29T03:00Z",
+   "end": "2023-11-29T03:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "kzth7vmjyl3k",
+   "title": "Elevated errors in the analytics services",
+   "impact": "major",
+   "start": "2023-11-27T02:15Z",
+   "end": "2023-11-27T03:17Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "4shmsb4dhnmk",
+   "title": "Notification emails sent with @unknown mentions",
+   "impact": "minor",
+   "start": "2023-11-22T08:10Z",
+   "end": "2023-11-22T09:18Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "7dfvq5kqlx5n",
+   "title": "Atlassian Account Invite Issues",
+   "impact": "minor",
+   "start": "2023-10-23T21:30Z",
+   "end": "2023-10-23T23:54Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "6hpv3cvg045k",
+   "title": "Users may face slowness/delays when adding new users or customers to their products",
+   "impact": "minor",
+   "start": "2023-10-12T15:31Z",
+   "end": "2023-10-12T18:25Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "hzxz9d9vwmx0",
+   "title": "Anonymous users are being prompted to login",
+   "impact": "minor",
+   "start": "2023-10-12T00:13Z",
+   "end": "2023-10-12T00:29Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "3qzks006gprc",
+   "title": "Cannot access Connect applications on Confluence by clicking the three dots menu",
+   "impact": "major",
+   "start": "2023-10-11T10:47Z",
+   "end": "2023-10-11T15:26Z",
+   "minutes": 279,
+   "approx": false
+  },
+  {
+   "code": "1h7mqgrwqk7b",
+   "title": "Degraded performance in Cloud",
+   "impact": "minor",
+   "start": "2023-09-19T02:53Z",
+   "end": "2023-09-19T07:23Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "m26xzjd768n2",
+   "title": "Degraded performance in Confluence Cloud",
+   "impact": "minor",
+   "start": "2023-09-18T18:08Z",
+   "end": "2023-09-18T23:06Z",
+   "minutes": 298,
+   "approx": false
+  },
+  {
+   "code": "lq3g8qf1256c",
+   "title": "Customers are unable to edit pages",
+   "impact": "major",
+   "start": "2023-09-15T04:25Z",
+   "end": "2023-09-15T05:21Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "0pqtgm818rw3",
+   "title": "Atlassian Account login issues",
+   "impact": "major",
+   "start": "2023-09-13T14:08Z",
+   "end": "2023-09-13T19:32Z",
+   "minutes": 324,
+   "approx": false
+  },
+  {
+   "code": "5hpqsyz752lb",
+   "title": "Sidebar unable to be collapsed and may display blank",
+   "impact": "minor",
+   "start": "2023-09-12T17:49Z",
+   "end": "2023-09-12T18:47Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "stqygv5mx3l8",
+   "title": "Delayed execution of Automation Rules",
+   "impact": "minor",
+   "start": "2023-09-01T15:06Z",
+   "end": "2023-09-01T20:27Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "2y50pg36l3xf",
+   "title": "Delayed execution of Automation Rules",
+   "impact": "minor",
+   "start": "2023-08-31T17:41Z",
+   "end": "2023-09-01T08:04Z",
+   "minutes": 863,
+   "approx": false
+  },
+  {
+   "code": "hfc4zrfw1d13",
+   "title": "Confluence Cloud outage in Asia Pacific region",
+   "impact": "major",
+   "start": "2023-08-24T22:45Z",
+   "end": "2023-08-25T01:13Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "j8l41d92kvlz",
+   "title": "Media outage affecting multiple Atlassian services",
+   "impact": "critical",
+   "start": "2023-08-24T07:10Z",
+   "end": "2023-08-24T07:38Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "sj1k1tp7rvgx",
+   "title": "Google Workspace integration causing group deletion from Atlassian",
+   "impact": "major",
+   "start": "2023-08-15T10:46Z",
+   "end": "2023-08-17T21:15Z",
+   "minutes": 3509,
+   "approx": false
+  },
+  {
+   "code": "zl53kfp0g250",
+   "title": "Reports of Lost Permissions for Google-Synced Groups",
+   "impact": "major",
+   "start": "2023-08-10T15:15Z",
+   "end": "2023-08-10T22:00Z",
+   "minutes": 405,
+   "approx": false
+  },
+  {
+   "code": "z8p1v1sffz42",
+   "title": "Outage in Confluence Cloud",
+   "impact": "major",
+   "start": "2023-07-17T19:06Z",
+   "end": "2023-07-17T21:07Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "1xhznjqp05pg",
+   "title": "Intermittent errors during login for some customers",
+   "impact": "major",
+   "start": "2023-07-06T08:38Z",
+   "end": "2023-07-06T13:32Z",
+   "minutes": 294,
+   "approx": false
+  },
+  {
+   "code": "c02ffyfst2xn",
+   "title": "Customers experiencing a back-in-a-flash error",
+   "impact": "major",
+   "start": "2023-06-28T19:20Z",
+   "end": "2023-06-28T19:53Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "j36x59123r0w",
+   "title": "Customers may receive 403 Access denied -> Access by unmanaged users not allowed",
+   "impact": "minor",
+   "start": "2023-06-15T11:47Z",
+   "end": "2023-06-15T15:41Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "rp2kfywnwx9m",
+   "title": "Adding a user to Space Permissions(Internal/guest user), the window is not displayed appropriately (misaligned).",
+   "impact": "major",
+   "start": "2023-06-15T11:35Z",
+   "end": "2023-06-15T17:51Z",
+   "minutes": 376,
+   "approx": false
+  },
+  {
+   "code": "lm7lq3wndqs1",
+   "title": "Confluence Instability",
+   "impact": "major",
+   "start": "2023-06-14T20:32Z",
+   "end": "2023-06-14T22:26Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "n343wlsq6nxn",
+   "title": "Automations and rules issue",
+   "impact": "critical",
+   "start": "2023-06-13T20:01Z",
+   "end": "2023-06-14T00:38Z",
+   "minutes": 277,
+   "approx": false
+  },
+  {
+   "code": "bds7y8kcv93r",
+   "title": "Some Marketplace Apps failing to install",
+   "impact": "minor",
+   "start": "2023-06-13T12:22Z",
+   "end": "2023-06-13T17:32Z",
+   "minutes": 310,
+   "approx": false
+  },
+  {
+   "code": "yrbwlblwyp4z",
+   "title": "Issues in new product activations, user management and user imports",
+   "impact": "major",
+   "start": "2023-06-13T12:04Z",
+   "end": "2023-06-13T20:23Z",
+   "minutes": 499,
+   "approx": false
+  },
+  {
+   "code": "j6sk9h9sj02q",
+   "title": "Issues with user management and user import",
+   "impact": "minor",
+   "start": "2023-06-12T17:10Z",
+   "end": "2023-06-13T06:17Z",
+   "minutes": 787,
+   "approx": false
+  },
+  {
+   "code": "mhf8k8spfb45",
+   "title": "Issues with User Search for some APAC users",
+   "impact": "major",
+   "start": "2023-05-31T23:00Z",
+   "end": "2023-06-01T00:09Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "l8mz6nxc6byq",
+   "title": "Degraded page creation/editing experience",
+   "impact": "minor",
+   "start": "2023-05-31T16:46Z",
+   "end": "2023-05-31T21:15Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "m261zggr372m",
+   "title": "Partial outage in Confluence Search",
+   "impact": "major",
+   "start": "2023-05-30T02:29Z",
+   "end": "2023-05-30T03:36Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "v42wrbgrck1q",
+   "title": "Confluence users may experience problems receiving emails from Confluence",
+   "impact": "critical",
+   "start": "2023-05-19T18:03Z",
+   "end": "2023-05-19T18:54Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "gwz5nk5tmd5q",
+   "title": "Media capabilities degraded",
+   "impact": "major",
+   "start": "2023-05-15T03:39Z",
+   "end": "2023-05-15T04:51Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "y5vqbs7k2fzy",
+   "title": "Confluence Site Backup Failures",
+   "impact": "critical",
+   "start": "2023-05-02T23:27Z",
+   "end": "2023-05-03T06:39Z",
+   "minutes": 432,
+   "approx": false
+  },
+  {
+   "code": "h8m15tgstdzh",
+   "title": "Jira and Confluence Signup Failures",
+   "impact": "critical",
+   "start": "2023-04-26T06:11Z",
+   "end": "2023-04-26T07:53Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "4r5yh795hbw1",
+   "title": "Confluence Search degraded service",
+   "impact": "major",
+   "start": "2023-04-14T08:31Z",
+   "end": "2023-04-17T16:27Z",
+   "minutes": 4796,
+   "approx": false
+  },
+  {
+   "code": "k1shpx5hkcdj",
+   "title": "Error HTTP 403, 401 when accessing Jira/Confluence",
+   "impact": "minor",
+   "start": "2023-04-13T01:06Z",
+   "end": "2023-04-13T09:13Z",
+   "minutes": 487,
+   "approx": false
+  },
+  {
+   "code": "hhmgczpk7130",
+   "title": "Generating attachment previews is delayed",
+   "impact": "minor",
+   "start": "2023-04-06T15:52Z",
+   "end": "2023-04-06T17:23Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "rph21w8vk4t8",
+   "title": "File previews are not rendering for attachments",
+   "impact": "minor",
+   "start": "2023-04-05T22:37Z",
+   "end": "2023-04-05T23:46Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "bg6qjntdgqfl",
+   "title": "Degraded performance impacting Search capabilities and signups",
+   "impact": "minor",
+   "start": "2023-04-03T02:54Z",
+   "end": "2023-04-03T03:08Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "c352z0wryh83",
+   "title": "HOT-102827 Degraded performance and reliability",
+   "impact": "major",
+   "start": "2023-03-20T10:27Z",
+   "end": "2023-03-20T12:24Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "c2s5jghnd3fd",
+   "title": "Space permissions UI is missing a column",
+   "impact": "major",
+   "start": "2023-03-07T23:28Z",
+   "end": "2023-03-08T02:35Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "z5z8gpswqz7q",
+   "title": "Atlassian cloud product signup timeout",
+   "impact": "minor",
+   "start": "2023-02-27T09:36Z",
+   "end": "2023-02-27T09:52Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "6jdy2658xtky",
+   "title": "Confluence not accessible",
+   "impact": "critical",
+   "start": "2023-01-20T09:49Z",
+   "end": "2023-01-20T12:01Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "j037n57ytq53",
+   "title": "Confluence sites are unavailable",
+   "impact": "major",
+   "start": "2023-01-13T01:32Z",
+   "end": "2023-01-13T02:43Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "nv4x4bsk9cnj",
+   "title": "Errors when deactivating managed accounts for Atlassian Access customers",
+   "impact": "major",
+   "start": "2022-12-19T05:52Z",
+   "end": "2022-12-19T07:55Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "cvzd5nf4xrdy",
+   "title": "Media platform issue affecting multiple features",
+   "impact": "major",
+   "start": "2022-12-16T15:47Z",
+   "end": "2022-12-16T16:51Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "klkpydd14k0s",
+   "title": "Confluence Cloud: partial outage on Asia-Pacific region",
+   "impact": "major",
+   "start": "2022-12-05T06:26Z",
+   "end": "2022-12-05T15:06Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "jwwx5y03pqdg",
+   "title": "Degraded experience on US sites",
+   "impact": "major",
+   "start": "2022-11-22T20:37Z",
+   "end": "2022-11-22T23:23Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "d5cx95md9cd1",
+   "title": "Android users of Jira, Confluence and Opsgenie app with Compromised device check feature turned on is getting locked out of their app",
+   "impact": "major",
+   "start": "2022-11-11T21:02Z",
+   "end": "2022-11-12T00:01Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "ydmw896zhmdg",
+   "title": "Degraded experience for US-based sites",
+   "impact": "major",
+   "start": "2022-11-07T16:58Z",
+   "end": "2022-11-07T20:01Z",
+   "minutes": 183,
+   "approx": false
+  },
+  {
+   "code": "938tkkcb0kpw",
+   "title": "Intermittent Notification Delay/Failure",
+   "impact": "minor",
+   "start": "2022-09-28T20:36Z",
+   "end": "2022-09-29T00:22Z",
+   "minutes": 226,
+   "approx": false
+  },
+  {
+   "code": "f2w0gy4r1rbh",
+   "title": "Degraded Confluence Experience - US East",
+   "impact": "minor",
+   "start": "2022-09-20T18:39Z",
+   "end": "2022-09-20T19:58Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "85h4776q3fkv",
+   "title": "Partial Confluence outage",
+   "impact": "major",
+   "start": "2022-09-15T11:57Z",
+   "end": "2022-09-15T13:01Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "8psrz8ns6rzb",
+   "title": "Data residency location shows global on Admin panel UI instead of pinned location on few sites",
+   "impact": "minor",
+   "start": "2022-09-15T08:08Z",
+   "end": "2022-09-16T08:39Z",
+   "minutes": 1471,
+   "approx": false
+  },
+  {
+   "code": "8rpbybnx2vjw",
+   "title": "Partial Confluence outage",
+   "impact": "major",
+   "start": "2022-09-14T05:48Z",
+   "end": "2022-09-14T08:57Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "tcbnr4t99jz0",
+   "title": "Non-English language in site and app notifications contain strange characters",
+   "impact": "minor",
+   "start": "2022-09-14T03:33Z",
+   "end": "2022-09-14T10:44Z",
+   "minutes": 431,
+   "approx": false
+  },
+  {
+   "code": "r3j2bcfg38z2",
+   "title": "Partial Confluence outage",
+   "impact": "critical",
+   "start": "2022-09-13T01:59Z",
+   "end": "2022-09-13T12:33Z",
+   "minutes": 634,
+   "approx": false
+  },
+  {
+   "code": "tkn7lb82jl5v",
+   "title": "Degraded Confluence Experience - US East",
+   "impact": "major",
+   "start": "2022-08-15T18:56Z",
+   "end": "2022-08-15T23:05Z",
+   "minutes": 249,
+   "approx": false
+  },
+  {
+   "code": "ksv53ghcsd71",
+   "title": "Degraded Confluence Edit Page Experience",
+   "impact": "minor",
+   "start": "2022-08-12T18:46Z",
+   "end": "2022-08-12T22:25Z",
+   "minutes": 219,
+   "approx": false
+  },
+  {
+   "code": "b13p99txtxqc",
+   "title": "Performance issues - 5xx errors",
+   "impact": "minor",
+   "start": "2022-08-10T15:34Z",
+   "end": "2022-08-12T14:13Z",
+   "minutes": 2799,
+   "approx": false
+  },
+  {
+   "code": "3k9jtrs7jvb8",
+   "title": "Degraded performance in content viewing",
+   "impact": "minor",
+   "start": "2022-08-05T01:19Z",
+   "end": "2022-08-05T02:18Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "tyfhrdgtg27s",
+   "title": "Error when creating Confluence site backup",
+   "impact": "major",
+   "start": "2022-08-03T14:41Z",
+   "end": "2022-08-04T01:43Z",
+   "minutes": 662,
+   "approx": false
+  },
+  {
+   "code": "hmwm129zzpx6",
+   "title": "Page tree fails to load for confluence",
+   "impact": "major",
+   "start": "2022-08-01T09:36Z",
+   "end": "2022-08-01T12:44Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "r334c9tzp91m",
+   "title": "Allow Access consent loop",
+   "impact": "major",
+   "start": "2022-07-18T02:18Z",
+   "end": "2022-07-21T07:16Z",
+   "minutes": 4618,
+   "approx": false
+  },
+  {
+   "code": "g217lwx9hyjv",
+   "title": "Investigating",
+   "impact": "major",
+   "start": "2022-07-18T02:16Z",
+   "end": "2022-07-18T07:02Z",
+   "minutes": 286,
+   "approx": false
+  },
+  {
+   "code": "ywb24q1vdbtr",
+   "title": "Create content via API failing on Confluence Cloud",
+   "impact": "major",
+   "start": "2022-06-22T11:14Z",
+   "end": "2022-06-22T13:03Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "v97p3nqdv34p",
+   "title": "Some Confluence sites are failing to load",
+   "impact": "major",
+   "start": "2022-06-22T03:08Z",
+   "end": "2022-06-22T05:40Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "67c3b5ry7hxq",
+   "title": "After confluence space migration some of the pages are broken with \" We've hit a snag \" error",
+   "impact": "major",
+   "start": "2022-06-15T10:00Z",
+   "end": "2022-06-15T15:36Z",
+   "minutes": 336,
+   "approx": false
+  },
+  {
+   "code": "p1xtk2r7pxd5",
+   "title": "Confluence editor failing to load",
+   "impact": "major",
+   "start": "2022-06-06T01:51Z",
+   "end": "2022-06-06T02:38Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "g31bvqt6j68r",
+   "title": "admin.atlassian.com is not accessible",
+   "impact": "critical",
+   "start": "2022-05-26T11:16Z",
+   "end": "2022-05-26T12:55Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "cvwp7r4hvplw",
+   "title": "Some Atlassian and Marketplace app features are intermittently failing due to an underlying platform issue",
+   "impact": "major",
+   "start": "2022-05-26T02:35Z",
+   "end": "2022-05-26T03:13Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "jj15wynjwnzg",
+   "title": "Stale search results for Confluence customers in the EU region",
+   "impact": "major",
+   "start": "2022-05-13T22:34Z",
+   "end": "2022-05-14T04:57Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "0sg6mrr7hl6b",
+   "title": "Confluence sometimes shows We’ll be back in a flash screen",
+   "impact": "major",
+   "start": "2022-05-11T12:59Z",
+   "end": "2022-05-11T15:24Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "3n4wf52q0s4h",
+   "title": "Delay in accessing sites for some new users",
+   "impact": "minor",
+   "start": "2022-05-06T19:05Z",
+   "end": "2022-05-07T02:49Z",
+   "minutes": 464,
+   "approx": false
+  },
+  {
+   "code": "0kblnjfd2q0y",
+   "title": "Users are not able to search users, assign fields, and user mention",
+   "impact": "minor",
+   "start": "2022-05-03T14:21Z",
+   "end": "2022-05-04T04:18Z",
+   "minutes": 837,
+   "approx": false
+  },
+  {
+   "code": "hf1xxft08nj5",
+   "title": "Multiple sites showing down/under maintenance",
+   "impact": "minor",
+   "start": "2022-04-05T09:02Z",
+   "end": "2022-04-18T23:57Z",
+   "minutes": 19615,
+   "approx": false
+  },
+  {
+   "code": "djgy8z9097bw",
+   "title": "Various features are not working for some Atlassian Cloud customer",
+   "impact": "major",
+   "start": "2022-03-21T03:48Z",
+   "end": "2022-03-21T07:45Z",
+   "minutes": 237,
+   "approx": false
+  },
+  {
+   "code": "3m7fmt1ny7ls",
+   "title": "Intermittent errors for Confluence Cloud customers",
+   "impact": "minor",
+   "start": "2022-03-19T04:02Z",
+   "end": "2022-03-19T07:03Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "f6t6g29h1jqb",
+   "title": "Some Cloud users getting errors during the signups",
+   "impact": "major",
+   "start": "2022-01-10T19:02Z",
+   "end": "2022-01-10T19:30Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "wmb553fp0jh8",
+   "title": "Performance issues with Chrome 96 in Confluence editor",
+   "impact": "minor",
+   "start": "2021-12-16T01:21Z",
+   "end": "2022-01-18T00:22Z",
+   "minutes": 47461,
+   "approx": false
+  },
+  {
+   "code": "jxr9kp7w799j",
+   "title": "Disconnection errors while editing Confluence pages",
+   "impact": "major",
+   "start": "2021-12-14T00:13Z",
+   "end": "2021-12-14T00:38Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "wfsjvn81vvlz",
+   "title": "New users unable to access Confluence",
+   "impact": "major",
+   "start": "2021-12-08T13:21Z",
+   "end": "2021-12-08T21:37Z",
+   "minutes": 496,
+   "approx": false
+  },
+  {
+   "code": "yl1s7dqpdhmt",
+   "title": "Jira macros in confluence is not working",
+   "impact": "minor",
+   "start": "2021-12-08T09:17Z",
+   "end": "2021-12-08T21:36Z",
+   "minutes": 739,
+   "approx": false
+  },
+  {
+   "code": "93n2fvnp2lp3",
+   "title": "Degraded performance for Atlassian Cloud services",
+   "impact": "major",
+   "start": "2021-12-08T03:41Z",
+   "end": "2021-12-08T04:17Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "d5k91z4qp1y6",
+   "title": "Multiple products experiencing elevated error rates for cloud customers",
+   "impact": "critical",
+   "start": "2021-12-07T17:40Z",
+   "end": "2021-12-08T01:54Z",
+   "minutes": 494,
+   "approx": false
+  },
+  {
+   "code": "d5fdybdp8lxh",
+   "title": "User searches in EU West failing",
+   "impact": "minor",
+   "start": "2021-11-02T14:24Z",
+   "end": "2021-11-02T18:48Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "777gcxbg6vhg",
+   "title": "Delayed Email Notifications",
+   "impact": "minor",
+   "start": "2021-10-28T18:39Z",
+   "end": "2021-10-29T02:30Z",
+   "minutes": 471,
+   "approx": false
+  },
+  {
+   "code": "pv6w51zqr29x",
+   "title": "Confluence pages that include excerpt include macro shows loading error",
+   "impact": "major",
+   "start": "2021-10-28T07:47Z",
+   "end": "2021-10-28T10:56Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "sb5kn73pmb6k",
+   "title": "Dynamic content macro failing when calling the getMacroBody function from the editor",
+   "impact": "major",
+   "start": "2021-10-27T21:02Z",
+   "end": "2021-10-27T21:02Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "l8t8v99m4r6n",
+   "title": "Confluence Cloud events not being reflected on Forge Apps",
+   "impact": "major",
+   "start": "2021-10-20T20:52Z",
+   "end": "2021-10-20T23:44Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "00hgjdt6dy02",
+   "title": "Missing users in quick search for 10 percent of requests in Europe",
+   "impact": "major",
+   "start": "2021-10-19T10:24Z",
+   "end": "2021-10-19T11:31Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "yq49vdnchhbq",
+   "title": "Premium functionality is unavailable",
+   "impact": "critical",
+   "start": "2021-09-27T14:55Z",
+   "end": "2021-09-27T16:05Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "503sr8fhp7m0",
+   "title": "Unable to create or edit confluence pages",
+   "impact": "major",
+   "start": "2021-09-27T09:01Z",
+   "end": "2021-09-27T13:36Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "9j0wytbqm032",
+   "title": "Provisioning of new instances is failing",
+   "impact": "major",
+   "start": "2021-09-07T22:59Z",
+   "end": "2021-09-08T05:20Z",
+   "minutes": 381,
+   "approx": false
+  },
+  {
+   "code": "gz4fwd0mx6kt",
+   "title": "Confluence edit mode is unstable",
+   "impact": "major",
+   "start": "2021-08-18T09:26Z",
+   "end": "2021-08-18T10:30Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "vzpjmvl585m1",
+   "title": "Confluence Cloud inaccessible for some customers",
+   "impact": "minor",
+   "start": "2021-08-17T16:17Z",
+   "end": "2021-08-17T16:24Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "r76fkljfrl9l",
+   "title": "Profile information intermittently not rendered in Confluence",
+   "impact": "minor",
+   "start": "2021-07-16T17:25Z",
+   "end": "2021-07-16T18:42Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "4kglgz16xmrh",
+   "title": "Unable to create/edit pages in Confluence Cloud",
+   "impact": "critical",
+   "start": "2021-06-29T03:16Z",
+   "end": "2021-06-29T03:26Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "7bds7ww71hvt",
+   "title": "Increased latency in user and content search across products",
+   "impact": "minor",
+   "start": "2021-06-24T09:50Z",
+   "end": "2021-06-24T11:25Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "12wmddrvhdxf",
+   "title": "Some customers are unable to create or edit Confluence pages.",
+   "impact": "critical",
+   "start": "2021-06-22T02:20Z",
+   "end": "2021-06-22T02:28Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "tn1rrx39yt9c",
+   "title": "Authentication failures impacting multiple Atlassian Cloud products",
+   "impact": "major",
+   "start": "2021-05-31T05:30Z",
+   "end": "2021-05-31T05:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bzchd0mj0dcq",
+   "title": "Intermittent errors while accessing Confluence",
+   "impact": "minor",
+   "start": "2021-05-18T08:08Z",
+   "end": "2021-05-18T08:17Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "zgcmkhmq614w",
+   "title": "Media functionality across multiple products is affected",
+   "impact": "major",
+   "start": "2021-03-18T05:33Z",
+   "end": "2021-03-18T07:21Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "n3f5n5fl0wp9",
+   "title": "Degraded performance",
+   "impact": "major",
+   "start": "2021-01-28T23:17Z",
+   "end": "2021-01-28T23:24Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "d8cwvnst7xdm",
+   "title": "Roadmap Macro intermittently failing to save changes",
+   "impact": "minor",
+   "start": "2021-01-11T21:07Z",
+   "end": "2021-01-12T19:49Z",
+   "minutes": 1362,
+   "approx": false
+  },
+  {
+   "code": "9qx858gxgz4w",
+   "title": "Email notifications are not being sent to users for Confluence",
+   "impact": "major",
+   "start": "2021-01-05T08:03Z",
+   "end": "2021-01-05T11:21Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "q9j5bdczjxhn",
+   "title": "Degraded performance",
+   "impact": "minor",
+   "start": "2020-12-18T21:48Z",
+   "end": "2020-12-18T23:02Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "qrpkpzqvpdz5",
+   "title": "We are investigating an issue with applinks to Jira that is impacting Confluence Cloud customers.",
+   "impact": "major",
+   "start": "2020-12-18T12:56Z",
+   "end": "2020-12-18T23:41Z",
+   "minutes": 645,
+   "approx": false
+  },
+  {
+   "code": "m8rmwyrcb0nq",
+   "title": "Partial outage of user lookups, mentions, search, SLA calculations for some customers",
+   "impact": "major",
+   "start": "2020-12-07T22:18Z",
+   "end": "2020-12-08T03:26Z",
+   "minutes": 308,
+   "approx": false
+  },
+  {
+   "code": "p4f76x03fzkc",
+   "title": "Issues with media for Confluence, Jira Core, Jira Service Management and Jira Software",
+   "impact": "minor",
+   "start": "2020-11-19T21:06Z",
+   "end": "2020-11-19T21:44Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "f67yq34sycdl",
+   "title": "Login / Signup with Microsoft not working",
+   "impact": "major",
+   "start": "2020-09-28T23:39Z",
+   "end": "2020-09-29T01:03Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "q9lvs7fcw9lb",
+   "title": "Degraded performance while editing the pages",
+   "impact": "minor",
+   "start": "2020-09-18T08:57Z",
+   "end": "2020-09-18T10:37Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "sh5lz03cp900",
+   "title": "Issues with media for Confluence, Jira Core, Jira Service Desk, Jira Software, and Bitbucket pipeline builds",
+   "impact": "major",
+   "start": "2020-08-26T14:48Z",
+   "end": "2020-08-26T16:03Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "y58700vvntg8",
+   "title": "View Bill Page is blank on mobile clients.",
+   "impact": "major",
+   "start": "2020-08-24T07:28Z",
+   "end": "2020-08-25T01:00Z",
+   "minutes": 1052,
+   "approx": false
+  },
+  {
+   "code": "nc5dzmry4s6n",
+   "title": "Confluence Cloud Access Issues",
+   "impact": "major",
+   "start": "2020-07-22T03:11Z",
+   "end": "2020-07-22T03:23Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "dvfrm6fr4c0k",
+   "title": "Confluence Cloud Page Edit Issues",
+   "impact": "major",
+   "start": "2020-07-06T06:54Z",
+   "end": "2020-07-06T09:46Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "zc6xv9tl52zz",
+   "title": "Import and Export Issues in EU and APAC regions",
+   "impact": "major",
+   "start": "2020-07-03T17:59Z",
+   "end": "2020-07-03T20:51Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "hnx9jw0k0q2t",
+   "title": "Import and Exports unavailability in Cloud",
+   "impact": "major",
+   "start": "2020-07-02T18:12Z",
+   "end": "2020-07-02T20:49Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "4g22jysqcxll",
+   "title": "Degraded functionality for page create and edit for Confluence customers",
+   "impact": "critical",
+   "start": "2020-06-21T06:09Z",
+   "end": "2020-06-21T07:13Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "khv21j0lmj1n",
+   "title": "Degraded functionality for Confluence customers in US",
+   "impact": "minor",
+   "start": "2020-06-16T20:54Z",
+   "end": "2020-06-16T22:59Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "t26q0mv3tdgf",
+   "title": "Degraded search functionality for Confluence Cloud",
+   "impact": "minor",
+   "start": "2020-06-03T19:31Z",
+   "end": "2020-06-04T03:36Z",
+   "minutes": 485,
+   "approx": false
+  },
+  {
+   "code": "0d1r95pd6tly",
+   "title": "Degraded functionality for Confluence and Jira European customers",
+   "impact": "major",
+   "start": "2020-06-02T02:55Z",
+   "end": "2020-06-02T04:47Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "nttjcsx0439p",
+   "title": "Search, Popular feed and all updates are degraded for Confluence Cloud",
+   "impact": "major",
+   "start": "2020-06-01T20:28Z",
+   "end": "2020-06-02T03:14Z",
+   "minutes": 406,
+   "approx": false
+  },
+  {
+   "code": "hj21d7r0fsth",
+   "title": "Purchasing and Licensing Outage",
+   "impact": "critical",
+   "start": "2020-05-07T07:11Z",
+   "end": "2020-05-07T12:50Z",
+   "minutes": 339,
+   "approx": false
+  },
+  {
+   "code": "hwmsv330x6fk",
+   "title": "Degraded Performance for some Confluence Cloud customers",
+   "impact": "minor",
+   "start": "2020-04-07T16:51Z",
+   "end": "2020-04-07T20:55Z",
+   "minutes": 244,
+   "approx": false
+  },
+  {
+   "code": "067bgg0f8d1k",
+   "title": "Push notifications not working for majority of Android / iOS users",
+   "impact": "minor",
+   "start": "2020-04-01T00:56Z",
+   "end": "2020-04-01T06:25Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "42t53ph3xxjz",
+   "title": "Confluence Cloud pages are not loading",
+   "impact": "minor",
+   "start": "2020-03-24T14:32Z",
+   "end": "2020-03-24T15:01Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "zcl0qg6rf9d4",
+   "title": "No Jira or Confluence product connected to accounts",
+   "impact": "minor",
+   "start": "2020-03-17T11:45Z",
+   "end": "2020-03-17T13:01Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "2tgggc3gwyp7",
+   "title": "Customer and User search is failing for some Atlassian Cloud instances.",
+   "impact": "major",
+   "start": "2020-03-09T03:48Z",
+   "end": "2020-03-09T03:59Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "x7dgx1g8gx7p",
+   "title": "Failure to log in using 'Continue with Microsoft'",
+   "impact": "major",
+   "start": "2020-02-22T03:11Z",
+   "end": "2020-02-22T05:08Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "w3krztv80mgy",
+   "title": "Microsoft logins experiencing issues",
+   "impact": "major",
+   "start": "2020-02-05T17:20Z",
+   "end": "2020-02-06T03:53Z",
+   "minutes": 633,
+   "approx": false
+  },
+  {
+   "code": "5xqjx4x5mmgb",
+   "title": "Issue open and uploading files",
+   "impact": "major",
+   "start": "2020-02-05T16:00Z",
+   "end": "2020-02-05T17:25Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "yjkyxbmpdc0k",
+   "title": "Errors while loading recent pages in non-English languages",
+   "impact": "major",
+   "start": "2020-01-29T18:55Z",
+   "end": "2020-01-29T19:59Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "6wk3nsy8zq2f",
+   "title": "Intermittent issues with Search and Popular feed on Confluence Cloud",
+   "impact": "major",
+   "start": "2020-01-29T00:33Z",
+   "end": "2020-02-05T06:45Z",
+   "minutes": 10452,
+   "approx": false
+  },
+  {
+   "code": "6nsnbfy20g12",
+   "title": "User search is failing for some Atlassian users.",
+   "impact": "major",
+   "start": "2020-01-23T02:52Z",
+   "end": "2020-01-23T08:09Z",
+   "minutes": 317,
+   "approx": false
+  },
+  {
+   "code": "wmp0nh0mf075",
+   "title": "Increased latency in user searches",
+   "impact": "major",
+   "start": "2020-01-22T22:19Z",
+   "end": "2020-01-22T23:11Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "lvmqbgwm1ftl",
+   "title": "Degraded performance for customers hosted in EU-Central",
+   "impact": "minor",
+   "start": "2019-12-17T19:19Z",
+   "end": "2019-12-17T20:24Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "4bcwtlcqcrlx",
+   "title": "Page Creation and Editing Issues",
+   "impact": "critical",
+   "start": "2019-12-04T16:13Z",
+   "end": "2019-12-04T18:06Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "ytjpjfzp2p04",
+   "title": "Confluence Cloud outage",
+   "impact": "major",
+   "start": "2019-11-25T07:50Z",
+   "end": "2019-11-25T08:23Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "wg62qctfxcf3",
+   "title": "Intermittent errors Publishing Pages with Images",
+   "impact": "minor",
+   "start": "2019-11-14T01:56Z",
+   "end": "2019-11-14T22:29Z",
+   "minutes": 1233,
+   "approx": false
+  },
+  {
+   "code": "09g5h0597h31",
+   "title": "Issues with creating and editing pages in Confluence Cloud",
+   "impact": "major",
+   "start": "2019-11-12T14:04Z",
+   "end": "2019-11-12T14:57Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "3pz6m98tmz0l",
+   "title": "Issues with Publishing Pages in Confluence Cloud",
+   "impact": "major",
+   "start": "2019-11-07T16:00Z",
+   "end": "2019-11-07T16:19Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "qclcz085k93l",
+   "title": "Confluence Cloud outage in APAC region",
+   "impact": "minor",
+   "start": "2019-11-01T08:39Z",
+   "end": "2019-11-01T14:57Z",
+   "minutes": 378,
+   "approx": false
+  },
+  {
+   "code": "d9fn3vbqj6sn",
+   "title": "Errors while trying to access Activity Feed on Confluence Cloud",
+   "impact": "major",
+   "start": "2019-10-10T20:11Z",
+   "end": "2019-10-11T01:16Z",
+   "minutes": 305,
+   "approx": false
+  },
+  {
+   "code": "w57s88vc2hkt",
+   "title": "Confluence Service Degraded",
+   "impact": "critical",
+   "start": "2019-10-07T14:00Z",
+   "end": "2019-10-07T22:55Z",
+   "minutes": 535,
+   "approx": false
+  },
+  {
+   "code": "8cglxdhv3fpt",
+   "title": "Confluence Cloud Permission Issues",
+   "impact": "major",
+   "start": "2019-10-04T23:49Z",
+   "end": "2019-10-05T05:02Z",
+   "minutes": 313,
+   "approx": false
+  },
+  {
+   "code": "3g6gy48zc074",
+   "title": "Confluence is not accessible via Microsoft Edge v17 and v16",
+   "impact": "minor",
+   "start": "2019-09-20T01:26Z",
+   "end": "2019-09-20T03:30Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "zmsp5ftkhp1y",
+   "title": "Confluence Cloud outage in EU region",
+   "impact": "major",
+   "start": "2019-09-19T18:39Z",
+   "end": "2019-09-19T18:39Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "tk72h47lw66p",
+   "title": "It is not possible to edit or create a page, please follow workaround",
+   "impact": "minor",
+   "start": "2019-09-18T04:39Z",
+   "end": "2019-09-18T10:27Z",
+   "minutes": 348,
+   "approx": false
+  },
+  {
+   "code": "szk9m1ycnhl8",
+   "title": "Page header on a Published Page not visible",
+   "impact": "major",
+   "start": "2019-09-12T18:57Z",
+   "end": "2019-09-16T18:18Z",
+   "minutes": 5721,
+   "approx": false
+  },
+  {
+   "code": "9krn5jc9jrws",
+   "title": "Confluence Cloud issues with file attachments",
+   "impact": "major",
+   "start": "2019-09-12T09:57Z",
+   "end": "2019-09-12T10:46Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "nnhq50dft634",
+   "title": "Confluence Cloud pages are intermittently unresponsive on Chrome browser",
+   "impact": "major",
+   "start": "2019-09-05T22:32Z",
+   "end": "2019-09-10T00:20Z",
+   "minutes": 5868,
+   "approx": false
+  },
+  {
+   "code": "dstk7vy4wcl8",
+   "title": "Page tree not loading for anonymous users in Confluence Cloud.",
+   "impact": "minor",
+   "start": "2019-09-05T07:28Z",
+   "end": "2019-09-05T09:33Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "zjybmxqxv74t",
+   "title": "Elevated API errors in EU Central (Frankfurt) region",
+   "impact": "minor",
+   "start": "2019-08-23T09:24Z",
+   "end": "2019-08-23T12:51Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "8wwdgdjxbqq8",
+   "title": "Unable to access Confluence Cloud",
+   "impact": "minor",
+   "start": "2019-08-09T08:43Z",
+   "end": "2019-08-10T17:47Z",
+   "minutes": 1984,
+   "approx": false
+  },
+  {
+   "code": "xx3084nmsk5b",
+   "title": "Personal space names are displaying User-##### instead of usernames",
+   "impact": "minor",
+   "start": "2019-08-07T01:00Z",
+   "end": "2019-08-10T07:23Z",
+   "minutes": 4703,
+   "approx": false
+  },
+  {
+   "code": "0p1n4shj16jm",
+   "title": "Performance degradation for some Confluence Cloud customers.",
+   "impact": "minor",
+   "start": "2019-08-06T13:29Z",
+   "end": "2019-08-06T16:34Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "yx1lffgz98zj",
+   "title": "Accessing Confluence shows \"Your operation is taking longer than usual\"",
+   "impact": "major",
+   "start": "2019-07-30T03:32Z",
+   "end": "2019-07-30T08:21Z",
+   "minutes": 289,
+   "approx": false
+  },
+  {
+   "code": "2mqb1xg8bm9r",
+   "title": "Confluence: Server to cloud migrations failing to map users correctly",
+   "impact": "minor",
+   "start": "2019-07-19T07:59Z",
+   "end": "2019-07-19T12:16Z",
+   "minutes": 257,
+   "approx": false
+  },
+  {
+   "code": "qhsym8y9s86n",
+   "title": "Attachment upload failures for some customers",
+   "impact": "minor",
+   "start": "2019-07-16T01:33Z",
+   "end": "2019-07-16T05:42Z",
+   "minutes": 249,
+   "approx": false
+  },
+  {
+   "code": "lgh34xmn6kn0",
+   "title": "Increased error rate in US East for Atlassian Jira, Confluence and Access customers",
+   "impact": "minor",
+   "start": "2019-07-15T15:42Z",
+   "end": "2019-07-15T17:07Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "jpzkzjn4z41v",
+   "title": "Between 06:00 UTC to 09:00 UTC, we experienced issues with user search service for Jira and confluence. The issue has been resolved and the service is operating normally.",
+   "impact": "major",
+   "start": "2019-07-12T10:03Z",
+   "end": "2019-07-12T10:03Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "y8fynd9kt2yw",
+   "title": "App switcher not loading in Jira and Confluence for some customers",
+   "impact": "major",
+   "start": "2019-07-01T09:03Z",
+   "end": "2019-07-01T11:02Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "jqgr8kr39pyn",
+   "title": "Confluence Degraded Performance",
+   "impact": "minor",
+   "start": "2019-06-24T09:13Z",
+   "end": "2019-06-24T09:53Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "wwpx2c4y21n9",
+   "title": "Atlassian Cloud email notifications issue",
+   "impact": "major",
+   "start": "2019-06-19T11:57Z",
+   "end": "2019-06-20T00:01Z",
+   "minutes": 724,
+   "approx": false
+  },
+  {
+   "code": "nxhb5lpvs05v",
+   "title": "Confluence Cloud Performance Degradation",
+   "impact": "minor",
+   "start": "2019-06-03T08:44Z",
+   "end": "2019-06-03T11:28Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "457rqmynjlr4",
+   "title": "Confluence Intermittent Errors",
+   "impact": "minor",
+   "start": "2019-05-30T17:36Z",
+   "end": "2019-05-30T22:47Z",
+   "minutes": 311,
+   "approx": false
+  },
+  {
+   "code": "bg15y3d49j0z",
+   "title": "Confluence Outage",
+   "impact": "major",
+   "start": "2019-05-30T14:36Z",
+   "end": "2019-05-30T16:20Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "m5ckzknxb3w9",
+   "title": "Confluence Outage",
+   "impact": "major",
+   "start": "2019-05-29T15:17Z",
+   "end": "2019-05-29T17:50Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "zyzzplbs03xg",
+   "title": "Jira and Confluence Outage",
+   "impact": "critical",
+   "start": "2019-05-27T04:16Z",
+   "end": "2019-05-27T05:22Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "zgf8tfj1jcdw",
+   "title": "Issues with installing new apps in Confluence Cloud",
+   "impact": "critical",
+   "start": "2019-05-23T22:27Z",
+   "end": "2019-05-24T01:42Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "rqwqbrlt6llz",
+   "title": "Errors while trying to view or attach files in Confluence Cloud",
+   "impact": "major",
+   "start": "2019-05-22T10:53Z",
+   "end": "2019-05-22T20:23Z",
+   "minutes": 570,
+   "approx": false
+  },
+  {
+   "code": "7qt4rwh2klw5",
+   "title": "Error viewing/attaching files in Confluence Cloud",
+   "impact": "major",
+   "start": "2019-05-22T08:49Z",
+   "end": "2019-05-22T10:23Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "qnzx6snvj690",
+   "title": "Atlassian Cloud users experiencing outages",
+   "impact": "critical",
+   "start": "2019-05-14T08:57Z",
+   "end": "2019-05-14T11:04Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "1pg2tbs96rz4",
+   "title": "Attachments on Confluence pages may be experiencing issues",
+   "impact": "minor",
+   "start": "2019-05-07T21:03Z",
+   "end": "2019-05-08T06:56Z",
+   "minutes": 593,
+   "approx": false
+  },
+  {
+   "code": "pcqtqf66cgdw",
+   "title": "Email notification issues with Confluence Cloud",
+   "impact": "major",
+   "start": "2019-05-06T20:14Z",
+   "end": "2019-05-07T00:17Z",
+   "minutes": 243,
+   "approx": false
+  },
+  {
+   "code": "fdl28qps8kvh",
+   "title": "Anonymous access to public Confluence Cloud home page is failing",
+   "impact": "minor",
+   "start": "2019-05-06T06:29Z",
+   "end": "2019-05-06T07:08Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "5qlzzyjlfdlq",
+   "title": "Application Install feature failing on Confluence Cloud",
+   "impact": "minor",
+   "start": "2019-04-16T06:28Z",
+   "end": "2019-04-16T09:29Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "dtq76k8zb02w",
+   "title": "Quick search in Confluence is failing intermittently",
+   "impact": "major",
+   "start": "2019-04-10T22:39Z",
+   "end": "2019-04-10T23:25Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "wcnb4rpwh3sg",
+   "title": "Confluence Cloud pages are inaccessible",
+   "impact": "critical",
+   "start": "2019-04-01T08:52Z",
+   "end": "2019-04-01T11:20Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "0ltl21zwzhdw",
+   "title": "Manage Subscription Issues Impacting Adding or Managing Atlassian Products",
+   "impact": "minor",
+   "start": "2019-03-21T08:24Z",
+   "end": "2019-03-22T01:17Z",
+   "minutes": 1013,
+   "approx": false
+  },
+  {
+   "code": "l6yg8lvgck94",
+   "title": "Manage Subscription Issues Impacting Adding or Managing Atlassian Products",
+   "impact": "minor",
+   "start": "2019-03-20T15:40Z",
+   "end": "2019-03-20T18:10Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "vhjs0x6dk2xp",
+   "title": "Issues while trying to access Confluence Cloud",
+   "impact": "minor",
+   "start": "2019-03-15T16:36Z",
+   "end": "2019-03-15T19:16Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "bhfffl7rgv3w",
+   "title": "Login issues with Atlassian Access",
+   "impact": "major",
+   "start": "2019-03-06T01:39Z",
+   "end": "2019-03-06T14:05Z",
+   "minutes": 746,
+   "approx": false
+  },
+  {
+   "code": "rlhwvhv4wnlv",
+   "title": "Unable to create or edit pages on Confluence Cloud",
+   "impact": "major",
+   "start": "2019-03-05T19:25Z",
+   "end": "2019-03-05T20:04Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "y0xd1fy552l9",
+   "title": "Some pages on confluence.atlassian.com are unavailable",
+   "impact": "major",
+   "start": "2019-03-04T19:59Z",
+   "end": "2019-03-04T23:11Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "ktzdbchxl4jv",
+   "title": "Some users are unable to access Confluence",
+   "impact": "minor",
+   "start": "2019-03-04T02:15Z",
+   "end": "2019-03-04T03:48Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "f9zj6nlknyqg",
+   "title": "Media Service issues in  Jira/Confluence Cloud & Bitbucket pipelines",
+   "impact": "minor",
+   "start": "2019-03-01T18:53Z",
+   "end": "2019-03-01T19:56Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "gdrdnkpkj83d",
+   "title": "Page History and Confluence Dashboard (/wiki/welcome) are not working for Confluence Cloud users",
+   "impact": "minor",
+   "start": "2019-02-28T06:00Z",
+   "end": "2019-02-28T09:52Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "y9xfgs411tlz",
+   "title": "Edit page issues on Confluence",
+   "impact": "minor",
+   "start": "2019-02-27T20:19Z",
+   "end": "2019-02-28T01:27Z",
+   "minutes": 308,
+   "approx": false
+  },
+  {
+   "code": "2gznww6gwyjz",
+   "title": "Edit page issues on Confluence Cloud",
+   "impact": "minor",
+   "start": "2019-02-27T06:23Z",
+   "end": "2019-02-27T08:37Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "4dct3gmdyvkb",
+   "title": "Performance Issues on Confluence Cloud",
+   "impact": "minor",
+   "start": "2019-02-20T18:03Z",
+   "end": "2019-02-20T21:56Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "4l2kx5hz1kc1",
+   "title": "Confluence Cloud page history is not available.",
+   "impact": "major",
+   "start": "2019-02-08T05:33Z",
+   "end": "2019-02-08T06:12Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "ypkc50vmllk4",
+   "title": "Confluence Cloud pages content is not updated after publishing with new editing experience.",
+   "impact": "major",
+   "start": "2019-02-08T02:03Z",
+   "end": "2019-02-08T04:11Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "tnj2hm1sv2yb",
+   "title": "Users are unable to login into Confluence Cloud.",
+   "impact": "major",
+   "start": "2019-02-07T19:54Z",
+   "end": "2019-02-08T03:44Z",
+   "minutes": 470,
+   "approx": false
+  }
+ ]
+}

@@ -1,0 +1,4289 @@
+{
+ "id": "affirm",
+ "name": "Affirm",
+ "page_name": "Affirm",
+ "host": "status.affirm.com",
+ "sector": "finance",
+ "page_created": "2015-07-15",
+ "since": "2016-01-01",
+ "first_incident": "2016-04-16",
+ "collected": "2026-11-17T18:51:21Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "ncwsztljtd09",
+   "title": "Identified Issue Affecting Loan Applications in UK",
+   "impact": "minor",
+   "start": "2026-11-02T19:18Z",
+   "end": "2026-11-02T20:44Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "p8t3gzs8m8mf",
+   "title": "Affirm Mobile Application Payment Method Degradation for CA Users",
+   "impact": "minor",
+   "start": "2026-09-29T19:26Z",
+   "end": "2026-09-29T20:52Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "blf440693vs6",
+   "title": "Affirm Services Degradation",
+   "impact": "minor",
+   "start": "2026-08-12T21:12Z",
+   "end": "2026-08-12T22:00Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "qtg4fy5qf97n",
+   "title": "Checkout Degradation",
+   "impact": "minor",
+   "start": "2026-06-22T14:36Z",
+   "end": "2026-06-22T15:06Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "hmdk4ytp3jj9",
+   "title": "Sandbox checkout confirm_loan failures",
+   "impact": "minor",
+   "start": "2026-06-17T23:22Z",
+   "end": "2026-06-18T00:44Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "wm15scf8y4cs",
+   "title": "CA Checkout Degradation",
+   "impact": "major",
+   "start": "2026-06-10T15:06Z",
+   "end": "2026-06-10T15:58Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "6fs3b8dd3klf",
+   "title": "Checkout Degradation",
+   "impact": "minor",
+   "start": "2026-06-04T08:01Z",
+   "end": "2026-06-04T09:36Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "lz8y88vm8950",
+   "title": "Degradation on Sandbox APIs",
+   "impact": "major",
+   "start": "2026-06-03T19:00Z",
+   "end": "2026-06-03T20:49Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "kk5m0ppwps8t",
+   "title": "US SMS Authentication Service Degraded",
+   "impact": "minor",
+   "start": "2026-04-18T02:15Z",
+   "end": "2026-04-18T16:31Z",
+   "minutes": 856,
+   "approx": false
+  },
+  {
+   "code": "v1rf1zvjcs3d",
+   "title": "Checkout Degradation in US/CA",
+   "impact": "minor",
+   "start": "2026-03-04T23:36Z",
+   "end": "2026-03-05T03:11Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "3pywkqtqcysm",
+   "title": "Delay in Shopify Order Status Updates",
+   "impact": "minor",
+   "start": "2026-01-29T17:35Z",
+   "end": "2026-01-29T18:16Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "5mrlkgsbpbtq",
+   "title": "Affirm US Checkout Availability Degradation",
+   "impact": "critical",
+   "start": "2026-01-22T15:40Z",
+   "end": "2026-01-22T16:32Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "rdg58dw4ldg2",
+   "title": "Authentication Disruption in the US",
+   "impact": "minor",
+   "start": "2026-01-14T17:48Z",
+   "end": "2026-01-15T03:46Z",
+   "minutes": 598,
+   "approx": false
+  },
+  {
+   "code": "lclpjyy4vdd2",
+   "title": "Degradation in Affirm Checkout",
+   "impact": "critical",
+   "start": "2026-01-07T07:45Z",
+   "end": "2026-01-07T07:51Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "8kbmztbg4hf2",
+   "title": "Degradation in Affirm Checkout Service",
+   "impact": "major",
+   "start": "2025-12-05T09:04Z",
+   "end": "2025-12-05T09:54Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "jfkjyyb7s2gl",
+   "title": "Increase in Latency Across Affirm APIs",
+   "impact": "minor",
+   "start": "2025-12-04T02:19Z",
+   "end": "2025-12-04T05:20Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "zs38gmf3hy1k",
+   "title": "Increase in Latency Across Affirm APIs",
+   "impact": "minor",
+   "start": "2025-12-03T18:18Z",
+   "end": "2025-12-03T20:02Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "zsl9s8g091h7",
+   "title": "latency",
+   "impact": "minor",
+   "start": "2025-11-18T17:11Z",
+   "end": "2025-11-18T17:30Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "cktd521yvmzf",
+   "title": "Increased Latency in US",
+   "impact": "minor",
+   "start": "2025-11-10T17:11Z",
+   "end": "2025-11-10T17:27Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "67f3ybqs5c5y",
+   "title": "Checkout service degradation",
+   "impact": "minor",
+   "start": "2025-10-20T16:39Z",
+   "end": "2025-10-21T20:00Z",
+   "minutes": 1641,
+   "approx": false
+  },
+  {
+   "code": "bp7k9pc7whx8",
+   "title": "Impact to all traffic",
+   "impact": "critical",
+   "start": "2025-10-20T07:02Z",
+   "end": "2025-10-20T09:58Z",
+   "minutes": 176,
+   "approx": false
+  },
+  {
+   "code": "gl44sprxkr1g",
+   "title": "Merchant Portal Sign-in Degradation",
+   "impact": "minor",
+   "start": "2025-10-15T14:08Z",
+   "end": "2025-10-15T18:37Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "rdlv1x3n8y0m",
+   "title": "Merchant Dashboard Login Degradation",
+   "impact": "minor",
+   "start": "2025-08-27T20:29Z",
+   "end": "2025-08-28T22:51Z",
+   "minutes": 1582,
+   "approx": false
+  },
+  {
+   "code": "rpsmx353bd6y",
+   "title": "Affirm API endpoints may be affected by latency degradation.",
+   "impact": "minor",
+   "start": "2025-08-21T18:06Z",
+   "end": "2025-08-21T19:56Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "dxnp5r6hg0nx",
+   "title": "Merchant Portal Outage",
+   "impact": "major",
+   "start": "2025-06-17T13:46Z",
+   "end": "2025-06-17T17:27Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "f37hq3b9j432",
+   "title": "US/CA Checkout Degradation",
+   "impact": "critical",
+   "start": "2025-06-12T18:17Z",
+   "end": "2025-06-12T21:05Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "52fnbykwcskx",
+   "title": "Affirm Services Impacted",
+   "impact": "major",
+   "start": "2025-04-09T18:55Z",
+   "end": "2025-04-10T20:53Z",
+   "minutes": 1558,
+   "approx": false
+  },
+  {
+   "code": "7h13vkcmcnmz",
+   "title": "Elevated Errors for Affirm Loan Service",
+   "impact": "major",
+   "start": "2025-02-25T16:13Z",
+   "end": "2025-02-25T16:42Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "jdq60jq4pppq",
+   "title": "Increased Latency in US",
+   "impact": "minor",
+   "start": "2025-01-30T19:21Z",
+   "end": "2025-01-30T21:04Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "r6yw4zqjqnv7",
+   "title": "US Sandbox Checkout Degraded",
+   "impact": "minor",
+   "start": "2025-01-09T20:03Z",
+   "end": "2025-01-23T21:56Z",
+   "minutes": 20273,
+   "approx": false
+  },
+  {
+   "code": "pxc6jwmb020b",
+   "title": "Sandbox Checkout Degraded",
+   "impact": "minor",
+   "start": "2025-01-07T18:20Z",
+   "end": "2025-01-08T02:06Z",
+   "minutes": 466,
+   "approx": false
+  },
+  {
+   "code": "j6y857d368rc",
+   "title": "Elevated Errors for Affirm Loan Service",
+   "impact": "major",
+   "start": "2024-12-09T22:54Z",
+   "end": "2024-12-09T23:12Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "3thjsvs6tjpc",
+   "title": "Degraded Performance across Affirm US Checkout Service",
+   "impact": "minor",
+   "start": "2024-11-29T19:03Z",
+   "end": "2024-11-29T20:04Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "9fzmbd65hbyb",
+   "title": "Increased Errors across Affirm Services",
+   "impact": "critical",
+   "start": "2024-11-25T20:28Z",
+   "end": "2024-11-26T04:52Z",
+   "minutes": 504,
+   "approx": false
+  },
+  {
+   "code": "j69tfj9w0qml",
+   "title": "Identified Issue Affecting Affirm Checkout",
+   "impact": "minor",
+   "start": "2024-11-06T18:55Z",
+   "end": "2024-11-06T20:09Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "1fmydfffcyns",
+   "title": "Merchant Portal not Loading for Some Merchant Accounts",
+   "impact": "minor",
+   "start": "2024-09-23T23:53Z",
+   "end": "2024-09-24T00:08Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "d9w4tqr5s8tp",
+   "title": "Elevated Errors For Affirm Checkout Service",
+   "impact": "minor",
+   "start": "2024-08-30T21:34Z",
+   "end": "2024-08-30T22:11Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "l62pnptlsppb",
+   "title": "Increased latency and errors across some services",
+   "impact": "minor",
+   "start": "2024-08-19T20:01Z",
+   "end": "2024-08-19T21:14Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "ztvzp1zcb2v2",
+   "title": "Customers are unable to reach Canada customer service number",
+   "impact": "critical",
+   "start": "2024-08-06T15:54Z",
+   "end": "2024-08-06T17:04Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "63y1kdcdrb1q",
+   "title": "Affirm US Authentication Disruption",
+   "impact": "major",
+   "start": "2024-08-01T04:10Z",
+   "end": "2024-08-01T04:25Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "1r8xxn3l46bb",
+   "title": "Loan checkout flow availability degraded",
+   "impact": "minor",
+   "start": "2024-07-30T22:47Z",
+   "end": "2024-07-31T04:43Z",
+   "minutes": 356,
+   "approx": false
+  },
+  {
+   "code": "5d2zq683kykm",
+   "title": "Identified Issue Affecting Checkout on IOS App",
+   "impact": "minor",
+   "start": "2024-07-26T16:49Z",
+   "end": "2024-07-26T18:40Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "09c0l31yj85m",
+   "title": "Checkout Disruption for Affirm US merchants",
+   "impact": "minor",
+   "start": "2024-06-26T22:02Z",
+   "end": "2024-06-26T22:03Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "1zgyb35kzs2p",
+   "title": "Affirm Checkout Service Degradation",
+   "impact": "major",
+   "start": "2024-06-21T16:21Z",
+   "end": "2024-06-21T19:01Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "tyrhqh3y3np8",
+   "title": "Affirm Mobile Application Degradation for US Users",
+   "impact": "minor",
+   "start": "2024-06-20T14:26Z",
+   "end": "2024-06-20T15:54Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "dctm68jbh2sb",
+   "title": "Identified Issue Affecting Loan Confirmation on VCN Transactions",
+   "impact": "minor",
+   "start": "2024-06-03T19:36Z",
+   "end": "2024-06-03T20:30Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "9bs17sdc4xrq",
+   "title": "Identified Issue Affecting Affirm Sandbox",
+   "impact": "critical",
+   "start": "2024-05-29T16:48Z",
+   "end": "2024-05-29T17:06Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "8hhmhkfw8z7j",
+   "title": "Affirm Mobile Application Degradation for US Users",
+   "impact": "minor",
+   "start": "2024-05-01T04:01Z",
+   "end": "2024-05-01T05:50Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "162f8nlhrqyj",
+   "title": "Elevated Failures for Affirm Loan Service",
+   "impact": "major",
+   "start": "2024-04-24T16:42Z",
+   "end": "2024-04-24T17:09Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "s1vp0hcfj1g4",
+   "title": "Identified Issue Affecting Loan Application",
+   "impact": "major",
+   "start": "2024-04-23T18:58Z",
+   "end": "2024-04-23T22:28Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "trf6ygtd4rmg",
+   "title": "Abnormality in checkout behavior",
+   "impact": "minor",
+   "start": "2024-04-17T15:33Z",
+   "end": "2024-04-17T23:24Z",
+   "minutes": 471,
+   "approx": false
+  },
+  {
+   "code": "l7bcqq15l139",
+   "title": "Elevated Errors For Multiple Endpoints",
+   "impact": "major",
+   "start": "2024-03-29T11:12Z",
+   "end": "2024-03-30T01:44Z",
+   "minutes": 872,
+   "approx": false
+  },
+  {
+   "code": "fl6rkvf1nxps",
+   "title": "Service Disruption",
+   "impact": "critical",
+   "start": "2024-02-28T22:20Z",
+   "end": "2024-02-29T04:04Z",
+   "minutes": 344,
+   "approx": false
+  },
+  {
+   "code": "cyymw5rfnyw0",
+   "title": "Minor Checkout Disruption",
+   "impact": "major",
+   "start": "2024-02-26T21:48Z",
+   "end": "2024-02-27T04:12Z",
+   "minutes": 384,
+   "approx": false
+  },
+  {
+   "code": "yhml55kvvb3g",
+   "title": "A small number of user loans incorrectly charged",
+   "impact": "minor",
+   "start": "2024-02-16T16:22Z",
+   "end": "2024-02-17T00:26Z",
+   "minutes": 484,
+   "approx": false
+  },
+  {
+   "code": "1w0vvfv196qz",
+   "title": "Partial Checkout Outage in Canada",
+   "impact": "major",
+   "start": "2024-01-23T19:46Z",
+   "end": "2024-01-23T20:36Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "j3p9s6278c6k",
+   "title": "Increased errors on multiple endpoints",
+   "impact": "minor",
+   "start": "2024-01-19T23:02Z",
+   "end": "2024-01-20T00:01Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "97knzvyk7qg5",
+   "title": "Identified Issue Affecting customer application in Canada.",
+   "impact": "major",
+   "start": "2024-01-08T18:17Z",
+   "end": "2024-01-08T18:47Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "9cd3p6jqlcw4",
+   "title": "Prequalification Flow Degraded for Some Shopify Merchants",
+   "impact": "minor",
+   "start": "2023-12-13T17:59Z",
+   "end": "2023-12-15T06:02Z",
+   "minutes": 2163,
+   "approx": false
+  },
+  {
+   "code": "0k2bmr09xgqg",
+   "title": "Affirm Mobile Application Degradation for US Users",
+   "impact": "minor",
+   "start": "2023-12-08T19:27Z",
+   "end": "2023-12-08T19:50Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "vfb9c1h75pc3",
+   "title": "Elevated errors for checkout through Shopify Payments by Affirm CA",
+   "impact": "minor",
+   "start": "2023-12-06T20:40Z",
+   "end": "2023-12-06T21:38Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "h7n7qf9t8jbc",
+   "title": "T-Mobile SMS failures impacting Affirm user authentication for their customers",
+   "impact": "minor",
+   "start": "2023-12-06T06:02Z",
+   "end": "2023-12-06T06:33Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "lmkk87sx2x6c",
+   "title": "Affirm US and CA Checkout Disruption",
+   "impact": "minor",
+   "start": "2023-12-05T19:12Z",
+   "end": "2023-12-05T19:33Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "mqvc8znm1qsl",
+   "title": "Affirm US Checkout Disruption",
+   "impact": "major",
+   "start": "2023-12-05T16:58Z",
+   "end": "2023-12-05T17:29Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "w14550jfhvps",
+   "title": "Affirm Sandbox in CA is down.",
+   "impact": "critical",
+   "start": "2023-11-30T16:22Z",
+   "end": "2023-11-30T16:47Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "l6c7j8kmm751",
+   "title": "Degraded checkout performance with identity verification",
+   "impact": "minor",
+   "start": "2023-11-29T09:31Z",
+   "end": "2023-11-29T10:01Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "g11lr58jdyjb",
+   "title": "Degraded checkout performance with identity verification",
+   "impact": "minor",
+   "start": "2023-11-29T08:49Z",
+   "end": "2023-11-29T08:51Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "401q6rc83c50",
+   "title": "Elevated Errors for Shop Pay Installments",
+   "impact": "minor",
+   "start": "2023-11-24T20:18Z",
+   "end": "2023-11-24T23:34Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "rhy2402bkjpd",
+   "title": "Batch infrastructure issue impacting public facing endpoints",
+   "impact": "minor",
+   "start": "2023-11-01T15:44Z",
+   "end": "2023-11-01T16:01Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "prbmgcgczy4h",
+   "title": "Affirm Service Degradation",
+   "impact": "major",
+   "start": "2023-10-31T23:36Z",
+   "end": "2023-11-01T00:31Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "wqd4r71tsyhz",
+   "title": "Degradation in Multiple Services",
+   "impact": "minor",
+   "start": "2023-09-21T08:22Z",
+   "end": "2023-09-21T10:15Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "160mgydxt4rf",
+   "title": "Delayed bank settlements in Canada",
+   "impact": "major",
+   "start": "2023-09-14T08:58Z",
+   "end": "2023-09-14T13:13Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "qwmysgw0jwrk",
+   "title": "Pre-qual enabled checkout degradation.",
+   "impact": "minor",
+   "start": "2023-09-06T16:12Z",
+   "end": "2023-09-07T15:30Z",
+   "minutes": 1398,
+   "approx": false
+  },
+  {
+   "code": "92jdn6n0br7r",
+   "title": "Affirm Savings",
+   "impact": "minor",
+   "start": "2023-09-05T04:42Z",
+   "end": "2023-09-05T07:15Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "mgx8zymqxqvp",
+   "title": "Degradation in Checkout Service",
+   "impact": "minor",
+   "start": "2023-08-29T22:14Z",
+   "end": "2023-08-29T23:08Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "z1nm328kqvwd",
+   "title": "Checkout Disruption",
+   "impact": "major",
+   "start": "2023-08-25T16:12Z",
+   "end": "2023-08-25T20:10Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "wz07rqftcrgk",
+   "title": "Partial Degradation to CA Merchant Operations",
+   "impact": "minor",
+   "start": "2023-08-17T17:45Z",
+   "end": "2023-08-17T22:47Z",
+   "minutes": 302,
+   "approx": false
+  },
+  {
+   "code": "lrpz89vdfgr4",
+   "title": "Repayment Degradation for Users using Android Affirm App",
+   "impact": "minor",
+   "start": "2023-08-16T18:12Z",
+   "end": "2023-08-18T21:58Z",
+   "minutes": 3106,
+   "approx": false
+  },
+  {
+   "code": "hjchhnzj9cm0",
+   "title": "Degradation in Affirm Application Service",
+   "impact": "major",
+   "start": "2023-08-06T04:07Z",
+   "end": "2023-08-06T06:46Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "06mj3j5ff98t",
+   "title": "Android app crashing for users enabling auto pay",
+   "impact": "major",
+   "start": "2023-08-03T23:45Z",
+   "end": "2023-08-04T00:22Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "nb73w3jrpyw1",
+   "title": "Shopify Payments Plugin Application Disruption",
+   "impact": "critical",
+   "start": "2023-07-27T22:33Z",
+   "end": "2023-07-27T22:52Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "9pvm2wk0nd60",
+   "title": "Credit-as-a-service checkout degraded",
+   "impact": "minor",
+   "start": "2023-07-22T02:30Z",
+   "end": "2023-07-22T02:51Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "lqpzzmnqtk4q",
+   "title": "Elevated Errors for Shopify Shop Pay Installments",
+   "impact": "minor",
+   "start": "2023-07-14T19:46Z",
+   "end": "2023-07-14T20:31Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "hbsyg17skd0z",
+   "title": "Help Center Disruption Affecting Users Logging In",
+   "impact": "critical",
+   "start": "2023-07-14T18:00Z",
+   "end": "2023-07-14T20:28Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "hqtp9l1cj1dq",
+   "title": "Elevated Errors for Shopify Shop Pay Installments",
+   "impact": "minor",
+   "start": "2023-07-05T17:43Z",
+   "end": "2023-07-05T19:21Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "1b9jrkm02fx8",
+   "title": "Degradation to Affirm Direct Checkout",
+   "impact": "minor",
+   "start": "2023-06-13T19:19Z",
+   "end": "2023-06-13T22:20Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "qgrhlzrhdd9y",
+   "title": "Elevated Errors for Affirm Underwriting Service",
+   "impact": "minor",
+   "start": "2023-06-11T19:04Z",
+   "end": "2023-06-11T19:35Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "vqh539fgvf66",
+   "title": "Identified the Cause Affecting Affirm Checkout in US",
+   "impact": "minor",
+   "start": "2023-06-05T21:18Z",
+   "end": "2023-06-06T15:10Z",
+   "minutes": 1072,
+   "approx": false
+  },
+  {
+   "code": "kmg7sv9m8s27",
+   "title": "Elevated Errors For Users In US Making Repayment in IOS App",
+   "impact": "minor",
+   "start": "2023-06-02T21:35Z",
+   "end": "2023-06-16T22:11Z",
+   "minutes": 20196,
+   "approx": false
+  },
+  {
+   "code": "yg43nmz4xy3x",
+   "title": "Minor degradation of Affirm Anywhere Checkout",
+   "impact": "minor",
+   "start": "2023-05-18T20:34Z",
+   "end": "2023-05-18T20:59Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "bwrmr5jjgfqt",
+   "title": "Checkout availability degradation",
+   "impact": "minor",
+   "start": "2023-05-18T18:09Z",
+   "end": "2023-05-18T19:22Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "fmyjmbwk7l2w",
+   "title": "Affirm Canada Checkout Disruption",
+   "impact": "critical",
+   "start": "2023-05-01T23:11Z",
+   "end": "2023-05-02T00:05Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "9y958y4905vr",
+   "title": "Failing checkouts for subset of Affirm CA users",
+   "impact": "minor",
+   "start": "2023-05-01T20:50Z",
+   "end": "2023-05-01T21:10Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "7t1yx3v9l9tr",
+   "title": "Degradation in Affirm Checkout Service",
+   "impact": "critical",
+   "start": "2023-04-27T15:51Z",
+   "end": "2023-04-27T18:24Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "2nh1qbhk0s0f",
+   "title": "Identified The Cause Affecting Sending Out Emails to PayBright CA Customers",
+   "impact": "minor",
+   "start": "2023-04-27T15:16Z",
+   "end": "2023-04-27T17:10Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "sgmklflhlrqp",
+   "title": "Sandbox Environment Checkout Errors",
+   "impact": "minor",
+   "start": "2023-04-20T17:06Z",
+   "end": "2023-04-21T15:23Z",
+   "minutes": 1337,
+   "approx": false
+  },
+  {
+   "code": "vwt91y4tsffm",
+   "title": "Partial Checkout Disruption",
+   "impact": "major",
+   "start": "2023-04-04T16:17Z",
+   "end": "2023-04-04T18:06Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "8rkkx2l8pxlt",
+   "title": "Disruption in promotional messaging",
+   "impact": "minor",
+   "start": "2023-03-30T14:06Z",
+   "end": "2023-03-30T14:44Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "lvsyxv541h17",
+   "title": "Elevated Errors on the Affirm Checkout Underwriting Service",
+   "impact": "minor",
+   "start": "2023-03-23T19:08Z",
+   "end": "2023-03-23T19:31Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "dh4q3wq8mxzp",
+   "title": "Checkout Outage",
+   "impact": "major",
+   "start": "2023-03-17T06:06Z",
+   "end": "2023-03-17T06:40Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "2cdyq5r8fmys",
+   "title": "Low error rate on loan confirmation",
+   "impact": "minor",
+   "start": "2023-03-16T15:54Z",
+   "end": "2023-03-16T16:01Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "tmftcqqbkzv5",
+   "title": "Checkouts for Canadian Merchants Failing",
+   "impact": "major",
+   "start": "2023-03-15T20:10Z",
+   "end": "2023-03-15T21:02Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "903wfyxt09wq",
+   "title": "Checkout Outage",
+   "impact": "critical",
+   "start": "2023-03-05T18:31Z",
+   "end": "2023-03-05T19:49Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "07gjvf40ry25",
+   "title": "Elevated Errors for Checkouts",
+   "impact": "minor",
+   "start": "2023-02-16T01:17Z",
+   "end": "2023-02-17T01:43Z",
+   "minutes": 1466,
+   "approx": false
+  },
+  {
+   "code": "2r9hxy5t2zpk",
+   "title": "Elevated errors for checkout and Transaction APIs",
+   "impact": "major",
+   "start": "2023-02-11T01:38Z",
+   "end": "2023-02-11T02:21Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "26nzssb2ftcv",
+   "title": "Disbursement of funds, technical issue",
+   "impact": "minor",
+   "start": "2023-02-09T17:35Z",
+   "end": "2023-02-09T19:12Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "c3fjd3vn556z",
+   "title": "Elevated Errors for Affirm Checkout Flow",
+   "impact": "minor",
+   "start": "2023-02-02T21:43Z",
+   "end": "2023-02-03T00:08Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "9q4b4gy8b8ww",
+   "title": "Affirm Android Application Degradation",
+   "impact": "minor",
+   "start": "2023-02-01T20:41Z",
+   "end": "2023-02-02T23:23Z",
+   "minutes": 1602,
+   "approx": false
+  },
+  {
+   "code": "0n340nd44hmj",
+   "title": "Elevated Errors for Affirm Underwriting Service",
+   "impact": "major",
+   "start": "2023-01-31T17:30Z",
+   "end": "2023-01-31T17:48Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "pzn93z27kxyn",
+   "title": "Online Payment Processing Service Disruption",
+   "impact": "major",
+   "start": "2023-01-20T19:44Z",
+   "end": "2023-01-20T21:00Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "rhsg5sks1x71",
+   "title": "Affirm.com Shop In-Store Service Disruption",
+   "impact": "minor",
+   "start": "2023-01-18T20:29Z",
+   "end": "2023-01-19T21:07Z",
+   "minutes": 1478,
+   "approx": false
+  },
+  {
+   "code": "hq9j0253gmn3",
+   "title": "Checkouts inappropriately assigned to default financing programs",
+   "impact": "minor",
+   "start": "2023-01-14T00:45Z",
+   "end": "2023-01-14T12:52Z",
+   "minutes": 727,
+   "approx": false
+  },
+  {
+   "code": "g4bjktl66571",
+   "title": "Errors on Affirm checkout in Canada",
+   "impact": "minor",
+   "start": "2022-12-09T05:53Z",
+   "end": "2022-12-09T05:58Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "sxgw0mpm17vf",
+   "title": "Affirm SMS PIN Repayment Issues",
+   "impact": "minor",
+   "start": "2022-12-02T18:17Z",
+   "end": "2022-12-06T22:48Z",
+   "minutes": 6031,
+   "approx": false
+  },
+  {
+   "code": "c2xv5bhh4b2b",
+   "title": "Canada users may be unable to signup with Affirm",
+   "impact": "major",
+   "start": "2022-12-02T14:59Z",
+   "end": "2022-12-03T01:17Z",
+   "minutes": 618,
+   "approx": false
+  },
+  {
+   "code": "gs4f6lkfgwst",
+   "title": "Users unable to signup with Affirm in CA",
+   "impact": "major",
+   "start": "2022-11-25T23:12Z",
+   "end": "2022-11-26T01:09Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "j8lp6j23bkym",
+   "title": "Some checkouts experiencing increased latencies",
+   "impact": "minor",
+   "start": "2022-11-25T21:37Z",
+   "end": "2022-11-26T00:42Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "h5wv9s5htzy4",
+   "title": "Some checkouts experiencing increased latencies.",
+   "impact": "minor",
+   "start": "2022-11-25T20:01Z",
+   "end": "2022-11-25T21:12Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "m54lc8f35mkw",
+   "title": "Degradation in Loan Application Service (Canada)",
+   "impact": "minor",
+   "start": "2022-11-22T18:03Z",
+   "end": "2022-11-25T19:56Z",
+   "minutes": 4433,
+   "approx": false
+  },
+  {
+   "code": "lc5ht10b7bz7",
+   "title": "Degradation in Loan Application Identity Service",
+   "impact": "minor",
+   "start": "2022-11-16T19:40Z",
+   "end": "2022-11-17T02:01Z",
+   "minutes": 381,
+   "approx": false
+  },
+  {
+   "code": "6nptkjqv9xz2",
+   "title": "Phone Support Unavailable in Canada",
+   "impact": "minor",
+   "start": "2022-10-19T20:30Z",
+   "end": "2022-10-20T14:07Z",
+   "minutes": 1057,
+   "approx": false
+  },
+  {
+   "code": "dm0y90nqnlj2",
+   "title": "Merchant Dashboard Search Degradation",
+   "impact": "minor",
+   "start": "2022-09-30T23:26Z",
+   "end": "2023-01-07T22:41Z",
+   "minutes": 142515,
+   "approx": false
+  },
+  {
+   "code": "2t0kzf120zxd",
+   "title": "Identified Issue Affecting Phone Support in the US",
+   "impact": "minor",
+   "start": "2022-09-28T18:09Z",
+   "end": "2022-09-28T22:05Z",
+   "minutes": 236,
+   "approx": false
+  },
+  {
+   "code": "ktgk1twltjxd",
+   "title": "Monitoring Issue Affecting In-Store VCN",
+   "impact": "minor",
+   "start": "2022-09-16T23:21Z",
+   "end": "2022-09-17T14:49Z",
+   "minutes": 928,
+   "approx": false
+  },
+  {
+   "code": "7j1g07mtls4l",
+   "title": "Increased errors with Affirm checkout",
+   "impact": "major",
+   "start": "2022-09-01T19:16Z",
+   "end": "2022-09-01T19:50Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "jsn7rlzxyl3w",
+   "title": "Loan Approval Service Degradation",
+   "impact": "minor",
+   "start": "2022-08-20T09:51Z",
+   "end": "2022-08-20T13:40Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "kxwdfdyydmbm",
+   "title": "Increased Errors Across Multiple API Endpoints",
+   "impact": "major",
+   "start": "2022-08-09T13:55Z",
+   "end": "2022-08-09T15:54Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "f56ml2v07y44",
+   "title": "Degraded Self-Service Merchant Sign Up",
+   "impact": "minor",
+   "start": "2022-08-05T21:34Z",
+   "end": "2022-08-05T22:29Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "w2t77jx1b8jd",
+   "title": "Degradation to merchant creation/onboarding",
+   "impact": "minor",
+   "start": "2022-08-04T20:50Z",
+   "end": "2022-08-04T22:11Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "67ssjgp04wbw",
+   "title": "Partial Merchant Dashboard Outage",
+   "impact": "major",
+   "start": "2022-07-29T15:15Z",
+   "end": "2022-08-02T20:51Z",
+   "minutes": 6096,
+   "approx": false
+  },
+  {
+   "code": "dltl20tzkcmt",
+   "title": "Degradation in Affirm Authorization Endpoint",
+   "impact": "minor",
+   "start": "2022-07-27T18:36Z",
+   "end": "2022-07-27T19:52Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "ddchbxklrrdb",
+   "title": "Affirm Loan Capture Degradation for Shopify Direct Integration",
+   "impact": "minor",
+   "start": "2022-06-28T17:35Z",
+   "end": "2022-06-29T02:41Z",
+   "minutes": 546,
+   "approx": false
+  },
+  {
+   "code": "kvz3yl22vngd",
+   "title": "Checkout Degradation for Affirm Lease-to-Own",
+   "impact": "minor",
+   "start": "2022-06-13T22:42Z",
+   "end": "2022-06-13T22:49Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "bdgk3b7vggcq",
+   "title": "Elevated Response Times for Affirm Services",
+   "impact": "minor",
+   "start": "2022-06-10T03:54Z",
+   "end": "2022-06-10T05:37Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "hwqqx54cbs8k",
+   "title": "Issue Affecting Customer Loan Repayment and Savings Product",
+   "impact": "major",
+   "start": "2022-05-25T15:26Z",
+   "end": "2022-05-25T19:24Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "31m29vchndvb",
+   "title": "Elevated Errors on Affirm Credit as a Service Integrations",
+   "impact": "major",
+   "start": "2022-04-29T00:52Z",
+   "end": "2022-04-29T03:43Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "b1jdvd63pt7n",
+   "title": "Outage in Checkout Service in Canada",
+   "impact": "critical",
+   "start": "2022-04-05T22:05Z",
+   "end": "2022-04-05T23:46Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "j19vktmn1fpk",
+   "title": "Sandbox checkouts are blocked at loan confirmation",
+   "impact": "major",
+   "start": "2022-04-05T00:04Z",
+   "end": "2022-04-05T01:20Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "gjh08f37r2yn",
+   "title": "Affirm Canada Checkout Degradation",
+   "impact": "minor",
+   "start": "2022-03-26T03:59Z",
+   "end": "2022-03-29T18:24Z",
+   "minutes": 5185,
+   "approx": false
+  },
+  {
+   "code": "jjty4jfl71q5",
+   "title": "Intermittent errors while processing refunds on Shopify",
+   "impact": "minor",
+   "start": "2022-02-25T01:03Z",
+   "end": "2022-02-25T19:44Z",
+   "minutes": 1121,
+   "approx": false
+  },
+  {
+   "code": "yqgzm0f542lw",
+   "title": "Sandbox checkout outage for Affirm Canada",
+   "impact": "critical",
+   "start": "2022-02-23T22:47Z",
+   "end": "2022-02-24T18:40Z",
+   "minutes": 1193,
+   "approx": false
+  },
+  {
+   "code": "trjx9qj0cdtp",
+   "title": "Onboarding Disruption",
+   "impact": "minor",
+   "start": "2022-02-21T15:16Z",
+   "end": "2022-02-21T19:44Z",
+   "minutes": 268,
+   "approx": false
+  },
+  {
+   "code": "r765h45xq6y6",
+   "title": "Degradation of Loan Confirmation",
+   "impact": "minor",
+   "start": "2022-02-17T20:16Z",
+   "end": "2022-02-18T02:12Z",
+   "minutes": 356,
+   "approx": false
+  },
+  {
+   "code": "zy2c9jm0fjt4",
+   "title": "Missing Weekend Settlement Reports",
+   "impact": "minor",
+   "start": "2022-02-09T19:03Z",
+   "end": "2022-02-10T23:30Z",
+   "minutes": 1707,
+   "approx": false
+  },
+  {
+   "code": "br7f11d95cd9",
+   "title": "Checkout Flow Service Disruption",
+   "impact": "major",
+   "start": "2022-01-24T13:34Z",
+   "end": "2022-01-24T16:16Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "0243fsfm39rw",
+   "title": "Checkout degradation",
+   "impact": "minor",
+   "start": "2021-12-22T12:08Z",
+   "end": "2021-12-22T13:40Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "1hxv31k6d3vx",
+   "title": "Sandbox Checkout Disruption",
+   "impact": "minor",
+   "start": "2021-12-21T00:58Z",
+   "end": "2021-12-23T01:09Z",
+   "minutes": 2891,
+   "approx": false
+  },
+  {
+   "code": "k2ry82wn2685",
+   "title": "Partial Outage for Affirm Checkouts in Australia",
+   "impact": "major",
+   "start": "2021-12-16T03:23Z",
+   "end": "2021-12-16T03:41Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "fvpt0pb89pfd",
+   "title": "Affirm logo not appearing for promotional messaging",
+   "impact": "minor",
+   "start": "2021-12-08T20:49Z",
+   "end": "2021-12-09T02:25Z",
+   "minutes": 336,
+   "approx": false
+  },
+  {
+   "code": "dsz21pvgvgc6",
+   "title": "Affirm Checkout & Charge Management Disruption",
+   "impact": "major",
+   "start": "2021-12-07T16:44Z",
+   "end": "2021-12-08T01:56Z",
+   "minutes": 552,
+   "approx": false
+  },
+  {
+   "code": "q4s2214nspl9",
+   "title": "Affirm Checkout Outage in Australia",
+   "impact": "major",
+   "start": "2021-12-02T22:39Z",
+   "end": "2021-12-02T23:24Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "9tzj6l9q49ds",
+   "title": "Checkout Flow Service Disruption",
+   "impact": "critical",
+   "start": "2021-11-18T21:37Z",
+   "end": "2021-11-19T00:54Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "xtnvg12kzcpp",
+   "title": "Affirm Canada Checkout Disruption",
+   "impact": "critical",
+   "start": "2021-11-18T01:38Z",
+   "end": "2021-11-18T01:58Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "z6rnc1jpq3h4",
+   "title": "Affirm Checkout Disruption",
+   "impact": "critical",
+   "start": "2021-11-17T20:34Z",
+   "end": "2021-11-17T23:51Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "f6t251m16zjs",
+   "title": "Affirm Checkout Degradation",
+   "impact": "minor",
+   "start": "2021-11-08T18:31Z",
+   "end": "2021-11-08T19:35Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "rjy00lrrtzzg",
+   "title": "Partial Affirm Checkout Outage",
+   "impact": "major",
+   "start": "2021-10-25T19:06Z",
+   "end": "2021-10-25T19:36Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "rzryjg4pb5tk",
+   "title": "Partial Disruption for Virtual Card Checkout Service",
+   "impact": "major",
+   "start": "2021-10-13T18:50Z",
+   "end": "2021-10-13T19:02Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "x4hz1dtbrnzd",
+   "title": "Affirm Checkout Degradation",
+   "impact": "minor",
+   "start": "2021-10-01T03:10Z",
+   "end": "2021-10-01T03:46Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "m6c24bbzql8g",
+   "title": "API Response Time Degraded Performance",
+   "impact": "minor",
+   "start": "2021-09-22T02:57Z",
+   "end": "2021-09-22T03:44Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "d8pqjswvvrw8",
+   "title": "Checkout Degradation for Affirm Canada",
+   "impact": "minor",
+   "start": "2021-09-21T23:44Z",
+   "end": "2021-09-21T23:57Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "386lhg8dvjcg",
+   "title": "Merchant Dashboard Degradation",
+   "impact": "minor",
+   "start": "2021-09-10T19:28Z",
+   "end": "2021-09-30T22:01Z",
+   "minutes": 28953,
+   "approx": false
+  },
+  {
+   "code": "f2nzt68c4m3x",
+   "title": "Affirm Checkout Degradation",
+   "impact": "minor",
+   "start": "2021-08-23T19:03Z",
+   "end": "2021-08-23T19:38Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "mrwwg125mc01",
+   "title": "Partial issue with Affirm checkout not loading",
+   "impact": "major",
+   "start": "2021-08-19T00:09Z",
+   "end": "2021-08-19T00:20Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "8wy2xjk96bv1",
+   "title": "Affirm Checkout Degradation",
+   "impact": "minor",
+   "start": "2021-07-30T20:15Z",
+   "end": "2021-07-30T20:30Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "xsnwmnwhtf2c",
+   "title": "Checkout Performance Degraded",
+   "impact": "minor",
+   "start": "2021-07-22T23:37Z",
+   "end": "2021-07-23T00:00Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "hzq3r3zdjn2x",
+   "title": "Sign In Performance Degradation",
+   "impact": "minor",
+   "start": "2021-07-21T23:54Z",
+   "end": "2021-07-22T00:24Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "3n0688jqlm0h",
+   "title": "Partial Service Disruption for Affirm Checkout",
+   "impact": "major",
+   "start": "2021-07-15T19:39Z",
+   "end": "2021-07-15T20:48Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "6sy4796t72dm",
+   "title": "Partial Degradation for Affirm Checkout",
+   "impact": "minor",
+   "start": "2021-07-08T22:09Z",
+   "end": "2021-07-08T23:50Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "wxyny6k12sxq",
+   "title": "Affirm loans created through Shopify payment gateway are not getting authorized",
+   "impact": "critical",
+   "start": "2021-07-01T00:36Z",
+   "end": "2021-07-01T03:44Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "01rzrt3tpbn5",
+   "title": "Merchant Portal Outage",
+   "impact": "critical",
+   "start": "2021-06-30T19:02Z",
+   "end": "2021-06-30T19:53Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "zf6tvz37k02y",
+   "title": "Cybersource Checkout Errors",
+   "impact": "minor",
+   "start": "2021-06-17T01:19Z",
+   "end": "2021-06-17T01:56Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "013d1scnt8nn",
+   "title": "Checkout Performance Degraded",
+   "impact": "minor",
+   "start": "2021-06-15T23:40Z",
+   "end": "2021-06-15T23:55Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "mwv2tz4b2sz6",
+   "title": "Some customers not able to sign-in to use Affirm",
+   "impact": "minor",
+   "start": "2021-06-09T18:39Z",
+   "end": "2021-06-09T20:29Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "2tnm2hg6xc1t",
+   "title": "Partial Outage for Affirm Checkout",
+   "impact": "major",
+   "start": "2021-05-26T17:59Z",
+   "end": "2021-05-26T21:05Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "23b57q4215mb",
+   "title": "Affirm Promotional Messaging Outage",
+   "impact": "critical",
+   "start": "2021-05-25T22:49Z",
+   "end": "2021-05-25T23:20Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "633x97jy5y8x",
+   "title": "Affirm Checkout Degradation",
+   "impact": "major",
+   "start": "2021-04-30T20:25Z",
+   "end": "2021-04-30T23:11Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "nhm3vg44p2w8",
+   "title": "Loan Application Flow Degradation",
+   "impact": "minor",
+   "start": "2021-04-28T17:12Z",
+   "end": "2021-04-28T19:14Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "w9qxkf4q0kfm",
+   "title": "SplitPay Sandbox Degradation",
+   "impact": "minor",
+   "start": "2021-04-26T21:42Z",
+   "end": "2021-04-26T22:44Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "nvcfmpstdjfx",
+   "title": "Sandbox Checkout Partially Degraded",
+   "impact": "minor",
+   "start": "2021-04-15T15:25Z",
+   "end": "2021-04-15T19:50Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "xntky70w8kd4",
+   "title": "Degraded Checkout functionality",
+   "impact": "minor",
+   "start": "2021-04-01T06:15Z",
+   "end": "2021-04-01T06:31Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "pzqwh08v55b0",
+   "title": "Checkout performance degraded",
+   "impact": "minor",
+   "start": "2021-03-30T20:41Z",
+   "end": "2021-03-30T20:58Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "61v6qn1trx66",
+   "title": "Error when trying to view Sandbox API Logs in Merchant Dashboard",
+   "impact": "minor",
+   "start": "2021-03-29T15:17Z",
+   "end": "2021-03-29T17:11Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "m376tz0hy327",
+   "title": "Sign In & Checkout Degradation",
+   "impact": "minor",
+   "start": "2021-03-19T04:56Z",
+   "end": "2021-03-19T06:12Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "q0pm9bg9995z",
+   "title": "Affirm Checkout Degradation",
+   "impact": "minor",
+   "start": "2021-03-15T22:23Z",
+   "end": "2021-03-15T22:38Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "skyzm4ftnl95",
+   "title": "Checkouts Timing Out",
+   "impact": "major",
+   "start": "2021-03-12T21:32Z",
+   "end": "2021-03-12T23:16Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "wv6j0hwgpsjc",
+   "title": "500 Errors on User Sign In",
+   "impact": "major",
+   "start": "2021-03-10T14:30Z",
+   "end": "2021-03-10T14:54Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "2hyl6tbyyftk",
+   "title": "Sandbox Sign-in PIN Preventing Checkout",
+   "impact": "minor",
+   "start": "2021-03-04T16:32Z",
+   "end": "2021-03-04T18:11Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "1bl3kch4d9xk",
+   "title": "Affirm iOS Checkout Errors",
+   "impact": "major",
+   "start": "2021-02-26T18:07Z",
+   "end": "2021-02-27T03:41Z",
+   "minutes": 574,
+   "approx": false
+  },
+  {
+   "code": "lqgrc3wy6ldf",
+   "title": "User Sign-in 500 Errors",
+   "impact": "major",
+   "start": "2021-02-22T19:55Z",
+   "end": "2021-02-22T20:51Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "qk801nvp5lr1",
+   "title": "Sandbox API Logs Unavailable in Merchant Portal",
+   "impact": "minor",
+   "start": "2021-02-08T18:03Z",
+   "end": "2021-02-10T17:04Z",
+   "minutes": 2821,
+   "approx": false
+  },
+  {
+   "code": "v8k3m74q3vmv",
+   "title": "Non-production: sandbox API outage",
+   "impact": "minor",
+   "start": "2021-02-05T16:14Z",
+   "end": "2021-02-05T18:07Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "djhcd7wwg3px",
+   "title": "Affirm Sandbox currently unavailable",
+   "impact": "critical",
+   "start": "2021-01-27T16:44Z",
+   "end": "2021-01-27T17:53Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "yr2gvktlhjn7",
+   "title": "First Data Outage",
+   "impact": "minor",
+   "start": "2021-01-26T06:15Z",
+   "end": "2021-01-26T06:26Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "rt3k6vr0gt81",
+   "title": "Production Sandbox temporarily down",
+   "impact": "minor",
+   "start": "2021-01-11T23:42Z",
+   "end": "2021-01-12T23:25Z",
+   "minutes": 1423,
+   "approx": false
+  },
+  {
+   "code": "k1m80lkphw21",
+   "title": "Merchant Portal Charges and API Logs Temporarily Unavailable",
+   "impact": "minor",
+   "start": "2021-01-07T01:15Z",
+   "end": "2021-01-07T23:14Z",
+   "minutes": 1319,
+   "approx": false
+  },
+  {
+   "code": "nnfq28lrbpll",
+   "title": "Merchant Portal Charges and API Logs Temporarily Unavailable",
+   "impact": "minor",
+   "start": "2021-01-05T19:45Z",
+   "end": "2021-01-06T16:09Z",
+   "minutes": 1224,
+   "approx": false
+  },
+  {
+   "code": "7bxlq5y4xpf8",
+   "title": "Issues with various Affirm services (Login, Marketplace and potentially others)",
+   "impact": "minor",
+   "start": "2020-12-28T01:37Z",
+   "end": "2020-12-28T01:50Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "n707drgd5vz0",
+   "title": "Merchant Dashboard search issue",
+   "impact": "minor",
+   "start": "2020-12-24T02:34Z",
+   "end": "2020-12-24T04:13Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "v9rbb1393jtc",
+   "title": "Merchant Portal Temporarily Unavailable",
+   "impact": "critical",
+   "start": "2020-12-15T19:41Z",
+   "end": "2020-12-15T19:51Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "05pcdrpmzh3v",
+   "title": "Affirm App Shop Page Outage",
+   "impact": "major",
+   "start": "2020-12-04T22:58Z",
+   "end": "2020-12-04T23:22Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "04d8wbryhcnp",
+   "title": "AWS Service Disruption",
+   "impact": "major",
+   "start": "2020-11-25T15:37Z",
+   "end": "2020-11-25T17:34Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "6wldhr4mn2kr",
+   "title": "Merchant Portal Search Issues",
+   "impact": "minor",
+   "start": "2020-11-20T17:41Z",
+   "end": "2020-11-20T19:04Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "zbjq1jd1hy72",
+   "title": "Virtual Card Degradation",
+   "impact": "minor",
+   "start": "2020-11-06T00:37Z",
+   "end": "2020-11-06T02:17Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "br44x44hz5rr",
+   "title": "Merchant Portal Login Issues",
+   "impact": "minor",
+   "start": "2020-10-28T14:45Z",
+   "end": "2020-10-28T18:19Z",
+   "minutes": 214,
+   "approx": false
+  },
+  {
+   "code": "dtpy5h4gdxx9",
+   "title": "Customer Sign-In Service Degraded",
+   "impact": "major",
+   "start": "2020-10-16T20:28Z",
+   "end": "2020-10-16T21:45Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "mmhp7rmr7g0p",
+   "title": "AWS Related Availability Issues",
+   "impact": "major",
+   "start": "2020-10-09T15:10Z",
+   "end": "2020-10-09T18:33Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "0dzgjg6kccd6",
+   "title": "Minor latency for prequalification and checkout services",
+   "impact": "minor",
+   "start": "2020-10-08T11:00Z",
+   "end": "2020-10-08T23:03Z",
+   "minutes": 723,
+   "approx": false
+  },
+  {
+   "code": "04wk79rv66jr",
+   "title": "Sandbox & Production Merchant Dashboard Inaccessible",
+   "impact": "major",
+   "start": "2020-10-02T20:31Z",
+   "end": "2020-10-02T21:04Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "c9kcgn4ft6gt",
+   "title": "Merchant Dashboard Charges and API Logs Currently Unavailable",
+   "impact": "minor",
+   "start": "2020-09-30T21:44Z",
+   "end": "2020-09-30T22:23Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "99ykt5mqklxt",
+   "title": "Affirm sign-in degraded on sandbox",
+   "impact": "minor",
+   "start": "2020-09-08T15:58Z",
+   "end": "2020-09-08T17:31Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "n6frvxjs5fb6",
+   "title": "Affirm Sandbox Degradation",
+   "impact": "major",
+   "start": "2020-09-01T19:50Z",
+   "end": "2020-09-02T02:29Z",
+   "minutes": 399,
+   "approx": false
+  },
+  {
+   "code": "3vj7xnqnt42y",
+   "title": "Merchant Dashboard Outage on Safari Browser",
+   "impact": "major",
+   "start": "2020-08-31T20:57Z",
+   "end": "2020-08-31T22:00Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "pnshlkhkjyzm",
+   "title": "Affirm Sign-up Service Disruption",
+   "impact": "major",
+   "start": "2020-08-30T14:44Z",
+   "end": "2020-08-30T15:33Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "pzvdxy842s6p",
+   "title": "Virtual Card Checkout Disruption",
+   "impact": "major",
+   "start": "2020-08-30T13:01Z",
+   "end": "2020-08-30T13:46Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "1p14msjyfp91",
+   "title": "Virtual Terminal Disruption",
+   "impact": "minor",
+   "start": "2020-08-28T23:39Z",
+   "end": "2020-08-29T00:05Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "6gkvpf0203fy",
+   "title": "Affirm Checkout Degradation",
+   "impact": "minor",
+   "start": "2020-08-24T22:48Z",
+   "end": "2020-08-25T01:10Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "ws3ypjlkcmd1",
+   "title": "Checkout degradation",
+   "impact": "minor",
+   "start": "2020-08-19T04:15Z",
+   "end": "2020-08-19T04:54Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "b1m8znbg5yv9",
+   "title": "Merchant could not send initial applications",
+   "impact": "minor",
+   "start": "2020-08-19T02:30Z",
+   "end": "2020-08-19T02:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "syymsq15p8xw",
+   "title": "Affirm Signups, Checkout, Address Change Service Disruption in Canada",
+   "impact": "major",
+   "start": "2020-08-07T18:58Z",
+   "end": "2020-08-07T21:20Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "401c4mzdtt7d",
+   "title": "Virtual Card Checkout Disruption",
+   "impact": "critical",
+   "start": "2020-07-31T16:26Z",
+   "end": "2020-07-31T17:04Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "0956wxk50nh0",
+   "title": "Elevated Checkout Failures",
+   "impact": "major",
+   "start": "2020-07-31T01:19Z",
+   "end": "2020-07-31T01:47Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "f3wpz8d7f8jd",
+   "title": "Checkout Degredation",
+   "impact": "major",
+   "start": "2020-07-28T10:11Z",
+   "end": "2020-07-28T10:43Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "vhcs6ccpqrh9",
+   "title": "Promotional Messaging Outage",
+   "impact": "major",
+   "start": "2020-07-27T17:35Z",
+   "end": "2020-07-27T17:47Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "rbbjb5k149dk",
+   "title": "Affirm checkout is experiencing disruption",
+   "impact": "critical",
+   "start": "2020-07-20T02:51Z",
+   "end": "2020-07-20T04:45Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "92ys5b1ndn0f",
+   "title": "Affirm pre-qualification service & merchant dashboards experiencing disruptions",
+   "impact": "minor",
+   "start": "2020-07-14T22:29Z",
+   "end": "2020-07-14T23:10Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "9c18xwjghvfx",
+   "title": "Affirm Checkout Degradation and Promos Outage",
+   "impact": "major",
+   "start": "2020-07-09T04:38Z",
+   "end": "2020-07-09T05:25Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "860nm1y8y0f5",
+   "title": "Affirm Checkout Partial Outage",
+   "impact": "major",
+   "start": "2020-06-26T18:59Z",
+   "end": "2020-06-26T20:06Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "q4sb555rm4yx",
+   "title": "Affirm Checkout Degraded",
+   "impact": "minor",
+   "start": "2020-06-04T23:16Z",
+   "end": "2020-06-05T00:16Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "y0cfr7drt9h6",
+   "title": "Affirm Promos Partial Outage",
+   "impact": "major",
+   "start": "2020-05-21T22:15Z",
+   "end": "2020-05-22T04:07Z",
+   "minutes": 352,
+   "approx": false
+  },
+  {
+   "code": "z3sfxs8gdzxj",
+   "title": "Sanbox Error for VCN Checkouts",
+   "impact": "major",
+   "start": "2020-03-26T16:08Z",
+   "end": "2020-03-26T17:00Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "t4ywpbhdtc2m",
+   "title": "User sign-in/sign-up Broken",
+   "impact": "major",
+   "start": "2020-03-16T22:42Z",
+   "end": "2020-03-16T22:47Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "g1fn1r0152zy",
+   "title": "Intermittent errors on Affirm services",
+   "impact": "minor",
+   "start": "2020-03-05T02:30Z",
+   "end": "2020-03-05T04:22Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "lr0h8hzcyvcf",
+   "title": "Login Issues for Affirm Users",
+   "impact": "minor",
+   "start": "2020-02-13T22:39Z",
+   "end": "2020-02-13T23:23Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "hk8z8mb3hbjx",
+   "title": "Service Degredation",
+   "impact": "minor",
+   "start": "2019-11-22T04:51Z",
+   "end": "2019-11-22T06:48Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "sgclgjpxlffg",
+   "title": "Affirm Services Degraded",
+   "impact": "minor",
+   "start": "2019-11-19T07:18Z",
+   "end": "2019-11-19T07:18Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "2qx66t34br08",
+   "title": "We are experiencing a degraded performance on one of our web components",
+   "impact": "minor",
+   "start": "2019-11-12T00:39Z",
+   "end": "2019-11-12T02:19Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "yp1t3tg9gcym",
+   "title": "Degradation of API logs in Merchant portal",
+   "impact": "minor",
+   "start": "2019-11-07T19:05Z",
+   "end": "2019-11-08T19:03Z",
+   "minutes": 1438,
+   "approx": false
+  },
+  {
+   "code": "pw971klrdk6q",
+   "title": "Merchant Dashboard - API Logs and Charges not displaying",
+   "impact": "minor",
+   "start": "2019-10-31T06:07Z",
+   "end": "2019-10-31T21:14Z",
+   "minutes": 907,
+   "approx": false
+  },
+  {
+   "code": "nrn01dm9z3xr",
+   "title": "Merchant Dashboard Issues",
+   "impact": "minor",
+   "start": "2019-10-30T17:36Z",
+   "end": "2019-10-31T01:00Z",
+   "minutes": 444,
+   "approx": false
+  },
+  {
+   "code": "t3b7p8k25cg7",
+   "title": "Merchant Dashboard signin Issues",
+   "impact": "minor",
+   "start": "2019-10-26T16:54Z",
+   "end": "2019-10-26T20:07Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "krg518ghyd2p",
+   "title": "Cybersource Integration is Down, Affecting checkouts for merchants on the platform",
+   "impact": "minor",
+   "start": "2019-10-24T17:27Z",
+   "end": "2019-10-24T19:07Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "tzkj15mb58sp",
+   "title": "Affirm Outage - All Services",
+   "impact": "critical",
+   "start": "2019-10-17T21:18Z",
+   "end": "2019-10-17T22:06Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "fl2kvsyr3bx8",
+   "title": "Merchant Dashboard Issues",
+   "impact": "minor",
+   "start": "2019-10-12T04:47Z",
+   "end": "2019-10-12T20:42Z",
+   "minutes": 955,
+   "approx": false
+  },
+  {
+   "code": "77wvy2kcc6px",
+   "title": "Twillio SMS Outage",
+   "impact": "minor",
+   "start": "2019-09-26T18:41Z",
+   "end": "2019-09-26T19:03Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "dyxqtsl23b1p",
+   "title": "Issues Causing Outage",
+   "impact": "critical",
+   "start": "2019-08-28T20:51Z",
+   "end": "2019-08-28T21:32Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "b2krjcfdtpl4",
+   "title": "Stripe Outage Affecting Payments",
+   "impact": "minor",
+   "start": "2019-07-10T21:36Z",
+   "end": "2019-07-10T23:25Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "f5lm071l3ljz",
+   "title": "Stripe Outage Affecting Payments",
+   "impact": "minor",
+   "start": "2019-07-10T17:15Z",
+   "end": "2019-07-10T17:16Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "l2vk7pgqc2t3",
+   "title": "Checkout Degradation",
+   "impact": "minor",
+   "start": "2019-07-03T01:38Z",
+   "end": "2019-07-03T01:38Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "w5ljw4yttnhm",
+   "title": "Degraded Performance of Merchant Dashboard",
+   "impact": "minor",
+   "start": "2019-06-06T17:40Z",
+   "end": "2019-06-06T19:52Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "0cppb28h1gd2",
+   "title": "Minor Outage: Small Percentage of Users Unable to Checkout/Prequal Due to SSN Verification Issue",
+   "impact": "minor",
+   "start": "2019-06-05T05:39Z",
+   "end": "2019-06-05T13:15Z",
+   "minutes": 456,
+   "approx": false
+  },
+  {
+   "code": "g89n3z1fw3mn",
+   "title": "Intermittent SMS Login Issues",
+   "impact": "minor",
+   "start": "2019-05-29T17:17Z",
+   "end": "2019-05-29T18:41Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "pv9pkp7c0y2t",
+   "title": "Minor Outage: Checkouts with Prequal Failing for Some Users",
+   "impact": "minor",
+   "start": "2019-05-23T20:36Z",
+   "end": "2019-05-23T23:36Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "zjrwtz61yd5c",
+   "title": "User sign in Failure",
+   "impact": "major",
+   "start": "2019-05-14T16:39Z",
+   "end": "2019-05-14T19:56Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "m10r0sw24srk",
+   "title": "Temporary Sandbox Checkout Outage",
+   "impact": "minor",
+   "start": "2019-05-09T19:47Z",
+   "end": "2019-05-09T19:47Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "lrlmwvsws44g",
+   "title": "Issues with TWILIO",
+   "impact": "major",
+   "start": "2019-05-08T23:44Z",
+   "end": "2019-05-09T00:30Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "gr940qv9qzms",
+   "title": "Merchant Dashboard Search returns No results",
+   "impact": "minor",
+   "start": "2019-05-06T16:47Z",
+   "end": "2019-05-07T04:14Z",
+   "minutes": 687,
+   "approx": false
+  },
+  {
+   "code": "9858s2pp3nfj",
+   "title": "Google OAuth Outage Affecting Merchant Dashboard Logins",
+   "impact": "minor",
+   "start": "2019-04-17T22:47Z",
+   "end": "2019-04-18T00:01Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "16f3qb1lz61r",
+   "title": "Minor Degradation",
+   "impact": "minor",
+   "start": "2019-04-12T00:40Z",
+   "end": "2019-04-12T00:40Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "f25yk5476tw7",
+   "title": "Degraded Checkout, User Portal, and Virtual Card Services",
+   "impact": "major",
+   "start": "2019-04-12T00:23Z",
+   "end": "2019-04-12T00:44Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "bqsg1dn0q3g7",
+   "title": "Affirm Unavailable",
+   "impact": "major",
+   "start": "2019-04-12T00:17Z",
+   "end": "2019-04-12T00:17Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "8w5mx9lbj8fb",
+   "title": "Shopify Capture Issues",
+   "impact": "minor",
+   "start": "2019-03-19T23:34Z",
+   "end": "2019-03-22T20:26Z",
+   "minutes": 4132,
+   "approx": false
+  },
+  {
+   "code": "1yvqd6vbbypw",
+   "title": "Trouble signing in on Affirm user portal",
+   "impact": "minor",
+   "start": "2019-01-11T22:19Z",
+   "end": "2019-01-11T22:29Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "lqwy28pkb4m2",
+   "title": "Magento 1/2 checkout failures",
+   "impact": "critical",
+   "start": "2019-01-11T19:24Z",
+   "end": "2019-01-11T21:43Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "bxtx93h3kpck",
+   "title": "Service Interruption",
+   "impact": "critical",
+   "start": "2018-11-14T01:59Z",
+   "end": "2018-11-14T03:33Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "29pjg588gr5f",
+   "title": "SMS Login Partial Outage for AT&T Users",
+   "impact": "minor",
+   "start": "2018-11-11T21:15Z",
+   "end": "2018-11-12T01:33Z",
+   "minutes": 258,
+   "approx": false
+  },
+  {
+   "code": "h3y76pnc6g2v",
+   "title": "SMS Login Partial Outage for AT&T Users",
+   "impact": "minor",
+   "start": "2018-11-08T16:16Z",
+   "end": "2018-11-08T17:11Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "4q771vbvx0qm",
+   "title": "Degradation in checkout service",
+   "impact": "minor",
+   "start": "2018-11-03T22:47Z",
+   "end": "2018-11-03T22:55Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "lc0dn48878g7",
+   "title": "Degradation in Identity Verification",
+   "impact": "minor",
+   "start": "2018-11-01T21:22Z",
+   "end": "2018-11-01T22:13Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "84ypx72sbx0g",
+   "title": "Capture and Refunds via merchant dashboard is degraded",
+   "impact": "minor",
+   "start": "2018-10-31T16:13Z",
+   "end": "2018-10-31T16:41Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "7h9f6qh96krj",
+   "title": "Degradation in identity verification",
+   "impact": "minor",
+   "start": "2018-10-09T23:50Z",
+   "end": "2018-10-10T02:48Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "57vzn7xgpyw5",
+   "title": "Intermittent checkout failure between 1:30-2:30PM PT today",
+   "impact": "minor",
+   "start": "2018-09-28T20:30Z",
+   "end": "2018-09-28T20:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "txpgsjpq2jb3",
+   "title": "Checkout Funnel: Increased load times for first time checkouts",
+   "impact": "minor",
+   "start": "2018-09-21T22:01Z",
+   "end": "2018-09-21T22:34Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "034301wr97f9",
+   "title": "Sandbox environment is intermittently unavailable",
+   "impact": "minor",
+   "start": "2018-08-10T01:03Z",
+   "end": "2018-08-11T19:57Z",
+   "minutes": 2574,
+   "approx": false
+  },
+  {
+   "code": "f53j38yty3l9",
+   "title": "Twilio Partial Outage for AT&T Users",
+   "impact": "minor",
+   "start": "2018-07-27T18:52Z",
+   "end": "2018-07-28T17:08Z",
+   "minutes": 1336,
+   "approx": false
+  },
+  {
+   "code": "8gm0qfsyh1bd",
+   "title": "Promotional Messaging Errors",
+   "impact": "major",
+   "start": "2018-07-23T22:14Z",
+   "end": "2018-07-24T02:27Z",
+   "minutes": 253,
+   "approx": false
+  },
+  {
+   "code": "47frsz538jn1",
+   "title": "Mastercard network experiencing issues",
+   "impact": "major",
+   "start": "2018-07-12T19:15Z",
+   "end": "2018-07-13T15:52Z",
+   "minutes": 1237,
+   "approx": false
+  },
+  {
+   "code": "nklxxpnrcl9c",
+   "title": "Amazon S3 incident causing degraded performance on the Affirm user portal and checkouts.",
+   "impact": "minor",
+   "start": "2018-03-20T15:48Z",
+   "end": "2018-03-20T17:14Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "0wcf9xm6mk32",
+   "title": "Affirm checkout and loan application flows are currently down",
+   "impact": "major",
+   "start": "2018-02-06T21:40Z",
+   "end": "2018-02-06T21:51Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "z18brxfgcxh4",
+   "title": "Login to Checkout and User Portal affected by Twilio (SMS service) outage",
+   "impact": "major",
+   "start": "2018-01-25T23:26Z",
+   "end": "2018-01-26T00:21Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "cqps64csznrg",
+   "title": "Affirm virtual card platform experiencing issues",
+   "impact": "major",
+   "start": "2017-10-27T19:57Z",
+   "end": "2017-10-27T20:44Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "ybdjrxjj6s0t",
+   "title": "Experiencing issues across multiple services",
+   "impact": "minor",
+   "start": "2017-09-14T19:09Z",
+   "end": "2017-09-14T22:49Z",
+   "minutes": 220,
+   "approx": false
+  },
+  {
+   "code": "qxh251x8xfg2",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-09-08T00:13Z",
+   "end": "2017-09-08T00:41Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "clqwrh8xtt9v",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-09-07T22:49Z",
+   "end": "2017-09-07T22:52Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "9hk76w88dz9w",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-09-06T00:24Z",
+   "end": "2017-09-06T00:26Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "44mqk4l2vx7c",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-08-23T00:36Z",
+   "end": "2017-08-23T01:01Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "6wvy0vjd4n7g",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-08-22T01:27Z",
+   "end": "2017-08-22T01:40Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "p9htw95jg3bb",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-08-10T01:46Z",
+   "end": "2017-08-10T01:56Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "8qj8s6zl0tcz",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-08-01T02:27Z",
+   "end": "2017-08-01T02:31Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "97n7k48w3d64",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-07-27T04:59Z",
+   "end": "2017-07-27T05:01Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "7qkhr4tpqbcg",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-07-27T03:06Z",
+   "end": "2017-07-27T03:09Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "xw06sw5lxzrg",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-07-27T01:35Z",
+   "end": "2017-07-27T01:37Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "j9rhkdkbwtl5",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-07-19T18:29Z",
+   "end": "2017-07-19T18:33Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "3h84jc09sx45",
+   "title": "Affirm 'as low as' messaging not displaying",
+   "impact": "minor",
+   "start": "2017-07-14T23:27Z",
+   "end": "2017-07-14T23:56Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "xq6zwr09m6cw",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-05-26T22:14Z",
+   "end": "2017-05-26T22:17Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "hjb4797kzpk1",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-05-22T18:22Z",
+   "end": "2017-05-22T18:24Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "fl50qy6wk11t",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-05-14T22:00Z",
+   "end": "2017-05-14T22:02Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "7qnf8vzkxn33",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-04-20T23:39Z",
+   "end": "2017-04-20T23:45Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "vx12b0c11tp3",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-04-20T23:27Z",
+   "end": "2017-04-20T23:30Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "4s4pxzxc0rdy",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-04-20T23:13Z",
+   "end": "2017-04-20T23:16Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "9njrwrybw33y",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-04-06T17:00Z",
+   "end": "2017-04-06T17:02Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "4m69k23f1n52",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-04-06T13:21Z",
+   "end": "2017-04-06T13:23Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "39ck1jxjtblt",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-04-04T07:27Z",
+   "end": "2017-04-04T07:27Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "y4w65wlykhb8",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-03-28T10:06Z",
+   "end": "2017-03-28T10:20Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "h2rtb7dg2cdq",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-03-28T00:14Z",
+   "end": "2017-03-28T02:16Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "6kgh5m9rt1tc",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-03-27T20:50Z",
+   "end": "2017-03-27T20:57Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "p263p5x922rc",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-03-09T19:24Z",
+   "end": "2017-03-09T19:29Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "jhzl6d004glp",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-28T17:53Z",
+   "end": "2017-03-01T04:51Z",
+   "minutes": 658,
+   "approx": false
+  },
+  {
+   "code": "smy07jrs18nz",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-22T00:21Z",
+   "end": "2017-02-22T00:24Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "md4hklgsprw7",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-11T00:17Z",
+   "end": "2017-02-11T01:18Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "yj98rk9mp2jw",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-10T19:22Z",
+   "end": "2017-02-10T19:23Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "c0mkrlmd5k7d",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-09T22:59Z",
+   "end": "2017-02-09T23:09Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "88c1d4dj4zl6",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-09T20:05Z",
+   "end": "2017-02-09T20:31Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "56q84rx8q610",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-08T17:48Z",
+   "end": "2017-02-08T18:26Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "jwwzw18ygwt0",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-08T17:38Z",
+   "end": "2017-02-08T17:40Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "kbnk70c1hs3n",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-08T14:45Z",
+   "end": "2017-02-08T15:34Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "gb491h24yqct",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-07T22:54Z",
+   "end": "2017-02-07T23:21Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "yswzqkkmqhhx",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-07T20:23Z",
+   "end": "2017-02-07T20:24Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "ksr1hjybkyh0",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-03T21:43Z",
+   "end": "2017-02-03T21:55Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "0y9lqbm00f0m",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-03T21:15Z",
+   "end": "2017-02-03T21:26Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "jwpjjd6rldlf",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-03T00:32Z",
+   "end": "2017-02-03T00:37Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "303jg41yt1m2",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-02T23:28Z",
+   "end": "2017-02-02T23:37Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "q92cj8fs2hv8",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-02T12:21Z",
+   "end": "2017-02-02T12:24Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "926b2qtlyj36",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-02T07:26Z",
+   "end": "2017-02-02T07:26Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "ssk6qkf2y17t",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-02T01:02Z",
+   "end": "2017-02-02T01:08Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "jjy92ncf5k9c",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-02T00:03Z",
+   "end": "2017-02-02T00:07Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "gxw1rl5ryq8s",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-01T23:33Z",
+   "end": "2017-02-01T23:36Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "18vvx9n0cghv",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-01T22:42Z",
+   "end": "2017-02-01T22:57Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "q4p4gzz493xm",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-02-01T00:54Z",
+   "end": "2017-02-01T01:08Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "x42z74320srj",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-31T03:54Z",
+   "end": "2017-01-31T03:59Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "jgx981cd9zzw",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-31T00:20Z",
+   "end": "2017-01-31T00:22Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "ssrl1wygw9q2",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-30T22:30Z",
+   "end": "2017-01-30T22:32Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "cg8pgj3r9s6r",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-30T21:39Z",
+   "end": "2017-01-30T21:57Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "383wyw976k9r",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-30T03:48Z",
+   "end": "2017-01-30T03:49Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "kv1qpzltzn1n",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-30T00:51Z",
+   "end": "2017-01-30T01:02Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "rgbwwftcmql0",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-29T04:27Z",
+   "end": "2017-01-29T04:32Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "b1dw40ccrncc",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-27T21:05Z",
+   "end": "2017-01-27T21:07Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "58ftbzc76lg2",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-27T15:51Z",
+   "end": "2017-01-27T15:55Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "btvlj32n9ptx",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-27T00:09Z",
+   "end": "2017-01-27T00:13Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "j268378k4vb3",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-19T20:23Z",
+   "end": "2017-01-19T20:29Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "h2my54866f2y",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-18T23:50Z",
+   "end": "2017-01-18T23:54Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "z8zx9dc7fnrx",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-18T21:26Z",
+   "end": "2017-01-18T21:31Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "jrpsb69ny2dj",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-18T20:33Z",
+   "end": "2017-01-18T20:51Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "9yt909vmtc9h",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-18T03:25Z",
+   "end": "2017-01-18T03:25Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "srpwl7xs2glz",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-17T20:29Z",
+   "end": "2017-01-17T20:37Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "qxclcdmtp5my",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-12T05:57Z",
+   "end": "2017-01-12T05:57Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7thgqrgw2zrv",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-12T00:16Z",
+   "end": "2017-01-12T00:16Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "6g7ynd00zbj4",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-11T23:16Z",
+   "end": "2017-01-11T23:32Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "rmgjvkxyml8k",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-11T20:37Z",
+   "end": "2017-01-11T21:25Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "py7htndhgjg1",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-10T20:31Z",
+   "end": "2017-01-10T20:43Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "j96g899ttbq8",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-09T22:10Z",
+   "end": "2017-01-09T22:21Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "1vb9fgth2l8r",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-09T20:28Z",
+   "end": "2017-01-09T20:40Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "0g5dqttvn3gg",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-09T06:33Z",
+   "end": "2017-01-09T06:35Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "m8ywlj1c48kw",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-07T19:15Z",
+   "end": "2017-01-07T19:35Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "jlb7q0pnvhw6",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-06T03:44Z",
+   "end": "2017-01-06T03:48Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "rjj714r5q099",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-05T19:28Z",
+   "end": "2017-01-05T19:31Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "jvq2vgfsmmyz",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-05T17:59Z",
+   "end": "2017-01-05T18:06Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "k4gswmj8pttq",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-04T23:31Z",
+   "end": "2017-01-04T23:37Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "yffmm939nxv6",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-04T20:28Z",
+   "end": "2017-01-04T21:03Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "tc5nt3rzcq8m",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2017-01-03T18:15Z",
+   "end": "2017-01-03T18:20Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "z2rzdmrxmft1",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-28T20:32Z",
+   "end": "2016-12-28T20:51Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "6m86zwjttslr",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-27T20:23Z",
+   "end": "2016-12-27T20:37Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "3gt1h30sf70r",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-22T19:40Z",
+   "end": "2016-12-22T19:46Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "3pzk04sdd4vg",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-21T20:20Z",
+   "end": "2016-12-21T21:06Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "wt8s5ymkv78j",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-21T01:16Z",
+   "end": "2016-12-21T01:19Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "v4583xynrfx9",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-19T23:38Z",
+   "end": "2016-12-19T23:40Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "d49ty3d7glyb",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-16T03:22Z",
+   "end": "2016-12-16T03:41Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "4yzct319f12g",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-14T20:19Z",
+   "end": "2016-12-14T20:47Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "vn89y7xh2234",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-14T07:46Z",
+   "end": "2016-12-14T07:48Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "17rk9qprgjvr",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-14T03:11Z",
+   "end": "2016-12-14T03:24Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "7tc4zkn7vqwm",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-09T00:46Z",
+   "end": "2016-12-09T01:47Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "7z420zdbld2x",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-07T20:10Z",
+   "end": "2016-12-07T20:40Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "61k08hpxw0hm",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-07T03:49Z",
+   "end": "2016-12-07T03:50Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "486jkytrtk0n",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-07T03:32Z",
+   "end": "2016-12-07T03:38Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "klkm7xzlzvpf",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-05T19:54Z",
+   "end": "2016-12-05T20:02Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "m0v48131bg7y",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-02T20:50Z",
+   "end": "2016-12-02T20:51Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "yby6zb648rmv",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-02T20:30Z",
+   "end": "2016-12-02T20:35Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "fxx430fl4htp",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-02T19:38Z",
+   "end": "2016-12-02T20:16Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "j2r6mdlgmgyn",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-01T20:13Z",
+   "end": "2016-12-01T20:19Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "3b0ms2t1q14s",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-12-01T00:21Z",
+   "end": "2016-12-01T00:26Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "0p64ndv1mgnb",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-30T20:05Z",
+   "end": "2016-11-30T20:46Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "1rjmtfd8cy2p",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-30T19:45Z",
+   "end": "2016-11-30T19:59Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "23mgc46q4vsh",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-30T04:20Z",
+   "end": "2016-11-30T04:23Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "wqv49l4kplgf",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-30T00:01Z",
+   "end": "2016-11-30T00:07Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "f2sp9d163vhn",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-29T19:55Z",
+   "end": "2016-11-29T20:01Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "b8czdcfv5nvb",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-28T19:58Z",
+   "end": "2016-11-28T20:12Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "7ywgw92pfj01",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-26T22:59Z",
+   "end": "2016-11-26T23:06Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "95mcxkzkc84z",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-25T20:02Z",
+   "end": "2016-11-25T20:14Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "5tdj8s4dg9w1",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-22T22:48Z",
+   "end": "2016-11-22T22:52Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "sdv2m3sss6s4",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-20T08:48Z",
+   "end": "2016-11-20T08:50Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "6yfm30jp1zgt",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-18T18:03Z",
+   "end": "2016-11-18T18:06Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "mf3j82m2lkv0",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-17T23:34Z",
+   "end": "2016-11-17T23:41Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "588q1y31sh4t",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-16T23:00Z",
+   "end": "2016-11-16T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "0dg6z7p2c6cr",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-16T22:50Z",
+   "end": "2016-11-16T22:52Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "hrdnmg03xvhn",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-10T17:41Z",
+   "end": "2016-11-10T17:44Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "k276kdk8gkv6",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-08T19:43Z",
+   "end": "2016-11-08T19:55Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "j6s0wp0gwbcy",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-04T01:59Z",
+   "end": "2016-11-04T02:13Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "vj0k6d1sdlj9",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-04T01:45Z",
+   "end": "2016-11-04T01:49Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "d82zvnvsf4tn",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-04T01:27Z",
+   "end": "2016-11-04T01:33Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "bx1hxntqxjt8",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-03T01:44Z",
+   "end": "2016-11-03T01:49Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "mxgh6xvkgsnx",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-03T01:09Z",
+   "end": "2016-11-03T01:33Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "9n7jkl5yylq0",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-11-02T01:30Z",
+   "end": "2016-11-02T01:34Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "tj48t7lgqtn9",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-27T21:28Z",
+   "end": "2016-10-27T21:32Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "t0sxcvn8ry53",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-27T21:04Z",
+   "end": "2016-10-27T21:09Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "fx0w9h17ql7w",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-27T20:58Z",
+   "end": "2016-10-27T20:59Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "rgm5fjbf1z82",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-27T20:45Z",
+   "end": "2016-10-27T20:46Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "f2wkjcpclt4x",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-27T20:33Z",
+   "end": "2016-10-27T20:36Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "x1gfn4t8rfyn",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-21T08:27Z",
+   "end": "2016-10-21T08:46Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "dc0yxkwl21nd",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-21T07:52Z",
+   "end": "2016-10-21T08:05Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "v37vqj2zxgmj",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-17T19:32Z",
+   "end": "2016-10-17T19:38Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "ybm4rh3xqg6x",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-13T19:17Z",
+   "end": "2016-10-13T19:39Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "82t0y1x99x3t",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-06T01:20Z",
+   "end": "2016-10-06T01:23Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "86gnj9dcg2bj",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-05T21:24Z",
+   "end": "2016-10-05T21:29Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "27yjshwv07ts",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-05T05:45Z",
+   "end": "2016-10-05T05:51Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "fkcb07l5hyph",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-05T03:05Z",
+   "end": "2016-10-05T03:07Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "3766tgzrw2l3",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-04T20:25Z",
+   "end": "2016-10-04T20:27Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "vm94q3m89xjb",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-03T22:01Z",
+   "end": "2016-10-03T22:02Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "t9j6bf72xnw5",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-03T18:01Z",
+   "end": "2016-10-03T18:02Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "t6vm50rw7grq",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-03T12:11Z",
+   "end": "2016-10-03T12:13Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "q3vn1hdmrdpt",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-03T04:21Z",
+   "end": "2016-10-03T04:22Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "rtnzm8fb702s",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-10-02T12:56Z",
+   "end": "2016-10-02T12:57Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "4zjrrzz2w560",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-09-30T06:11Z",
+   "end": "2016-09-30T06:13Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "gvzllq8y7yqc",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-09-29T01:00Z",
+   "end": "2016-09-29T01:05Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "zsk2lh7yf1y2",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-09-28T19:43Z",
+   "end": "2016-09-28T19:43Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "hgw5c3xvcsz3",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-09-26T03:40Z",
+   "end": "2016-09-26T03:42Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "wx39bt709rqd",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-09-14T21:23Z",
+   "end": "2016-09-14T21:26Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "282rjv3ctbrf",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-09-12T19:21Z",
+   "end": "2016-09-12T19:39Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "73krcd5qnvph",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-25T22:30Z",
+   "end": "2016-08-25T22:38Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "zhlf6kvtrp91",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-25T16:20Z",
+   "end": "2016-08-25T16:21Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "xkd76t31f0yc",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-25T00:14Z",
+   "end": "2016-08-25T00:15Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "14s7dxjg5xjy",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-24T23:47Z",
+   "end": "2016-08-25T00:02Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "445fgdlnhm7j",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-21T08:42Z",
+   "end": "2016-08-21T08:44Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "gbzrm53v5g4q",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-17T20:39Z",
+   "end": "2016-08-17T20:43Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "grsq0y7bg265",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-14T11:26Z",
+   "end": "2016-08-14T11:28Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "gxvckxsghd4x",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-14T11:21Z",
+   "end": "2016-08-14T11:23Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "yrdgxw8j75ty",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-14T06:10Z",
+   "end": "2016-08-14T06:14Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "n9vdnz8733nn",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-14T05:50Z",
+   "end": "2016-08-14T05:56Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "wfslk4rwhxpp",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-11T09:44Z",
+   "end": "2016-08-11T09:48Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "1b13kcvpp2yr",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-07T13:38Z",
+   "end": "2016-08-07T13:40Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "02vwmm31wmbh",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-07T13:32Z",
+   "end": "2016-08-07T13:37Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "v43ycs4gqfx9",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-07T08:04Z",
+   "end": "2016-08-07T08:06Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "6r5ykwp9ksvd",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-07T08:01Z",
+   "end": "2016-08-07T08:02Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "h1qw408jq38l",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-06T10:04Z",
+   "end": "2016-08-06T10:06Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "l9h8pbm0s391",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-05T19:04Z",
+   "end": "2016-08-05T19:33Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "r9gcx2qzdywk",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-02T20:24Z",
+   "end": "2016-08-02T20:35Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "5vb1qxxnnl92",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-08-01T12:31Z",
+   "end": "2016-08-01T12:33Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "b020jf241zpy",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-31T10:07Z",
+   "end": "2016-07-31T10:21Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "bzx2hd7v4wv1",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-31T09:39Z",
+   "end": "2016-07-31T09:45Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "vtpx79t1rtqg",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-31T09:15Z",
+   "end": "2016-07-31T09:17Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "ct0bdwbq0309",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-17T14:13Z",
+   "end": "2016-07-17T14:15Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "67b52wgmmpm4",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-14T13:29Z",
+   "end": "2016-07-14T14:35Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "yznp2pjr7y04",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-07T02:51Z",
+   "end": "2016-07-07T03:28Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "f9t9c2xqbj4j",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-06T15:36Z",
+   "end": "2016-07-06T17:07Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "st549l055xf5",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-06T13:36Z",
+   "end": "2016-07-06T13:42Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "8l9v3yt4ydmz",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-05T20:10Z",
+   "end": "2016-07-05T20:16Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "4491zs66ddzl",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-07-02T06:05Z",
+   "end": "2016-07-02T06:06Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "j7xhxdgg44tv",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-30T22:40Z",
+   "end": "2016-06-30T22:42Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "r942nf519glg",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-27T03:50Z",
+   "end": "2016-06-27T03:52Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "t38dc61lwq42",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-26T12:05Z",
+   "end": "2016-06-26T12:09Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "q7m0kh014jsd",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-16T10:18Z",
+   "end": "2016-06-16T10:22Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "gv05ykwj600j",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-15T22:07Z",
+   "end": "2016-06-15T22:17Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "gvh1m5l488tx",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-06-15T20:02Z",
+   "end": "2016-06-15T21:31Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "qwmnp3371pjh",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-28T07:00Z",
+   "end": "2016-05-28T07:01Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "5hlpzqtbd5hj",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-25T09:37Z",
+   "end": "2016-05-25T09:39Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "f6xkhkp7k2tq",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-24T09:56Z",
+   "end": "2016-05-24T10:13Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "951n87tv02th",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-22T04:59Z",
+   "end": "2016-05-22T05:01Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "nkr3qyg731pt",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-20T10:47Z",
+   "end": "2016-05-20T10:53Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "d906zk3kyd4z",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-20T10:16Z",
+   "end": "2016-05-20T10:18Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "ftt6fdmysp5b",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-20T09:59Z",
+   "end": "2016-05-20T10:08Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "mv3zq1xf10dh",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-11T03:43Z",
+   "end": "2016-05-11T03:44Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "vv1ptvr5tdc7",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-08T09:15Z",
+   "end": "2016-05-08T09:19Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "9rhgfm35ct0f",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-05-04T05:54Z",
+   "end": "2016-05-04T06:06Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "dlg78tk6kq3c",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-04-28T23:29Z",
+   "end": "2016-04-28T23:36Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "1y0nzyx5w04h",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-04-20T02:19Z",
+   "end": "2016-04-20T02:32Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "p5496q5ry5x7",
+   "title": "Elevated API Errors",
+   "impact": "minor",
+   "start": "2016-04-16T01:08Z",
+   "end": "2016-04-16T01:12Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "5jpmn3qlxfq1",
+   "title": "Elevated API Errors",
+   "impact": "major",
+   "start": "2016-04-16T00:36Z",
+   "end": "2016-04-16T00:37Z",
+   "minutes": 1,
+   "approx": false
+  }
+ ]
+}

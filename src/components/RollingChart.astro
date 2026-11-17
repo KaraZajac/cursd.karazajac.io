@@ -1,0 +1,124 @@
+---
+// The rolling outage score since 2016, with the three bars the current window is judged
+// against (drawn over the five-year baseline they come from) and the current window shaded.
+import { eventSeries, statusSeries, toDay, fromDay, START } from '../lib/analysis.js';
+import { fmtDate, fmtNum, plural } from '../lib/format.js';
+
+interface Props {
+  asOf: string;
+  W: number;
+  assessment: any;
+  events?: any[];
+  sector?: string | null;
+  service?: any;
+  label: string;
+  height?: number;
+  unit?: string;
+}
+const { asOf, W, assessment: a, events = [], sector = null, service = null, label, height = 250, unit = 'score' } = Astro.props;
+
+const series = service ? statusSeries(service, { asOf, W }) : eventSeries(events, { asOf, W, sector });
+const w = 1000, h = height;
+const m = { l: 34, r: 104, t: 14, b: 26 };
+const d0 = series.length ? series[0].day : toDay(START) + W, d1 = toDay(asOf);
+const t = a.thresholds;
+const vmaxRaw = Math.max(1, ...series.map((p) => p.v), t ? t.abnormal : 0);
+const step = vmaxRaw <= 6 ? 1 : vmaxRaw <= 12 ? 2 : vmaxRaw <= 30 ? 5 : vmaxRaw <= 60 ? 10 : 20;
+const vmax = Math.ceil((vmaxRaw * 1.08) / step) * step;
+const x = (d: number) => m.l + ((d - d0) / Math.max(1, d1 - d0)) * (w - m.l - m.r);
+const y = (v: number) => h - m.b - (v / vmax) * (h - m.t - m.b);
+const ticks: number[] = [];
+for (let v = 0; v <= vmax; v += step) ticks.push(v);
+const years: number[] = [];
+for (let yr = Number(fromDay(d0).slice(0, 4)) + 1; yr <= Number(asOf.slice(0, 4)); yr++) years.push(yr);
+const showEvery = years.length > 8 ? 2 : 1;
+const path = series.map((p, i) => `${i ? 'L' : 'M'}${x(p.day).toFixed(1)},${y(p.v).toFixed(1)}`).join('');
+const area = series.length ? `${path}L${x(series.at(-1).day).toFixed(1)},${y(0)}L${x(series[0].day).toFixed(1)},${y(0)}Z` : '';
+const bFrom = Math.max(d0, toDay(a.baseline.from));
+const thr = t
+  ? [
+      { id: 'elevated', label: 'Elevated', v: t.elevated },
+      { id: 'high', label: 'High', v: t.high },
+      { id: 'abnormal', label: 'Abnormal', v: t.abnormal },
+    ].filter((r, i, arr) => r.v <= vmax && (i === 0 || r.v !== arr[i - 1].v))
+  : [];
+// keep the right-hand labels apart (at least 13px)
+const labelYs: number[] = [];
+for (const r of [...thr].reverse()) {
+  let ly = y(r.v) + 4;
+  for (const used of labelYs) if (Math.abs(used - ly) < 13) ly = used + 13;
+  labelYs.push(ly);
+  (r as any).ly = ly;
+}
+const nowX = x(d1 - W + 1);
+const last = series.at(-1);
+const word = unit === 'incidents' ? 'major or critical incidents' : 'score';
+const points = series.map((p) => [
+  +x(p.day).toFixed(1),
+  +y(p.v).toFixed(1),
+  `${W} days to ${fmtDate(fromDay(p.day))}`,
+  unit === 'incidents' ? plural(p.v, 'major or critical incident') : `Score ${fmtNum(p.v)}`,
+  unit === 'incidents' ? '' : plural(p.n, 'significant outage'),
+]);
+// table view: the highest window of each year
+const byYear = new Map();
+for (const p of series) {
+  const yr = fromDay(p.day).slice(0, 4);
+  const r = byYear.get(yr);
+  if (!r || p.v > r.v) byYear.set(yr, p);
+}
+const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, points });
+---
+<figure class="chart" data-rolling={cfg}>
+  <div class="scroll-x">
+    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label} style="min-width:640px">
+      <g class="grid">
+        {ticks.map((v) => <line x1={m.l} x2={w - m.r} y1={y(v) + 0.5} y2={y(v) + 0.5} />)}
+      </g>
+      <g aria-hidden="true">
+        {ticks.map((v) => <text x={m.l - 8} y={y(v) + 4} text-anchor="end">{v}</text>)}
+        {years.map((yr, i) => i % showEvery === 0 && (
+          <text x={x(toDay(`${yr}-01-01`))} y={h - 8} text-anchor="middle">{yr}</text>
+        ))}
+        {years.map((yr) => <line class="baseline" x1={x(toDay(`${yr}-01-01`))} x2={x(toDay(`${yr}-01-01`))} y1={y(0)} y2={y(0) + 4} />)}
+      </g>
+      <rect class="now-window" x={nowX} y={m.t} width={Math.max(2, x(d1) - nowX)} height={y(0) - m.t} />
+      <path class="area" d={area} />
+      <path class="line" d={path} />
+      <line class="baseline" x1={m.l} x2={w - m.r} y1={y(0) + 0.5} y2={y(0) + 0.5} />
+      {thr.map((r) => (
+        <g class={`thr thr-${r.id}`}>
+          <line x1={x(bFrom)} x2={w - m.r + 6} y1={y(r.v) + 0.5} y2={y(r.v) + 0.5} />
+          <text x={w - m.r + 10} y={(r as any).ly}>{r.label} ≥ {fmtNum(r.v)}</text>
+        </g>
+      ))}
+      {last && (
+        <g>
+          <circle class="xdot" cx={x(last.day)} cy={y(last.v)} r="4.5" />
+        </g>
+      )}
+      <line class="xhair" x1="0" x2="0" y1={m.t} y2={y(0)} visibility="hidden" />
+      <circle class="xdot" cx="0" cy="0" r="4.5" visibility="hidden" />
+    </svg>
+  </div>
+  <figcaption class="chart-foot">
+    <span class="legend">
+      <span class="key"><span class="ln" style="border-color:var(--line)"></span>{unit === 'incidents' ? `Major or critical incidents in the ${W} days to each date` : `Outage score of the ${W} days to each date`}</span>
+      <span class="key"><span class="sw" style="background:var(--window)"></span>The last {W} days</span>
+      <span class="key"><span class="ln" style="border-color:var(--critical)"></span>Bars for this window, from the 5 years before it</span>
+    </span>
+  </figcaption>
+  <details class="table-view">
+    <summary>Table view</summary>
+    <div class="scroll-x">
+      <table class="data">
+        <thead><tr><th>Year</th><th class="n">Highest {W}-day {word}</th><th>Window ending</th></tr></thead>
+        <tbody>
+          {[...byYear.entries()].map(([yr, p]) => (
+            <tr><td>{yr}</td><td class="n">{fmtNum(p.v)}</td><td>{fmtDate(fromDay(p.day))}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</figure>

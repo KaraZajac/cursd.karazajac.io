@@ -1,0 +1,41 @@
+# Read the public status pages and feeds every six hours and commit what changed.
+# A commit to main makes the server rebuild the site (cursd-sync on the server, every
+# 10 minutes). Quiet runs change nothing and commit nothing, except the daily date stamp.
+name: Collect status data
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Status pages
+        run: node scripts/collect-statuspage.mjs
+      - name: Rolling feeds (Google Cloud, Workspace, Slack, AWS, Apple)
+        run: node scripts/collect-feeds.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/status data/feeds data/collected.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "data: status pages and feeds, $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

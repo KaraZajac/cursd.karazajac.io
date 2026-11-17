@@ -1,0 +1,7 @@
+PROBLEMS (fatal ones are dropped)
+
+MERGES (similarity, then the two records)
+  1.00  cloud 2017-11-06 "Level 3 route leak disrupts Comcast, Spectrum and other US internet providers"
+        telecom 2017-11-06 "Level 3 route leak disrupts Comcast, Spectrum and other US internet providers"
+  0.60  cloud 2026-10-20 "Power failure in Google Cloud's London zone disrupts europe-west2 services"
+        finance 2026-10-20 "Google Cloud London power event disrupts Revolut, Lloyds, HSBC and UK court video"

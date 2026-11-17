@@ -1,0 +1,4937 @@
+{
+ "id": "shopify",
+ "name": "Shopify",
+ "page_name": "Shopify",
+ "host": "www.shopifystatus.com",
+ "sector": "commerce",
+ "page_created": "2013-03-25",
+ "since": "2016-01-01",
+ "first_incident": "2016-01-14",
+ "collected": "2026-11-17T18:52:54Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "mf41s0b5mhc4",
+   "title": "Shop Pay unavailable",
+   "impact": "minor",
+   "start": "2025-06-24T22:57Z",
+   "end": "2025-06-24T23:30Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "882r6x3ttyg9",
+   "title": "Some POS transactions are not completing on iOS devices Actions",
+   "impact": "major",
+   "start": "2025-06-24T17:46Z",
+   "end": "2025-06-24T20:52Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "ds8xn3g4w0lf",
+   "title": "Some Merchants are experiencing issues accessing Storefronts and Shopify Admins",
+   "impact": "critical",
+   "start": "2023-03-13T15:24Z",
+   "end": "2023-03-13T16:05Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "bv7csxpsckfx",
+   "title": "Some merchants are encountering errors within their admin",
+   "impact": "major",
+   "start": "2022-10-25T15:50Z",
+   "end": "2022-10-25T18:31Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "26hrlv896m7j",
+   "title": "We are investigating an issue preventing web traffic to our servers",
+   "impact": "major",
+   "start": "2022-06-21T06:59Z",
+   "end": "2022-06-21T08:11Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "z8k4ztsb5mm6",
+   "title": "Assets not loading for some Shopify services",
+   "impact": "critical",
+   "start": "2021-06-08T10:24Z",
+   "end": "2021-06-08T11:20Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "zzc3f2mzgymn",
+   "title": "Interruption in service  on some stores",
+   "impact": "minor",
+   "start": "2020-03-22T12:30Z",
+   "end": "2020-03-22T12:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7g3scbq177td",
+   "title": "Admin left nav is missing elements",
+   "impact": "minor",
+   "start": "2020-03-20T00:21Z",
+   "end": "2020-03-20T00:24Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "tq1zmqvw6cjz",
+   "title": "Login issues affecting some merchants",
+   "impact": "minor",
+   "start": "2020-03-18T21:16Z",
+   "end": "2020-03-19T00:54Z",
+   "minutes": 218,
+   "approx": false
+  },
+  {
+   "code": "5fq7rdy6y5br",
+   "title": "Theme Editor degraded",
+   "impact": "minor",
+   "start": "2020-02-27T14:15Z",
+   "end": "2020-02-27T15:44Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "frvsv0vk07ws",
+   "title": "Some discount codes might be improperly applied at checkout",
+   "impact": "minor",
+   "start": "2020-02-10T14:36Z",
+   "end": "2020-02-10T17:23Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "cnnn97chn0j4",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "major",
+   "start": "2020-01-25T20:05Z",
+   "end": "2020-01-25T20:16Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "f7hqv0r3q4l9",
+   "title": "PayPal not processing payments",
+   "impact": "major",
+   "start": "2020-01-25T19:48Z",
+   "end": "2020-01-25T20:13Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "d33vnbcprhy8",
+   "title": "Failures with Shopify Shipping, Shopify Pay and Admin access",
+   "impact": "critical",
+   "start": "2020-01-20T14:31Z",
+   "end": "2020-01-20T14:53Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "w34vfn9z1x75",
+   "title": "Customer notification emails not being sent for some stores",
+   "impact": "minor",
+   "start": "2019-12-19T21:24Z",
+   "end": "2019-12-19T22:08Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "trfvc3gpynhz",
+   "title": "Some Shopify apps and services are experiencing difficulties",
+   "impact": "minor",
+   "start": "2019-12-07T19:30Z",
+   "end": "2019-12-07T19:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "7thwh85tjm4m",
+   "title": "Avalara service degradation causing some checkouts for merchants using Avalara to fall back to Shopify tax engine",
+   "impact": "major",
+   "start": "2019-12-04T22:30Z",
+   "end": "2019-12-04T23:04Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "rc42y9gn45sj",
+   "title": "Checkouts on some stores are unavailable",
+   "impact": "minor",
+   "start": "2019-12-04T22:13Z",
+   "end": "2019-12-05T00:04Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "0snzwtvz27c8",
+   "title": "Shopify admin is currently unreachable",
+   "impact": "critical",
+   "start": "2019-12-03T15:41Z",
+   "end": "2019-12-03T15:51Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "sr2vbvhv5p04",
+   "title": "FedEx shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2019-12-02T16:31Z",
+   "end": "2019-12-02T22:50Z",
+   "minutes": 379,
+   "approx": false
+  },
+  {
+   "code": "kr9m0nj06t8v",
+   "title": "Facebook sales channel not syncing",
+   "impact": "minor",
+   "start": "2019-11-28T15:41Z",
+   "end": "2019-11-28T21:55Z",
+   "minutes": 374,
+   "approx": false
+  },
+  {
+   "code": "swtlt8fq6vww",
+   "title": "Admin and Storefronts experiencing intermittent downtime",
+   "impact": "major",
+   "start": "2019-11-25T19:46Z",
+   "end": "2019-11-25T21:34Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "ltgv3tx79dyc",
+   "title": "Buy button malfunctioning in the admin",
+   "impact": "major",
+   "start": "2019-11-20T23:59Z",
+   "end": "2019-11-21T00:06Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "qbcgdy7j907b",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-11-20T18:40Z",
+   "end": "2019-11-20T18:45Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "fdzvpq2xzgms",
+   "title": "No packing slips are being served",
+   "impact": "major",
+   "start": "2019-11-15T20:21Z",
+   "end": "2019-11-15T22:27Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "x6m63766rwzv",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-11-14T06:06Z",
+   "end": "2019-11-14T06:29Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "pmtx96c7h3m4",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2019-11-14T06:05Z",
+   "end": "2019-11-14T06:05Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "8vcw45l6nc2m",
+   "title": "Analytics, metrics, reports and Flow delayed",
+   "impact": "minor",
+   "start": "2019-11-12T19:18Z",
+   "end": "2019-11-12T22:10Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "p1tj6gzmnmk2",
+   "title": "Order Printer, as well as Amazon and Google Shopping sales channels experiencing issues",
+   "impact": "minor",
+   "start": "2019-11-11T11:52Z",
+   "end": "2019-11-11T12:47Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "08fjp6tl8gc4",
+   "title": "Shopify storefronts/admins not accessible on some stores",
+   "impact": "minor",
+   "start": "2019-11-08T15:38Z",
+   "end": "2019-11-08T15:55Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "8690sspd5xck",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-11-08T04:15Z",
+   "end": "2019-11-08T07:44Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "hcdcj512c03w",
+   "title": "Some stores unable to purchase DHL Express shipping labels.",
+   "impact": "major",
+   "start": "2019-11-05T19:29Z",
+   "end": "2019-11-05T21:32Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "fhyrnxfs06lh",
+   "title": "Storefront and checkout down for some shops",
+   "impact": "major",
+   "start": "2019-11-05T16:51Z",
+   "end": "2019-11-05T19:02Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "4bkgg0b93khj",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-11-02T01:05Z",
+   "end": "2019-11-02T02:04Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "b2cpx3slrtcc",
+   "title": "Storefront and checkouts down for some storefronts",
+   "impact": "major",
+   "start": "2019-11-01T17:15Z",
+   "end": "2019-11-01T22:20Z",
+   "minutes": 305,
+   "approx": false
+  },
+  {
+   "code": "657t4188g2w9",
+   "title": "Customers page not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-10-29T23:07Z",
+   "end": "2019-10-29T23:44Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "m4rk88ldlv2w",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-10-29T16:09Z",
+   "end": "2019-10-29T16:33Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "x7y62nyy43mt",
+   "title": "Network connectivity issues with some customers from Italy",
+   "impact": "minor",
+   "start": "2019-10-25T16:04Z",
+   "end": "2019-11-05T19:28Z",
+   "minutes": 16044,
+   "approx": false
+  },
+  {
+   "code": "55nlz4n2pt70",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-10-25T14:54Z",
+   "end": "2019-10-25T16:10Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "3trf2dwyx7th",
+   "title": "Payment processing failures for merchants using PayPal Express",
+   "impact": "major",
+   "start": "2019-10-23T13:48Z",
+   "end": "2019-10-23T14:09Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "p7fd3ncqkgzp",
+   "title": "Problems logging into Shopify accounts",
+   "impact": "minor",
+   "start": "2019-10-22T21:19Z",
+   "end": "2019-10-22T22:43Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "j7z1hcmc2bmp",
+   "title": "Themes not installing to some shops, problems with downloading shipping labels",
+   "impact": "minor",
+   "start": "2019-10-22T20:13Z",
+   "end": "2019-10-23T03:07Z",
+   "minutes": 414,
+   "approx": false
+  },
+  {
+   "code": "st33xk2fm8nx",
+   "title": "The Admin is not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-10-22T14:09Z",
+   "end": "2019-10-22T16:06Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "nv0sr1jfsqn8",
+   "title": "Storefront, Admin and Checkout down for some stores",
+   "impact": "major",
+   "start": "2019-10-22T01:03Z",
+   "end": "2019-10-22T01:27Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "z3jwl4r9lldl",
+   "title": "SMS messages for order confirmations not received or delayed",
+   "impact": "minor",
+   "start": "2019-10-21T19:19Z",
+   "end": "2019-10-21T19:42Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "zhdc4kvnw1bj",
+   "title": "Network connectivity issues with some Wind 3, Fastweb and TIM customers from Italy",
+   "impact": "minor",
+   "start": "2019-10-21T17:47Z",
+   "end": "2019-10-25T14:53Z",
+   "minutes": 5586,
+   "approx": false
+  },
+  {
+   "code": "2ykp7p3w34t9",
+   "title": "Google Shopping app not syncing",
+   "impact": "major",
+   "start": "2019-10-17T17:31Z",
+   "end": "2019-10-17T18:35Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "87z223n07ww1",
+   "title": "Checkout completion delayed for some stores, Storefront and Admin inaccessible",
+   "impact": "critical",
+   "start": "2019-10-16T20:07Z",
+   "end": "2019-10-16T20:38Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "05j122826fd7",
+   "title": "Live View data in admin delayed",
+   "impact": "minor",
+   "start": "2019-10-15T15:09Z",
+   "end": "2019-10-16T08:46Z",
+   "minutes": 1057,
+   "approx": false
+  },
+  {
+   "code": "83r9cv4rjw8x",
+   "title": "Live View data in admin delayed",
+   "impact": "minor",
+   "start": "2019-10-15T04:21Z",
+   "end": "2019-10-15T08:31Z",
+   "minutes": 250,
+   "approx": false
+  },
+  {
+   "code": "b9snhjzt94hz",
+   "title": "Taxes not being applied",
+   "impact": "major",
+   "start": "2019-10-09T16:43Z",
+   "end": "2019-10-09T18:46Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "f2zskqhtkbpx",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "minor",
+   "start": "2019-10-09T14:56Z",
+   "end": "2019-10-09T15:10Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "30nvjqlgcygj",
+   "title": "Support phone number is down",
+   "impact": "minor",
+   "start": "2019-10-08T21:58Z",
+   "end": "2019-10-08T22:24Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "1qrxf20jm7ny",
+   "title": "Partial outage is preventing purchasing new custom domains or changing registrar info",
+   "impact": "minor",
+   "start": "2019-10-05T07:45Z",
+   "end": "2019-10-05T11:01Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "2dgmgcsxtd1j",
+   "title": "Interruption in service / Slow page loading on some stores",
+   "impact": "minor",
+   "start": "2019-10-04T12:35Z",
+   "end": "2019-10-04T13:15Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "t8d3s0bfk91t",
+   "title": "Zip code not kept during checkout for some stores",
+   "impact": "major",
+   "start": "2019-10-01T21:37Z",
+   "end": "2019-10-03T05:31Z",
+   "minutes": 1914,
+   "approx": false
+  },
+  {
+   "code": "nr5t79lmgrrd",
+   "title": "Admin area slow/not loading for many stores",
+   "impact": "major",
+   "start": "2019-09-29T17:01Z",
+   "end": "2019-09-29T17:56Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "1yp34tpc195j",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-09-29T02:21Z",
+   "end": "2019-09-29T02:46Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "ksjh42f1qrlk",
+   "title": "Custom USPS accounts not showing international shipping rates at checkout",
+   "impact": "major",
+   "start": "2019-09-23T21:21Z",
+   "end": "2019-09-25T13:36Z",
+   "minutes": 2415,
+   "approx": false
+  },
+  {
+   "code": "d00t8dxjsyj2",
+   "title": "Some stores unable to purchase DHL Express shipping labels",
+   "impact": "major",
+   "start": "2019-09-23T16:30Z",
+   "end": "2019-09-23T19:43Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "frqmspr3ck20",
+   "title": "New stores in Japan unable to set up Shopify Payments",
+   "impact": "minor",
+   "start": "2019-09-17T14:42Z",
+   "end": "2019-09-17T17:44Z",
+   "minutes": 182,
+   "approx": false
+  },
+  {
+   "code": "73clwxqck6b1",
+   "title": "Wholesale channel not loading",
+   "impact": "minor",
+   "start": "2019-09-16T16:49Z",
+   "end": "2019-09-16T18:31Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "75pvv00fdv7k",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-09-12T19:17Z",
+   "end": "2019-09-12T19:31Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "bxfntk1hw3gz",
+   "title": "Draft orders payment not processing on the Worldpay gateway",
+   "impact": "minor",
+   "start": "2019-09-11T17:44Z",
+   "end": "2019-09-11T19:11Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "bqh6613ttl38",
+   "title": "Search not working on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2019-09-11T16:37Z",
+   "end": "2019-09-11T23:24Z",
+   "minutes": 407,
+   "approx": false
+  },
+  {
+   "code": "hq0wtv5mhjlk",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "minor",
+   "start": "2019-09-11T01:25Z",
+   "end": "2019-09-11T03:04Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "8xtqtkj6r0cj",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "major",
+   "start": "2019-09-09T21:17Z",
+   "end": "2019-09-09T21:37Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "vpcggvcz8djm",
+   "title": "Interruption in service  on some stores",
+   "impact": "major",
+   "start": "2019-09-06T17:19Z",
+   "end": "2019-09-06T17:33Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "95d6bq3845dm",
+   "title": "Shopify Payments not capturing payments",
+   "impact": "major",
+   "start": "2019-09-05T18:00Z",
+   "end": "2019-09-05T19:46Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "f26rs04pkr0s",
+   "title": "Web admin degraded performance",
+   "impact": "minor",
+   "start": "2019-09-05T17:21Z",
+   "end": "2019-09-05T18:50Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "64mznk8b0wzv",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "minor",
+   "start": "2019-09-05T14:03Z",
+   "end": "2019-09-05T14:58Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "4cw75pwjqyj2",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2019-09-04T13:33Z",
+   "end": "2019-09-04T13:46Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "ymz7t8n35vld",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-08-29T06:14Z",
+   "end": "2019-08-29T06:29Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "h63qrk6sbtp1",
+   "title": "Shopify Flow unavailable",
+   "impact": "minor",
+   "start": "2019-08-28T16:31Z",
+   "end": "2019-08-28T18:45Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "lbnw2lj9fn12",
+   "title": "Shopify Flow and Webhooks are experiencing delays",
+   "impact": "minor",
+   "start": "2019-08-27T20:03Z",
+   "end": "2019-08-28T00:11Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "vnkkpdbgftjk",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-08-27T15:57Z",
+   "end": "2019-08-27T17:27Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "0cdh7yj5s6wr",
+   "title": "Shopify Flow, Shopify Pay and Webhooks experiencing delays",
+   "impact": "minor",
+   "start": "2019-08-27T14:22Z",
+   "end": "2019-08-27T14:48Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "kyh0gb7k3cmg",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-08-26T23:01Z",
+   "end": "2019-08-27T02:27Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "tyvqth6v99bc",
+   "title": "Amazon Pay not working for some stores",
+   "impact": "minor",
+   "start": "2019-08-22T20:46Z",
+   "end": "2019-08-22T21:09Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "47g4c6lbqz2r",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-08-22T16:49Z",
+   "end": "2019-08-22T17:10Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "46wlx6k74526",
+   "title": "Web/admin very slow",
+   "impact": "minor",
+   "start": "2019-08-19T14:52Z",
+   "end": "2019-08-19T17:53Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "tqk07g2q24cb",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-07-19T18:42Z",
+   "end": "2019-07-19T19:30Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "5mwwfcvhcvyx",
+   "title": "Orders page not loading on Shopify Android.",
+   "impact": "minor",
+   "start": "2019-07-18T10:53Z",
+   "end": "2019-07-18T15:18Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "7qw3np12r6cx",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-07-16T17:27Z",
+   "end": "2019-07-16T18:07Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "bbbqg54ph6n8",
+   "title": "Shopify Payments not processing payments and/or providing error messages when processing payments",
+   "impact": "major",
+   "start": "2019-07-10T21:15Z",
+   "end": "2019-07-10T23:02Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "pdd4hm552hpk",
+   "title": "Some dropdown menu items not responding",
+   "impact": "major",
+   "start": "2019-07-10T18:00Z",
+   "end": "2019-07-10T20:26Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "v9bztkk8g35m",
+   "title": "Shopify Payments not processing payments and/or providing error messages when processing payments",
+   "impact": "major",
+   "start": "2019-07-10T16:54Z",
+   "end": "2019-07-10T17:11Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "rmfbx0p2gmfz",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-07-05T21:33Z",
+   "end": "2019-07-05T23:21Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "pgdvw0cfn6r9",
+   "title": "All Shopify Flows are currently delayed",
+   "impact": "minor",
+   "start": "2019-07-02T17:42Z",
+   "end": "2019-07-02T19:46Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "rn8jgdcyk0vs",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "critical",
+   "start": "2019-07-02T13:51Z",
+   "end": "2019-07-02T15:06Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "d8rm7vzkw56y",
+   "title": "App crashes on startup for iOS POS 5.29 for some stores.",
+   "impact": "major",
+   "start": "2019-06-26T02:28Z",
+   "end": "2019-06-26T04:38Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "zt6t524kgnw2",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-06-25T21:15Z",
+   "end": "2019-06-25T21:44Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "pzb0vdmy1mcv",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-06-25T19:02Z",
+   "end": "2019-06-25T19:25Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "2vv4ftpq566t",
+   "title": "COD gateway is not processing payments in India",
+   "impact": "major",
+   "start": "2019-06-24T05:28Z",
+   "end": "2019-06-24T11:30Z",
+   "minutes": 362,
+   "approx": false
+  },
+  {
+   "code": "mg63gdd5ndm7",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-06-20T16:01Z",
+   "end": "2019-06-20T16:23Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "n6fvwjpxd6zv",
+   "title": "Partner dashboard not loading correctly for some partners",
+   "impact": "minor",
+   "start": "2019-06-16T22:20Z",
+   "end": "2019-06-16T23:10Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "1cbnzzcgrdj5",
+   "title": "Admin not loading correctly for some stores. Some storefronts down.",
+   "impact": "major",
+   "start": "2019-06-14T17:38Z",
+   "end": "2019-06-14T18:35Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "2dcg965yzxt9",
+   "title": "Some pages from the admin and in the checkout path are not loading",
+   "impact": "minor",
+   "start": "2019-06-14T15:59Z",
+   "end": "2019-06-14T17:46Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "g7h0kxj5kkml",
+   "title": "Problems logging into Shopify accounts",
+   "impact": "major",
+   "start": "2019-06-12T20:30Z",
+   "end": "2019-06-12T21:30Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "6vxcbbvrkp8c",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-06-07T14:10Z",
+   "end": "2019-06-07T16:30Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "rndl34bzs9x7",
+   "title": "Carrier Calculated Shipping rates are unavailable in the Canada Region",
+   "impact": "major",
+   "start": "2019-06-06T20:11Z",
+   "end": "2019-06-06T20:51Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "x8phypm12mzm",
+   "title": "Admin order details inaccessible for some stores in Shopify mobile app",
+   "impact": "minor",
+   "start": "2019-06-06T15:24Z",
+   "end": "2019-06-06T15:39Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "b8xl2pk82sjv",
+   "title": "Shopify Flow is experiencing delays",
+   "impact": "major",
+   "start": "2019-06-06T12:30Z",
+   "end": "2019-06-07T04:48Z",
+   "minutes": 978,
+   "approx": false
+  },
+  {
+   "code": "53dlyj8y0qcv",
+   "title": "Checkouts not being processed for some stores in Canada region",
+   "impact": "major",
+   "start": "2019-06-06T00:56Z",
+   "end": "2019-06-06T01:38Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "kjgh998pjm44",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2019-06-05T02:59Z",
+   "end": "2019-06-05T03:25Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "gc6zgkt341q0",
+   "title": "Admin not loading correctly for recently created stores",
+   "impact": "minor",
+   "start": "2019-06-04T20:23Z",
+   "end": "2019-06-04T20:30Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "tbtk2sk9d5tp",
+   "title": "Interruption in service on all stores",
+   "impact": "major",
+   "start": "2019-06-02T18:56Z",
+   "end": "2019-06-03T02:15Z",
+   "minutes": 439,
+   "approx": false
+  },
+  {
+   "code": "68s9tt0411h6",
+   "title": "Amazon Pay blocking checkout page for shops that have this gateway enabled",
+   "impact": "major",
+   "start": "2019-06-02T17:44Z",
+   "end": "2019-06-03T01:44Z",
+   "minutes": 480,
+   "approx": false
+  },
+  {
+   "code": "mhmsjwpy4wwr",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2019-06-01T08:19Z",
+   "end": "2019-06-01T09:46Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "gszbnshqw0zv",
+   "title": "Search not working on Shopify admin and Shopify web pages",
+   "impact": "major",
+   "start": "2019-05-31T18:58Z",
+   "end": "2019-05-31T19:04Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "bqsbr2cmtmmk",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-05-30T16:23Z",
+   "end": "2019-05-30T16:43Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "44xsmbhc0v5r",
+   "title": "Some export operations are not working correctly for some stores.",
+   "impact": "minor",
+   "start": "2019-05-29T20:54Z",
+   "end": "2019-05-29T22:10Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "kv8tt6dr98w9",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-05-28T16:43Z",
+   "end": "2019-05-28T17:45Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "p6jp88gmr4lj",
+   "title": "Slow admin page loading on some stores",
+   "impact": "minor",
+   "start": "2019-05-28T13:30Z",
+   "end": "2019-05-28T14:29Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "hxrmj91x0vht",
+   "title": "Shopify Flow, Webhooks are delayed",
+   "impact": "minor",
+   "start": "2019-05-23T18:50Z",
+   "end": "2019-05-23T21:43Z",
+   "minutes": 173,
+   "approx": false
+  },
+  {
+   "code": "319lcfnqhstk",
+   "title": "Checkout and admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-05-23T15:34Z",
+   "end": "2019-05-23T16:50Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "xbb3v49tz1mx",
+   "title": "PayPal third-party payment processor not processing payments",
+   "impact": "minor",
+   "start": "2019-05-23T07:55Z",
+   "end": "2019-05-23T09:26Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "yz0klrc5p8sp",
+   "title": "[ Admin / Apps ] not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-05-22T22:57Z",
+   "end": "2019-05-22T23:13Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "cgq9ldtgz0yl",
+   "title": "Merchants may see inconsistencies in the admin and storefront",
+   "impact": "major",
+   "start": "2019-05-21T17:50Z",
+   "end": "2019-05-21T19:11Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "jly4m1zf8xvj",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-05-16T19:45Z",
+   "end": "2019-05-16T19:53Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "666p4gksr83w",
+   "title": "Shopify Flow experiencing delays",
+   "impact": "minor",
+   "start": "2019-05-16T15:50Z",
+   "end": "2019-05-16T16:29Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "p9n3dg7krqpj",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-05-16T03:58Z",
+   "end": "2019-05-16T05:59Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "r4r1vbhhcbl3",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-05-13T19:11Z",
+   "end": "2019-05-13T19:48Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "xz1tkfzt51gn",
+   "title": "Intermittent admin login errors for some merchants",
+   "impact": "minor",
+   "start": "2019-05-11T19:18Z",
+   "end": "2019-05-11T20:39Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "c8f25jczw7dl",
+   "title": "Shopify Scripts app isn’t loading properly on some stores.",
+   "impact": "minor",
+   "start": "2019-05-09T18:48Z",
+   "end": "2019-05-09T18:48Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "f4zsf1wyl6lq",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-05-06T16:19Z",
+   "end": "2019-05-06T17:46Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "l3xljz9wzhmq",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-05-06T15:30Z",
+   "end": "2019-05-06T16:11Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "mv97t79y2015",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-05-06T14:45Z",
+   "end": "2019-05-06T15:27Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "wgcqy0k7skfq",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2019-05-06T14:16Z",
+   "end": "2019-05-06T14:42Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "34wc1m5cd24n",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-05-03T21:25Z",
+   "end": "2019-05-03T21:31Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "9qlbs74xtzvg",
+   "title": "Shopify Flow Errors",
+   "impact": "major",
+   "start": "2019-05-03T17:02Z",
+   "end": "2019-05-03T17:46Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "5jn55ppf5l18",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-05-03T15:24Z",
+   "end": "2019-05-03T16:20Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "q9b8mhc4q48c",
+   "title": "Checkout experience are degraded for some shops.",
+   "impact": "major",
+   "start": "2019-04-30T17:24Z",
+   "end": "2019-04-30T18:17Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "434t40hzyf78",
+   "title": "Checkout and Admin experience are degraded for some shops.",
+   "impact": "major",
+   "start": "2019-04-30T13:48Z",
+   "end": "2019-04-30T14:27Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "cgl1hpmj23qw",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-04-26T17:23Z",
+   "end": "2019-04-26T18:02Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "8ch792qwygmh",
+   "title": "Analytics and reports not loading correctly",
+   "impact": "major",
+   "start": "2019-04-24T17:30Z",
+   "end": "2019-04-24T18:21Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "6gg1kx088t4g",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-04-24T14:21Z",
+   "end": "2019-04-24T15:55Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "3ytn4ljbh72y",
+   "title": "Admin, Storefront and Checkouts not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-04-22T18:45Z",
+   "end": "2019-04-22T20:22Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "wj7zh8cxnd3c",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "minor",
+   "start": "2019-04-21T18:54Z",
+   "end": "2019-04-21T19:06Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "cfkknfdrx1bv",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-04-19T17:12Z",
+   "end": "2019-04-19T17:42Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "76w9l1rhlwxw",
+   "title": "ThemeKit and Theme Editor not loading for some merchants",
+   "impact": "minor",
+   "start": "2019-04-16T11:33Z",
+   "end": "2019-04-16T11:41Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "p0kk8l2yx6xv",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-04-10T19:08Z",
+   "end": "2019-04-10T19:42Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "ytrxs8f5k5n1",
+   "title": "Paypal Express is intermittently unable to process payments at this time",
+   "impact": "minor",
+   "start": "2019-04-10T04:10Z",
+   "end": "2019-04-10T05:51Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "djgy015h033x",
+   "title": "Some shops are not able to edit images",
+   "impact": "minor",
+   "start": "2019-04-04T18:06Z",
+   "end": "2019-04-04T21:23Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "87bn9dfd9vjh",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "major",
+   "start": "2019-04-04T16:27Z",
+   "end": "2019-04-04T16:33Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "s73d4qtjx22h",
+   "title": "Some stores unable to purchase USPS shipping labels",
+   "impact": "minor",
+   "start": "2019-04-03T13:32Z",
+   "end": "2019-04-03T15:42Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "j4vpmgr231ql",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-04-03T12:29Z",
+   "end": "2019-04-03T15:13Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "j0d5bsx1672r",
+   "title": "Admin orders page not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-04-02T18:52Z",
+   "end": "2019-04-02T19:57Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "f4jjh23vz3w3",
+   "title": "The Google Shopping App is currently unavailable",
+   "impact": "minor",
+   "start": "2019-04-02T16:37Z",
+   "end": "2019-04-02T20:59Z",
+   "minutes": 262,
+   "approx": false
+  },
+  {
+   "code": "n7z7scwngct5",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-04-01T17:22Z",
+   "end": "2019-04-01T17:59Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "v3pmnptqj9ft",
+   "title": "Slow page loading and errors on some stores",
+   "impact": "minor",
+   "start": "2019-03-29T17:12Z",
+   "end": "2019-03-29T18:14Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "ngj6d93xzff0",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-03-29T01:46Z",
+   "end": "2019-03-29T02:02Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "yn9s2h0jqf7q",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "major",
+   "start": "2019-03-28T13:52Z",
+   "end": "2019-03-28T14:19Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "2zrfd94t1srp",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2019-03-25T21:44Z",
+   "end": "2019-03-25T22:16Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "p16b7krb8dt8",
+   "title": "Problems processing payments from admin for some stores",
+   "impact": "major",
+   "start": "2019-03-22T18:42Z",
+   "end": "2019-03-22T20:19Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "z21x5c6p5123",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "minor",
+   "start": "2019-03-22T09:18Z",
+   "end": "2019-03-22T10:10Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "4jml2th3jmr2",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-03-20T14:00Z",
+   "end": "2019-03-20T14:12Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "344cstnw98lj",
+   "title": "Interruption in service on some stores.",
+   "impact": "minor",
+   "start": "2019-03-19T21:20Z",
+   "end": "2019-03-19T21:54Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "1mb3rcml2bts",
+   "title": "Payflow payments are slower than usual and some are failing.",
+   "impact": "minor",
+   "start": "2019-03-18T01:13Z",
+   "end": "2019-03-18T03:29Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "rphls8s9vq5m",
+   "title": "Checkout completion issues on some stores",
+   "impact": "critical",
+   "start": "2019-03-16T14:30Z",
+   "end": "2019-03-16T18:36Z",
+   "minutes": 246,
+   "approx": false
+  },
+  {
+   "code": "q6kpplv5mbwb",
+   "title": "Checkout completion issues on some stores",
+   "impact": "critical",
+   "start": "2019-03-15T21:35Z",
+   "end": "2019-03-15T22:10Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "ytr33kgpjt7w",
+   "title": "Shopify Flow is delayed",
+   "impact": "major",
+   "start": "2019-03-15T17:21Z",
+   "end": "2019-03-15T20:10Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "073nwn7t12mw",
+   "title": "Shopify Payments  is failing to  process payments",
+   "impact": "major",
+   "start": "2019-03-14T00:50Z",
+   "end": "2019-03-14T01:12Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "53tq2dfqwhzh",
+   "title": "Unable to sync with sales channels",
+   "impact": "major",
+   "start": "2019-03-13T17:04Z",
+   "end": "2019-03-15T20:38Z",
+   "minutes": 3094,
+   "approx": false
+  },
+  {
+   "code": "3tzr2tt0cdw8",
+   "title": "Some stores using the Shopify POS app are experiencing an issue finding available inventory at certain locations.",
+   "impact": "minor",
+   "start": "2019-03-06T17:39Z",
+   "end": "2019-03-07T18:11Z",
+   "minutes": 1472,
+   "approx": false
+  },
+  {
+   "code": "00xmb09c8kcb",
+   "title": "Analytics and reports not loading correctly",
+   "impact": "minor",
+   "start": "2019-03-05T19:04Z",
+   "end": "2019-03-05T19:04Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "yc88130d59hx",
+   "title": "Admin & Storefront not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-03-04T17:16Z",
+   "end": "2019-03-04T17:27Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "r0ls3pr2ly7m",
+   "title": "Some merchants not able to login to their stores",
+   "impact": "minor",
+   "start": "2019-03-04T14:01Z",
+   "end": "2019-03-04T14:15Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "mxt892388wsb",
+   "title": "USPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-02-28T03:40Z",
+   "end": "2019-02-28T05:22Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "qxl096zjhy9x",
+   "title": "Admin login not working correctly for some stores",
+   "impact": "major",
+   "start": "2019-02-26T19:43Z",
+   "end": "2019-02-26T20:21Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "pgrlgnqg48z5",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2019-02-23T17:47Z",
+   "end": "2019-02-23T18:06Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "kmjgyxv2wpb5",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-02-17T06:55Z",
+   "end": "2019-02-17T07:20Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "bdfshxr8r3s1",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2019-02-14T19:21Z",
+   "end": "2019-02-14T20:33Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "m65sr77bwq4b",
+   "title": "Analytics and reports not loading correctly",
+   "impact": "minor",
+   "start": "2019-02-13T17:30Z",
+   "end": "2019-02-13T18:52Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "v69n5fd1m75k",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-02-11T04:28Z",
+   "end": "2019-02-11T04:33Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "3w6mbg8b1lh6",
+   "title": "USPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2019-02-07T23:41Z",
+   "end": "2019-02-08T02:30Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "my53t920ljj7",
+   "title": "PayPal is experiencing an interruption in service",
+   "impact": "minor",
+   "start": "2019-02-05T18:58Z",
+   "end": "2019-02-05T19:19Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "633dxcyxr5j3",
+   "title": "Admin not accessible",
+   "impact": "minor",
+   "start": "2019-02-05T17:35Z",
+   "end": "2019-02-05T17:59Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "r8s8tbjplwg7",
+   "title": "Admin, API, and Storefront experiencing degraded performance for some stores",
+   "impact": "minor",
+   "start": "2019-01-30T18:18Z",
+   "end": "2019-01-30T18:32Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "zw9q1151m38v",
+   "title": "Shopify Flow experiencing delays",
+   "impact": "minor",
+   "start": "2019-01-30T16:07Z",
+   "end": "2019-01-30T19:12Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "5vx3s12cm35v",
+   "title": "Orders page not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-01-29T23:52Z",
+   "end": "2019-01-30T00:28Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "vk0pcm34dl5j",
+   "title": "Paypal Payments Pro US not appearing at checkout",
+   "impact": "major",
+   "start": "2019-01-29T18:35Z",
+   "end": "2019-01-29T19:58Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "g282kwhgmlfp",
+   "title": "Search and Analytics delays on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2019-01-18T17:29Z",
+   "end": "2019-01-18T18:38Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "qks3xwhwtpdf",
+   "title": "Shopify Flow experiencing delays",
+   "impact": "minor",
+   "start": "2019-01-16T15:52Z",
+   "end": "2019-01-16T17:53Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "gy34w3ytd71d",
+   "title": "Search not working on Shopify admin and Shopify web pages",
+   "impact": "major",
+   "start": "2019-01-15T00:44Z",
+   "end": "2019-01-15T01:29Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "b0t9c5gxy9ds",
+   "title": "Degraded performance for some Shopify apps",
+   "impact": "minor",
+   "start": "2019-01-11T14:55Z",
+   "end": "2019-01-11T16:45Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "f8gnh58cpj1r",
+   "title": "Admin is not loading correctly for some stores",
+   "impact": "major",
+   "start": "2019-01-10T23:21Z",
+   "end": "2019-01-10T23:58Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "0nfvfbb5d33c",
+   "title": "Analytics and reports not loading correctly",
+   "impact": "major",
+   "start": "2019-01-07T21:15Z",
+   "end": "2019-01-07T22:30Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "lrytrs2s0wcs",
+   "title": "eBay sales channel not syncing for some shops",
+   "impact": "minor",
+   "start": "2018-12-31T02:14Z",
+   "end": "2018-12-31T02:36Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "5my1qln9ggmh",
+   "title": "Shopify checkout and admin not accessible on some stores",
+   "impact": "minor",
+   "start": "2018-12-28T16:35Z",
+   "end": "2018-12-28T17:03Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "8y8rhn1j7n53",
+   "title": "Some stores unable to create packing slips",
+   "impact": "major",
+   "start": "2018-12-21T17:25Z",
+   "end": "2018-12-21T18:51Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "hqvb6d1y534q",
+   "title": "Tap, Chip & Swipe Readers are providing error messages when processing payments in UK and Ireland",
+   "impact": "major",
+   "start": "2018-12-18T15:50Z",
+   "end": "2018-12-18T16:14Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "3z9lxwyjc5fh",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-12-17T21:15Z",
+   "end": "2018-12-17T21:21Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "cx5j55bkxmb0",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2018-12-17T17:21Z",
+   "end": "2018-12-17T19:52Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "yghgzt6k7cyl",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2018-12-15T04:35Z",
+   "end": "2018-12-15T05:18Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "yf92q4946c88",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2018-12-13T11:42Z",
+   "end": "2018-12-13T12:39Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "hb4h0ydz4sdk",
+   "title": "Shopify Flow is unavailable",
+   "impact": "minor",
+   "start": "2018-12-12T19:00Z",
+   "end": "2018-12-12T20:21Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "rd8ns71f4lmv",
+   "title": "Apps not installing to some shops.",
+   "impact": "minor",
+   "start": "2018-12-12T17:58Z",
+   "end": "2018-12-12T18:13Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "7ggbdkk6glx0",
+   "title": "Admin not loading correctly for some stores, checkout may also be delayed.",
+   "impact": "minor",
+   "start": "2018-12-11T00:52Z",
+   "end": "2018-12-11T01:33Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "kw1n0n8l72q8",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2018-12-04T16:27Z",
+   "end": "2018-12-04T17:08Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "sdxxplpm6cy7",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "major",
+   "start": "2018-12-04T02:08Z",
+   "end": "2018-12-04T03:30Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "v112sr17tfgv",
+   "title": "Shopify checkout and admin not accessible on some stores",
+   "impact": "major",
+   "start": "2018-12-04T00:14Z",
+   "end": "2018-12-04T00:37Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "gfqwvwfptr65",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "critical",
+   "start": "2018-12-03T20:11Z",
+   "end": "2018-12-03T20:52Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "8ckl2qzhgccc",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2018-11-30T17:47Z",
+   "end": "2018-11-30T20:17Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "b5085x54bc3z",
+   "title": "Shipping settings and label purchases not loading correctly for all stores",
+   "impact": "major",
+   "start": "2018-11-28T19:41Z",
+   "end": "2018-11-28T20:22Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "8svw5hqc6x9m",
+   "title": "Canada Post shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-11-27T06:48Z",
+   "end": "2018-11-27T13:18Z",
+   "minutes": 390,
+   "approx": false
+  },
+  {
+   "code": "pqzdw3rxgngc",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-11-26T20:02Z",
+   "end": "2018-11-26T20:24Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "d0pwp9p3620t",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-11-26T15:05Z",
+   "end": "2018-11-26T16:51Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "2zgpbb16yft6",
+   "title": "Stores unable to purchase shipping labels.",
+   "impact": "major",
+   "start": "2018-11-20T17:35Z",
+   "end": "2018-11-20T20:59Z",
+   "minutes": 204,
+   "approx": false
+  },
+  {
+   "code": "lph4cd266v13",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "minor",
+   "start": "2018-11-19T15:17Z",
+   "end": "2018-11-19T16:45Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "prl4gprwtt04",
+   "title": "Third party applications not loading correctly in the admin for some stores",
+   "impact": "major",
+   "start": "2018-11-14T21:52Z",
+   "end": "2018-11-15T05:04Z",
+   "minutes": 432,
+   "approx": false
+  },
+  {
+   "code": "3g5lmxs1436k",
+   "title": "Admin errors and lower Checkouts for some stores",
+   "impact": "minor",
+   "start": "2018-11-14T16:02Z",
+   "end": "2018-11-14T16:52Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "ljr7yv7n81kv",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-11-12T15:44Z",
+   "end": "2018-11-12T15:52Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "3d62hh5fqsdq",
+   "title": "The search function is currently not loading for a small number of users. We're investigating and will keep you updated.",
+   "impact": "minor",
+   "start": "2018-11-09T17:53Z",
+   "end": "2018-11-09T19:48Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "swp1y4nt4hpy",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-11-09T17:50Z",
+   "end": "2018-11-09T20:12Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "q87xhxrlw3b0",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-11-09T02:25Z",
+   "end": "2018-11-09T03:11Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "x6nyblmy3kjj",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-11-06T21:23Z",
+   "end": "2018-11-06T21:24Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "kg97ckys7pv3",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-11-06T21:21Z",
+   "end": "2018-11-06T21:23Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "fcxqx63mm8mx",
+   "title": "Admin and storefront not loading correctly for some stores",
+   "impact": "major",
+   "start": "2018-11-05T15:54Z",
+   "end": "2018-11-05T18:00Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "9p77q42q0rjn",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2018-11-04T17:06Z",
+   "end": "2018-11-04T17:53Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "btvw7vyxygxv",
+   "title": "Shopify Pay not loading customer information at checkout",
+   "impact": "minor",
+   "start": "2018-11-01T23:27Z",
+   "end": "2018-11-02T00:00Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "1djyprdr77h9",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-10-25T11:41Z",
+   "end": "2018-10-25T12:20Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "wl70s2lf1k9l",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2018-10-23T14:13Z",
+   "end": "2018-10-23T14:29Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "myfsmpynbd1v",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2018-10-18T18:52Z",
+   "end": "2018-10-18T19:58Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "xj17479n3v55",
+   "title": "Search delayed on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2018-10-18T18:31Z",
+   "end": "2018-10-18T19:10Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "q8226vky4kyx",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-10-14T03:15Z",
+   "end": "2018-10-14T03:26Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "l89l4drpy20s",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2018-10-12T14:00Z",
+   "end": "2018-10-12T14:04Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "tcyvkfttcwt6",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-10-09T15:29Z",
+   "end": "2018-10-09T15:31Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "whkk13x1xkpw",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-10-08T14:56Z",
+   "end": "2018-10-08T15:06Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "9hy9txxfc6ht",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-10-08T14:55Z",
+   "end": "2018-10-08T14:55Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "b8r0m4y5qgdb",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "minor",
+   "start": "2018-10-08T14:10Z",
+   "end": "2018-10-08T14:55Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "8rpryksz51l1",
+   "title": "Shopify Flow delayed execution",
+   "impact": "minor",
+   "start": "2018-10-05T00:58Z",
+   "end": "2018-10-05T04:21Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "fqply6ghytpz",
+   "title": "Interruption of services on some stores",
+   "impact": "major",
+   "start": "2018-10-02T20:28Z",
+   "end": "2018-10-02T20:38Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "r55g4ms487x7",
+   "title": "Shopify Payments and Stripe are experiencing elevated decline rates when processing payments",
+   "impact": "major",
+   "start": "2018-10-02T00:16Z",
+   "end": "2018-10-02T00:22Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "4dh4s2rcfvt2",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-09-27T11:15Z",
+   "end": "2018-09-27T11:26Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "2vsv70frxpnd",
+   "title": "Checkout completion issues for Hong Kong based merchants",
+   "impact": "minor",
+   "start": "2018-09-27T07:15Z",
+   "end": "2018-09-27T09:20Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "bcz2482k76xw",
+   "title": "Paypal activation in Shopify Admin not possible for some shops",
+   "impact": "minor",
+   "start": "2018-09-26T16:15Z",
+   "end": "2018-09-26T20:08Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "t39h4h5q9lh0",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2018-09-25T16:30Z",
+   "end": "2018-09-25T16:45Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "ffdfs97qsz6f",
+   "title": "Search delayed on some stores",
+   "impact": "minor",
+   "start": "2018-09-20T01:46Z",
+   "end": "2018-09-20T02:41Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "v8cd2v14l5ym",
+   "title": "Partner dashboard not loading correctly for some partners",
+   "impact": "minor",
+   "start": "2018-09-19T18:45Z",
+   "end": "2018-09-19T21:59Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "lnhfjjgd8c04",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2018-09-14T04:59Z",
+   "end": "2018-09-14T05:00Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "kwhnwf4l3zl0",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-09-14T04:32Z",
+   "end": "2018-09-14T04:44Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "z5zl4b9xhn81",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2018-09-14T03:20Z",
+   "end": "2018-09-14T03:27Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "c9ws0f61bf1z",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2018-09-12T16:00Z",
+   "end": "2018-09-12T16:47Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "2clsv4v8sn1d",
+   "title": "Shopify Payments/Stripe are experiencing an interruption in service",
+   "impact": "minor",
+   "start": "2018-09-11T23:52Z",
+   "end": "2018-09-12T00:02Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "l27d04411rkl",
+   "title": "Admin and checkouts are not working properly for some stores",
+   "impact": "minor",
+   "start": "2018-09-11T11:34Z",
+   "end": "2018-09-11T11:51Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "b855msqmktrk",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-09-07T01:50Z",
+   "end": "2018-09-07T02:40Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "74p1yp1slgdn",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-09-07T01:21Z",
+   "end": "2018-09-07T01:34Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "z6lwg67j4nj6",
+   "title": "Some stores unable to purchase DHL Express shipping labels.",
+   "impact": "major",
+   "start": "2018-09-04T21:00Z",
+   "end": "2018-09-04T23:44Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "rlxt2lvybqf1",
+   "title": "Search not working on Shopify admin, Flow and some API endpoints affected too",
+   "impact": "minor",
+   "start": "2018-08-31T10:12Z",
+   "end": "2018-08-31T18:57Z",
+   "minutes": 525,
+   "approx": false
+  },
+  {
+   "code": "ddkbq9rkfp6c",
+   "title": "Increased rate of Google Pay checkout errors",
+   "impact": "minor",
+   "start": "2018-08-28T07:38Z",
+   "end": "2018-08-28T08:12Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "d7tjsf6q56p4",
+   "title": "Slow search results on Shopify admin for some shops",
+   "impact": "minor",
+   "start": "2018-08-27T20:07Z",
+   "end": "2018-08-27T20:39Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "mqzy7vsd3jth",
+   "title": "USPS shipping rates not displaying correctly at checkout",
+   "impact": "minor",
+   "start": "2018-08-26T18:16Z",
+   "end": "2018-08-26T18:40Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "ts587jqq574j",
+   "title": "Carts are being emptied inadvertently on some stores",
+   "impact": "minor",
+   "start": "2018-08-26T16:49Z",
+   "end": "2018-08-26T19:13Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "ds97zvvdpp79",
+   "title": "Some stores unable to purchase Canada Post shipping labels.",
+   "impact": "major",
+   "start": "2018-08-26T13:25Z",
+   "end": "2018-08-26T18:08Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "4zb87yn9y4cc",
+   "title": "Search updates returning inaccurate results on Shopify admin and Shopify storefront",
+   "impact": "minor",
+   "start": "2018-08-24T16:02Z",
+   "end": "2018-08-24T16:59Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "cdyfb9mddz1n",
+   "title": "Interruption in service on some stores",
+   "impact": "major",
+   "start": "2018-08-23T20:40Z",
+   "end": "2018-08-23T20:46Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "cvmvnfz9d0vm",
+   "title": "Live View map data temporary delayed",
+   "impact": "minor",
+   "start": "2018-08-23T05:58Z",
+   "end": "2018-08-23T05:58Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "22dqwslmm0tj",
+   "title": "Search not working in Shopify admin and on Shopify web pages",
+   "impact": "minor",
+   "start": "2018-08-22T15:18Z",
+   "end": "2018-08-22T15:27Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "rkdrhz0blwjr",
+   "title": "Analytics, reports, search results and partner admin changes are delayed",
+   "impact": "minor",
+   "start": "2018-08-21T15:09Z",
+   "end": "2018-08-22T10:14Z",
+   "minutes": 1145,
+   "approx": false
+  },
+  {
+   "code": "20vhytns6bm7",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-08-19T11:03Z",
+   "end": "2018-08-19T12:59Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "g2ghx2h4tplp",
+   "title": "Shopify storefronts and admin slow on some stores",
+   "impact": "minor",
+   "start": "2018-08-17T15:10Z",
+   "end": "2018-08-17T16:30Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "3jh7zkvc3mrp",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "major",
+   "start": "2018-08-15T12:31Z",
+   "end": "2018-08-15T12:37Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "lb5hhnqccxf3",
+   "title": "Some storefronts, admins, and checkouts (including POS) are inaccessible. We are investigating and will provide updates.",
+   "impact": "critical",
+   "start": "2018-08-09T21:15Z",
+   "end": "2018-08-10T02:24Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "jhtn6fvd0shw",
+   "title": "Search is not working on Shopify admin and storefront",
+   "impact": "minor",
+   "start": "2018-08-09T17:50Z",
+   "end": "2018-08-09T20:35Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "q1j7z8vgdqkr",
+   "title": "Search is not working on Shopify admin and storefront",
+   "impact": "major",
+   "start": "2018-08-09T15:59Z",
+   "end": "2018-08-09T16:54Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "3pf2lnks6j6l",
+   "title": "Chat support unavailable",
+   "impact": "major",
+   "start": "2018-08-06T19:57Z",
+   "end": "2018-08-06T23:56Z",
+   "minutes": 239,
+   "approx": false
+  },
+  {
+   "code": "4wj0nmvs1nvn",
+   "title": "Admin / Storefronts not loading",
+   "impact": "major",
+   "start": "2018-08-06T19:00Z",
+   "end": "2018-08-06T19:24Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "kk4rgfrr89j2",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "major",
+   "start": "2018-08-04T14:31Z",
+   "end": "2018-08-04T15:52Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "sf21pjk1p2rz",
+   "title": "Web admin may not load",
+   "impact": "major",
+   "start": "2018-07-31T15:38Z",
+   "end": "2018-07-31T16:01Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "mxl1b6221td3",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "major",
+   "start": "2018-07-22T03:00Z",
+   "end": "2018-07-22T04:14Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "j50n5y6tfy0r",
+   "title": "[Admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2018-07-20T18:46Z",
+   "end": "2018-07-20T18:59Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "xm0m566x6t8d",
+   "title": "Some Apps are not loading in some Admin areas",
+   "impact": "minor",
+   "start": "2018-07-20T17:47Z",
+   "end": "2018-07-20T18:39Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "m69mwhj6lvrs",
+   "title": "Analytics and reporting data delay for some stores",
+   "impact": "minor",
+   "start": "2018-07-19T20:45Z",
+   "end": "2018-07-20T03:09Z",
+   "minutes": 384,
+   "approx": false
+  },
+  {
+   "code": "h6xmxbrj8kyn",
+   "title": "Shopify storefronts, admin and checkouts are not accessible on some stores",
+   "impact": "major",
+   "start": "2018-07-19T18:18Z",
+   "end": "2018-07-19T20:44Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "0nj6hsgmmgcb",
+   "title": "Comcast Internet subscribers/T-Mobile customers may have problems accessing their stores",
+   "impact": "major",
+   "start": "2018-07-19T01:48Z",
+   "end": "2018-07-20T15:31Z",
+   "minutes": 2263,
+   "approx": false
+  },
+  {
+   "code": "vj0zkvbd4m7w",
+   "title": "Interruption in service on some stores",
+   "impact": "critical",
+   "start": "2018-07-17T19:20Z",
+   "end": "2018-07-17T20:01Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "qdd47k831pbj",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2018-06-30T04:44Z",
+   "end": "2018-06-30T08:14Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "xz3ydnk9mywb",
+   "title": "Analytics not loading correctly",
+   "impact": "minor",
+   "start": "2018-06-26T14:51Z",
+   "end": "2018-06-26T15:20Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "gy4vfyw86wt5",
+   "title": "Search is not fully working on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2018-06-25T17:26Z",
+   "end": "2018-06-25T18:25Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "191q04dxx9k1",
+   "title": "Search returning outdated results on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2018-06-22T17:55Z",
+   "end": "2018-06-22T18:48Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "6qgjtl1t5d9v",
+   "title": "Some customers may be unable to login to the Admin",
+   "impact": "minor",
+   "start": "2018-06-21T15:58Z",
+   "end": "2018-06-21T16:18Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "9cjg11dkdx42",
+   "title": "Checkout completion blocked for stores using some currencies",
+   "impact": "minor",
+   "start": "2018-06-20T22:24Z",
+   "end": "2018-06-21T01:34Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "qxqvmkyh80b1",
+   "title": "Slow page loading on some stores",
+   "impact": "minor",
+   "start": "2018-06-20T17:57Z",
+   "end": "2018-06-20T20:09Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "grgrlsnjqdd0",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "minor",
+   "start": "2018-06-20T17:19Z",
+   "end": "2018-06-20T20:14Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "9rhpcq52jsj7",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "minor",
+   "start": "2018-06-17T11:27Z",
+   "end": "2018-06-17T13:24Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "z2fsz1j04shd",
+   "title": "Interruption in service for a small subset of stores",
+   "impact": "minor",
+   "start": "2018-06-16T16:20Z",
+   "end": "2018-06-16T19:40Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "69jdt34433lq",
+   "title": "Shopify payments experiencing intermittent problems",
+   "impact": "minor",
+   "start": "2018-06-08T00:39Z",
+   "end": "2018-06-08T01:02Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "5qdgzwd9zw13",
+   "title": "Shopify Payments not processing payments / providing error messages when processing payments in the UK",
+   "impact": "minor",
+   "start": "2018-06-01T17:28Z",
+   "end": "2018-06-01T23:51Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "6xnt5wr8fq9z",
+   "title": "Webhook delays on some stores",
+   "impact": "minor",
+   "start": "2018-06-01T14:21Z",
+   "end": "2018-06-01T15:16Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "q115hbxy9tjq",
+   "title": "Files not uploading correctly to Shopify admin for some stores",
+   "impact": "minor",
+   "start": "2018-06-01T06:50Z",
+   "end": "2018-06-01T09:30Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "ccgjv5k2krds",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "minor",
+   "start": "2018-05-31T03:29Z",
+   "end": "2018-05-31T03:32Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "k0wskw6lfgk0",
+   "title": "3rd party shipping rates not displaying correctly at checkout",
+   "impact": "minor",
+   "start": "2018-05-31T02:32Z",
+   "end": "2018-05-31T03:29Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "qtcjgjr5tlz0",
+   "title": "Partner partner login and signup is not loading correctly. Merchants are unaffected",
+   "impact": "minor",
+   "start": "2018-05-30T15:10Z",
+   "end": "2018-05-30T15:22Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "xdcwddr8wg4n",
+   "title": "USPS shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-05-30T02:59Z",
+   "end": "2018-05-30T11:37Z",
+   "minutes": 518,
+   "approx": false
+  },
+  {
+   "code": "9w5sjsbcdfb4",
+   "title": "USPS shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-05-30T00:23Z",
+   "end": "2018-05-30T02:20Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "396d0vdnv7x7",
+   "title": "SSL certificate not showing on some stores",
+   "impact": "minor",
+   "start": "2018-05-29T17:45Z",
+   "end": "2018-05-29T18:10Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "kw22m55f53rf",
+   "title": "Draft orders not allowing payment",
+   "impact": "minor",
+   "start": "2018-05-25T15:49Z",
+   "end": "2018-05-25T17:12Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "g9scvm4qz8bx",
+   "title": "USPS shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-05-24T18:26Z",
+   "end": "2018-05-25T01:17Z",
+   "minutes": 411,
+   "approx": false
+  },
+  {
+   "code": "wd2zmmppr14b",
+   "title": "Shopify storefronts and admin not accessible on some stores",
+   "impact": "minor",
+   "start": "2018-05-23T18:02Z",
+   "end": "2018-05-23T19:47Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "yg28bnvd7p9m",
+   "title": "Checkout completion delayed for some stores",
+   "impact": "minor",
+   "start": "2018-05-23T07:48Z",
+   "end": "2018-05-23T09:19Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "d6f2vfkl9czh",
+   "title": "Analytics and reports not loading correctly",
+   "impact": "minor",
+   "start": "2018-05-18T15:59Z",
+   "end": "2018-05-18T16:52Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "zb3f05pt6r6n",
+   "title": "Admin Homepage not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2018-05-11T01:08Z",
+   "end": "2018-05-11T01:33Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "gt1fk0wmmsq8",
+   "title": "Checkouts processing delayed, and admin not loading correctly for some stores",
+   "impact": "major",
+   "start": "2018-05-10T14:12Z",
+   "end": "2018-05-10T14:37Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "wkc065yr6rqj",
+   "title": "Some stores unable to purchase Shopify shipping labels.",
+   "impact": "minor",
+   "start": "2018-05-09T20:59Z",
+   "end": "2018-05-09T22:53Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "tzw4ppkd62qm",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2018-05-07T15:49Z",
+   "end": "2018-05-07T16:24Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "k36622z4zdc2",
+   "title": "Search results are stale on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2018-05-06T11:20Z",
+   "end": "2018-05-06T13:09Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "d5pbcb4914ln",
+   "title": "Admin not loading correctly for some stores",
+   "impact": "minor",
+   "start": "2018-05-03T03:56Z",
+   "end": "2018-05-03T05:03Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "l777r7ytbj8k",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2018-05-02T20:55Z",
+   "end": "2018-05-02T21:23Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "7spzhtxmbthb",
+   "title": "Some stores unable to purchase UPS shipping labels.",
+   "impact": "minor",
+   "start": "2018-05-02T14:48Z",
+   "end": "2018-05-02T15:48Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "bcc18ngbp31k",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2018-05-02T04:21Z",
+   "end": "2018-05-02T04:33Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "22t6vz9577fh",
+   "title": "Search not working on Shopify admin and Shopify web pages",
+   "impact": "minor",
+   "start": "2018-05-01T21:02Z",
+   "end": "2018-05-01T21:21Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "g3bc88yxqk63",
+   "title": "Interruption in service on some stores",
+   "impact": "minor",
+   "start": "2018-05-01T19:00Z",
+   "end": "2018-05-01T19:09Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "2n0kyvv7935r",
+   "title": "Merchants are unable to view fulfilled items on the order show page.",
+   "impact": "minor",
+   "start": "2018-05-01T15:18Z",
+   "end": "2018-05-01T16:09Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "jnt7jz4rnmfs",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "minor",
+   "start": "2018-04-30T17:23Z",
+   "end": "2018-04-30T18:45Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "3zgw5c8b37jv",
+   "title": "Some stores unable to purchase DHL Express shipping labels.",
+   "impact": "minor",
+   "start": "2018-04-30T16:48Z",
+   "end": "2018-04-30T17:23Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "xk76k4qf48j9",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "minor",
+   "start": "2018-04-30T16:47Z",
+   "end": "2018-04-30T16:48Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "x1jncpcsjc2m",
+   "title": "Checkout service disruption",
+   "impact": "minor",
+   "start": "2018-04-27T19:05Z",
+   "end": "2018-04-27T22:13Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "3lgfvfwwhgp5",
+   "title": "Some stores unable to purchase Canada Post shipping labels.",
+   "impact": "minor",
+   "start": "2018-04-16T17:13Z",
+   "end": "2018-04-16T19:10Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "jlgjdvwn03q7",
+   "title": "Canada Post shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-04-16T17:12Z",
+   "end": "2018-04-16T17:13Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "t4zxy2qvp77v",
+   "title": "Some stores unable to purchase Canada Post shipping labels.",
+   "impact": "minor",
+   "start": "2018-04-16T13:55Z",
+   "end": "2018-04-16T17:12Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "qkwc9qmnw0vq",
+   "title": "Amazon sales channel unavailable",
+   "impact": "minor",
+   "start": "2018-04-16T13:23Z",
+   "end": "2018-04-16T13:54Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "q7pjzzz0bvx2",
+   "title": "Webhook delays on some stores",
+   "impact": "minor",
+   "start": "2018-04-11T16:51Z",
+   "end": "2018-04-11T18:31Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "f1xm12rcw1r9",
+   "title": "Some stores unable to purchase USPS shipping labels.",
+   "impact": "minor",
+   "start": "2018-04-10T00:44Z",
+   "end": "2018-04-10T00:57Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "hzthrm30bktp",
+   "title": "Shopify storefronts not accessible on some stores",
+   "impact": "minor",
+   "start": "2018-03-30T15:05Z",
+   "end": "2018-03-30T16:09Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "y2m60qwr0x5f",
+   "title": "Analytics and reports  not loading correctly",
+   "impact": "minor",
+   "start": "2018-03-30T12:32Z",
+   "end": "2018-03-30T13:06Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "pdw1nx3p0p0j",
+   "title": "Canada Post shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-03-25T01:18Z",
+   "end": "2018-03-25T04:22Z",
+   "minutes": 184,
+   "approx": false
+  },
+  {
+   "code": "1c4479g7v3w7",
+   "title": "Fedex shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-03-25T00:59Z",
+   "end": "2018-03-25T01:17Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "wwvnx98wr8st",
+   "title": "Credit card validations is failing for some merchants",
+   "impact": "minor",
+   "start": "2018-03-10T12:57Z",
+   "end": "2018-03-10T14:50Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "kfc1rfg4bkcm",
+   "title": "Some stores unable to purchase Shopify shipping labels.",
+   "impact": "minor",
+   "start": "2018-03-08T18:22Z",
+   "end": "2018-03-08T18:28Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "4gpkxm78n0zr",
+   "title": "Interruption in checkout on some stores",
+   "impact": "minor",
+   "start": "2018-03-06T19:34Z",
+   "end": "2018-03-06T20:05Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "zg52nq3wp4dv",
+   "title": "Some stores unable to purchase DHL Express shipping labels.",
+   "impact": "minor",
+   "start": "2018-03-03T16:29Z",
+   "end": "2018-03-03T16:44Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "bjpcyndkvcgz",
+   "title": "Live view reports in Shopify Admin and search may be delayed",
+   "impact": "minor",
+   "start": "2018-03-03T09:44Z",
+   "end": "2018-03-03T10:39Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "vvc0d0f77455",
+   "title": "UPS shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-03-02T04:35Z",
+   "end": "2018-03-02T04:38Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "txqrwf9mlw39",
+   "title": "Delays in reports and dashboard data for some stores",
+   "impact": "minor",
+   "start": "2018-02-24T06:08Z",
+   "end": "2018-02-24T08:49Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "g0qs0sghghc4",
+   "title": "USPS shipping rates not available at checkout",
+   "impact": "minor",
+   "start": "2018-02-22T03:49Z",
+   "end": "2018-02-22T04:48Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "bp9ty9njk021",
+   "title": "Some stores unable to purchase DHL Express shipping labels.",
+   "impact": "minor",
+   "start": "2018-02-21T20:21Z",
+   "end": "2018-02-21T21:34Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "htvzhqh683x3",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2018-02-06T15:41Z",
+   "end": "2018-02-06T16:09Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "9hnpxtzpwwfk",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2018-02-06T03:17Z",
+   "end": "2018-02-06T03:21Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "gtcbp52nm9q4",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2018-02-06T02:52Z",
+   "end": "2018-02-06T02:57Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "r0t6y5kzhync",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2018-01-23T22:33Z",
+   "end": "2018-01-23T23:29Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "kq5mscxlf1dh",
+   "title": "Unexpected problem with Wholesale Channel customer tagging",
+   "impact": "minor",
+   "start": "2018-01-23T13:17Z",
+   "end": "2018-01-23T13:49Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "sqjhdz7vq9mh",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2018-01-16T20:09Z",
+   "end": "2018-01-16T20:40Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "09kgy1578pys",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-12-19T17:26Z",
+   "end": "2017-12-19T19:00Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "7tc1p79gcykf",
+   "title": "Problem buying shipping labels from DHL Express.",
+   "impact": "minor",
+   "start": "2017-12-16T23:50Z",
+   "end": "2017-12-17T00:06Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "8gpzm98ntw95",
+   "title": "Unexpected problem with checkout response time",
+   "impact": "minor",
+   "start": "2017-12-15T16:19Z",
+   "end": "2017-12-15T16:33Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "g5hd29nbnqm2",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-12-15T15:59Z",
+   "end": "2017-12-15T17:51Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "0ggz1hknm1z6",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-12-15T05:41Z",
+   "end": "2017-12-15T06:24Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "qlwt6mycmmnv",
+   "title": "Problem with the Google Shopping channel",
+   "impact": "minor",
+   "start": "2017-12-13T14:54Z",
+   "end": "2017-12-13T17:04Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "pvs0w8xt1sx2",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-12-12T16:10Z",
+   "end": "2017-12-12T16:20Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "rnp89n6pr7nr",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-12-08T12:20Z",
+   "end": "2017-12-08T13:17Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "j9ddy9qqy8r4",
+   "title": "Problem buying shipping labels from DHL Express.",
+   "impact": "minor",
+   "start": "2017-12-04T20:26Z",
+   "end": "2017-12-04T20:38Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "kcvybgy0t7ky",
+   "title": "Problem buying shipping labels from DHL Express.",
+   "impact": "minor",
+   "start": "2017-11-27T19:12Z",
+   "end": "2017-11-27T19:42Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "lydgq6qgxjxw",
+   "title": "Unexpected problem with parts of Shopify admin",
+   "impact": "minor",
+   "start": "2017-11-13T18:52Z",
+   "end": "2017-11-13T23:25Z",
+   "minutes": 273,
+   "approx": false
+  },
+  {
+   "code": "wkn5lrvcmyfs",
+   "title": "Unexpected problem with storefronts",
+   "impact": "minor",
+   "start": "2017-11-13T07:14Z",
+   "end": "2017-11-13T08:01Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "tt7lp8rgcpvw",
+   "title": "Unexpected problem with updating products",
+   "impact": "minor",
+   "start": "2017-11-09T16:26Z",
+   "end": "2017-11-09T16:50Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "2f5p9gd65f8d",
+   "title": "Unexpected Shopify Problem",
+   "impact": "minor",
+   "start": "2017-11-06T19:04Z",
+   "end": "2017-11-06T19:12Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "2rhbmdl18nfx",
+   "title": "Unexpected problem with Admin Search",
+   "impact": "minor",
+   "start": "2017-11-01T15:16Z",
+   "end": "2017-11-01T21:05Z",
+   "minutes": 349,
+   "approx": false
+  },
+  {
+   "code": "w0fqlhmg0v4t",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-10-31T00:21Z",
+   "end": "2017-10-31T01:26Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "x60p7p4wshnc",
+   "title": "Unexpected problem with Admin dashboards and reports",
+   "impact": "minor",
+   "start": "2017-10-25T05:27Z",
+   "end": "2017-10-25T07:24Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "n250pzjg5k3m",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-10-24T01:18Z",
+   "end": "2017-10-24T02:25Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "m7rzlk5t1tmw",
+   "title": "Problem buying shipping labels from DHL Express.",
+   "impact": "minor",
+   "start": "2017-10-19T16:07Z",
+   "end": "2017-10-19T21:29Z",
+   "minutes": 322,
+   "approx": false
+  },
+  {
+   "code": "ppvx44zsrs0q",
+   "title": "Problem buying shipping labels from DHL Express.",
+   "impact": "minor",
+   "start": "2017-10-18T18:01Z",
+   "end": "2017-10-18T18:25Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "nnwljrr059ty",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-10-17T11:00Z",
+   "end": "2017-10-17T11:43Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "t20ntd5r87q4",
+   "title": "Technical trouble with our phone system",
+   "impact": "minor",
+   "start": "2017-10-16T21:57Z",
+   "end": "2017-10-16T22:19Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "4mlq97wxz3m1",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-10-16T20:43Z",
+   "end": "2017-10-17T00:13Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "tklds81jkjlc",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-10-12T14:20Z",
+   "end": "2017-10-12T15:30Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "x17lp8ckg2cb",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-10-06T15:09Z",
+   "end": "2017-10-06T15:17Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "62nwsyzqhf0p",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-09-20T14:02Z",
+   "end": "2017-09-20T14:20Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "54kgzfzsbvms",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-09-20T13:55Z",
+   "end": "2017-09-20T14:12Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "chztnw81pnbv",
+   "title": "Unexpected problem with Shopify Pay opt in",
+   "impact": "minor",
+   "start": "2017-09-15T15:02Z",
+   "end": "2017-09-15T15:44Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "rymj4mws1y99",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-09-14T19:11Z",
+   "end": "2017-09-14T20:01Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "48zmqmd0hr67",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-09-13T01:17Z",
+   "end": "2017-09-13T01:28Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "h6ttsd9n86yj",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-09-09T15:28Z",
+   "end": "2017-09-10T00:19Z",
+   "minutes": 531,
+   "approx": false
+  },
+  {
+   "code": "9bk61mcrbqpd",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-09-07T08:38Z",
+   "end": "2017-09-07T09:28Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "5l641ps2y79b",
+   "title": "UPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-09-06T14:54Z",
+   "end": "2017-09-06T16:04Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "2v86fps5ttg5",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-09-06T04:57Z",
+   "end": "2017-09-06T06:59Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "sjw4zl4zdtb1",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-08-28T13:10Z",
+   "end": "2017-08-28T17:34Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "20j1r4lsrlhd",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-08-23T21:18Z",
+   "end": "2017-08-23T21:36Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "tgps2r8qt7qw",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-08-22T20:45Z",
+   "end": "2017-08-22T20:59Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "0215y96wj7h9",
+   "title": "Unexpected problems with the App Store",
+   "impact": "minor",
+   "start": "2017-08-21T19:20Z",
+   "end": "2017-08-21T22:34Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "w00k8077jkq9",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-08-21T15:13Z",
+   "end": "2017-08-21T22:38Z",
+   "minutes": 445,
+   "approx": false
+  },
+  {
+   "code": "gcql2w7myg9t",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-08-18T14:19Z",
+   "end": "2017-08-18T14:20Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "bdvdmkpld9xm",
+   "title": "Degraded checkout performance",
+   "impact": "major",
+   "start": "2017-08-17T17:11Z",
+   "end": "2017-08-17T18:41Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "wq8hltzhsfj0",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-08-10T18:21Z",
+   "end": "2017-08-10T18:27Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "2r5gfp1wvv12",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-08-07T12:58Z",
+   "end": "2017-08-07T14:52Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "3hv0t8vpfb10",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-08-02T07:32Z",
+   "end": "2017-08-02T08:08Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "lzdtpwgc81ly",
+   "title": "Unexpected problem with Gift Cards",
+   "impact": "minor",
+   "start": "2017-07-31T22:59Z",
+   "end": "2017-07-31T23:31Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "9tdcd8zzdqj6",
+   "title": "Some services are unreachable",
+   "impact": "minor",
+   "start": "2017-07-24T15:54Z",
+   "end": "2017-07-24T16:02Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "7d8vt00mypwh",
+   "title": "Delayed search results",
+   "impact": "minor",
+   "start": "2017-07-21T23:16Z",
+   "end": "2017-07-22T03:08Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "tkd5v6k5kn9g",
+   "title": "Unexpected problem - Shopify Pay",
+   "impact": "minor",
+   "start": "2017-07-20T06:02Z",
+   "end": "2017-07-20T06:37Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "ksjw0pc7q0yq",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-07-19T01:14Z",
+   "end": "2017-07-19T01:32Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "p9nqqqt8rq0y",
+   "title": "Home screen on mobile unable to be displayed",
+   "impact": "minor",
+   "start": "2017-07-18T13:27Z",
+   "end": "2017-07-18T13:38Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "20x3vsh0hz6x",
+   "title": "Unexpected problem with asset updates",
+   "impact": "minor",
+   "start": "2017-07-18T11:24Z",
+   "end": "2017-07-18T12:07Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "d87lf0f3vl0k",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-07-13T00:39Z",
+   "end": "2017-07-13T01:41Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "lh9vfdhpvzjw",
+   "title": "Unexpected problem with partner dashboard",
+   "impact": "minor",
+   "start": "2017-07-12T15:25Z",
+   "end": "2017-07-12T15:32Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "c2g3p0w8d7m2",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-07-12T07:57Z",
+   "end": "2017-07-12T08:01Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "gqy0czldb7fx",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-07-11T17:21Z",
+   "end": "2017-07-11T18:54Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "nx4qc3s65prh",
+   "title": "10% of EMV transactions on Shopify Point of Sale are failing (United Kingdom only)",
+   "impact": "minor",
+   "start": "2017-07-11T13:39Z",
+   "end": "2017-07-11T17:08Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "4tj6y27yhhkb",
+   "title": "Unexpected problem with search",
+   "impact": "minor",
+   "start": "2017-07-07T22:22Z",
+   "end": "2017-07-07T22:58Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "sz2rsz7fd927",
+   "title": "Unexpected problem with viewing some orders",
+   "impact": "minor",
+   "start": "2017-07-06T18:14Z",
+   "end": "2017-07-06T21:03Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "vrzghtwjkjst",
+   "title": "Amazon Pay is unable to process some transactions",
+   "impact": "minor",
+   "start": "2017-06-29T10:57Z",
+   "end": "2017-06-29T11:58Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "7fdhg0s75wcm",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-29T10:13Z",
+   "end": "2017-06-29T13:02Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "wfdtgj7z6zx1",
+   "title": "Unexpected problem assigning barcodes to products",
+   "impact": "minor",
+   "start": "2017-06-28T20:07Z",
+   "end": "2017-06-28T20:30Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "nks557kw6vp7",
+   "title": "Unexpected problem with page loading",
+   "impact": "minor",
+   "start": "2017-06-28T14:18Z",
+   "end": "2017-06-28T14:54Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "sxyy79qtktb0",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-06-27T03:23Z",
+   "end": "2017-06-27T04:52Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "yf7twnm510dm",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-06-21T19:39Z",
+   "end": "2017-06-21T21:14Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "ql70yb78sr3j",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-21T15:04Z",
+   "end": "2017-06-21T15:09Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "3t657ljv5822",
+   "title": "Unexpected problem - Admins Home Page",
+   "impact": "minor",
+   "start": "2017-06-20T15:18Z",
+   "end": "2017-06-20T15:33Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "9y8ndhbx56db",
+   "title": "UPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-06-20T01:28Z",
+   "end": "2017-06-20T01:35Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "8ntl07c7wrgk",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-06-15T16:23Z",
+   "end": "2017-06-15T17:08Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "0tdxhbw0mtmy",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-06-15T16:22Z",
+   "end": "2017-06-15T16:23Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "qfk3w00q2gh6",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-15T05:20Z",
+   "end": "2017-06-15T05:24Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "wpjt6lcx1rzk",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-06-12T00:47Z",
+   "end": "2017-06-12T01:10Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "6g7v10mtr6vz",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-06-12T00:45Z",
+   "end": "2017-06-12T00:45Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "1bmtfhdpydb7",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-08T22:46Z",
+   "end": "2017-06-09T01:40Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "z15dclpt4xx9",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-08T17:55Z",
+   "end": "2017-06-08T18:05Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "1q30mvl34x7v",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-07T19:42Z",
+   "end": "2017-06-07T19:58Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "mnrw2nx8hbrq",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-06-02T15:13Z",
+   "end": "2017-06-02T15:34Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "7bsy5qsplxb6",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-05-25T15:23Z",
+   "end": "2017-05-25T15:23Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "59ymh6q5md70",
+   "title": "Unexpected error buying labels",
+   "impact": "minor",
+   "start": "2017-05-24T19:11Z",
+   "end": "2017-05-24T20:25Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "7lc6rpcx3tjb",
+   "title": "Slow response time on core components",
+   "impact": "minor",
+   "start": "2017-05-23T17:32Z",
+   "end": "2017-05-23T19:09Z",
+   "minutes": 97,
+   "approx": false
+  },
+  {
+   "code": "t4gt5lwf3q4t",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-19T19:04Z",
+   "end": "2017-05-19T19:05Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "fn9m683ly31p",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-19T17:18Z",
+   "end": "2017-05-19T17:24Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "nqppsgmtx1v1",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-18T21:52Z",
+   "end": "2017-05-18T22:13Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "6wwv6jz40606",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-18T15:53Z",
+   "end": "2017-05-18T17:48Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "gxxv59mdnz26",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-17T20:56Z",
+   "end": "2017-05-17T22:20Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "00x9g1zwydb2",
+   "title": "Incident with Shopify Admin and Checkout",
+   "impact": "minor",
+   "start": "2017-05-17T15:29Z",
+   "end": "2017-05-17T16:08Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "j4mqjfthm59s",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-16T13:55Z",
+   "end": "2017-05-16T16:24Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "19qhx05fb4gr",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-16T10:58Z",
+   "end": "2017-05-16T13:28Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "z0nxpvktb3z4",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-05-14T03:30Z",
+   "end": "2017-05-14T04:47Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "qknx5z7z286s",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-05-03T13:31Z",
+   "end": "2017-05-03T13:50Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "lxxrpz8f107m",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-04-25T18:13Z",
+   "end": "2017-04-25T18:31Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "p48dqhdhhw27",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-04-22T23:46Z",
+   "end": "2017-04-23T00:16Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "5fr5hy3rs4q9",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2017-04-20T10:58Z",
+   "end": "2017-04-20T11:40Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "7nyf7s4kkqjt",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-04-18T19:07Z",
+   "end": "2017-04-19T03:08Z",
+   "minutes": 481,
+   "approx": false
+  },
+  {
+   "code": "k92r1tgx2nr4",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-04-17T13:25Z",
+   "end": "2017-04-17T13:52Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "d1yw5ydbpr9s",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-04-10T19:22Z",
+   "end": "2017-04-10T19:28Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "4rkgr4k5llg9",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-04-10T15:55Z",
+   "end": "2017-04-10T17:07Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "z30h2wkrcjxp",
+   "title": "Paypal is unable to process some transactions",
+   "impact": "minor",
+   "start": "2017-04-09T04:38Z",
+   "end": "2017-04-09T05:28Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "cd2qh9cgmgrh",
+   "title": "Authorize.net is unable to process some transactions",
+   "impact": "minor",
+   "start": "2017-04-09T04:38Z",
+   "end": "2017-04-09T05:28Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "nx2n12c4vhq9",
+   "title": "Shopify Payments and Stripe are unable to process some transactions",
+   "impact": "minor",
+   "start": "2017-04-09T04:21Z",
+   "end": "2017-04-09T05:27Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "zbdr7tc46rzb",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-04-09T00:26Z",
+   "end": "2017-04-09T01:01Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "gn4429r70w0k",
+   "title": "Canada Post can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-04-08T00:29Z",
+   "end": "2017-04-08T00:54Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "2hvdqmmzcjkh",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-03-28T17:14Z",
+   "end": "2017-03-29T02:11Z",
+   "minutes": 537,
+   "approx": false
+  },
+  {
+   "code": "j4vrg0fnfs9w",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-03-27T16:10Z",
+   "end": "2017-03-27T16:20Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "bx0xhqnfqybn",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-03-27T13:44Z",
+   "end": "2017-03-27T13:54Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "z7n1412clgv9",
+   "title": "USPS intermittently unable to retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-03-23T15:37Z",
+   "end": "2017-03-23T18:06Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "bq4rqqxgtwhj",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2017-03-21T11:13Z",
+   "end": "2017-03-21T12:12Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "223w86q2w2xz",
+   "title": "Unexpected problem -  US Visa card payment issues",
+   "impact": "minor",
+   "start": "2017-03-21T10:28Z",
+   "end": "2017-03-21T13:08Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "0qbck4hhrp7f",
+   "title": "Unexpected problem - Checkout Unavailable",
+   "impact": "minor",
+   "start": "2017-03-13T13:18Z",
+   "end": "2017-03-13T13:27Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "93g2t95mv278",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-03-12T05:28Z",
+   "end": "2017-03-12T06:18Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "rxd6qs2knsq8",
+   "title": "Some checkouts unable to accept Apple Pay payments",
+   "impact": "minor",
+   "start": "2017-03-09T19:26Z",
+   "end": "2017-03-09T19:30Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "5rg65ts6x2yt",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-03-06T17:32Z",
+   "end": "2017-03-06T18:33Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "h16sr2w32n9f",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-03-02T15:57Z",
+   "end": "2017-03-02T16:25Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "11w1mxz10q8r",
+   "title": "Unexpected problem",
+   "impact": "major",
+   "start": "2017-02-28T17:57Z",
+   "end": "2017-02-28T22:52Z",
+   "minutes": 295,
+   "approx": false
+  },
+  {
+   "code": "lyfmb540vjnm",
+   "title": "Problem buying shipping labels",
+   "impact": "major",
+   "start": "2017-02-28T17:56Z",
+   "end": "2017-02-28T22:22Z",
+   "minutes": 266,
+   "approx": false
+  },
+  {
+   "code": "9rflbh5w1vb6",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-25T14:21Z",
+   "end": "2017-02-25T14:47Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "ts4prqv16zff",
+   "title": "Some shops may be experiencing issues.",
+   "impact": "minor",
+   "start": "2017-02-23T20:32Z",
+   "end": "2017-02-23T20:49Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "hxpc0dr9f0wq",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-02-19T05:42Z",
+   "end": "2017-02-19T08:02Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "dtsyg7p9kgcs",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-14T23:28Z",
+   "end": "2017-02-14T23:48Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "2pzszm76xfn9",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-14T20:26Z",
+   "end": "2017-02-14T20:59Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "ykcz269f9gfc",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-14T19:52Z",
+   "end": "2017-02-14T19:55Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "t1dl0k9hly5j",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-09T02:17Z",
+   "end": "2017-02-09T06:08Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "8gt9szn71k8c",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-08T19:10Z",
+   "end": "2017-02-08T19:18Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "97n8w16j7l3y",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-02-07T23:17Z",
+   "end": "2017-02-08T00:25Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "92spvbw1rbxh",
+   "title": "Problem buying shipping labels from Canada Post.",
+   "impact": "minor",
+   "start": "2017-02-01T19:20Z",
+   "end": "2017-02-01T19:47Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "x3h2qlszwp42",
+   "title": "Fedex can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-01-30T16:30Z",
+   "end": "2017-01-30T17:06Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "gsp6dp6s4gbt",
+   "title": "USPS can't retrieve shipping rates",
+   "impact": "minor",
+   "start": "2017-01-25T20:59Z",
+   "end": "2017-01-26T03:00Z",
+   "minutes": 361,
+   "approx": false
+  },
+  {
+   "code": "2nb9bxz6l30z",
+   "title": "Problem buying shipping labels from USPS.",
+   "impact": "minor",
+   "start": "2017-01-23T01:50Z",
+   "end": "2017-01-23T02:06Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "txfqbm2h71tn",
+   "title": "Issues with PayPal and Payflow",
+   "impact": "minor",
+   "start": "2017-01-13T19:36Z",
+   "end": "2017-01-14T12:45Z",
+   "minutes": 1029,
+   "approx": false
+  },
+  {
+   "code": "vbcckhcqj81z",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-01-11T20:40Z",
+   "end": "2017-01-11T21:15Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "m8ldqnfbz8fj",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2017-01-09T21:49Z",
+   "end": "2017-01-09T21:55Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "jp7g9ffcbs53",
+   "title": "Failures when taking additional Moneris payments on POS order details screen",
+   "impact": "minor",
+   "start": "2016-12-30T21:03Z",
+   "end": "2017-01-02T15:33Z",
+   "minutes": 3990,
+   "approx": false
+  },
+  {
+   "code": "h8qsrj4nf0x1",
+   "title": "Issues with the Store Pickup and Delivery application for some checkouts",
+   "impact": "minor",
+   "start": "2016-12-22T11:16Z",
+   "end": "2016-12-22T11:53Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "ssckqnd4vl3h",
+   "title": "Problem purchasing shipping labels from Canada Post",
+   "impact": "minor",
+   "start": "2016-12-12T20:41Z",
+   "end": "2016-12-12T21:41Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "zrmvss0f9ndq",
+   "title": "Unexpected problem -  Payment gateway issues",
+   "impact": "minor",
+   "start": "2016-12-06T20:10Z",
+   "end": "2016-12-06T20:26Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "bstzn07bxy57",
+   "title": "Authorize.net is unable to process some transactions",
+   "impact": "minor",
+   "start": "2016-11-21T16:41Z",
+   "end": "2016-11-21T17:14Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "4k63zj36qyld",
+   "title": "Unexpected problem -  Payment gateway issues",
+   "impact": "minor",
+   "start": "2016-11-17T21:40Z",
+   "end": "2016-11-17T21:52Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "8kt8ky2vc0wg",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2016-11-17T11:59Z",
+   "end": "2016-11-17T12:52Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "d47x2frr371c",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2016-11-15T11:58Z",
+   "end": "2016-11-15T12:59Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "br1jrmvrvxjh",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-11-10T20:11Z",
+   "end": "2016-11-10T20:50Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "vcbdq2h2gpnx",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2016-11-09T11:53Z",
+   "end": "2016-11-09T12:56Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "vnj5fw620kk0",
+   "title": "Unexpected problem with analytics and admin",
+   "impact": "minor",
+   "start": "2016-11-03T21:16Z",
+   "end": "2016-11-03T21:35Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "kdz0sdwcthc4",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-11-01T21:53Z",
+   "end": "2016-11-01T22:08Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "ht222fq647qc",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-11-01T20:48Z",
+   "end": "2016-11-01T21:11Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "238dzhkp3xpm",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-11-01T18:54Z",
+   "end": "2016-11-01T19:22Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "pr5m8htgckss",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-11-01T18:23Z",
+   "end": "2016-11-01T18:45Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "ths895tw6h9b",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-10-31T21:36Z",
+   "end": "2016-10-31T22:10Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "rpvngtcwr4m1",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-10-28T19:43Z",
+   "end": "2016-10-28T19:48Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "drdphcsrqlbw",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-10-27T14:03Z",
+   "end": "2016-10-27T14:21Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "rljtw0855hnc",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-10-25T19:26Z",
+   "end": "2016-10-25T21:51Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "kljkqgst05zx",
+   "title": "Unexpected problem -  DNS provider issues",
+   "impact": "minor",
+   "start": "2016-10-21T16:15Z",
+   "end": "2016-10-21T20:52Z",
+   "minutes": 277,
+   "approx": false
+  },
+  {
+   "code": "z714f9fjg9q0",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-10-21T11:47Z",
+   "end": "2016-10-21T14:07Z",
+   "minutes": 140,
+   "approx": false
+  },
+  {
+   "code": "6syfgwl9sxkx",
+   "title": "Intermittent Home Feed Problems in Admin",
+   "impact": "minor",
+   "start": "2016-10-12T16:55Z",
+   "end": "2016-10-12T17:29Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "tbb217pm2zhb",
+   "title": "Unexpected problem with admin and storefront",
+   "impact": "minor",
+   "start": "2016-10-07T02:01Z",
+   "end": "2016-10-07T03:07Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "pdf3cp51n3x9",
+   "title": "Unexpected problem - Checkout/Admin",
+   "impact": "minor",
+   "start": "2016-09-30T19:48Z",
+   "end": "2016-09-30T19:56Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "4zf7pjyytb30",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2016-09-15T11:18Z",
+   "end": "2016-09-15T11:42Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "xhs66hjm60ln",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2016-09-14T11:00Z",
+   "end": "2016-09-14T11:32Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "4cg9jcthsdlf",
+   "title": "Unexpected problem, some of the admin screens (shipping and taxes) might not load.",
+   "impact": "minor",
+   "start": "2016-08-30T13:27Z",
+   "end": "2016-08-30T13:30Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "58tqw0sqdtzg",
+   "title": "Securepay AUS unable to process credit card transactions",
+   "impact": "minor",
+   "start": "2016-08-26T02:30Z",
+   "end": "2016-08-26T03:12Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "m22zwnrxg769",
+   "title": "Unexpected problem with Admin",
+   "impact": "minor",
+   "start": "2016-08-25T22:46Z",
+   "end": "2016-08-25T23:31Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "f26kr2hdxwrv",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-08-23T16:42Z",
+   "end": "2016-08-23T17:03Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "ml7tcn1lt0lk",
+   "title": "Planned Maintenance",
+   "impact": "minor",
+   "start": "2016-08-23T11:00Z",
+   "end": "2016-08-23T11:24Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "9b4xhpkd8741",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-08-18T19:53Z",
+   "end": "2016-08-18T20:14Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "gy9l7lxz5q8h",
+   "title": "POS clients unable to create orders",
+   "impact": "minor",
+   "start": "2016-08-17T20:54Z",
+   "end": "2016-08-17T21:07Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "b96r1f7jm22m",
+   "title": "Checkout errors",
+   "impact": "minor",
+   "start": "2016-08-17T19:29Z",
+   "end": "2016-08-17T20:01Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "k6v587tzvfym",
+   "title": "Search in admin and storefront degraded",
+   "impact": "minor",
+   "start": "2016-08-16T20:07Z",
+   "end": "2016-08-16T22:44Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "hzw1rl0q469g",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-08-15T19:08Z",
+   "end": "2016-08-15T20:01Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "4vksgsr73vny",
+   "title": "Checkout is having issues retrieving shipping rates",
+   "impact": "minor",
+   "start": "2016-08-09T22:03Z",
+   "end": "2016-08-09T22:46Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "lcmvd9qlpxpf",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-08-02T05:37Z",
+   "end": "2016-08-02T08:11Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "vv49pqsj998f",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-07-29T17:13Z",
+   "end": "2016-07-29T17:39Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "j8dqrtd8z7bp",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-07-27T15:49Z",
+   "end": "2016-07-27T15:53Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "82xkhv9d054v",
+   "title": "Reports of inability to purchase USPS international labels",
+   "impact": "minor",
+   "start": "2016-07-14T22:25Z",
+   "end": "2016-07-14T23:24Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "fyzpzd9vk47q",
+   "title": "Unexpected checkout problem",
+   "impact": "minor",
+   "start": "2016-07-06T15:13Z",
+   "end": "2016-07-06T15:26Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "sxft5fbmyc9g",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-06-30T13:23Z",
+   "end": "2016-06-30T14:02Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "mcr2zv4hm09r",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-06-29T20:38Z",
+   "end": "2016-06-29T20:43Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "xxxd9jq4bp1z",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-06-27T19:21Z",
+   "end": "2016-06-27T19:53Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "8zfqr2xxq601",
+   "title": "Canada Post cannot retrieve shipping rates",
+   "impact": "minor",
+   "start": "2016-06-16T03:16Z",
+   "end": "2016-06-16T03:43Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "9413l89y1n2j",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-05-26T20:43Z",
+   "end": "2016-05-26T22:33Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "jb8nny94qc8l",
+   "title": "Some storefronts unavailable",
+   "impact": "minor",
+   "start": "2016-05-26T13:53Z",
+   "end": "2016-05-26T14:09Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "ng6bwwq8lvl6",
+   "title": "Issues with customer email templates",
+   "impact": "minor",
+   "start": "2016-05-25T12:03Z",
+   "end": "2016-05-25T13:32Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "s9kwkryt19bw",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-05-21T11:17Z",
+   "end": "2016-05-21T12:14Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "s3233f0rjw0x",
+   "title": "Phone and chat support issues",
+   "impact": "minor",
+   "start": "2016-05-17T12:08Z",
+   "end": "2016-05-17T12:47Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "q7fb8xrz5lw7",
+   "title": "Elevated response times",
+   "impact": "minor",
+   "start": "2016-05-06T13:22Z",
+   "end": "2016-05-06T13:38Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "cb5rr6lsg6d7",
+   "title": "Phone and chat support issues",
+   "impact": "major",
+   "start": "2016-05-05T08:09Z",
+   "end": "2016-05-05T08:39Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "b993b47jrgjf",
+   "title": "Unexpected problem: Webhook delays",
+   "impact": "minor",
+   "start": "2016-05-02T17:11Z",
+   "end": "2016-05-03T02:44Z",
+   "minutes": 573,
+   "approx": false
+  },
+  {
+   "code": "62f8v9h7hxty",
+   "title": "Unexpected problem",
+   "impact": "major",
+   "start": "2016-04-27T15:42Z",
+   "end": "2016-04-27T15:51Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "3h8y29mx8qfy",
+   "title": "Search in admin and storefront degraded",
+   "impact": "minor",
+   "start": "2016-04-11T14:22Z",
+   "end": "2016-04-11T15:30Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "byfrpvmk4s5w",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-04-08T03:50Z",
+   "end": "2016-04-08T04:44Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "6cnfpjdf21yl",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-03-28T05:49Z",
+   "end": "2016-03-28T06:02Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "wqls4mg5xdkk",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-03-22T23:08Z",
+   "end": "2016-03-22T23:22Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "l6nc5g75fd12",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-03-19T10:36Z",
+   "end": "2016-03-19T12:30Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "j2pqt4ygc6s5",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-03-19T06:59Z",
+   "end": "2016-03-19T08:23Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "z9648t0blf0c",
+   "title": "Cannot purchase USPS shipping labels",
+   "impact": "minor",
+   "start": "2016-03-02T19:00Z",
+   "end": "2016-03-02T19:03Z",
+   "minutes": 3,
+   "approx": false
+  },
+  {
+   "code": "ckfgjpdmfmbc",
+   "title": "Merchants are unable to activate the Stripe payment gateway",
+   "impact": "minor",
+   "start": "2016-02-21T19:45Z",
+   "end": "2016-02-21T21:17Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "nhbgbkknhgcl",
+   "title": "Some merchants unable to update Shopify Payments settings in the admin",
+   "impact": "minor",
+   "start": "2016-02-20T15:36Z",
+   "end": "2016-02-20T16:09Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "nmklcdklbpmg",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-02-17T16:41Z",
+   "end": "2016-02-17T16:56Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "hfhdnhlhlcmk",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-02-12T00:15Z",
+   "end": "2016-02-12T00:41Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "bgghmlklcfjf",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-02-08T21:54Z",
+   "end": "2016-02-08T22:13Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "dgphfnbbmmkp",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-02-08T19:22Z",
+   "end": "2016-02-08T20:12Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "hkjdkpbbcbpb",
+   "title": "Stripe unable to  process transactions",
+   "impact": "minor",
+   "start": "2016-02-04T22:09Z",
+   "end": "2016-02-04T22:32Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "mcbfhfnklmck",
+   "title": "Unexpected problem",
+   "impact": "minor",
+   "start": "2016-01-29T16:11Z",
+   "end": "2016-01-29T16:35Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "hdcljdnjpkff",
+   "title": "Unexpected problem -  Authorize.Net Payment gateway issues",
+   "impact": "minor",
+   "start": "2016-01-21T13:59Z",
+   "end": "2016-01-21T14:41Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "fpjnhdkbblbj",
+   "title": "Unexpected problem - degraded performance for a subset of customers",
+   "impact": "minor",
+   "start": "2016-01-21T11:37Z",
+   "end": "2016-01-21T12:03Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "dlhdbnhlccnc",
+   "title": "Unexpected problem - degraded performance for some shops",
+   "impact": "minor",
+   "start": "2016-01-15T19:24Z",
+   "end": "2016-01-15T20:05Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "npgdhckjdglc",
+   "title": "Unexpected problem - Some stores/admin are unavailable",
+   "impact": "minor",
+   "start": "2016-01-14T22:30Z",
+   "end": "2016-01-14T22:54Z",
+   "minutes": 24,
+   "approx": false
+  }
+ ]
+}

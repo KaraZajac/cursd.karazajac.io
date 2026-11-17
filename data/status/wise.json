@@ -1,0 +1,671 @@
+{
+ "id": "wise",
+ "name": "Wise",
+ "page_name": "Wise",
+ "host": "status.wise.com",
+ "sector": "finance",
+ "page_created": "2019-01-02",
+ "since": "2019-01-02",
+ "first_incident": "2021-01-07",
+ "collected": "2026-11-17T18:49:50Z",
+ "pages_read": 33,
+ "incidents": [
+  {
+   "code": "h26lwjqjzjwq",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2026-11-05T15:56Z",
+   "end": "2026-11-05T18:25Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "g5365sg2lmq6",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2026-09-01T12:26Z",
+   "end": "2026-09-01T12:43Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "10dy3hydcfdt",
+   "title": "Delayed AED payments",
+   "impact": "critical",
+   "start": "2026-08-24T10:05Z",
+   "end": "2026-09-18T08:21Z",
+   "minutes": 35896,
+   "approx": false
+  },
+  {
+   "code": "btxg5pgvm7tb",
+   "title": "Delays processing incoming payments to Wise",
+   "impact": "minor",
+   "start": "2026-07-10T10:32Z",
+   "end": "2026-07-10T16:27Z",
+   "minutes": 355,
+   "approx": false
+  },
+  {
+   "code": "lbp7szm9y793",
+   "title": "Delay with Euro payments",
+   "impact": "minor",
+   "start": "2026-05-19T10:59Z",
+   "end": "2026-05-20T10:58Z",
+   "minutes": 1439,
+   "approx": false
+  },
+  {
+   "code": "26spln112hjq",
+   "title": "Issue affecting spending limits and card controls",
+   "impact": "minor",
+   "start": "2026-05-15T12:27Z",
+   "end": "2026-05-15T16:48Z",
+   "minutes": 261,
+   "approx": false
+  },
+  {
+   "code": "7vbb07wckghc",
+   "title": "Brazil: Wise Card to Apple Pay",
+   "impact": "minor",
+   "start": "2026-05-08T12:25Z",
+   "end": "2026-05-08T17:28Z",
+   "minutes": 303,
+   "approx": false
+  },
+  {
+   "code": "8vnhptn1bhfh",
+   "title": "Issue with transfers",
+   "impact": "minor",
+   "start": "2026-04-29T13:25Z",
+   "end": "2026-04-29T13:46Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "6ns9d88dgnwq",
+   "title": "Service partially unavailable",
+   "impact": "major",
+   "start": "2026-03-19T09:49Z",
+   "end": "2026-03-19T10:54Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "lzqq07cl8yw4",
+   "title": "Issue with transfers",
+   "impact": "minor",
+   "start": "2026-03-09T11:00Z",
+   "end": "2026-03-09T11:36Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "yt8nfythl235",
+   "title": "Issues with instant payments",
+   "impact": "minor",
+   "start": "2026-03-05T12:25Z",
+   "end": "2026-03-05T14:27Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "3pqs6z6h33f8",
+   "title": "Apple Pay issues for Mastercard users in Malaysia",
+   "impact": "major",
+   "start": "2026-01-22T13:47Z",
+   "end": "2026-01-23T11:07Z",
+   "minutes": 1280,
+   "approx": false
+  },
+  {
+   "code": "hby2019q9hfm",
+   "title": "Issue with sending and moving money",
+   "impact": "major",
+   "start": "2026-01-15T11:21Z",
+   "end": "2026-01-15T11:35Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "kk15nl33h2k4",
+   "title": "Sandbox Error",
+   "impact": "major",
+   "start": "2025-12-15T15:22Z",
+   "end": "2025-12-15T18:48Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "nt6yzdw569z4",
+   "title": "Service unavailable",
+   "impact": "major",
+   "start": "2025-12-05T09:05Z",
+   "end": "2025-12-05T09:43Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "fcd1922qkkzm",
+   "title": "Global transfers delayed",
+   "impact": "minor",
+   "start": "2025-11-19T13:36Z",
+   "end": "2025-11-19T14:23Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "gwqyrqf77pxq",
+   "title": "Issues with login and transfers",
+   "impact": "minor",
+   "start": "2025-11-18T12:39Z",
+   "end": "2025-11-18T16:06Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "yc4dbbdht4tf",
+   "title": "Issue with card and Apple Pay pay-ins",
+   "impact": "major",
+   "start": "2025-11-11T13:58Z",
+   "end": "2025-11-11T14:46Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "kj9x9yhyb7ln",
+   "title": "Issue with displaying transactions",
+   "impact": "minor",
+   "start": "2025-10-24T11:10Z",
+   "end": "2025-10-24T15:07Z",
+   "minutes": 237,
+   "approx": false
+  },
+  {
+   "code": "c1x5yzzrww7h",
+   "title": "Global transfers delayed",
+   "impact": "major",
+   "start": "2025-10-21T17:19Z",
+   "end": "2025-10-21T18:19Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "d61kfd2vdwfm",
+   "title": "Issue with contacting Customer Support",
+   "impact": "major",
+   "start": "2025-10-20T10:29Z",
+   "end": "2025-10-20T10:57Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "crvt65dqdhcw",
+   "title": "Interest payout delayed for customers in the US",
+   "impact": "minor",
+   "start": "2025-10-01T15:09Z",
+   "end": "2025-10-01T16:22Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "glkv4q0bnq39",
+   "title": "Global transfers delayed",
+   "impact": "minor",
+   "start": "2025-09-29T12:42Z",
+   "end": "2025-09-29T15:57Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "fl7r36dd6vf6",
+   "title": "Delayed transfers",
+   "impact": "major",
+   "start": "2025-09-26T15:44Z",
+   "end": "2025-09-26T17:32Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "j2x94r8253v9",
+   "title": "Instant transfers delayed",
+   "impact": "major",
+   "start": "2025-09-05T13:20Z",
+   "end": "2025-09-05T13:46Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "nrt95cmh442b",
+   "title": "Global Transfer and Balance Impact",
+   "impact": "minor",
+   "start": "2025-09-03T11:06Z",
+   "end": "2025-09-03T11:30Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "5fpw56cqkg38",
+   "title": "Issues impacting some transfers funded via FAST and PayNow",
+   "impact": "minor",
+   "start": "2025-08-05T13:21Z",
+   "end": "2025-08-05T14:59Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "zs7d1w1s48n5",
+   "title": "Global Transfer and Balance Impact",
+   "impact": "minor",
+   "start": "2025-08-01T15:55Z",
+   "end": "2025-08-01T17:13Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "rynvgdy422tj",
+   "title": "Issue with sending money",
+   "impact": "minor",
+   "start": "2025-07-31T14:12Z",
+   "end": "2025-07-31T15:06Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "lg74fy4xzczb",
+   "title": "Delay with transfers",
+   "impact": "minor",
+   "start": "2025-07-24T10:12Z",
+   "end": "2025-07-24T11:42Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "90x8dzdb1vpk",
+   "title": "Technical Issue Affecting Balances and Jars held as Interest or Stocks",
+   "impact": "minor",
+   "start": "2025-07-07T19:48Z",
+   "end": "2025-07-07T23:36Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "r0x0lwd93q2q",
+   "title": "Intermittent Transfers Error",
+   "impact": "minor",
+   "start": "2025-07-01T16:15Z",
+   "end": "2025-07-01T17:19Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "mm3b6rr88kj4",
+   "title": "Technical issue for API users",
+   "impact": "minor",
+   "start": "2025-06-27T06:06Z",
+   "end": "2025-06-27T08:03Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "283162zpct7m",
+   "title": "Global transfers delayed",
+   "impact": "minor",
+   "start": "2025-06-16T16:33Z",
+   "end": "2025-06-16T18:30Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "fcz0gvy40m67",
+   "title": "Issue with Wise service",
+   "impact": "major",
+   "start": "2025-05-27T16:23Z",
+   "end": "2025-05-27T16:57Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "1s62h851hzbh",
+   "title": "EUR payments delayed",
+   "impact": "minor",
+   "start": "2025-05-21T07:58Z",
+   "end": "2025-05-21T10:47Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "gkqm1159s07h",
+   "title": "Issue with transfers",
+   "impact": "minor",
+   "start": "2025-05-08T16:51Z",
+   "end": "2025-05-08T17:29Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "wbqx3z3hhk4p",
+   "title": "EUR payments delayed",
+   "impact": "minor",
+   "start": "2025-05-05T12:30Z",
+   "end": "2025-05-05T13:09Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "gghz208np4m3",
+   "title": "Technical issue for API users",
+   "impact": "minor",
+   "start": "2025-04-03T12:24Z",
+   "end": "2025-04-03T12:46Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "nq83frdnpgmp",
+   "title": "Global transfers delayed",
+   "impact": "minor",
+   "start": "2025-04-02T23:51Z",
+   "end": "2025-04-03T02:26Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "qhfxwz9y81gz",
+   "title": "Delay in account activity",
+   "impact": "minor",
+   "start": "2025-04-01T13:02Z",
+   "end": "2025-04-01T15:50Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "qldbfzwtb6wt",
+   "title": "Transfers delayed",
+   "impact": "minor",
+   "start": "2025-03-31T20:59Z",
+   "end": "2025-03-31T22:52Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "6hxb1l7ws08k",
+   "title": "Technical issue for API users",
+   "impact": "minor",
+   "start": "2025-03-28T12:56Z",
+   "end": "2025-03-28T14:28Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "wgc1k9mk8887",
+   "title": "Delayed transfers",
+   "impact": "minor",
+   "start": "2025-03-03T17:43Z",
+   "end": "2025-03-03T18:26Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "dnnpwz50yljv",
+   "title": "Issue with transfers to EUR",
+   "impact": "minor",
+   "start": "2025-02-28T11:36Z",
+   "end": "2025-02-28T15:23Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "3t1b1tfvj342",
+   "title": "TARGET2 incident causing transfer delays",
+   "impact": "minor",
+   "start": "2025-02-27T14:33Z",
+   "end": "2025-02-28T11:31Z",
+   "minutes": 1258,
+   "approx": false
+  },
+  {
+   "code": "9ncfxcw31149",
+   "title": "Issue impacting transfer speeds on certain currency routes",
+   "impact": "minor",
+   "start": "2025-02-10T08:09Z",
+   "end": "2025-02-11T08:13Z",
+   "minutes": 1444,
+   "approx": false
+  },
+  {
+   "code": "njsk1lvl690v",
+   "title": "Issue impacting transfers",
+   "impact": "minor",
+   "start": "2025-02-03T10:06Z",
+   "end": "2025-02-03T13:06Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "8q36n6d708t6",
+   "title": "Issues when signing in to Wise",
+   "impact": "minor",
+   "start": "2025-01-07T11:38Z",
+   "end": "2025-01-07T13:50Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "bxyx16266qkh",
+   "title": "Issue with transfers",
+   "impact": "minor",
+   "start": "2024-12-10T09:58Z",
+   "end": "2024-12-10T10:35Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "lpthvdxm7g93",
+   "title": "Issue with transfers",
+   "impact": "major",
+   "start": "2024-12-09T13:23Z",
+   "end": "2024-12-09T17:57Z",
+   "minutes": 274,
+   "approx": false
+  },
+  {
+   "code": "dn818xyy61nr",
+   "title": "Delayed transfers",
+   "impact": "minor",
+   "start": "2024-12-02T14:36Z",
+   "end": "2024-12-02T15:30Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "m6p8vxp6b4vb",
+   "title": "Transfers delayed",
+   "impact": "minor",
+   "start": "2024-11-22T12:28Z",
+   "end": "2024-11-22T14:01Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "w0q0p5vz1y7n",
+   "title": "EUR instant payouts are unavailable",
+   "impact": "major",
+   "start": "2024-11-07T13:20Z",
+   "end": "2024-11-07T14:31Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "f7y9xvwbjlcz",
+   "title": "Delay in instant payout",
+   "impact": "major",
+   "start": "2024-11-07T10:36Z",
+   "end": "2024-11-07T13:18Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "66n7q646128c",
+   "title": "Wise Platform card issue",
+   "impact": "minor",
+   "start": "2024-11-04T12:21Z",
+   "end": "2024-11-05T05:16Z",
+   "minutes": 1015,
+   "approx": false
+  },
+  {
+   "code": "4z2r5nysk283",
+   "title": "Wise Platform 403 errors",
+   "impact": "minor",
+   "start": "2024-10-31T15:34Z",
+   "end": "2024-10-31T16:02Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "t2mt3mpkfq5l",
+   "title": "Issue with transfers",
+   "impact": "critical",
+   "start": "2024-10-10T16:12Z",
+   "end": "2024-10-10T16:22Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "1jnc0963fjnk",
+   "title": "Error logging in",
+   "impact": "minor",
+   "start": "2024-09-30T12:37Z",
+   "end": "2024-09-30T14:20Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "0fz3x0jrw84f",
+   "title": "Global outage for Wise services",
+   "impact": "critical",
+   "start": "2024-09-24T09:07Z",
+   "end": "2024-09-24T09:07Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "z48wvybvblc7",
+   "title": "General outage for Wise services",
+   "impact": "critical",
+   "start": "2024-08-11T09:47Z",
+   "end": "2024-08-11T11:43Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "py129zhj9xpt",
+   "title": "Delayed transfers on mobile apps and web",
+   "impact": "minor",
+   "start": "2024-08-07T13:42Z",
+   "end": "2024-08-07T15:33Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "v61g548gd8s2",
+   "title": "Delayed payouts, issues with top ups and verification",
+   "impact": "minor",
+   "start": "2024-07-01T13:45Z",
+   "end": "2024-07-01T17:43Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "t2gq5b9qs5qg",
+   "title": "Performance issues over API",
+   "impact": "minor",
+   "start": "2024-06-25T11:24Z",
+   "end": "2024-07-08T12:11Z",
+   "minutes": 18767,
+   "approx": false
+  },
+  {
+   "code": "c4hp3pgsq813",
+   "title": "Delayed payouts, instant payments not being processed, add money unavailable",
+   "impact": "major",
+   "start": "2024-06-16T10:01Z",
+   "end": "2024-06-16T11:24Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "xqhkhybqlhkm",
+   "title": "Issue logging into Wise",
+   "impact": "minor",
+   "start": "2023-08-09T05:34Z",
+   "end": "2023-08-09T06:03Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "cjqz5qf2n9sb",
+   "title": "Issue impacting multi-currency balances and delayed transfers",
+   "impact": "major",
+   "start": "2022-11-14T04:44Z",
+   "end": "2022-11-15T16:42Z",
+   "minutes": 2158,
+   "approx": false
+  },
+  {
+   "code": "mhyl9mjv63rt",
+   "title": "Visa Card transactions are affected",
+   "impact": "major",
+   "start": "2022-09-14T03:00Z",
+   "end": "2022-09-14T07:01Z",
+   "minutes": 241,
+   "approx": false
+  },
+  {
+   "code": "9pgx3pzz8n4c",
+   "title": "Issue impacting activities creation/update",
+   "impact": "minor",
+   "start": "2022-05-17T17:16Z",
+   "end": "2022-05-17T18:13Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "5hm10021cgyn",
+   "title": "All transfers are currently delayed and Android customers cannot create transfers",
+   "impact": "minor",
+   "start": "2022-02-23T21:44Z",
+   "end": "2022-02-23T23:18Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "4zsg6ks1kr7r",
+   "title": "Issue impacting our USD account details",
+   "impact": "critical",
+   "start": "2021-11-03T20:49Z",
+   "end": "2021-11-04T16:33Z",
+   "minutes": 1184,
+   "approx": false
+  },
+  {
+   "code": "f5jbrpqqdz4p",
+   "title": "Payments to and from INR down, MYR payments are now back live",
+   "impact": "major",
+   "start": "2021-10-19T12:08Z",
+   "end": "2021-10-20T06:15Z",
+   "minutes": 1087,
+   "approx": false
+  },
+  {
+   "code": "qshcn9716r8w",
+   "title": "Problems logging into TransferWise / API unavailable",
+   "impact": "major",
+   "start": "2021-01-07T06:30Z",
+   "end": "2021-01-07T06:30Z",
+   "minutes": 0,
+   "approx": false
+  }
+ ]
+}

@@ -1,0 +1,662 @@
+{
+ "id": "pinterest",
+ "name": "Pinterest",
+ "page_name": "Pinterest",
+ "host": "status.pinterest.com",
+ "sector": "consumer",
+ "page_created": "2020-01-21",
+ "since": "2020-01-21",
+ "first_incident": "2020-01-30",
+ "collected": "2026-11-17T18:56:10Z",
+ "pages_read": 29,
+ "incidents": [
+  {
+   "code": "8b0d4qqvvfsh",
+   "title": "Ads Manager Outage",
+   "impact": "critical",
+   "start": "2026-03-04T21:34Z",
+   "end": "2026-03-04T22:13Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "r2g4djp1dm7j",
+   "title": "Sign up and login, Profile, Home, Pins, Boards, Ads Manager, The Pinterest API outage",
+   "impact": "critical",
+   "start": "2026-02-17T20:51Z",
+   "end": "2026-02-17T23:32Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "d00sw2p4hzhl",
+   "title": "Pinterest partial outage",
+   "impact": "major",
+   "start": "2025-10-20T16:54Z",
+   "end": "2025-10-20T22:59Z",
+   "minutes": 365,
+   "approx": false
+  },
+  {
+   "code": "96yzmgnd33c8",
+   "title": "Ads Manager, Boards, Home, Pins, Profile, Sign up and login, The Pinterest API - Outage",
+   "impact": "critical",
+   "start": "2025-08-04T17:06Z",
+   "end": "2025-08-04T20:53Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "kybz9g92ghkk",
+   "title": "Ads Manager, Boards, Home, Pins, Profile, Sign up and login, The Pinterest API - Partial outage",
+   "impact": "major",
+   "start": "2025-07-18T23:33Z",
+   "end": "2025-07-19T02:43Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "5s8cjynqm5f4",
+   "title": "Ads Manager, Home, Pins - Partial outage",
+   "impact": "major",
+   "start": "2025-07-18T23:26Z",
+   "end": "2025-07-19T05:42Z",
+   "minutes": 376,
+   "approx": false
+  },
+  {
+   "code": "1qm30ns5fskm",
+   "title": "Analytics Endpoints, Ads Manager — Reporting - Partial outage",
+   "impact": "major",
+   "start": "2025-07-10T18:30Z",
+   "end": "2025-07-11T05:30Z",
+   "minutes": 660,
+   "approx": false
+  },
+  {
+   "code": "w7swl43r6095",
+   "title": "Ads Manager — Bulk Editor",
+   "impact": "critical",
+   "start": "2025-03-10T23:05Z",
+   "end": "2025-03-10T23:27Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "hcl59m27s9yp",
+   "title": "Search - Partial outage",
+   "impact": "major",
+   "start": "2025-01-02T05:36Z",
+   "end": "2025-01-02T05:37Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "npp75dk1x3hz",
+   "title": "Boards, Home, Pins, Profile - Outage",
+   "impact": "critical",
+   "start": "2024-12-30T19:48Z",
+   "end": "2024-12-30T23:51Z",
+   "minutes": 243,
+   "approx": false
+  },
+  {
+   "code": "lq8rmtq0qgtq",
+   "title": "Pin builder",
+   "impact": "critical",
+   "start": "2024-12-20T04:15Z",
+   "end": "2024-12-20T10:24Z",
+   "minutes": 369,
+   "approx": false
+  },
+  {
+   "code": "blp7771vkk5f",
+   "title": "Ads Manager / Ads API - partial outage",
+   "impact": "major",
+   "start": "2024-11-08T05:30Z",
+   "end": "2024-11-08T07:09Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "5x5rmgp2x4lw",
+   "title": "Pin builder",
+   "impact": "critical",
+   "start": "2024-11-07T01:28Z",
+   "end": "2024-11-07T02:54Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "4s9xmt2mxrpj",
+   "title": "Ads Manager — Creation, Ads Manager — General",
+   "impact": "major",
+   "start": "2024-10-29T21:22Z",
+   "end": "2024-10-29T22:16Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "vq78yp30mts2",
+   "title": "Search, Related Pins - Partial outage",
+   "impact": "major",
+   "start": "2024-10-13T18:50Z",
+   "end": "2024-10-13T23:01Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "0nsdpkp5fsqd",
+   "title": "Ads Manager / Ads API - partial outage",
+   "impact": "critical",
+   "start": "2024-10-08T18:04Z",
+   "end": "2024-10-08T20:45Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "7vjhtq60c0cn",
+   "title": "Search - Outage",
+   "impact": "critical",
+   "start": "2024-10-04T14:20Z",
+   "end": "2024-10-04T20:00Z",
+   "minutes": 340,
+   "approx": false
+  },
+  {
+   "code": "9q4rljwkpyn9",
+   "title": "Ads Manager — Creation, Ads Manager — Bulk Editor, Shopping Endpoints, Catalogs",
+   "impact": "critical",
+   "start": "2024-09-25T11:44Z",
+   "end": "2024-09-25T16:28Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "5k8cp08l6m5f",
+   "title": "Related Pins - Partial outage",
+   "impact": "major",
+   "start": "2024-09-21T00:42Z",
+   "end": "2024-09-21T00:59Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "1gm6dp1lyf29",
+   "title": "Ads Manager Edit flow - outage",
+   "impact": "major",
+   "start": "2024-09-03T20:50Z",
+   "end": "2024-09-03T22:39Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "qzmp3hsqrs7y",
+   "title": "Search - Partial outage",
+   "impact": "major",
+   "start": "2024-08-26T21:38Z",
+   "end": "2024-08-26T22:19Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "f2gml70bq28f",
+   "title": "Search - Partial outage",
+   "impact": "major",
+   "start": "2024-08-20T18:38Z",
+   "end": "2024-08-20T20:37Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "36p1406vh4bk",
+   "title": "Related Pins - Outage",
+   "impact": "critical",
+   "start": "2024-08-14T18:16Z",
+   "end": "2024-08-14T18:43Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "4g8jqynrcl89",
+   "title": "Boards - Partial outage",
+   "impact": "major",
+   "start": "2024-08-13T19:04Z",
+   "end": "2024-08-13T19:55Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "m6xsl87lnkm6",
+   "title": "Search, Related Pins - Outage",
+   "impact": "critical",
+   "start": "2024-08-12T18:25Z",
+   "end": "2024-08-12T23:51Z",
+   "minutes": 326,
+   "approx": false
+  },
+  {
+   "code": "jv6s31hpdlvw",
+   "title": "Home",
+   "impact": "major",
+   "start": "2024-07-31T23:35Z",
+   "end": "2024-08-01T00:56Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "qnktqhg2z0hd",
+   "title": "Home - Outage",
+   "impact": "critical",
+   "start": "2024-07-19T19:13Z",
+   "end": "2024-07-19T19:45Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "qhvpk6zxvnxk",
+   "title": "Pin save - Partial outage",
+   "impact": "major",
+   "start": "2024-06-19T18:43Z",
+   "end": "2024-06-19T19:53Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "dnx522hv6913",
+   "title": "Catalogs - Partial outage",
+   "impact": "major",
+   "start": "2024-04-25T22:42Z",
+   "end": "2024-04-25T23:14Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "gtkpkbqh73c2",
+   "title": "Ads Manager / Ads API - partial outage",
+   "impact": "major",
+   "start": "2024-04-17T16:15Z",
+   "end": "2024-04-17T16:15Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "427pq0xlkg48",
+   "title": "Home feed - Partial outage",
+   "impact": "major",
+   "start": "2024-04-08T20:20Z",
+   "end": "2024-04-08T20:42Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "vbdw5sztt51v",
+   "title": "Pin builder",
+   "impact": "critical",
+   "start": "2024-04-02T20:38Z",
+   "end": "2024-04-02T21:03Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "r0y540l10c8g",
+   "title": "Related Pins - Outage",
+   "impact": "critical",
+   "start": "2024-03-21T00:04Z",
+   "end": "2024-03-21T00:09Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "x7b98nqq9kp6",
+   "title": "Ads Manager — Bulk Editor - Partial outage",
+   "impact": "critical",
+   "start": "2024-03-20T17:00Z",
+   "end": "2024-03-21T04:09Z",
+   "minutes": 669,
+   "approx": false
+  },
+  {
+   "code": "m5qsfbwm35w1",
+   "title": "Ads Manager / Ads API - outage",
+   "impact": "critical",
+   "start": "2023-12-20T05:00Z",
+   "end": "2023-12-20T05:41Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "r7kl6zwv5l4g",
+   "title": "Home feed - Partial outage",
+   "impact": "major",
+   "start": "2023-12-06T20:32Z",
+   "end": "2023-12-06T20:38Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "x04jhp4yzvr8",
+   "title": "Board create",
+   "impact": "major",
+   "start": "2023-11-03T19:42Z",
+   "end": "2023-11-04T17:12Z",
+   "minutes": 1290,
+   "approx": false
+  },
+  {
+   "code": "pncmd9n0b29c",
+   "title": "Ads Manager Custom reports - outage",
+   "impact": "critical",
+   "start": "2023-08-21T23:09Z",
+   "end": "2023-08-21T23:16Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "xz7n5wjld7n3",
+   "title": "Ads API - partial outage",
+   "impact": "minor",
+   "start": "2023-06-26T21:32Z",
+   "end": "2023-06-26T21:32Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "524y958t81z0",
+   "title": "Ads Manager - outage",
+   "impact": "critical",
+   "start": "2023-06-07T22:08Z",
+   "end": "2023-06-07T23:33Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "p8qk9dhdvy04",
+   "title": "Ads Manager - partial outage",
+   "impact": "major",
+   "start": "2022-03-29T15:50Z",
+   "end": "2022-03-29T16:59Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "8p7ch5vv9p16",
+   "title": "Ads Manager - partial outage",
+   "impact": "major",
+   "start": "2021-12-07T15:30Z",
+   "end": "2021-12-08T00:48Z",
+   "minutes": 558,
+   "approx": false
+  },
+  {
+   "code": "yhcvpqjhvnr1",
+   "title": "Ads Manager / Ads API - partial outage",
+   "impact": "major",
+   "start": "2021-10-28T18:54Z",
+   "end": "2021-10-28T19:58Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "z8ggcnd6mnx9",
+   "title": "Ads Manager / Ads API - outage",
+   "impact": "critical",
+   "start": "2021-05-19T19:45Z",
+   "end": "2021-05-19T20:28Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "rwlxxwmypvtl",
+   "title": "Ads Reporting API - Partial Outage",
+   "impact": "major",
+   "start": "2021-03-09T16:50Z",
+   "end": "2021-03-09T20:20Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "bw5zll47y1rh",
+   "title": "Ads Reporting API - Partial Outage",
+   "impact": "minor",
+   "start": "2021-03-03T00:35Z",
+   "end": "2021-03-03T02:03Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "74lc0b2xpkwr",
+   "title": "Ads Reporting API - Partial Outage",
+   "impact": "major",
+   "start": "2021-03-01T23:48Z",
+   "end": "2021-03-02T17:31Z",
+   "minutes": 1063,
+   "approx": false
+  },
+  {
+   "code": "vby90ykkk3kv",
+   "title": "Ads Manager / Ads API - partial outage",
+   "impact": "major",
+   "start": "2021-02-03T01:10Z",
+   "end": "2021-02-03T01:10Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "hfvm3y53wxrr",
+   "title": "Ads Manager - partial outage",
+   "impact": "major",
+   "start": "2020-12-01T21:08Z",
+   "end": "2020-12-01T22:02Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "rvwmt6rmh4r3",
+   "title": "Ads Manager - partial service degradation",
+   "impact": "minor",
+   "start": "2020-10-09T14:27Z",
+   "end": "2020-10-09T22:06Z",
+   "minutes": 459,
+   "approx": false
+  },
+  {
+   "code": "nh3d4bhmjtnf",
+   "title": "Ads Manager / Ads API - partial service degradation",
+   "impact": "minor",
+   "start": "2020-09-21T19:00Z",
+   "end": "2020-09-21T20:18Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "zcwhk7flttk5",
+   "title": "Ads Manager - partial outage",
+   "impact": "major",
+   "start": "2020-09-11T21:30Z",
+   "end": "2020-09-12T00:48Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "f5vznb5vhlwj",
+   "title": "Ads Manager / Ads API - partial service degradation",
+   "impact": "minor",
+   "start": "2020-07-09T00:42Z",
+   "end": "2020-07-09T02:47Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "mzw7mctvqhgz",
+   "title": "Hourly reporting- service degradation",
+   "impact": "major",
+   "start": "2020-06-24T18:13Z",
+   "end": "2020-06-24T20:22Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "pm54b675vck6",
+   "title": "API(Shopify Create Merchant) - outage",
+   "impact": "minor",
+   "start": "2020-06-22T21:36Z",
+   "end": "2020-06-23T03:01Z",
+   "minutes": 325,
+   "approx": false
+  },
+  {
+   "code": "4cs821syq055",
+   "title": "Ads Reporting API - Partial Outage",
+   "impact": "major",
+   "start": "2020-06-06T02:47Z",
+   "end": "2020-06-06T04:02Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "rb8ym8wc2k6b",
+   "title": "Ads Manager / Api - Reporting - partial service degradation",
+   "impact": "minor",
+   "start": "2020-06-01T16:06Z",
+   "end": "2020-06-01T17:36Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "mmljvj95wv80",
+   "title": "Ads Manager - outage",
+   "impact": "critical",
+   "start": "2020-05-21T20:25Z",
+   "end": "2020-05-21T20:56Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "mlnsvyv28752",
+   "title": "Ads Manager - Partial outage",
+   "impact": "major",
+   "start": "2020-05-05T19:11Z",
+   "end": "2020-05-05T19:29Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "qk308n41rnb7",
+   "title": "Ads Manager login - partial outage",
+   "impact": "major",
+   "start": "2020-04-24T06:00Z",
+   "end": "2020-04-24T06:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xxwngjn5n8zd",
+   "title": "Ads API - async reporting outage",
+   "impact": "minor",
+   "start": "2020-04-21T21:00Z",
+   "end": "2020-04-21T21:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "n6cbtb4c74v2",
+   "title": "Ads Manager - service degradation",
+   "impact": "minor",
+   "start": "2020-04-21T20:51Z",
+   "end": "2020-04-21T20:51Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "2l8bjy6l29z5",
+   "title": "Ads Manager - service degradation",
+   "impact": "minor",
+   "start": "2020-04-21T17:40Z",
+   "end": "2020-04-21T18:35Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "71h8b68f127k",
+   "title": "Ads Manager - General - outage",
+   "impact": "critical",
+   "start": "2020-04-14T22:03Z",
+   "end": "2020-04-14T22:30Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "g90d5llqyqcy",
+   "title": "Ads Reporting API  - outage",
+   "impact": "critical",
+   "start": "2020-04-14T22:03Z",
+   "end": "2020-04-14T22:30Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "cwfgky0ybcz1",
+   "title": "Ads API and ads manager SR degraded",
+   "impact": "minor",
+   "start": "2020-03-25T20:00Z",
+   "end": "2020-03-25T20:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "xghw4hbvw11b",
+   "title": "Ads async reporting requests failed",
+   "impact": "major",
+   "start": "2020-03-19T23:00Z",
+   "end": "2020-03-19T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "gdx7f1jdw8vf",
+   "title": "Ads API and ads manager SR degraded",
+   "impact": "minor",
+   "start": "2020-03-12T18:30Z",
+   "end": "2020-03-12T18:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "vzwm7p26l1bg",
+   "title": "Ads reporting success rate degraded",
+   "impact": "minor",
+   "start": "2020-02-26T23:00Z",
+   "end": "2020-02-26T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "9htjc3zj9h43",
+   "title": "Ads API and ads manager SR degraded",
+   "impact": "minor",
+   "start": "2020-02-20T23:00Z",
+   "end": "2020-02-20T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "glfmr1nlpmm6",
+   "title": "Ads API and ads manager SR degraded",
+   "impact": "minor",
+   "start": "2020-02-02T21:30Z",
+   "end": "2020-02-02T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bn71kwtghl6q",
+   "title": "Ads API async reporting outage",
+   "impact": "major",
+   "start": "2020-01-30T17:30Z",
+   "end": "2020-01-30T17:30Z",
+   "minutes": 0,
+   "approx": false
+  }
+ ]
+}

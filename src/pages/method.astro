@@ -1,0 +1,117 @@
+---
+import Base from '../layouts/Base.astro';
+import { events, sectors, reviewed, services } from '../lib/data.js';
+import { WEIGHT, CUTS } from '../lib/analysis.js';
+import { fmtDate, fmtInt } from '../lib/format.js';
+const publishers = new Set(events.flatMap((e) => e.sources.map((s) => s.publisher)));
+const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
+---
+<Base title="Method" description="How CURSD builds its outage catalog, scores each period, and decides whether recent outages are normal, elevated, high or abnormal.">
+  <div class="prose">
+    <p class="eyebrow">How it works</p>
+    <h1>Method</h1>
+    <p class="lede" style="margin-top:0.6rem">
+      CURSD answers one question: are the outages in the news right now business as usual, or abnormal? It answers by
+      comparing the last 30 and 90 days with every 30- and 90-day stretch of the five years before, using a catalog of
+      outages that goes back to January 2016.
+    </p>
+
+    <h2>1. The outage catalog</h2>
+    <p>
+      The catalog holds {fmtInt(events.length)} outages from 1 January 2016 to {fmtDate(reviewed, { long: true })}, with
+      {' '}{fmtInt(sourceCount)} source links from {fmtInt(publishers.size)} publishers. An outage gets in when a digital service, IT
+      system or communications network failed or was badly degraded without being planned, real people or operations were
+      disrupted, and a reputable outlet or an official source reported it. Cyberattacks count when they took systems down
+      (ransomware, DDoS, wipers); data breaches with no downtime do not. Outages caused only by storms, fires or power-grid
+      failures are left out unless an IT system was the story, and so are strikes, staffing shortages and planned maintenance.
+    </p>
+    <p>
+      It was built sector by sector with the same written brief (<a href="/data/research-brief.md">the research brief</a>),
+      sweeping every year from 2016 on: the main services of each sector plus "outage" and the year, and the
+      year-end roundups (CRN's yearly list of the biggest cloud outages, ThousandEyes, Data Center Dynamics, Ookla's
+      Downdetector reports). An outage found by two sectors' searches, such as an Azure failure that also took Outlook down,
+      is merged into one record that counts in both sectors.
+    </p>
+
+    <h3>Severity</h3>
+    <table class="data">
+      <thead><tr><th>Level</th><th>Meaning</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td><span class="sev sev-5">5 Severe</span></td><td>Many organisations, millions of people or a country's critical service disrupted for about 4 hours or more, or a nationwide halt of a critical system.</td><td>CrowdStrike (July 2024), AWS us-east-1 (October 2025), FAA ground stops (January 2023, November 2026)</td></tr>
+        <tr><td><span class="sev sev-4">4 Major</span></td><td>A flagship service or national system down for a large share of its users for about 2 hours or more, or shorter but extremely broad.</td><td>Microsoft 365 (November 2026), Fastly (June 2021), Delta (August 2016)</td></tr>
+        <tr><td><span class="sev sev-3">3 Significant</span></td><td>A broad outage of a major service for an hour or more, or a regional or partial one for many hours.</td><td>Multi-hour Outlook or Teams outages, iCloud (November 2026), a big bank's app down for a day</td></tr>
+        <tr><td><span class="sev sev-2">2 Moderate</span></td><td>A short or partial outage of a major service, or a significant one at a smaller service.</td><td>A 30-minute Teams outage, a regional bank down for a day</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Sectors</h3>
+    <table class="data">
+      <thead><tr><th>Sector</th><th>Covers</th></tr></thead>
+      <tbody>{sectors.map((s) => <tr><td><a href={`/sectors/${s.id}/`}>{s.name}</a></td><td>{s.covers}</td></tr>)}</tbody>
+    </table>
+
+    <h2>2. The outage score</h2>
+    <p>
+      Each outage in a period adds points by severity: severity 3 adds {WEIGHT[3]}, severity 4 adds {WEIGHT[4]} and severity 5 adds
+      {' '}{WEIGHT[5]}, so each level weighs about three times the one below. Severity-2 outages are listed but add nothing. Small
+      outages are much easier to find for last month than for 2016, so counting them would build a rising trend out of better
+      record-keeping.
+    </p>
+
+    <h2>3. The levels</h2>
+    <p>
+      The last 30 days (and separately the last 90) are compared with every window of the same length in the five years before
+      it, one ending on each day, none overlapping the current window. That is about 1,800 windows. The share of them that scored
+      at least as much as the current one sets the level:
+    </p>
+    <table class="data">
+      <thead><tr><th>Level</th><th>Share of past windows that scored at least as much</th><th>In words</th></tr></thead>
+      <tbody>
+        <tr><td><span class="level level-normal"><span class="ic" aria-hidden="true">●</span>Normal</span></td><td>more than {CUTS.elevated * 100}%</td><td>Business as usual</td></tr>
+        <tr><td><span class="level level-elevated"><span class="ic" aria-hidden="true">▲</span>Elevated</span></td><td>{CUTS.elevated * 100}% or less</td><td>Busier than three in four comparable periods</td></tr>
+        <tr><td><span class="level level-high"><span class="ic" aria-hidden="true">◆</span>High</span></td><td>{CUTS.high * 100}% or less</td><td>Rare: about one period in twenty is this busy</td></tr>
+        <tr><td><span class="level level-abnormal"><span class="ic" aria-hidden="true">■</span>Abnormal</span></td><td>{CUTS.abnormal * 100}% or less</td><td>Exceptional: one period in a hundred, or never</td></tr>
+      </tbody>
+    </table>
+    <p>
+      A period with no outages rated 3 or higher is always Normal. Each sector is judged against its own past, and an outage that
+      hit several sectors counts in each of them. The overall level counts every outage once.
+    </p>
+    <p>
+      Five years is the comparison because the world it describes should still resemble today's: the same cloud providers,
+      the same dependence on them. The charts still show the whole decade, and the per-year chart carries a trend line fitted
+      to full years (a Poisson regression, with a range widened for the year-to-year scatter).
+    </p>
+
+    <h2>4. The status pages</h2>
+    <p>
+      The catalog comes from the news, so CURSD also reads a second, independent record: {services.length} companies that publish
+      their whole incident history on a public status page (Atlassian Statuspage), from Monzo Bank and Coinbase to GitHub and
+      Zoom. For each one, major and critical incidents in the last 90 days are compared with the same company's past five years
+      (or as far back as its history goes, at least 18 months), with the same thresholds as above. These are the companies' own
+      ratings: compare a company with its own past, not with another company.
+    </p>
+    <p>
+      Microsoft, Apple, Amazon, Google and Slack publish only a rolling window of recent incidents. CURSD stores a copy daily from
+      {' '}{fmtDate('2026-11-17', { long: true })}, so that history grows over time.
+    </p>
+
+    <h2>5. What this can and cannot tell you</h2>
+    <ul>
+      <li><strong>It measures outages that were reported.</strong> A quiet outage at a big company and a loud one at a small company
+        can look alike. Coverage is strongest for the United States, the United Kingdom and English-language news.</li>
+      <li><strong>Severity is a judgment</strong> made from the reports, with written rules and examples, not a measurement.</li>
+      <li><strong>Downdetector figures</strong> are the peaks quoted in news reports. Downdetector's own data is not public.</li>
+      <li><strong>Recent periods are easier to research.</strong> The score ignores severity-2 outages for this reason, and the
+        rare top levels need several serious outages, which were hard to miss in any year.</li>
+      <li><strong>The levels are as of the catalog review date</strong> ({fmtDate(reviewed, { long: true })}). Status pages and feeds are
+        refreshed every day; the catalog is updated by review, and the date is on every page.</li>
+    </ul>
+
+    <h2>6. Updates and corrections</h2>
+    <p>
+      Everything is in the <a href="/data/">data files</a>, and each outage has its own id and sources. To correct an entry or
+      suggest one, contact <a href="https://karazajac.io/about/">Kara Zajac</a>.
+    </p>
+  </div>
+</Base>

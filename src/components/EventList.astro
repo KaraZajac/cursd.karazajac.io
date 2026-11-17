@@ -1,0 +1,25 @@
+---
+// A compact list of outages (the last 30 days on the dashboard).
+import { fmtDate, fmtDuration, fmtCompact, SEVERITY } from '../lib/format.js';
+import { sectorById } from '../lib/data.js';
+interface Props { events: any[]; empty?: string }
+const { events, empty = 'No outages in the catalog for this period.' } = Astro.props;
+---
+{events.length ? (
+  <ul class="event-list">
+    {events.map((e) => (
+      <li>
+        <div class="when">{fmtDate(e.date)}</div>
+        <div class="what">
+          <a href={`/outages/#${e.id}`}><strong>{e.title}</strong></a>
+          <div class="meta">
+            <span class={`sev sev-${e.severity}`}>{SEVERITY[e.severity].label} ({e.severity})</span>
+            <span class="tag">{sectorById[e.sector]?.short}</span>
+            {e.duration_h != null && <span>{fmtDuration(e.duration_h)}</span>}
+            {e.dd_peak != null && <span>{fmtCompact(e.dd_peak)} Downdetector reports at peak</span>}
+          </div>
+        </div>
+      </li>
+    ))}
+  </ul>
+) : <p class="muted">{empty}</p>}

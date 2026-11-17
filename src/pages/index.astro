@@ -1,0 +1,151 @@
+---
+import Base from '../layouts/Base.astro';
+import Level from '../components/Level.astro';
+import Spark from '../components/Spark.astro';
+import RollingChart from '../components/RollingChart.astro';
+import YearBars from '../components/YearBars.astro';
+import Timeline from '../components/Timeline.astro';
+import EventList from '../components/EventList.astro';
+import ContextCards from '../components/ContextCards.astro';
+import { events, sectors, reviewed, services, statusAsOf } from '../lib/data.js';
+import { assessEvents, assessStatus, annual, poissonTrend, LEVELS } from '../lib/analysis.js';
+import { fmtDate, fmtMonth, fmtNum, fmtPct, fmtInt, plural } from '../lib/format.js';
+
+const asOf = reviewed;
+const all30 = assessEvents(events, { asOf, W: 30 });
+const all90 = assessEvents(events, { asOf, W: 90 });
+const bySector = sectors.map((s) => ({
+  s,
+  a30: assessEvents(events, { asOf, W: 30, sector: s.id }),
+  a90: assessEvents(events, { asOf, W: 90, sector: s.id }),
+}));
+const rows = annual(events, { asOf });
+const trend = poissonTrend(rows.filter((r) => !r.partial));
+const thisYear = rows.at(-1);
+const fullYears = rows.filter((r) => !r.partial);
+const avgSevere = fullYears.reduce((a, r) => a + r.s5, 0) / Math.max(1, fullYears.length);
+
+const status = services
+  .map((svc) => ({ svc, a: assessStatus(svc, { asOf: statusAsOf, W: 90 }) }))
+  .filter((x) => !x.a.tooShort);
+const statusUp = status.filter((x) => x.a.level && x.a.level.rank >= 1).length;
+
+const lv = all30.level ?? LEVELS.normal;
+const answer = {
+  normal: 'Yes. The last 30 days look like business as usual.',
+  elevated: 'Mostly. The last 30 days were busier than usual, but not rare.',
+  high: 'Not quite. The last 30 days were busier than 95% of 30-day stretches in the past five years.',
+  abnormal: 'No. The last 30 days were busier than 99% of 30-day stretches in the past five years.',
+}[lv.id];
+const hot = bySector.filter((x) => x.a30.level && x.a30.level.rank >= 2).sort((a, b) => b.a30.level.rank - a.a30.level.rank || b.a30.score - a.a30.score);
+const lastSeen = all30.highestSinceStart
+  ? 'No 30 days since the catalog begins in January 2016 scored this high.'
+  : all30.lastAsHigh
+    ? `The last 30-day stretch to score this high ended in ${fmtMonth(all30.lastAsHigh)}.`
+    : '';
+const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.severity - a.severity || (a.date < b.date ? 1 : -1));
+---
+<Base title="CURSD: are recent outages business as usual?" bare>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Outage check · as of {fmtDate(asOf, { long: true })}</p>
+      <h1>Are recent outages business as usual?</h1>
+    </div>
+    <div class="verdict">
+      <Level level={lv} big />
+      <span class="verdict-text">{answer}</span>
+    </div>
+    <p class="lede">
+      {plural(all30.count, 'significant outage')} in the last 30 days scored {fmtNum(all30.score)} points
+      (severity 3 counts 1, severity 4 counts 3, severity 5 counts 9). A typical 30 days in the past five years scored
+      {' '}{fmtNum(all30.baseline.median)}, and three in four scored {fmtNum(all30.baseline.p75)} or less. {lastSeen}
+      {hot.length > 0 && <> Most of it comes from {hot.map((x, i) => <>{i > 0 && (i === hot.length - 1 ? ' and ' : ', ')}<a href={`/sectors/${x.s.id}/`}>{x.s.name.toLowerCase()}</a> ({x.a30.level.label.toLowerCase()})</>)}.</>}
+    </p>
+    <div class="tiles">
+      <div class="tile">
+        <div class="tile-label">Outage score, last 30 days</div>
+        <div class="tile-value">{fmtNum(all30.score)}</div>
+        <div class="tile-sub">typical {fmtNum(all30.baseline.median)} · Abnormal from {fmtNum(all30.thresholds?.abnormal)}</div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Last 90 days</div>
+        <div class="tile-value"><Level level={all90.level} /></div>
+        <div class="tile-sub">score {fmtNum(all90.score)} · typical {fmtNum(all90.baseline.median)} · {plural(all90.count, 'significant outage')}</div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Severe (level 5) outages in {thisYear.year}</div>
+        <div class="tile-value">{thisYear.s5}</div>
+        <div class="tile-sub">{fmtNum(avgSevere)} a year on average {fullYears[0]?.year}–{fullYears.at(-1)?.year}</div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Company status pages above their usual rate</div>
+        <div class="tile-value">{statusUp} of {status.length}</div>
+        <div class="tile-sub">major or critical incidents, last 90 days · <a href="/status-pages/">see them</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sectors-h">
+    <div class="section-head">
+      <div>
+        <h2 id="sectors-h">By sector, last 30 days</h2>
+        <p>Each sector is judged against its own past: the level says how rare a 30-day score this high has been there in the past five years.</p>
+      </div>
+    </div>
+    <div class="sector-grid">
+      {bySector.map(({ s, a30, a90 }) => {
+        const lead = [...a30.events].sort((a, b) => b.severity - a.severity || (a.date < b.date ? 1 : -1))[0];
+        return (
+          <a class="card sector-card" href={`/sectors/${s.id}/`}>
+            <div class="row"><h3>{s.name}</h3><Level level={a30.level} /></div>
+            <div class="figs">score {fmtNum(a30.score)} · typical {fmtNum(a30.baseline.median)} · 90 days: {a90.level?.label ?? '–'}</div>
+            <Spark events={events} asOf={asOf} W={30} sector={s.id} threshold={a30.thresholds?.elevated} label={`${s.name}: 30-day outage score over the last three years`} />
+            <div class="latest">{lead ? <>Latest: {fmtDate(lead.date, { year: false })}, {lead.title}</> : 'No outages in the last 30 days.'}</div>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  <section aria-labelledby="recent-h">
+    <div class="section-head">
+      <div>
+        <h2 id="recent-h">What happened in the last 30 days</h2>
+        <p>{fmtDate(all30.from)} to {fmtDate(asOf)}, most severe first. Severity-2 outages are listed but add nothing to the score.</p>
+      </div>
+    </div>
+    <EventList events={[...top, ...all30.events.filter((e) => e.severity < 3)]} />
+  </section>
+
+  <section aria-labelledby="rolling-h">
+    <div class="section-head">
+      <div>
+        <h2 id="rolling-h">The outage score since 2016</h2>
+        <p>Every point is the score of the 30 days up to that date. The coloured lines are the bars the last 30 days had to clear, drawn over the five years they come from.</p>
+      </div>
+    </div>
+    <div class="card"><RollingChart events={events} asOf={asOf} W={30} assessment={all30} label="30-day outage score for all sectors, 2016 to now" /></div>
+  </section>
+
+  <section aria-labelledby="timeline-h">
+    <div class="section-head">
+      <div>
+        <h2 id="timeline-h">Ten years of outages</h2>
+        <p>Every outage in the catalog, by sector. Bigger and darker dots are more severe. Hover for details.</p>
+      </div>
+    </div>
+    <div class="card"><Timeline events={events} sectors={sectors} asOf={asOf} W={30} label="Timeline of catalogued outages by sector since 2016" /></div>
+  </section>
+
+  <section aria-labelledby="years-h">
+    <div class="section-head">
+      <div>
+        <h2 id="years-h">Is it getting worse?</h2>
+        <p>Outages rated 3 to 5 per year, in all sectors. This year's column is the year so far; the outline shows where it lands at the current pace.</p>
+      </div>
+    </div>
+    <div class="card"><YearBars rows={rows} trend={trend} label="Significant outages per year by severity, 2016 to now" /></div>
+  </section>
+
+  <ContextCards />
+</Base>

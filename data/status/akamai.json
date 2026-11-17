@@ -1,0 +1,2993 @@
+{
+ "id": "akamai",
+ "name": "Akamai",
+ "page_name": "Akamai",
+ "host": "www.akamaistatus.com",
+ "sector": "cloud",
+ "page_created": "2020-10-26",
+ "since": "2020-10-26",
+ "first_incident": "2021-10-04",
+ "collected": "2026-11-17T18:46:29Z",
+ "pages_read": 26,
+ "incidents": [
+  {
+   "code": "fpl81fs7k2j9",
+   "title": "Edge Delivery Issues in Singapore and Japan Regions",
+   "impact": "minor",
+   "start": "2026-11-17T17:40Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "b911nmqjbdwk",
+   "title": "Application Load Balancer reporting availability issues",
+   "impact": "minor",
+   "start": "2026-11-16T03:49Z",
+   "end": "2026-11-16T14:36Z",
+   "minutes": 647,
+   "approx": false
+  },
+  {
+   "code": "jkbdjhj81cx5",
+   "title": "Customer Security Advisory: Remote code execution vulnerability in the Apache HTTP Server's HTTP/2 module",
+   "impact": "minor",
+   "start": "2026-11-13T09:13Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "j6wjy0jkxgfq",
+   "title": "Email Systems Widespread Outage",
+   "impact": "minor",
+   "start": "2026-11-12T20:53Z",
+   "end": "2026-11-13T19:06Z",
+   "minutes": 1333,
+   "approx": false
+  },
+  {
+   "code": "9v9lzjgthg97",
+   "title": "Enterprise Application Access (EAA) Connector Issues",
+   "impact": "minor",
+   "start": "2026-10-27T09:58Z",
+   "end": "2026-10-27T15:52Z",
+   "minutes": 354,
+   "approx": false
+  },
+  {
+   "code": "m5cqzkvd7ldg",
+   "title": "Edge Delivery issues between Indonesia and Singapore",
+   "impact": "minor",
+   "start": "2026-10-25T13:44Z",
+   "end": "2026-11-16T17:53Z",
+   "minutes": 31929,
+   "approx": false
+  },
+  {
+   "code": "tylwpy4njxpr",
+   "title": "Web Security Analytics, Reporting and Configuration Deployment Issues",
+   "impact": "minor",
+   "start": "2026-10-21T15:30Z",
+   "end": "2026-10-22T23:54Z",
+   "minutes": 1944,
+   "approx": false
+  },
+  {
+   "code": "rkynq389c045",
+   "title": "NetStorage issues in Los Angeles",
+   "impact": "minor",
+   "start": "2026-10-21T14:52Z",
+   "end": "2026-10-22T00:12Z",
+   "minutes": 560,
+   "approx": false
+  },
+  {
+   "code": "q7mmtdl249zs",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2026-10-02T13:24Z",
+   "end": "2026-10-02T15:08Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "5qqq8jksvcr2",
+   "title": "Akamai Control Center and Configuration Deployment Issues",
+   "impact": "minor",
+   "start": "2026-09-29T20:28Z",
+   "end": "2026-09-29T21:22Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "vhv4bt2gvb2s",
+   "title": "Edge Delivery issues in Canada",
+   "impact": "minor",
+   "start": "2026-09-28T16:22Z",
+   "end": "2026-09-29T15:43Z",
+   "minutes": 1401,
+   "approx": false
+  },
+  {
+   "code": "0tlzxmh800dd",
+   "title": "Account Protector Issues",
+   "impact": "minor",
+   "start": "2026-09-23T21:30Z",
+   "end": "2026-09-24T09:44Z",
+   "minutes": 734,
+   "approx": false
+  },
+  {
+   "code": "fmpdhlpkr4jp",
+   "title": "Origin Server Connectivity Issues with Elevated Errors in APAC Region",
+   "impact": "minor",
+   "start": "2026-09-22T13:19Z",
+   "end": "2026-10-12T23:08Z",
+   "minutes": 29389,
+   "approx": false
+  },
+  {
+   "code": "hn14km8cxmc7",
+   "title": "Increased latency during upstream provider maintenance in Singapore, Hong Kong, and Japan",
+   "impact": "minor",
+   "start": "2026-09-22T00:30Z",
+   "end": "2026-09-30T11:11Z",
+   "minutes": 12161,
+   "approx": false
+  },
+  {
+   "code": "grsptb646r9c",
+   "title": "Case Ticketing Issue",
+   "impact": "minor",
+   "start": "2026-09-16T10:51Z",
+   "end": "2026-09-16T13:58Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "j7bf3085pwgd",
+   "title": "Edge Delivery Increased Latency in US East (IAD)",
+   "impact": "minor",
+   "start": "2026-09-10T17:37Z",
+   "end": "2026-09-11T10:24Z",
+   "minutes": 1007,
+   "approx": false
+  },
+  {
+   "code": "b3jph39plmh9",
+   "title": "Application Load Balancer reporting availability issues",
+   "impact": "minor",
+   "start": "2026-09-04T06:15Z",
+   "end": "2026-09-04T21:34Z",
+   "minutes": 919,
+   "approx": false
+  },
+  {
+   "code": "0byr6t7zd0nm",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2026-08-28T01:33Z",
+   "end": "2026-08-28T04:52Z",
+   "minutes": 199,
+   "approx": false
+  },
+  {
+   "code": "jc0n6zbf7p7y",
+   "title": "Media Services Live 4 (MSL4) Issues",
+   "impact": "minor",
+   "start": "2026-08-25T16:52Z",
+   "end": "2026-08-26T10:16Z",
+   "minutes": 1044,
+   "approx": false
+  },
+  {
+   "code": "cmlzltp4vfpq",
+   "title": "Edge Delivery Issues in India",
+   "impact": "minor",
+   "start": "2026-08-22T11:21Z",
+   "end": "2026-08-24T18:50Z",
+   "minutes": 3329,
+   "approx": false
+  },
+  {
+   "code": "spqmcq2dqckr",
+   "title": "Reporting data availability issues in 'Traffic by Hostname' report",
+   "impact": "minor",
+   "start": "2026-08-20T16:43Z",
+   "end": "2026-08-28T21:59Z",
+   "minutes": 11836,
+   "approx": false
+  },
+  {
+   "code": "1rtrk63g1y28",
+   "title": "Inbound Email Service Issues",
+   "impact": "minor",
+   "start": "2026-08-14T14:53Z",
+   "end": "2026-08-14T19:40Z",
+   "minutes": 287,
+   "approx": false
+  },
+  {
+   "code": "7dvncd99ptdx",
+   "title": "Connection drops and increased latency in Miami",
+   "impact": "minor",
+   "start": "2026-08-13T19:31Z",
+   "end": "2026-08-18T21:29Z",
+   "minutes": 7318,
+   "approx": false
+  },
+  {
+   "code": "rbr9qdbckxmz",
+   "title": "Certificate Provisioning System (CPS) Issues",
+   "impact": "minor",
+   "start": "2026-08-11T10:11Z",
+   "end": "2026-08-14T17:08Z",
+   "minutes": 4737,
+   "approx": false
+  },
+  {
+   "code": "ttvwbx3n0n5k",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2026-08-01T10:54Z",
+   "end": "2026-08-01T12:14Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "s1y6ynlkv550",
+   "title": "NetStorage Issues in Europe",
+   "impact": "minor",
+   "start": "2026-07-29T14:48Z",
+   "end": "2026-07-29T17:06Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "qf73yh2p60pv",
+   "title": "Bot Manager false positive issues",
+   "impact": "minor",
+   "start": "2026-07-27T01:46Z",
+   "end": "2026-07-27T06:07Z",
+   "minutes": 261,
+   "approx": false
+  },
+  {
+   "code": "pybwthcc41q1",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2026-07-24T12:21Z",
+   "end": "2026-07-24T18:45Z",
+   "minutes": 384,
+   "approx": false
+  },
+  {
+   "code": "1qngzhw8477w",
+   "title": "Application Load Balancer reporting availability issues",
+   "impact": "minor",
+   "start": "2026-07-16T04:21Z",
+   "end": "2026-07-23T02:06Z",
+   "minutes": 9945,
+   "approx": false
+  },
+  {
+   "code": "n5z8d8fcx9gk",
+   "title": "Edge Delivery - Content Delivery in Pakistan",
+   "impact": "minor",
+   "start": "2026-07-02T14:40Z",
+   "end": "2026-07-06T04:11Z",
+   "minutes": 5131,
+   "approx": false
+  },
+  {
+   "code": "yc72rgybrx39",
+   "title": "Configuration Deployment Issues in Property Manager",
+   "impact": "minor",
+   "start": "2026-06-30T21:15Z",
+   "end": "2026-06-30T22:02Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "r9khqdkfwtsk",
+   "title": "Cloudlets issues while activating Application Load Balancing configurations",
+   "impact": "minor",
+   "start": "2026-06-28T14:45Z",
+   "end": "2026-06-29T15:42Z",
+   "minutes": 1497,
+   "approx": false
+  },
+  {
+   "code": "gvh3kdcqg3cq",
+   "title": "DataStream Configuration Issues",
+   "impact": "minor",
+   "start": "2026-06-25T18:14Z",
+   "end": "2026-06-26T23:35Z",
+   "minutes": 1761,
+   "approx": false
+  },
+  {
+   "code": "f5q43lln5qb9",
+   "title": "Bot Manager Premier Issues",
+   "impact": "minor",
+   "start": "2026-06-10T18:38Z",
+   "end": "2026-06-11T16:41Z",
+   "minutes": 1323,
+   "approx": false
+  },
+  {
+   "code": "4m6rkclbhdx6",
+   "title": "Edge Delivery Issues in NASA (North America and South America)",
+   "impact": "minor",
+   "start": "2026-06-06T04:29Z",
+   "end": "2026-06-06T07:21Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "q02p4pj68685",
+   "title": "Edge Delivery - HTTP Content Delivery in Europe",
+   "impact": "minor",
+   "start": "2026-06-05T16:16Z",
+   "end": "2026-06-19T11:07Z",
+   "minutes": 19851,
+   "approx": false
+  },
+  {
+   "code": "zxl3hls14qwg",
+   "title": "Delay in External Email Delivery",
+   "impact": "minor",
+   "start": "2026-05-21T13:58Z",
+   "end": "2026-05-21T16:52Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "w6cf745jm3cg",
+   "title": "Configuration Deployment issues with EdgeWorkers and mPulse configuration activations",
+   "impact": "minor",
+   "start": "2026-05-20T14:29Z",
+   "end": "2026-05-21T12:36Z",
+   "minutes": 1327,
+   "approx": false
+  },
+  {
+   "code": "g07g6bx6br1m",
+   "title": "Reporting Issues affecting URL Traffic and URL Responses reports",
+   "impact": "minor",
+   "start": "2026-05-19T10:13Z",
+   "end": "2026-06-01T07:46Z",
+   "minutes": 18573,
+   "approx": false
+  },
+  {
+   "code": "6hd1vzmly5pl",
+   "title": "Cloudlets Policy Updates Issues",
+   "impact": "minor",
+   "start": "2026-05-14T18:08Z",
+   "end": "2026-05-14T18:45Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "4psbcj72qknm",
+   "title": "Edge Delivery Issues in Amsterdam, Netherlands",
+   "impact": "minor",
+   "start": "2026-05-13T09:33Z",
+   "end": "2026-05-13T10:25Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "z1qzjzzbfsw3",
+   "title": "Edge Delivery Issues between India and Europe",
+   "impact": "minor",
+   "start": "2026-05-12T17:08Z",
+   "end": "2026-05-13T01:08Z",
+   "minutes": 480,
+   "approx": false
+  },
+  {
+   "code": "v8bj9csdpdz7",
+   "title": "Bot Manager Premier Issues",
+   "impact": "minor",
+   "start": "2026-05-11T16:03Z",
+   "end": "2026-05-12T19:18Z",
+   "minutes": 1635,
+   "approx": false
+  },
+  {
+   "code": "k61mr27115nx",
+   "title": "Certificate Provisioning System (CPS) issues",
+   "impact": "minor",
+   "start": "2026-05-06T11:21Z",
+   "end": "2026-05-06T12:01Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "0ky9v4q3cbrq",
+   "title": "Bot Manager Elevated False Positives Issues",
+   "impact": "minor",
+   "start": "2026-04-30T18:41Z",
+   "end": "2026-04-30T20:00Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "sh5f62qkqzg2",
+   "title": "Reporting Issues affecting URL Traffic and URL Responses reports",
+   "impact": "minor",
+   "start": "2026-04-29T05:19Z",
+   "end": "2026-05-04T12:24Z",
+   "minutes": 7625,
+   "approx": false
+  },
+  {
+   "code": "jnghvwhbjbkl",
+   "title": "Intermittent Edge Delivery Delays in Chennai, IN (MAA) Region",
+   "impact": "minor",
+   "start": "2026-04-28T16:42Z",
+   "end": "2026-05-04T03:05Z",
+   "minutes": 7823,
+   "approx": false
+  },
+  {
+   "code": "nxwt5pz35k0c",
+   "title": "Edge Delivery - HTTP Content Delivery in Europe",
+   "impact": "minor",
+   "start": "2026-04-28T15:40Z",
+   "end": "2026-04-28T23:37Z",
+   "minutes": 477,
+   "approx": false
+  },
+  {
+   "code": "4skhdzwjc7q1",
+   "title": "Delay in Traffic by Hostname reports",
+   "impact": "minor",
+   "start": "2026-04-28T02:50Z",
+   "end": "2026-04-28T17:02Z",
+   "minutes": 852,
+   "approx": false
+  },
+  {
+   "code": "rhvw5zw1s8sd",
+   "title": "Secure Internet Access Issues",
+   "impact": "minor",
+   "start": "2026-04-27T03:20Z",
+   "end": "2026-04-27T13:27Z",
+   "minutes": 607,
+   "approx": false
+  },
+  {
+   "code": "vtcc19l6gmyy",
+   "title": "TrafficPeak Issues",
+   "impact": "minor",
+   "start": "2026-04-24T20:07Z",
+   "end": "2026-04-24T23:52Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "cf0bf6x28nfv",
+   "title": "WSA reporting incomplete or missing data when filtering by TLS v3 Fingerprint",
+   "impact": "minor",
+   "start": "2026-04-23T14:11Z",
+   "end": "2026-04-28T17:39Z",
+   "minutes": 7408,
+   "approx": false
+  },
+  {
+   "code": "49nznp8hxrmd",
+   "title": "Edge Delivery Issues in Frankfurt(DE-FRA-2)",
+   "impact": "minor",
+   "start": "2026-04-20T12:25Z",
+   "end": "2026-04-21T01:07Z",
+   "minutes": 762,
+   "approx": false
+  },
+  {
+   "code": "4tfmmclxn9z2",
+   "title": "NetStorage Issues",
+   "impact": "minor",
+   "start": "2026-04-16T03:17Z",
+   "end": "2026-04-16T06:44Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "3zy7w3nbp9w2",
+   "title": "Configuration Deployment Issues in Property Manager",
+   "impact": "minor",
+   "start": "2026-04-07T18:43Z",
+   "end": "2026-04-08T13:02Z",
+   "minutes": 1099,
+   "approx": false
+  },
+  {
+   "code": "cgpx10b4j872",
+   "title": "Data Services- Reporting Issues",
+   "impact": "minor",
+   "start": "2026-04-07T12:11Z",
+   "end": "2026-04-14T19:47Z",
+   "minutes": 10536,
+   "approx": false
+  },
+  {
+   "code": "m77sr719k5rx",
+   "title": "Certificate Provisioning System Issues",
+   "impact": "minor",
+   "start": "2026-04-07T10:02Z",
+   "end": "2026-04-07T13:31Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "tw3kj709r9lb",
+   "title": "Edge Delivery Issues in Chicago, Illinois",
+   "impact": "minor",
+   "start": "2026-04-06T18:22Z",
+   "end": "2026-04-15T16:02Z",
+   "minutes": 12820,
+   "approx": false
+  },
+  {
+   "code": "l9z3t1q8qgzd",
+   "title": "Cloudlets and NetStorage upload Issues",
+   "impact": "minor",
+   "start": "2026-04-03T04:54Z",
+   "end": "2026-04-06T09:55Z",
+   "minutes": 4621,
+   "approx": false
+  },
+  {
+   "code": "y4mf15r4knxx",
+   "title": "Content Purge and Edge Delivery Issues for Customers Using Enforced mTLS settings",
+   "impact": "minor",
+   "start": "2026-03-31T07:03Z",
+   "end": "2026-04-02T14:13Z",
+   "minutes": 3310,
+   "approx": false
+  },
+  {
+   "code": "k7bwtffh4390",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2026-03-24T22:37Z",
+   "end": "2026-03-25T17:29Z",
+   "minutes": 1132,
+   "approx": false
+  },
+  {
+   "code": "68vg9pbbvp0l",
+   "title": "Edge Delivery Issues With OpenJDK",
+   "impact": "minor",
+   "start": "2026-03-19T16:38Z",
+   "end": "2026-03-23T17:59Z",
+   "minutes": 5841,
+   "approx": false
+  },
+  {
+   "code": "gfym3fbcnx82",
+   "title": "Enterprise Application Access (EAA) Issues",
+   "impact": "minor",
+   "start": "2026-03-17T09:57Z",
+   "end": "2026-03-17T12:19Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "w6klrr4mzzjw",
+   "title": "Connectivity Issues Impacting EAA, BMP, APR, and ETP/SIA",
+   "impact": "minor",
+   "start": "2026-03-13T18:39Z",
+   "end": "2026-03-13T19:57Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "4x26mr63rd46",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2026-03-13T03:36Z",
+   "end": "2026-03-13T06:30Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "q40950mz6km5",
+   "title": "Compute Connectivity Issues Impacting EAA, BMP, APR, and ETP/SIA",
+   "impact": "minor",
+   "start": "2026-03-09T19:28Z",
+   "end": "2026-03-09T22:36Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "2pg0fgnzv9q8",
+   "title": "Bot Manager Premier (BMP) Issues",
+   "impact": "minor",
+   "start": "2026-03-07T19:00Z",
+   "end": "2026-03-07T22:06Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "zbcy26169jr3",
+   "title": "Enterprise Application Access (EAA) Issues",
+   "impact": "minor",
+   "start": "2026-03-05T21:00Z",
+   "end": "2026-03-05T22:25Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "sxm08n1nzh5y",
+   "title": "Multiple Compute and Edge Delivery Services Experiencing Packet Loss in India Region",
+   "impact": "minor",
+   "start": "2026-02-27T21:32Z",
+   "end": "2026-03-03T17:32Z",
+   "minutes": 5520,
+   "approx": false
+  },
+  {
+   "code": "m5z1b82n5h0z",
+   "title": "Multiple Compute and Edge Delivery Services Experiencing Packet Loss in India Region",
+   "impact": "minor",
+   "start": "2026-02-27T13:28Z",
+   "end": "2026-02-27T19:48Z",
+   "minutes": 380,
+   "approx": false
+  },
+  {
+   "code": "kfww9m0t5h4x",
+   "title": "Content Purge API Issues",
+   "impact": "minor",
+   "start": "2026-02-19T20:22Z",
+   "end": "2026-02-19T21:50Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "23fbn79n9b8h",
+   "title": "Certificate Provisioning System (CPS) recurrence of issues in Akamai Control Center Portal",
+   "impact": "minor",
+   "start": "2026-02-11T21:09Z",
+   "end": "2026-03-20T19:17Z",
+   "minutes": 53168,
+   "approx": false
+  },
+  {
+   "code": "ypbgqwb2v333",
+   "title": "Issues accessing Akamai Control Center",
+   "impact": "major",
+   "start": "2026-02-10T22:24Z",
+   "end": "2026-02-11T00:13Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "81jmmv9sj4x7",
+   "title": "Certificate Provisioning System (CPS) issues in Akamai Control Center Portal",
+   "impact": "minor",
+   "start": "2026-02-10T00:23Z",
+   "end": "2026-02-10T17:41Z",
+   "minutes": 1038,
+   "approx": false
+  },
+  {
+   "code": "xnv4tw981fwn",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2026-01-26T03:46Z",
+   "end": "2026-01-28T09:10Z",
+   "minutes": 3204,
+   "approx": false
+  },
+  {
+   "code": "n59ckffffwr5",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2026-01-12T20:04Z",
+   "end": "2026-01-13T09:45Z",
+   "minutes": 821,
+   "approx": false
+  },
+  {
+   "code": "jtnwrtwv78sb",
+   "title": "Enterprise Security - SIA impact in India",
+   "impact": "minor",
+   "start": "2026-01-08T12:54Z",
+   "end": "2026-01-09T19:05Z",
+   "minutes": 1811,
+   "approx": false
+  },
+  {
+   "code": "zf9csx9w6k76",
+   "title": "TLS Provisioning issues",
+   "impact": "minor",
+   "start": "2025-12-22T08:40Z",
+   "end": "2025-12-24T04:59Z",
+   "minutes": 2659,
+   "approx": false
+  },
+  {
+   "code": "x5mj3f1pcjwm",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2025-12-05T15:17Z",
+   "end": "2025-12-05T23:05Z",
+   "minutes": 468,
+   "approx": false
+  },
+  {
+   "code": "rb78s45qtjmv",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2025-11-25T07:11Z",
+   "end": "2025-11-25T10:31Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "ffdykxtmn481",
+   "title": "Edge Delivery Issues- between Australia/New Zealand and Non-Oceanic regions",
+   "impact": "minor",
+   "start": "2025-11-24T17:47Z",
+   "end": "2025-12-02T18:32Z",
+   "minutes": 11565,
+   "approx": false
+  },
+  {
+   "code": "lpzvt9c1ls9n",
+   "title": "Edge Delivery Issues in Asia",
+   "impact": "minor",
+   "start": "2025-11-22T16:03Z",
+   "end": "2025-11-25T22:28Z",
+   "minutes": 4705,
+   "approx": false
+  },
+  {
+   "code": "ck3qfnyk3rk0",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2025-11-18T16:09Z",
+   "end": "2025-11-18T19:17Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "5bnd2dyjvhym",
+   "title": "Issue with WSA, Content Protector and Firewall for AI Dashboards",
+   "impact": "major",
+   "start": "2025-11-04T13:08Z",
+   "end": "2025-11-04T14:38Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "7msrwlpt769q",
+   "title": "Edge delivery issues in Africa",
+   "impact": "minor",
+   "start": "2025-11-04T09:52Z",
+   "end": "2025-11-04T15:18Z",
+   "minutes": 326,
+   "approx": false
+  },
+  {
+   "code": "vh5bby86t519",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2025-10-29T01:36Z",
+   "end": "2025-10-29T04:41Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "k0crrp4flhtz",
+   "title": "Web Security Analytics and Reporting Issues",
+   "impact": "minor",
+   "start": "2025-10-23T20:56Z",
+   "end": "2025-10-28T21:45Z",
+   "minutes": 7249,
+   "approx": false
+  },
+  {
+   "code": "h06rsnswr8hs",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2025-10-15T06:13Z",
+   "end": "2025-10-15T07:55Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "z0mrx67hqtss",
+   "title": "Performance degradation for various products in Washington (IAD3)",
+   "impact": "minor",
+   "start": "2025-10-14T18:23Z",
+   "end": "2025-10-15T17:52Z",
+   "minutes": 1409,
+   "approx": false
+  },
+  {
+   "code": "k7dlqsm4v8k1",
+   "title": "EAA Enterprise Center issues",
+   "impact": "minor",
+   "start": "2025-09-30T09:44Z",
+   "end": "2025-10-01T18:33Z",
+   "minutes": 1969,
+   "approx": false
+  },
+  {
+   "code": "4g8m4k9l3xwj",
+   "title": "Edge Delivery issues in India",
+   "impact": "minor",
+   "start": "2025-09-27T12:52Z",
+   "end": "2025-09-28T01:05Z",
+   "minutes": 733,
+   "approx": false
+  },
+  {
+   "code": "ckjkjxn1lfz9",
+   "title": "Connectivity Issues - US-MIA (Miami), IT-MIL (Milan) and BR-GRU (Sao Paulo)",
+   "impact": "minor",
+   "start": "2025-09-14T20:10Z",
+   "end": "2025-09-16T19:15Z",
+   "minutes": 2825,
+   "approx": false
+  },
+  {
+   "code": "77dpmjjs9hgt",
+   "title": "Edge Delivery issues in India",
+   "impact": "minor",
+   "start": "2025-09-06T01:32Z",
+   "end": "2025-09-24T07:04Z",
+   "minutes": 26252,
+   "approx": false
+  },
+  {
+   "code": "y421n2vj0p9g",
+   "title": "Edge Delivery issues in the Philippines",
+   "impact": "minor",
+   "start": "2025-09-01T10:55Z",
+   "end": "2025-09-18T10:07Z",
+   "minutes": 24432,
+   "approx": false
+  },
+  {
+   "code": "d68t8ym63h6s",
+   "title": "Edge Delivery Issues in Miami, US",
+   "impact": "minor",
+   "start": "2025-09-01T04:58Z",
+   "end": "2025-09-02T01:32Z",
+   "minutes": 1234,
+   "approx": false
+  },
+  {
+   "code": "trv439vh8t2d",
+   "title": "Certificate Provisioning System (CPS) Issues",
+   "impact": "minor",
+   "start": "2025-08-16T09:10Z",
+   "end": "2025-08-16T12:07Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "tyw24v7539c2",
+   "title": "Diagnostic Tools issue in Akamai Control Center",
+   "impact": "minor",
+   "start": "2025-08-12T11:28Z",
+   "end": "2025-08-18T15:46Z",
+   "minutes": 8898,
+   "approx": false
+  },
+  {
+   "code": "bfbrkcb380fx",
+   "title": "Configuration Deployment Issues in Property Manager",
+   "impact": "minor",
+   "start": "2025-07-30T19:23Z",
+   "end": "2025-07-30T20:49Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "ljfh9n6dh84d",
+   "title": "Edge Delivery issues in Japan",
+   "impact": "minor",
+   "start": "2025-07-30T08:12Z",
+   "end": "2025-07-30T11:01Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "t9mw27y9xsw6",
+   "title": "Edge Delivery Connectivity Issues in United States",
+   "impact": "minor",
+   "start": "2025-07-17T18:07Z",
+   "end": "2025-07-30T03:51Z",
+   "minutes": 17864,
+   "approx": false
+  },
+  {
+   "code": "wqq6y516cths",
+   "title": "Edge Delivery issues in India",
+   "impact": "minor",
+   "start": "2025-07-17T11:00Z",
+   "end": "2025-07-21T12:15Z",
+   "minutes": 5835,
+   "approx": false
+  },
+  {
+   "code": "27wz4t866yc9",
+   "title": "Certificate Provisioning System (CPS) UI visibility issues",
+   "impact": "minor",
+   "start": "2025-06-09T23:56Z",
+   "end": "2025-06-11T03:39Z",
+   "minutes": 1663,
+   "approx": false
+  },
+  {
+   "code": "7mvl3j2x7kv0",
+   "title": "Reporting Service -  Enterprise Application Access (EAA)",
+   "impact": "minor",
+   "start": "2025-05-16T07:59Z",
+   "end": "2025-05-16T12:45Z",
+   "minutes": 286,
+   "approx": false
+  },
+  {
+   "code": "277c85prtd7j",
+   "title": "Configuration Deployment Issues",
+   "impact": "minor",
+   "start": "2025-05-08T02:53Z",
+   "end": "2025-05-09T10:28Z",
+   "minutes": 1895,
+   "approx": false
+  },
+  {
+   "code": "8yqd0msq0mrg",
+   "title": "Certificate Provisioning System (CPS) UI Issue",
+   "impact": "minor",
+   "start": "2025-05-07T00:28Z",
+   "end": "2025-05-07T17:43Z",
+   "minutes": 1035,
+   "approx": false
+  },
+  {
+   "code": "4g12hwkv57l5",
+   "title": "Customers may experience 500 errors when uploading large files to NetStorage",
+   "impact": "minor",
+   "start": "2025-04-30T14:11Z",
+   "end": "2025-05-02T17:39Z",
+   "minutes": 3088,
+   "approx": false
+  },
+  {
+   "code": "n1w3hxd1l50m",
+   "title": "Telephony Issues",
+   "impact": "minor",
+   "start": "2025-04-26T04:34Z",
+   "end": "2025-04-26T09:22Z",
+   "minutes": 288,
+   "approx": false
+  },
+  {
+   "code": "dpytc4sytzzb",
+   "title": "Web Security Analytics issues",
+   "impact": "minor",
+   "start": "2025-04-24T14:48Z",
+   "end": "2025-04-24T16:38Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "qmz896kgrcxf",
+   "title": "Connectivity issue across Multiple Akamai Data Centers",
+   "impact": "minor",
+   "start": "2025-04-16T21:48Z",
+   "end": "2025-04-17T14:46Z",
+   "minutes": 1018,
+   "approx": false
+  },
+  {
+   "code": "9p9fv9fhpc44",
+   "title": "Cloudlets Issue in Staging",
+   "impact": "minor",
+   "start": "2025-04-07T09:52Z",
+   "end": "2025-04-07T18:35Z",
+   "minutes": 523,
+   "approx": false
+  },
+  {
+   "code": "3k683f6mdgs4",
+   "title": "Web Security Analytics degradation in reports",
+   "impact": "minor",
+   "start": "2025-04-02T16:38Z",
+   "end": "2025-04-02T22:07Z",
+   "minutes": 329,
+   "approx": false
+  },
+  {
+   "code": "z7v7bg1d985c",
+   "title": "Secure Internet Access Enterprise (SIA) Issues",
+   "impact": "minor",
+   "start": "2025-03-31T20:10Z",
+   "end": "2025-04-01T04:02Z",
+   "minutes": 472,
+   "approx": false
+  },
+  {
+   "code": "hh5jq8s45pyz",
+   "title": "NetStorage Degradation in London",
+   "impact": "minor",
+   "start": "2025-03-24T17:07Z",
+   "end": "2025-03-24T19:50Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "dgcmg02fgbdb",
+   "title": "Enterprise Application Access (EAA) Management Console Issues",
+   "impact": "minor",
+   "start": "2025-03-21T06:07Z",
+   "end": "2025-03-21T10:06Z",
+   "minutes": 239,
+   "approx": false
+  },
+  {
+   "code": "qrwky513j3j2",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2025-03-19T03:51Z",
+   "end": "2025-03-19T14:49Z",
+   "minutes": 658,
+   "approx": false
+  },
+  {
+   "code": "k6nqgn1jgh8g",
+   "title": "Compute Connectivity Issues Impacting EAA and ETP/SIA",
+   "impact": "major",
+   "start": "2025-03-17T18:38Z",
+   "end": "2025-03-18T16:13Z",
+   "minutes": 1295,
+   "approx": false
+  },
+  {
+   "code": "cnpx6mzpq30d",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2025-02-27T17:07Z",
+   "end": "2025-03-06T20:17Z",
+   "minutes": 10270,
+   "approx": false
+  },
+  {
+   "code": "ttrqtgsqkshv",
+   "title": "Case Ticketing Issues",
+   "impact": "minor",
+   "start": "2025-02-17T18:29Z",
+   "end": "2025-02-17T22:06Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "q2svk0p3j799",
+   "title": "Automated Call Distribution issues Akamai main support phone number",
+   "impact": "minor",
+   "start": "2025-02-02T22:53Z",
+   "end": "2025-02-03T00:36Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "lz74lf41jzj2",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2025-01-29T05:38Z",
+   "end": "2025-01-30T21:38Z",
+   "minutes": 2400,
+   "approx": false
+  },
+  {
+   "code": "6gpztfw8w1r2",
+   "title": "Edge Delivery issues in the USA (East Coast)",
+   "impact": "minor",
+   "start": "2025-01-24T13:01Z",
+   "end": "2025-01-27T06:01Z",
+   "minutes": 3900,
+   "approx": false
+  },
+  {
+   "code": "w24h5tnhf78q",
+   "title": "Edge Delivery issues related to Edge IP Binding",
+   "impact": "minor",
+   "start": "2025-01-16T16:33Z",
+   "end": "2025-01-31T17:31Z",
+   "minutes": 21658,
+   "approx": false
+  },
+  {
+   "code": "qy75dtdgpf00",
+   "title": "mPulse Dashboard and Alerting Degradation",
+   "impact": "minor",
+   "start": "2025-01-02T20:01Z",
+   "end": "2025-01-02T20:45Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "b6w6kx74n2vm",
+   "title": "Edge Delivery issues in India",
+   "impact": "minor",
+   "start": "2024-12-27T15:15Z",
+   "end": "2024-12-31T05:39Z",
+   "minutes": 5184,
+   "approx": false
+  },
+  {
+   "code": "72jv4c43r45m",
+   "title": "Edge DNS issue",
+   "impact": "minor",
+   "start": "2024-12-24T13:30Z",
+   "end": "2024-12-24T15:51Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "q996jdb52nnd",
+   "title": "Certificate Provisioning System issue",
+   "impact": "minor",
+   "start": "2024-12-13T00:34Z",
+   "end": "2024-12-13T02:53Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "b8wkm9g10yvm",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-12-09T03:15Z",
+   "end": "2024-12-13T10:27Z",
+   "minutes": 6192,
+   "approx": false
+  },
+  {
+   "code": "mtzcy8y68sqh",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2024-12-04T15:25Z",
+   "end": "2024-12-04T19:05Z",
+   "minutes": 220,
+   "approx": false
+  },
+  {
+   "code": "swv0b4129341",
+   "title": "Event Center reporting issues",
+   "impact": "minor",
+   "start": "2024-11-29T18:04Z",
+   "end": "2024-11-29T21:05Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "zhsflbtgtk7r",
+   "title": "Cloudlets ALB Activation Issues",
+   "impact": "minor",
+   "start": "2024-11-14T07:48Z",
+   "end": "2024-11-14T16:24Z",
+   "minutes": 516,
+   "approx": false
+  },
+  {
+   "code": "c5qrcgc3xw3m",
+   "title": "Telephony Issues in South Korea",
+   "impact": "minor",
+   "start": "2024-11-04T05:58Z",
+   "end": "2024-11-04T09:41Z",
+   "minutes": 223,
+   "approx": false
+  },
+  {
+   "code": "4rj6htzh026f",
+   "title": "Reporting issues",
+   "impact": "minor",
+   "start": "2024-11-01T13:49Z",
+   "end": "2024-11-01T19:12Z",
+   "minutes": 323,
+   "approx": false
+  },
+  {
+   "code": "cjtl3mvgz2gq",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-11-01T06:50Z",
+   "end": "2024-11-01T09:13Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "nfgpzvtgv26w",
+   "title": "Hostname Report Delays",
+   "impact": "minor",
+   "start": "2024-10-28T15:27Z",
+   "end": "2024-11-08T18:28Z",
+   "minutes": 16021,
+   "approx": false
+  },
+  {
+   "code": "1v4dldlxqy9f",
+   "title": "Edge Delivery issues in Europe and the USA",
+   "impact": "minor",
+   "start": "2024-10-21T12:09Z",
+   "end": "2024-12-17T15:32Z",
+   "minutes": 82283,
+   "approx": false
+  },
+  {
+   "code": "h53x1dqnvl8g",
+   "title": "Issues with Chat Support Channel via Akamai Control Center",
+   "impact": "minor",
+   "start": "2024-10-15T15:48Z",
+   "end": "2024-10-15T21:46Z",
+   "minutes": 358,
+   "approx": false
+  },
+  {
+   "code": "wlbl0qtzhtq5",
+   "title": "Case ticketing issues",
+   "impact": "minor",
+   "start": "2024-10-12T09:27Z",
+   "end": "2024-10-12T17:03Z",
+   "minutes": 456,
+   "approx": false
+  },
+  {
+   "code": "1b9vw4f2cl24",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-10-10T14:08Z",
+   "end": "2024-10-10T15:41Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "169m90v2dp8b",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2024-10-04T01:28Z",
+   "end": "2024-10-04T09:05Z",
+   "minutes": 457,
+   "approx": false
+  },
+  {
+   "code": "70g074wqzg44",
+   "title": "Edge Delivery issues in India",
+   "impact": "minor",
+   "start": "2024-09-24T00:02Z",
+   "end": "2024-09-24T20:51Z",
+   "minutes": 1249,
+   "approx": false
+  },
+  {
+   "code": "sdr6n090597k",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-09-20T01:22Z",
+   "end": "2024-09-20T08:54Z",
+   "minutes": 452,
+   "approx": false
+  },
+  {
+   "code": "zj94sv79w44n",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2024-09-15T09:45Z",
+   "end": "2024-09-15T16:53Z",
+   "minutes": 428,
+   "approx": false
+  },
+  {
+   "code": "ngvqwdlxypkw",
+   "title": "Edge Delivery Issues in Newark NJ Datacenter",
+   "impact": "minor",
+   "start": "2024-09-06T21:54Z",
+   "end": "2024-09-17T23:15Z",
+   "minutes": 15921,
+   "approx": false
+  },
+  {
+   "code": "ffh3x59gzhh6",
+   "title": "Secure Internet Access Issues",
+   "impact": "minor",
+   "start": "2024-09-06T03:56Z",
+   "end": "2024-09-21T01:26Z",
+   "minutes": 21450,
+   "approx": false
+  },
+  {
+   "code": "ys2kcb0650cq",
+   "title": "Edge Delivery issues",
+   "impact": "minor",
+   "start": "2024-08-27T12:11Z",
+   "end": "2024-08-28T01:13Z",
+   "minutes": 782,
+   "approx": false
+  },
+  {
+   "code": "4h2x6c78cx43",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-08-25T10:52Z",
+   "end": "2024-08-26T20:52Z",
+   "minutes": 2040,
+   "approx": false
+  },
+  {
+   "code": "qpfv49qf9pd4",
+   "title": "Traffic, API Usage and URL report issues",
+   "impact": "minor",
+   "start": "2024-08-23T11:02Z",
+   "end": "2024-08-26T01:13Z",
+   "minutes": 3731,
+   "approx": false
+  },
+  {
+   "code": "jrtsbs33c4cj",
+   "title": "Telephony Issues",
+   "impact": "minor",
+   "start": "2024-08-22T17:12Z",
+   "end": "2024-08-22T17:41Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "68y0m6t76btl",
+   "title": "Web Application Firewall Issues",
+   "impact": "minor",
+   "start": "2024-08-15T03:52Z",
+   "end": "2024-08-15T06:11Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "1wpc8pkkcd72",
+   "title": "Reporting issues",
+   "impact": "minor",
+   "start": "2024-08-07T12:50Z",
+   "end": "2024-08-23T14:41Z",
+   "minutes": 23151,
+   "approx": false
+  },
+  {
+   "code": "pn5xq2rrfjgd",
+   "title": "Enterprise Application Access (EAA) issue",
+   "impact": "minor",
+   "start": "2024-07-31T12:54Z",
+   "end": "2024-07-31T14:03Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "gdz04jcqzbk3",
+   "title": "mPulse dashboard issues",
+   "impact": "minor",
+   "start": "2024-07-30T11:37Z",
+   "end": "2024-07-30T16:20Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "37mzhf0lxpg7",
+   "title": "Account Protector issue",
+   "impact": "minor",
+   "start": "2024-07-26T23:53Z",
+   "end": "2024-07-27T03:59Z",
+   "minutes": 246,
+   "approx": false
+  },
+  {
+   "code": "8zsj6dz4qjbr",
+   "title": "Telephony Issues",
+   "impact": "minor",
+   "start": "2024-07-18T06:23Z",
+   "end": "2024-07-18T12:46Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "77cjzmqg4g30",
+   "title": "Edge Delivery Issues in Dallas Fort Worth (DFW) Region",
+   "impact": "minor",
+   "start": "2024-07-10T20:49Z",
+   "end": "2024-07-16T19:17Z",
+   "minutes": 8548,
+   "approx": false
+  },
+  {
+   "code": "5lzs45sgl56n",
+   "title": "DataStream 2.0 log delivery Delays",
+   "impact": "minor",
+   "start": "2024-07-10T20:26Z",
+   "end": "2024-07-31T15:44Z",
+   "minutes": 29958,
+   "approx": false
+  },
+  {
+   "code": "g7bvvwd8b66q",
+   "title": "Edge Delivery Issues in Houston",
+   "impact": "minor",
+   "start": "2024-07-09T15:49Z",
+   "end": "2024-07-23T20:01Z",
+   "minutes": 20412,
+   "approx": false
+  },
+  {
+   "code": "d1zjj6z19p8q",
+   "title": "Cloudlets Issues",
+   "impact": "minor",
+   "start": "2024-07-09T03:31Z",
+   "end": "2024-07-09T04:58Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "b5y0q1v36192",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-06-24T20:09Z",
+   "end": "2024-06-25T08:04Z",
+   "minutes": 715,
+   "approx": false
+  },
+  {
+   "code": "tmftmtfpls6h",
+   "title": "Edge Delivery issues between Asia and North America",
+   "impact": "minor",
+   "start": "2024-06-19T11:22Z",
+   "end": "2024-06-19T12:53Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "hnn3hx21p7yf",
+   "title": "Request Anomaly Configuration Issues",
+   "impact": "minor",
+   "start": "2024-06-14T11:30Z",
+   "end": "2024-06-14T12:17Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "mtq05mz6pmdn",
+   "title": "SIA errors in Washington and Los Angeles.",
+   "impact": "minor",
+   "start": "2024-06-09T17:17Z",
+   "end": "2024-06-20T18:54Z",
+   "minutes": 15937,
+   "approx": false
+  },
+  {
+   "code": "344wfdng606t",
+   "title": "Edge Delivery issues",
+   "impact": "minor",
+   "start": "2024-05-30T11:13Z",
+   "end": "2024-05-30T19:35Z",
+   "minutes": 502,
+   "approx": false
+  },
+  {
+   "code": "mkj9008b8c4b",
+   "title": "Cloudlets and Edge Delivery Issues in India",
+   "impact": "minor",
+   "start": "2024-05-28T12:44Z",
+   "end": "2024-05-31T08:40Z",
+   "minutes": 4076,
+   "approx": false
+  },
+  {
+   "code": "pl2rrw5bnn97",
+   "title": "Edge Delivery Issues in India",
+   "impact": "minor",
+   "start": "2024-05-18T17:57Z",
+   "end": "2024-05-19T13:55Z",
+   "minutes": 1198,
+   "approx": false
+  },
+  {
+   "code": "3lsj901hzwwk",
+   "title": "Potential Edge HTTPS Delivery Issues in a Limited Set of North/South American and European Regions",
+   "impact": "minor",
+   "start": "2024-05-13T18:32Z",
+   "end": "2024-05-14T02:15Z",
+   "minutes": 463,
+   "approx": false
+  },
+  {
+   "code": "7p0y3nqthns9",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-05-13T06:22Z",
+   "end": "2024-05-13T09:36Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "jv089z0xmkxq",
+   "title": "Configuration Propagation Issues",
+   "impact": "minor",
+   "start": "2024-05-09T04:40Z",
+   "end": "2024-05-09T06:15Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "455qvh23n3qn",
+   "title": "Account Protector Issues",
+   "impact": "minor",
+   "start": "2024-05-01T14:02Z",
+   "end": "2024-05-01T14:09Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "gyzws0nj7xxs",
+   "title": "Media Services Live 4 Historical Reporting issues",
+   "impact": "minor",
+   "start": "2024-04-26T02:42Z",
+   "end": "2024-05-04T02:34Z",
+   "minutes": 11512,
+   "approx": false
+  },
+  {
+   "code": "5t4xwcl5xwnv",
+   "title": "Cloudlets and Edge Delivery Issues in India",
+   "impact": "minor",
+   "start": "2024-04-23T16:41Z",
+   "end": "2024-04-24T18:08Z",
+   "minutes": 1527,
+   "approx": false
+  },
+  {
+   "code": "4j489ftzkh7p",
+   "title": "Edge Delivery Issues in India",
+   "impact": "minor",
+   "start": "2024-04-11T08:26Z",
+   "end": "2024-04-11T19:01Z",
+   "minutes": 635,
+   "approx": false
+  },
+  {
+   "code": "8k3smtfy9f4d",
+   "title": "Secure Internet Access Issues",
+   "impact": "minor",
+   "start": "2024-03-28T02:50Z",
+   "end": "2024-03-28T06:20Z",
+   "minutes": 210,
+   "approx": false
+  },
+  {
+   "code": "tqr39fpwzwq2",
+   "title": "Certificate Provisioning Service Issues",
+   "impact": "minor",
+   "start": "2024-03-21T15:31Z",
+   "end": "2024-03-28T18:58Z",
+   "minutes": 10287,
+   "approx": false
+  },
+  {
+   "code": "b84ggqctw41w",
+   "title": "Configuration Deployment delays",
+   "impact": "minor",
+   "start": "2024-03-21T10:06Z",
+   "end": "2024-03-21T16:26Z",
+   "minutes": 380,
+   "approx": false
+  },
+  {
+   "code": "rvpln5mfmr3h",
+   "title": "Akamai Control Center Availability",
+   "impact": "minor",
+   "start": "2024-03-20T23:20Z",
+   "end": "2024-03-21T02:21Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "2qvkltxzj3pv",
+   "title": "Edge Delivery Performance Degradation in US",
+   "impact": "minor",
+   "start": "2024-03-20T20:12Z",
+   "end": "2024-03-21T16:39Z",
+   "minutes": 1227,
+   "approx": false
+  },
+  {
+   "code": "6rbm2qtdglmf",
+   "title": "Edge Delivery Issues for HTTP/3 requests",
+   "impact": "minor",
+   "start": "2024-03-07T15:04Z",
+   "end": "2024-04-04T18:18Z",
+   "minutes": 40514,
+   "approx": false
+  },
+  {
+   "code": "qtndmt7mx5w8",
+   "title": "Bot Management Issues",
+   "impact": "minor",
+   "start": "2024-03-02T08:56Z",
+   "end": "2024-03-02T17:04Z",
+   "minutes": 488,
+   "approx": false
+  },
+  {
+   "code": "cl4127hp90b1",
+   "title": "NetStorage Issues",
+   "impact": "minor",
+   "start": "2024-02-28T09:34Z",
+   "end": "2024-02-29T16:28Z",
+   "minutes": 1854,
+   "approx": false
+  },
+  {
+   "code": "63h8c6nk66by",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2024-02-26T18:36Z",
+   "end": "2024-02-26T19:24Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "m1fd15hyk3xr",
+   "title": "Network Lists Issues",
+   "impact": "minor",
+   "start": "2024-02-22T06:48Z",
+   "end": "2024-02-22T22:53Z",
+   "minutes": 965,
+   "approx": false
+  },
+  {
+   "code": "mbj7wvkh6lxv",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2024-02-13T13:11Z",
+   "end": "2024-02-13T19:07Z",
+   "minutes": 356,
+   "approx": false
+  },
+  {
+   "code": "5gcshkfw8zv2",
+   "title": "Telephony Issues in India",
+   "impact": "minor",
+   "start": "2024-02-05T12:42Z",
+   "end": "2024-02-05T18:26Z",
+   "minutes": 344,
+   "approx": false
+  },
+  {
+   "code": "qw95rl0758bk",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2024-02-01T09:04Z",
+   "end": "2024-02-01T12:22Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "9x47khyzd4wb",
+   "title": "Akamai Control Center login issues",
+   "impact": "minor",
+   "start": "2024-01-31T12:56Z",
+   "end": "2024-01-31T16:07Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "sg0dbjqs7884",
+   "title": "EdgeKV Increased 401 Errors",
+   "impact": "minor",
+   "start": "2024-01-30T19:11Z",
+   "end": "2024-01-31T14:32Z",
+   "minutes": 1161,
+   "approx": false
+  },
+  {
+   "code": "5zds08ct15f7",
+   "title": "Issues with Enterprise Threat Protector (ETP)/Secure Internet Access (SIA)",
+   "impact": "minor",
+   "start": "2024-01-25T18:04Z",
+   "end": "2024-01-26T00:05Z",
+   "minutes": 361,
+   "approx": false
+  },
+  {
+   "code": "zlwyf62sfmln",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2024-01-21T04:41Z",
+   "end": "2024-01-21T16:47Z",
+   "minutes": 726,
+   "approx": false
+  },
+  {
+   "code": "m7nm235wtqgr",
+   "title": "Network issues in Chicago",
+   "impact": "minor",
+   "start": "2024-01-15T01:21Z",
+   "end": "2024-01-16T19:59Z",
+   "minutes": 2558,
+   "approx": false
+  },
+  {
+   "code": "knmzxvtnw0hj",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2023-12-26T14:16Z",
+   "end": "2023-12-26T15:35Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "yhkff36zl39s",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2023-12-15T17:36Z",
+   "end": "2023-12-15T19:45Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "h52sztlwjh6z",
+   "title": "Akamai Control Center issues",
+   "impact": "minor",
+   "start": "2023-12-14T15:02Z",
+   "end": "2023-12-14T15:54Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "7m6l5dwl1vf1",
+   "title": "NetStorage Issues",
+   "impact": "minor",
+   "start": "2023-12-08T17:38Z",
+   "end": "2023-12-08T18:11Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "9yc1r529xgx7",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2023-12-01T15:22Z",
+   "end": "2023-12-01T18:42Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "srcjbjd9vs20",
+   "title": "OPEN API Issues",
+   "impact": "minor",
+   "start": "2023-11-13T19:12Z",
+   "end": "2023-11-16T01:04Z",
+   "minutes": 3232,
+   "approx": false
+  },
+  {
+   "code": "8xx53gpnp08y",
+   "title": "Telephony Services Issues",
+   "impact": "minor",
+   "start": "2023-11-11T13:52Z",
+   "end": "2023-11-13T21:58Z",
+   "minutes": 3366,
+   "approx": false
+  },
+  {
+   "code": "nl83sxx9rwtd",
+   "title": "NetStorage performance issues",
+   "impact": "minor",
+   "start": "2023-11-09T18:01Z",
+   "end": "2023-11-09T20:43Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "73n57q1bl2wq",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2023-10-28T11:11Z",
+   "end": "2023-12-14T21:41Z",
+   "minutes": 68310,
+   "approx": false
+  },
+  {
+   "code": "f4wvp42spfkt",
+   "title": "Log Delivery Service delays",
+   "impact": "minor",
+   "start": "2023-10-20T15:37Z",
+   "end": "2023-10-23T01:45Z",
+   "minutes": 3488,
+   "approx": false
+  },
+  {
+   "code": "1dcw418757gz",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2023-09-13T14:55Z",
+   "end": "2023-09-19T01:01Z",
+   "minutes": 7806,
+   "approx": false
+  },
+  {
+   "code": "7np8b3sgyvx9",
+   "title": "Telephony Availability",
+   "impact": "minor",
+   "start": "2023-09-10T03:07Z",
+   "end": "2023-09-12T20:12Z",
+   "minutes": 3905,
+   "approx": false
+  },
+  {
+   "code": "s10tftdl5mr5",
+   "title": "Web Security Analytics (WSA) issues",
+   "impact": "minor",
+   "start": "2023-09-07T13:37Z",
+   "end": "2023-09-08T03:48Z",
+   "minutes": 851,
+   "approx": false
+  },
+  {
+   "code": "zh465yprq2s8",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2023-08-28T05:10Z",
+   "end": "2023-08-31T00:33Z",
+   "minutes": 4043,
+   "approx": false
+  },
+  {
+   "code": "kwr9j5kvqr1z",
+   "title": "Edge Delivery Issues in Kathmandu, Nepal",
+   "impact": "minor",
+   "start": "2023-08-24T16:26Z",
+   "end": "2023-08-25T12:24Z",
+   "minutes": 1198,
+   "approx": false
+  },
+  {
+   "code": "7g2hqjby97c6",
+   "title": "Edge Delivery Issues in Los Angeles, USA",
+   "impact": "minor",
+   "start": "2023-08-22T03:02Z",
+   "end": "2023-08-22T05:34Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "n6sk0s15dmww",
+   "title": "Edge Delivery Issues in Indonesia",
+   "impact": "minor",
+   "start": "2023-08-18T04:19Z",
+   "end": "2023-08-18T10:40Z",
+   "minutes": 381,
+   "approx": false
+  },
+  {
+   "code": "jfjr19vjlb3l",
+   "title": "Edge Delivery issues in North America",
+   "impact": "minor",
+   "start": "2023-08-17T18:20Z",
+   "end": "2023-08-21T16:15Z",
+   "minutes": 5635,
+   "approx": false
+  },
+  {
+   "code": "6888mb5tw4cg",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2023-08-15T07:10Z",
+   "end": "2023-08-16T03:35Z",
+   "minutes": 1225,
+   "approx": false
+  },
+  {
+   "code": "t8qtlmsjwf5p",
+   "title": "Performance degradation with a third-party service provider in Africa",
+   "impact": "minor",
+   "start": "2023-08-10T15:01Z",
+   "end": "2023-10-05T14:00Z",
+   "minutes": 80579,
+   "approx": false
+  },
+  {
+   "code": "crpx3h101zh1",
+   "title": "Edge Delivery issues",
+   "impact": "minor",
+   "start": "2023-08-08T11:01Z",
+   "end": "2023-08-08T13:27Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "ny203g5mt78s",
+   "title": "Potential latency issues for traffic through single scrubbing center in Frankfurt, Germany",
+   "impact": "minor",
+   "start": "2023-07-25T11:06Z",
+   "end": "2023-07-25T12:31Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "bbplgl150c0y",
+   "title": "Edge Delivery Delays",
+   "impact": "minor",
+   "start": "2023-07-11T05:46Z",
+   "end": "2023-07-11T16:02Z",
+   "minutes": 616,
+   "approx": false
+  },
+  {
+   "code": "fcqbxm5d2fjx",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2023-07-07T07:19Z",
+   "end": "2023-07-13T14:21Z",
+   "minutes": 9062,
+   "approx": false
+  },
+  {
+   "code": "2z01hr1yzmww",
+   "title": "Akamai Control Center issues related to Enterprise Application Access",
+   "impact": "minor",
+   "start": "2023-07-03T17:50Z",
+   "end": "2023-07-05T13:23Z",
+   "minutes": 2613,
+   "approx": false
+  },
+  {
+   "code": "x3yfrw6q80wz",
+   "title": "Edge Delivery issues in North America",
+   "impact": "minor",
+   "start": "2023-07-02T15:20Z",
+   "end": "2023-07-02T16:48Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "v5fh3gm54kx1",
+   "title": "Edge Delivery Issues in France",
+   "impact": "minor",
+   "start": "2023-06-29T22:20Z",
+   "end": "2023-07-03T10:44Z",
+   "minutes": 5064,
+   "approx": false
+  },
+  {
+   "code": "ks95gw834wg6",
+   "title": "Telephony Availability Issues in US and LATAM",
+   "impact": "minor",
+   "start": "2023-06-27T19:21Z",
+   "end": "2023-06-28T01:06Z",
+   "minutes": 345,
+   "approx": false
+  },
+  {
+   "code": "5t7p9h418fty",
+   "title": "Edge Delivery Issues in Brazil",
+   "impact": "minor",
+   "start": "2023-06-19T03:34Z",
+   "end": "2023-06-20T07:46Z",
+   "minutes": 1692,
+   "approx": false
+  },
+  {
+   "code": "t25bm6vpvvls",
+   "title": "Edge Delivery issues in North America",
+   "impact": "minor",
+   "start": "2023-06-09T03:53Z",
+   "end": "2023-06-22T18:55Z",
+   "minutes": 19622,
+   "approx": false
+  },
+  {
+   "code": "n4d0ztcpptmp",
+   "title": "Cloudlets, Property Manager, Purge and Fast Purge issues",
+   "impact": "minor",
+   "start": "2023-06-02T04:27Z",
+   "end": "2023-06-02T07:40Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "xnz4lvsjx4xb",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2023-05-31T06:51Z",
+   "end": "2023-05-31T09:30Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "1fgq84j0qgmv",
+   "title": "Enterprise Security applications availability on Akamai Control Center",
+   "impact": "minor",
+   "start": "2023-05-31T04:46Z",
+   "end": "2023-05-31T07:27Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "bpf8tr5gl7f0",
+   "title": "Configuration Deployment issues",
+   "impact": "minor",
+   "start": "2023-05-26T14:01Z",
+   "end": "2023-05-26T18:52Z",
+   "minutes": 291,
+   "approx": false
+  },
+  {
+   "code": "l4xkw5f4cgwr",
+   "title": "Billing and Traffic reports availability",
+   "impact": "minor",
+   "start": "2023-05-25T07:42Z",
+   "end": "2023-05-25T13:13Z",
+   "minutes": 331,
+   "approx": false
+  },
+  {
+   "code": "qqly8t5vx27p",
+   "title": "Telephony availability in North America",
+   "impact": "minor",
+   "start": "2023-05-19T13:09Z",
+   "end": "2023-05-26T14:00Z",
+   "minutes": 10131,
+   "approx": false
+  },
+  {
+   "code": "1l3jlbtntcqn",
+   "title": "Certificate Provisioning Service (CPS) issues",
+   "impact": "minor",
+   "start": "2023-05-18T03:21Z",
+   "end": "2023-05-22T16:48Z",
+   "minutes": 6567,
+   "approx": false
+  },
+  {
+   "code": "bf13wbw04259",
+   "title": "Certificate Provisioning Service (CPS) issues",
+   "impact": "minor",
+   "start": "2023-05-18T01:22Z",
+   "end": "2023-05-18T02:08Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "kj931bvfz5w4",
+   "title": "\"Traffic by Hostname\" report issues",
+   "impact": "minor",
+   "start": "2023-05-16T12:48Z",
+   "end": "2023-05-16T15:21Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "31x2c8rq13rw",
+   "title": "Phone issues in Japan",
+   "impact": "minor",
+   "start": "2023-05-15T20:02Z",
+   "end": "2023-05-16T03:59Z",
+   "minutes": 477,
+   "approx": false
+  },
+  {
+   "code": "n31ppm5myv88",
+   "title": "Edge DNS change propagation delays",
+   "impact": "minor",
+   "start": "2023-05-11T14:26Z",
+   "end": "2023-05-11T15:16Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "83lr9n7z8118",
+   "title": "Edge Delivery Issues in South America",
+   "impact": "minor",
+   "start": "2023-05-10T15:14Z",
+   "end": "2023-05-10T15:41Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "g5rjyzw7rn71",
+   "title": "Edge Delivery and Configuration Deployment issues",
+   "impact": "minor",
+   "start": "2023-05-04T09:35Z",
+   "end": "2023-05-22T21:22Z",
+   "minutes": 26627,
+   "approx": false
+  },
+  {
+   "code": "805l027t66xw",
+   "title": "Configuration Deployment issues",
+   "impact": "minor",
+   "start": "2023-04-19T10:03Z",
+   "end": "2023-04-28T14:38Z",
+   "minutes": 13235,
+   "approx": false
+  },
+  {
+   "code": "y6gm73dm45tz",
+   "title": "DataStream issues",
+   "impact": "minor",
+   "start": "2023-04-05T12:26Z",
+   "end": "2023-04-14T16:34Z",
+   "minutes": 13208,
+   "approx": false
+  },
+  {
+   "code": "nr9q80725lxl",
+   "title": "Edge Delivery issues with some Singapore Data Centers",
+   "impact": "minor",
+   "start": "2023-03-31T05:09Z",
+   "end": "2023-03-31T14:24Z",
+   "minutes": 555,
+   "approx": false
+  },
+  {
+   "code": "lydqrbqh43w9",
+   "title": "Case Ticketing availability",
+   "impact": "minor",
+   "start": "2023-03-31T04:20Z",
+   "end": "2023-03-31T05:10Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "4zpdzy2h5r64",
+   "title": "Log Delivery Service issues",
+   "impact": "minor",
+   "start": "2023-03-28T18:15Z",
+   "end": "2023-03-28T20:47Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "z3zmr3y3ggv5",
+   "title": "Portal Applications Availability",
+   "impact": "minor",
+   "start": "2023-03-28T04:04Z",
+   "end": "2023-03-28T07:04Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "9n71nx22xdx3",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2023-03-07T21:10Z",
+   "end": "2023-03-09T00:51Z",
+   "minutes": 1661,
+   "approx": false
+  },
+  {
+   "code": "3v00pvwh3xv0",
+   "title": "Log Delivery and Reporting Data Delays",
+   "impact": "minor",
+   "start": "2023-03-06T22:49Z",
+   "end": "2023-03-07T17:50Z",
+   "minutes": 1141,
+   "approx": false
+  },
+  {
+   "code": "tbxknv1541hh",
+   "title": "Cloudlets, Property Manager, Purge and Fast Purge issues",
+   "impact": "minor",
+   "start": "2023-03-01T18:28Z",
+   "end": "2023-03-02T20:49Z",
+   "minutes": 1581,
+   "approx": false
+  },
+  {
+   "code": "d56s7fqbcf9l",
+   "title": "Telephony availability in Krakow and Munich",
+   "impact": "minor",
+   "start": "2023-02-23T14:05Z",
+   "end": "2023-03-04T01:29Z",
+   "minutes": 12204,
+   "approx": false
+  },
+  {
+   "code": "hhwxhmjvk7gt",
+   "title": "Web Security Analytics availability",
+   "impact": "minor",
+   "start": "2023-02-23T02:38Z",
+   "end": "2023-02-23T05:24Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "ncd5jhpmqw0m",
+   "title": "Enterprise Threat Protector Real-Time Data Issues",
+   "impact": "minor",
+   "start": "2023-02-21T17:53Z",
+   "end": "2023-02-22T03:17Z",
+   "minutes": 564,
+   "approx": false
+  },
+  {
+   "code": "bvfl9f7sgfz2",
+   "title": "Enhanced Content Control Utility (ECCU) Purge issues",
+   "impact": "minor",
+   "start": "2023-02-02T23:56Z",
+   "end": "2023-02-03T22:04Z",
+   "minutes": 1328,
+   "approx": false
+  },
+  {
+   "code": "9gy76b1m08hf",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2023-02-02T15:02Z",
+   "end": "2023-02-02T15:45Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "0pfl8ptm8298",
+   "title": "Edge Delivery issues",
+   "impact": "minor",
+   "start": "2023-01-25T10:19Z",
+   "end": "2023-01-25T12:07Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "jm06v58m3hg9",
+   "title": "Telephony availability in India",
+   "impact": "minor",
+   "start": "2023-01-21T10:19Z",
+   "end": "2023-01-21T21:08Z",
+   "minutes": 649,
+   "approx": false
+  },
+  {
+   "code": "69lnjzq0tkb2",
+   "title": "Web Security Analytics availability",
+   "impact": "minor",
+   "start": "2023-01-18T05:44Z",
+   "end": "2023-01-18T08:19Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "xb405zxcfz0s",
+   "title": "Web Security Analytics Delays",
+   "impact": "minor",
+   "start": "2023-01-06T19:49Z",
+   "end": "2023-01-12T16:43Z",
+   "minutes": 8454,
+   "approx": false
+  },
+  {
+   "code": "yld9j330st66",
+   "title": "Alerts inaccessible on Akamai Control Center",
+   "impact": "minor",
+   "start": "2023-01-02T04:34Z",
+   "end": "2023-01-02T12:27Z",
+   "minutes": 473,
+   "approx": false
+  },
+  {
+   "code": "gdykcv5z21zk",
+   "title": "Certificate Provisioning Service (CPS) issues",
+   "impact": "minor",
+   "start": "2022-12-29T09:57Z",
+   "end": "2022-12-29T10:24Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "2wp21qzthwpq",
+   "title": "Telephony Issues",
+   "impact": "minor",
+   "start": "2022-12-09T18:33Z",
+   "end": "2022-12-10T01:32Z",
+   "minutes": 419,
+   "approx": false
+  },
+  {
+   "code": "nq8shyyd31wc",
+   "title": "NetStorage propagation delay",
+   "impact": "minor",
+   "start": "2022-12-07T12:31Z",
+   "end": "2022-12-08T00:07Z",
+   "minutes": 696,
+   "approx": false
+  },
+  {
+   "code": "tdrwcpdmw0s5",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2022-12-07T03:43Z",
+   "end": "2022-12-07T05:11Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "qzl26sr1kxrx",
+   "title": "Page Integrity Manager issues",
+   "impact": "minor",
+   "start": "2022-12-01T12:19Z",
+   "end": "2022-12-01T20:59Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "czdgcjyxkf9k",
+   "title": "Degradation in reports for Web Security Analytics",
+   "impact": "minor",
+   "start": "2022-11-30T18:20Z",
+   "end": "2022-12-01T05:48Z",
+   "minutes": 688,
+   "approx": false
+  },
+  {
+   "code": "z3dl0y7mm881",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2022-11-24T04:40Z",
+   "end": "2022-11-24T08:55Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "6j2jx81j0hmk",
+   "title": "Edge delivery issues on Safari browser",
+   "impact": "minor",
+   "start": "2022-11-18T02:32Z",
+   "end": "2022-11-18T20:23Z",
+   "minutes": 1071,
+   "approx": false
+  },
+  {
+   "code": "wqqg3p1qs3cf",
+   "title": "Cloudlets portal application and API unavailable",
+   "impact": "minor",
+   "start": "2022-11-16T05:21Z",
+   "end": "2022-11-16T06:24Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "07l7wf3tmntz",
+   "title": "Telephony Service Issues",
+   "impact": "minor",
+   "start": "2022-11-02T17:03Z",
+   "end": "2022-11-04T21:39Z",
+   "minutes": 3156,
+   "approx": false
+  },
+  {
+   "code": "bz4ptfpc8tm3",
+   "title": "Page Integrity Manager Issues",
+   "impact": "minor",
+   "start": "2022-10-31T16:00Z",
+   "end": "2022-10-31T18:18Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "jdt2blbx85qx",
+   "title": "Enterprise Application Access Issues",
+   "impact": "minor",
+   "start": "2022-10-20T19:22Z",
+   "end": "2022-10-24T09:08Z",
+   "minutes": 5146,
+   "approx": false
+  },
+  {
+   "code": "c3skkgfv302y",
+   "title": "NetStorage Issues",
+   "impact": "minor",
+   "start": "2022-10-18T00:31Z",
+   "end": "2022-10-18T03:02Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "7bqm2gcgnnsx",
+   "title": "Enterprise Application Access Issues",
+   "impact": "minor",
+   "start": "2022-10-15T17:55Z",
+   "end": "2022-10-17T14:12Z",
+   "minutes": 2657,
+   "approx": false
+  },
+  {
+   "code": "ppmwq29qxsxf",
+   "title": "Edge Delivery Delays",
+   "impact": "minor",
+   "start": "2022-10-14T03:37Z",
+   "end": "2022-10-14T16:39Z",
+   "minutes": 782,
+   "approx": false
+  },
+  {
+   "code": "hxvlw7jz3mfx",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2022-10-07T06:30Z",
+   "end": "2022-10-07T13:58Z",
+   "minutes": 448,
+   "approx": false
+  },
+  {
+   "code": "1h4xwy4383p7",
+   "title": "Cloudlets Issues",
+   "impact": "minor",
+   "start": "2022-10-05T17:13Z",
+   "end": "2022-10-06T06:10Z",
+   "minutes": 777,
+   "approx": false
+  },
+  {
+   "code": "jcdhgmlmw1qy",
+   "title": "Edge Delivery issues related to HTTP2 performance",
+   "impact": "minor",
+   "start": "2022-10-03T20:47Z",
+   "end": "2022-12-08T18:15Z",
+   "minutes": 94888,
+   "approx": false
+  },
+  {
+   "code": "59hn6pyg1858",
+   "title": "Enterprise Application Access Issues",
+   "impact": "minor",
+   "start": "2022-10-03T17:05Z",
+   "end": "2022-10-06T20:31Z",
+   "minutes": 4526,
+   "approx": false
+  },
+  {
+   "code": "1wnx4j0q1pxn",
+   "title": "Web Security Analytics Delays",
+   "impact": "minor",
+   "start": "2022-09-22T18:11Z",
+   "end": "2022-12-19T11:49Z",
+   "minutes": 126338,
+   "approx": false
+  },
+  {
+   "code": "g9lwwzdcvs05",
+   "title": "Issues with Web Security Analytics and Security Configurations",
+   "impact": "minor",
+   "start": "2022-09-22T14:59Z",
+   "end": "2022-09-23T05:14Z",
+   "minutes": 855,
+   "approx": false
+  },
+  {
+   "code": "7s3xz4ndhw8r",
+   "title": "Bot Management Issues",
+   "impact": "minor",
+   "start": "2022-09-21T17:50Z",
+   "end": "2022-09-22T00:26Z",
+   "minutes": 396,
+   "approx": false
+  },
+  {
+   "code": "wj3j4klrg8dn",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2022-09-17T15:17Z",
+   "end": "2022-09-17T15:46Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "xn6jklf1y873",
+   "title": "mPulse Issue",
+   "impact": "minor",
+   "start": "2022-09-13T15:26Z",
+   "end": "2022-09-13T18:44Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "tsk1l5n2m6y1",
+   "title": "Account Protector and Bot Management reporting issues",
+   "impact": "minor",
+   "start": "2022-09-07T14:01Z",
+   "end": "2022-09-07T15:18Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "h98x997v2khn",
+   "title": "Certificate Provisioning System (CPS) Issues",
+   "impact": "minor",
+   "start": "2022-09-01T18:33Z",
+   "end": "2022-09-02T18:57Z",
+   "minutes": 1464,
+   "approx": false
+  },
+  {
+   "code": "43m8f89vxdmc",
+   "title": "Global Traffic Management Issues",
+   "impact": "minor",
+   "start": "2022-08-23T22:02Z",
+   "end": "2022-08-23T23:51Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "4yfpypkzvj3f",
+   "title": "mPulse Issues",
+   "impact": "minor",
+   "start": "2022-08-22T18:38Z",
+   "end": "2022-08-23T03:18Z",
+   "minutes": 520,
+   "approx": false
+  },
+  {
+   "code": "9bbrvy1zyqhq",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2022-08-19T12:58Z",
+   "end": "2022-08-19T18:25Z",
+   "minutes": 327,
+   "approx": false
+  },
+  {
+   "code": "wvthmn45g17d",
+   "title": "Enterprise Application Access (EAA) reporting issues",
+   "impact": "minor",
+   "start": "2022-07-27T23:57Z",
+   "end": "2022-07-28T10:20Z",
+   "minutes": 623,
+   "approx": false
+  },
+  {
+   "code": "6z959b0dzds9",
+   "title": "Bot Management Issues",
+   "impact": "minor",
+   "start": "2022-07-13T03:28Z",
+   "end": "2022-07-14T13:35Z",
+   "minutes": 2047,
+   "approx": false
+  },
+  {
+   "code": "hj3ndyql3lq3",
+   "title": "Reporting issues",
+   "impact": "minor",
+   "start": "2022-07-08T08:31Z",
+   "end": "2022-07-08T12:36Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "6k1f94lq3tht",
+   "title": "Akamai Control Center issues",
+   "impact": "minor",
+   "start": "2022-07-05T11:35Z",
+   "end": "2022-07-05T13:05Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "nw21xsh7v9f5",
+   "title": "HTTPS Edge Delivery Issues for v103 of Chrome Browser",
+   "impact": "minor",
+   "start": "2022-06-30T03:26Z",
+   "end": "2022-06-30T18:58Z",
+   "minutes": 932,
+   "approx": false
+  },
+  {
+   "code": "v8vsf610b2kh",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2022-06-23T03:29Z",
+   "end": "2022-06-23T07:17Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "7vy5566fd388",
+   "title": "mPulse Availability",
+   "impact": "minor",
+   "start": "2022-06-16T22:46Z",
+   "end": "2022-06-17T14:51Z",
+   "minutes": 965,
+   "approx": false
+  },
+  {
+   "code": "w4ysd9tgvnzk",
+   "title": "mPulse Service Degraded",
+   "impact": "minor",
+   "start": "2022-06-16T18:09Z",
+   "end": "2022-06-16T19:58Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "czyldj6c93qk",
+   "title": "Akamai Multi-Factor Authentication Issues",
+   "impact": "minor",
+   "start": "2022-06-15T17:31Z",
+   "end": "2022-06-15T22:26Z",
+   "minutes": 295,
+   "approx": false
+  },
+  {
+   "code": "d9rjkjyg3b8k",
+   "title": "Telephony issues in Europe",
+   "impact": "minor",
+   "start": "2022-06-15T14:10Z",
+   "end": "2022-06-16T20:49Z",
+   "minutes": 1839,
+   "approx": false
+  },
+  {
+   "code": "8x8h613xs711",
+   "title": "Media Services Live Configuration Deployment Issues",
+   "impact": "minor",
+   "start": "2022-06-14T13:08Z",
+   "end": "2022-06-16T02:32Z",
+   "minutes": 2244,
+   "approx": false
+  },
+  {
+   "code": "9q0ttz3l43xl",
+   "title": "Cloudlets Application Issues",
+   "impact": "minor",
+   "start": "2022-06-13T18:10Z",
+   "end": "2022-10-31T17:45Z",
+   "minutes": 201575,
+   "approx": false
+  },
+  {
+   "code": "wwsh20zj83gl",
+   "title": "Reporting issues",
+   "impact": "minor",
+   "start": "2022-06-02T11:34Z",
+   "end": "2022-06-02T13:07Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "b1218c1fp6db",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2022-05-31T18:34Z",
+   "end": "2022-05-31T20:52Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "fzsmqfwvg5s1",
+   "title": "Cloudlets UI Issues",
+   "impact": "minor",
+   "start": "2022-05-31T01:34Z",
+   "end": "2022-05-31T10:02Z",
+   "minutes": 508,
+   "approx": false
+  },
+  {
+   "code": "scw2fr9bk5g1",
+   "title": "“Routed Trends” report data is not reflecting live traffic",
+   "impact": "minor",
+   "start": "2022-05-30T13:01Z",
+   "end": "2022-05-30T14:23Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "1zgswl018p83",
+   "title": "Web Security Analytics Errors",
+   "impact": "minor",
+   "start": "2022-05-25T14:16Z",
+   "end": "2022-05-25T16:11Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "2bmxxjxp7xhb",
+   "title": "Configuration Deployment Issues",
+   "impact": "minor",
+   "start": "2022-05-25T09:09Z",
+   "end": "2022-05-25T10:10Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "y7p6rsrkhl3m",
+   "title": "Alert Configuration and Reporting Issues",
+   "impact": "minor",
+   "start": "2022-05-19T01:16Z",
+   "end": "2022-05-19T07:21Z",
+   "minutes": 365,
+   "approx": false
+  },
+  {
+   "code": "pyvsb7kr0wfx",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2022-05-16T16:42Z",
+   "end": "2022-05-16T19:17Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "6wrzs33yqkt1",
+   "title": "Case Management System Issues",
+   "impact": "minor",
+   "start": "2022-05-12T01:19Z",
+   "end": "2022-05-12T04:25Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "sztndhqcxg69",
+   "title": "Certificate Provisioning Service Issues",
+   "impact": "minor",
+   "start": "2022-05-11T15:35Z",
+   "end": "2022-05-12T00:42Z",
+   "minutes": 547,
+   "approx": false
+  },
+  {
+   "code": "g4wjfj5hkxmj",
+   "title": "Telephony Services Issues",
+   "impact": "minor",
+   "start": "2022-05-10T17:47Z",
+   "end": "2022-05-11T21:52Z",
+   "minutes": 1685,
+   "approx": false
+  },
+  {
+   "code": "7p487pn8xx55",
+   "title": "Certificate Provisioning Service Issues",
+   "impact": "minor",
+   "start": "2022-05-10T17:28Z",
+   "end": "2022-05-12T18:23Z",
+   "minutes": 2935,
+   "approx": false
+  },
+  {
+   "code": "b4txwdy7n2rf",
+   "title": "Cloudlet activation delays",
+   "impact": "minor",
+   "start": "2022-04-25T06:59Z",
+   "end": "2022-04-25T14:29Z",
+   "minutes": 450,
+   "approx": false
+  },
+  {
+   "code": "qcpgkdc8hf6d",
+   "title": "Global Traffic Management configuration change delays",
+   "impact": "minor",
+   "start": "2022-04-19T15:08Z",
+   "end": "2022-04-20T15:02Z",
+   "minutes": 1434,
+   "approx": false
+  },
+  {
+   "code": "vvvbhy8r13tg",
+   "title": "Web Security Analytics Availability",
+   "impact": "minor",
+   "start": "2022-04-07T05:53Z",
+   "end": "2022-04-07T09:48Z",
+   "minutes": 235,
+   "approx": false
+  },
+  {
+   "code": "pz6z2m4hhgct",
+   "title": "Global Traffic Management issues",
+   "impact": "major",
+   "start": "2022-03-22T21:53Z",
+   "end": "2022-03-23T03:01Z",
+   "minutes": 308,
+   "approx": false
+  },
+  {
+   "code": "6rdpwgjv58hq",
+   "title": "Certificate Provisioning Service Issues",
+   "impact": "minor",
+   "start": "2022-03-20T15:38Z",
+   "end": "2022-03-21T00:15Z",
+   "minutes": 517,
+   "approx": false
+  },
+  {
+   "code": "lcmkw8gl0lxy",
+   "title": "Telephony Issues in India",
+   "impact": "minor",
+   "start": "2022-02-28T17:53Z",
+   "end": "2022-03-01T18:01Z",
+   "minutes": 1448,
+   "approx": false
+  },
+  {
+   "code": "b3dg8q1jl3b6",
+   "title": "Certificate Provisioning System (CPS) Issues",
+   "impact": "minor",
+   "start": "2022-02-25T17:07Z",
+   "end": "2022-02-28T16:30Z",
+   "minutes": 4283,
+   "approx": false
+  },
+  {
+   "code": "gf6gnt0lzfl1",
+   "title": "Web Application Firewall Reporting Issues",
+   "impact": "minor",
+   "start": "2022-02-21T05:00Z",
+   "end": "2022-02-21T15:18Z",
+   "minutes": 618,
+   "approx": false
+  },
+  {
+   "code": "d11pqxp8js4z",
+   "title": "Telephony Availability in Brazil",
+   "impact": "minor",
+   "start": "2022-02-18T16:45Z",
+   "end": "2022-02-21T19:11Z",
+   "minutes": 4466,
+   "approx": false
+  },
+  {
+   "code": "q2pl15fqpf42",
+   "title": "Telephony Availability",
+   "impact": "minor",
+   "start": "2022-02-12T12:49Z",
+   "end": "2022-02-12T23:20Z",
+   "minutes": 631,
+   "approx": false
+  },
+  {
+   "code": "y00vs6bj0mcp",
+   "title": "Case Ticketing Issues",
+   "impact": "minor",
+   "start": "2022-02-11T14:48Z",
+   "end": "2022-02-12T02:31Z",
+   "minutes": 703,
+   "approx": false
+  },
+  {
+   "code": "l9nz3ysl763t",
+   "title": "Reporting Availability",
+   "impact": "minor",
+   "start": "2022-02-08T17:32Z",
+   "end": "2022-02-15T14:54Z",
+   "minutes": 9922,
+   "approx": false
+  },
+  {
+   "code": "ggn967c9747t",
+   "title": "Reporting Availability",
+   "impact": "minor",
+   "start": "2022-02-04T09:53Z",
+   "end": "2022-02-04T21:23Z",
+   "minutes": 690,
+   "approx": false
+  },
+  {
+   "code": "1bjrrf3x2bpg",
+   "title": "Web Application Firewall (WAF) issues",
+   "impact": "minor",
+   "start": "2022-02-02T22:38Z",
+   "end": "2022-02-03T02:49Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "yx33m3v1yy9c",
+   "title": "Billing Application Issues",
+   "impact": "minor",
+   "start": "2022-01-25T15:07Z",
+   "end": "2022-02-04T19:29Z",
+   "minutes": 14662,
+   "approx": false
+  },
+  {
+   "code": "x9v57y8f5tn4",
+   "title": "Reporting Availability",
+   "impact": "minor",
+   "start": "2022-01-21T09:15Z",
+   "end": "2022-01-28T05:05Z",
+   "minutes": 9830,
+   "approx": false
+  },
+  {
+   "code": "w7nyzk5jllsk",
+   "title": "Telephony Availability",
+   "impact": "minor",
+   "start": "2022-01-20T05:16Z",
+   "end": "2022-01-20T07:50Z",
+   "minutes": 154,
+   "approx": false
+  },
+  {
+   "code": "r6g2xdl6ytdz",
+   "title": "mPulse Data Issues caused by Third Party Provider",
+   "impact": "minor",
+   "start": "2022-01-06T00:51Z",
+   "end": "2022-01-06T16:23Z",
+   "minutes": 932,
+   "approx": false
+  },
+  {
+   "code": "7s6xc30lrkwg",
+   "title": "Historical reports issues",
+   "impact": "minor",
+   "start": "2022-01-04T20:42Z",
+   "end": "2022-01-05T08:17Z",
+   "minutes": 695,
+   "approx": false
+  },
+  {
+   "code": "s1jjfs9lr1jb",
+   "title": "Web Security Analytics Issues",
+   "impact": "minor",
+   "start": "2021-12-15T06:33Z",
+   "end": "2021-12-20T08:00Z",
+   "minutes": 7287,
+   "approx": false
+  },
+  {
+   "code": "wb9dqlmmbs89",
+   "title": "Network issues in Ashburn",
+   "impact": "minor",
+   "start": "2021-11-30T03:08Z",
+   "end": "2021-11-30T21:34Z",
+   "minutes": 1106,
+   "approx": false
+  },
+  {
+   "code": "21bj9vs9pjvr",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2021-11-24T16:38Z",
+   "end": "2021-11-24T21:19Z",
+   "minutes": 281,
+   "approx": false
+  },
+  {
+   "code": "k8cjq4tn9sdf",
+   "title": "Edge DNS Delays",
+   "impact": "minor",
+   "start": "2021-10-20T19:19Z",
+   "end": "2021-10-20T19:55Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "6p28jpkgknk7",
+   "title": "Prolexic IP Protect Issues",
+   "impact": "minor",
+   "start": "2021-10-12T17:13Z",
+   "end": "2021-10-12T17:57Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "k3tht4sh7k2j",
+   "title": "Certificate Provisioning Service Issues",
+   "impact": "minor",
+   "start": "2021-10-08T16:32Z",
+   "end": "2021-10-11T01:10Z",
+   "minutes": 3398,
+   "approx": false
+  },
+  {
+   "code": "wwn6xj32pnz5",
+   "title": "Akamai Control Center Issues",
+   "impact": "minor",
+   "start": "2021-10-04T07:32Z",
+   "end": "2021-10-04T18:36Z",
+   "minutes": 664,
+   "approx": false
+  }
+ ]
+}

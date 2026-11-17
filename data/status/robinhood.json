@@ -1,0 +1,1220 @@
+{
+ "id": "robinhood",
+ "name": "Robinhood",
+ "page_name": "Robinhood",
+ "host": "status.robinhood.com",
+ "sector": "finance",
+ "page_created": "2015-08-24",
+ "since": "2016-01-01",
+ "first_incident": "2016-07-19",
+ "collected": "2026-11-17T18:50:51Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "89lzf4qh2908",
+   "title": "Bank Transfers Issue",
+   "impact": "minor",
+   "start": "2022-04-25T16:37Z",
+   "end": "2022-04-25T16:52Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "vn6nvqdrfd9s",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2022-03-29T23:45Z",
+   "end": "2022-03-29T23:59Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "chz6vkgvhlkm",
+   "title": "Phone Support Issue",
+   "impact": "major",
+   "start": "2022-03-17T14:37Z",
+   "end": "2022-03-17T15:46Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "9mrbdpdg4lgw",
+   "title": "Market Data",
+   "impact": "minor",
+   "start": "2022-03-04T15:16Z",
+   "end": "2022-03-04T16:55Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "2klmxr5p72p6",
+   "title": "Service Disruption",
+   "impact": "critical",
+   "start": "2021-12-07T16:50Z",
+   "end": "2021-12-07T22:53Z",
+   "minutes": 363,
+   "approx": false
+  },
+  {
+   "code": "qc20jpkvpvqm",
+   "title": "Trading Degraded",
+   "impact": "critical",
+   "start": "2021-12-01T23:04Z",
+   "end": "2021-12-02T02:53Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "qjt3gfg8ksst",
+   "title": "Login Issues",
+   "impact": "critical",
+   "start": "2021-11-11T16:08Z",
+   "end": "2021-11-11T17:47Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "pnx7k3wbjjc2",
+   "title": "Website Issue",
+   "impact": "minor",
+   "start": "2021-11-09T16:25Z",
+   "end": "2021-11-09T18:38Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "wh7vcgtb5222",
+   "title": "Bank Transfer Issues",
+   "impact": "critical",
+   "start": "2021-11-09T15:06Z",
+   "end": "2021-11-09T15:45Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "ndbns8gtbjlj",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2021-09-27T07:52Z",
+   "end": "2021-09-27T09:09Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "wmt15pk4hzkt",
+   "title": "Service Interruptions",
+   "impact": "minor",
+   "start": "2021-09-27T04:53Z",
+   "end": "2021-09-27T05:51Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "xgc37qcb4d87",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2021-09-27T03:36Z",
+   "end": "2021-09-27T05:35Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "jx4lv6sm6f67",
+   "title": "Web and Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2021-09-14T23:13Z",
+   "end": "2021-09-14T23:21Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "bpcfz0kjkflx",
+   "title": "Options market data display",
+   "impact": "minor",
+   "start": "2021-09-02T14:36Z",
+   "end": "2021-09-02T19:41Z",
+   "minutes": 305,
+   "approx": false
+  },
+  {
+   "code": "7hh27s8zqfk2",
+   "title": "New Applications and Profile Settings",
+   "impact": "major",
+   "start": "2021-07-16T00:40Z",
+   "end": "2021-07-16T01:04Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "c45dysdjf15f",
+   "title": "July 2, 2021",
+   "impact": "minor",
+   "start": "2021-07-03T00:23Z",
+   "end": "2021-07-03T00:58Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "41d8trrbq21q",
+   "title": "Options Position",
+   "impact": "minor",
+   "start": "2021-06-08T14:52Z",
+   "end": "2021-06-08T15:52Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "w9z3lfcyghww",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-05-09T04:03Z",
+   "end": "2021-05-09T05:00Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "6r0wrcty5v8h",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2021-05-04T14:06Z",
+   "end": "2021-05-04T15:13Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "ddxwbnylc3z9",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-04-28T02:27Z",
+   "end": "2021-04-28T04:43Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "y1t5c59gpyfw",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-04-16T14:19Z",
+   "end": "2021-04-16T16:27Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "4q0gd5376svq",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-04-16T01:49Z",
+   "end": "2021-04-16T03:38Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "hplz4bc7pcbz",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-04-13T06:03Z",
+   "end": "2021-04-13T07:07Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "hjkmv03csdz1",
+   "title": "Bank Linking and Transfer Issues",
+   "impact": "minor",
+   "start": "2021-03-22T22:04Z",
+   "end": "2021-03-23T01:40Z",
+   "minutes": 216,
+   "approx": false
+  },
+  {
+   "code": "82sfcvttkvmv",
+   "title": "Login Issues",
+   "impact": "major",
+   "start": "2021-02-26T15:19Z",
+   "end": "2021-02-26T16:17Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "nmw4lz0nkg5g",
+   "title": "Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2021-02-05T07:48Z",
+   "end": "2021-02-05T07:57Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "wsn13pznftfg",
+   "title": "Bank Account Linking Issue",
+   "impact": "minor",
+   "start": "2021-01-29T08:00Z",
+   "end": "2021-01-29T08:40Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "m7g98lqp9l0l",
+   "title": "Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2021-01-29T01:56Z",
+   "end": "2021-01-29T14:05Z",
+   "minutes": 729,
+   "approx": false
+  },
+  {
+   "code": "br8kcyrg00jd",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2021-01-29T00:42Z",
+   "end": "2021-01-29T01:27Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "c6r86rhvtcj4",
+   "title": "iOS, Android, and Web Issue",
+   "impact": "minor",
+   "start": "2021-01-28T14:33Z",
+   "end": "2021-01-28T15:01Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "rsls7959nx77",
+   "title": "Equities, Options, and Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2021-01-28T14:32Z",
+   "end": "2021-01-28T16:40Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "413k4nc6yyd9",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2021-01-27T16:10Z",
+   "end": "2021-01-27T16:38Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "f0tbpw9f7g8r",
+   "title": "Web Issue",
+   "impact": "critical",
+   "start": "2021-01-27T15:03Z",
+   "end": "2021-01-27T15:25Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "7bk1b0hkgbrw",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-01-27T14:49Z",
+   "end": "2021-01-27T15:30Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "hyldqn6k4lb2",
+   "title": "Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2021-01-25T15:58Z",
+   "end": "2021-01-25T17:58Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "gzn5lg7yhxfn",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-01-09T00:39Z",
+   "end": "2021-01-09T00:48Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "n1w8kxrs43vm",
+   "title": "Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2021-01-08T15:35Z",
+   "end": "2021-01-08T16:12Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "9qrvlw28r5l6",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2021-01-07T14:57Z",
+   "end": "2021-01-07T15:40Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "tsy62rzh3dmy",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2020-12-21T01:19Z",
+   "end": "2020-12-21T10:07Z",
+   "minutes": 528,
+   "approx": false
+  },
+  {
+   "code": "z8zw3wjd08yy",
+   "title": "Service Disruption",
+   "impact": "critical",
+   "start": "2020-12-08T14:48Z",
+   "end": "2020-12-08T14:56Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "11h05r2vfk8w",
+   "title": "Service Disruption",
+   "impact": "minor",
+   "start": "2020-12-07T14:39Z",
+   "end": "2020-12-07T15:05Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "6hh4qhtg6b5n",
+   "title": "Bank Transfer Issues",
+   "impact": "minor",
+   "start": "2020-11-20T15:39Z",
+   "end": "2020-11-20T19:30Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "1m0wzv7d324t",
+   "title": "Update on delayed crypto notifications and buying power",
+   "impact": "minor",
+   "start": "2020-11-20T06:34Z",
+   "end": "2020-11-20T08:10Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "gjdg3hmrkn38",
+   "title": "Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2020-11-20T02:49Z",
+   "end": "2020-11-20T03:31Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "vk9t53j8t8vs",
+   "title": "Equities, Options, and Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2020-11-10T15:34Z",
+   "end": "2020-11-10T16:18Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "242qfwwf7vrh",
+   "title": "Options Trading on Web and Android",
+   "impact": "minor",
+   "start": "2020-10-01T17:05Z",
+   "end": "2020-10-01T18:24Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "8hvynmldvhbn",
+   "title": "Web Options Issue",
+   "impact": "minor",
+   "start": "2020-10-01T13:39Z",
+   "end": "2020-10-01T15:39Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "pr5j1c3372jh",
+   "title": "Web Issue",
+   "impact": "minor",
+   "start": "2020-09-01T14:22Z",
+   "end": "2020-09-01T14:37Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "08h6dn2m3b9w",
+   "title": "Equities, Options, and Crypto Trading Issue",
+   "impact": "major",
+   "start": "2020-08-31T13:38Z",
+   "end": "2020-08-31T15:50Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "z5jqf0q10pft",
+   "title": "Trading Issue",
+   "impact": "critical",
+   "start": "2020-08-14T14:26Z",
+   "end": "2020-08-14T14:32Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "hxdcf7n1trb4",
+   "title": "Debit Card Issues",
+   "impact": "major",
+   "start": "2020-07-22T16:04Z",
+   "end": "2020-07-22T16:06Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "ytl426ypg6yq",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2020-06-26T02:56Z",
+   "end": "2020-06-26T03:20Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "8k3kh5wxn9cn",
+   "title": "Trading Issue",
+   "impact": "major",
+   "start": "2020-06-18T15:39Z",
+   "end": "2020-06-18T17:08Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "pd3x4h3vbvt4",
+   "title": "Market Data Issue",
+   "impact": "minor",
+   "start": "2020-06-03T15:19Z",
+   "end": "2020-06-03T15:28Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "n9wqfvkxb3ls",
+   "title": "Order Status Update Issue",
+   "impact": "minor",
+   "start": "2020-05-18T13:59Z",
+   "end": "2020-05-18T14:04Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "bwsl2c5gj1jb",
+   "title": "Order Status Update Issue",
+   "impact": "minor",
+   "start": "2020-05-12T14:55Z",
+   "end": "2020-05-12T16:01Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "pvl46y5pr3k3",
+   "title": "Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2020-05-10T03:04Z",
+   "end": "2020-05-10T03:39Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "zpftn0v2c78f",
+   "title": "Crypto Trading Issue",
+   "impact": "major",
+   "start": "2020-05-01T22:47Z",
+   "end": "2020-05-02T00:56Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "lvzmcc8l80wl",
+   "title": "Market Data Issue",
+   "impact": "major",
+   "start": "2020-04-20T19:12Z",
+   "end": "2020-04-20T19:17Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "kbh4tm96g5b1",
+   "title": "Web Issue",
+   "impact": "critical",
+   "start": "2020-04-09T12:30Z",
+   "end": "2020-04-09T12:41Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "x3cmchx72kn7",
+   "title": "Options Market Data Issue",
+   "impact": "minor",
+   "start": "2020-03-19T17:21Z",
+   "end": "2020-03-19T17:25Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "zvdtg7y8z109",
+   "title": "Venue Equities Updates Issue",
+   "impact": "minor",
+   "start": "2020-03-16T14:59Z",
+   "end": "2020-03-16T20:59Z",
+   "minutes": 360,
+   "approx": false
+  },
+  {
+   "code": "hrslp3p0dk3r",
+   "title": "Equities, Options & Crypto Trading Issue",
+   "impact": "major",
+   "start": "2020-03-09T13:51Z",
+   "end": "2020-03-09T19:31Z",
+   "minutes": 340,
+   "approx": false
+  },
+  {
+   "code": "h6xsxvsxg7rm",
+   "title": "System-Wide Outage",
+   "impact": "major",
+   "start": "2020-03-03T15:04Z",
+   "end": "2020-03-03T16:55Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "3qy26jchsq0y",
+   "title": "Email Support Issue",
+   "impact": "minor",
+   "start": "2020-03-03T02:16Z",
+   "end": "2020-03-04T12:48Z",
+   "minutes": 2072,
+   "approx": false
+  },
+  {
+   "code": "2c2n5ml0ymm9",
+   "title": "System-Wide Outage",
+   "impact": "critical",
+   "start": "2020-03-02T14:38Z",
+   "end": "2020-03-03T07:13Z",
+   "minutes": 995,
+   "approx": false
+  },
+  {
+   "code": "8p2wmbjcsm6h",
+   "title": "Options Market Data Issue",
+   "impact": "minor",
+   "start": "2020-02-06T14:30Z",
+   "end": "2020-02-06T15:13Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "01lfvvwldwwb",
+   "title": "Login Issues",
+   "impact": "minor",
+   "start": "2020-01-16T14:49Z",
+   "end": "2020-01-16T14:57Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "btjgfwdpl277",
+   "title": "New Application Submission Issue",
+   "impact": "minor",
+   "start": "2020-01-06T19:16Z",
+   "end": "2020-01-06T23:42Z",
+   "minutes": 266,
+   "approx": false
+  },
+  {
+   "code": "0xkm2rcf8xtf",
+   "title": "Order Status Update Issue",
+   "impact": "minor",
+   "start": "2019-12-06T14:52Z",
+   "end": "2019-12-06T15:03Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "6dv9v28kwnm6",
+   "title": "Crypto Web Trading Issue",
+   "impact": "minor",
+   "start": "2019-12-05T15:03Z",
+   "end": "2019-12-05T16:07Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "ng0mqv24zcll",
+   "title": "System-Wide Outage",
+   "impact": "major",
+   "start": "2019-11-14T16:48Z",
+   "end": "2019-11-14T17:02Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "qqcwbxq32w9z",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2019-11-14T16:36Z",
+   "end": "2019-11-14T16:52Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "mlc8fvl39pg8",
+   "title": "Market Data Issue",
+   "impact": "major",
+   "start": "2019-11-14T14:40Z",
+   "end": "2019-11-14T15:37Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "gzjqrxhw57w9",
+   "title": "Equities, Options, and Crypto Trading Issue",
+   "impact": "minor",
+   "start": "2019-11-06T14:43Z",
+   "end": "2019-11-06T17:54Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "g9d855ttnblr",
+   "title": "Bank Transfer Issues",
+   "impact": "major",
+   "start": "2019-11-04T20:24Z",
+   "end": "2019-11-04T20:42Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "2bl0pwb1dh8c",
+   "title": "New Application and Login Issues",
+   "impact": "minor",
+   "start": "2019-10-24T01:34Z",
+   "end": "2019-10-24T01:41Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "9vdwxbj47mpd",
+   "title": "Trading Issues",
+   "impact": "minor",
+   "start": "2019-10-17T18:33Z",
+   "end": "2019-10-17T18:54Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "glddvqv9vknw",
+   "title": "Outage",
+   "impact": "critical",
+   "start": "2019-10-08T04:17Z",
+   "end": "2019-10-08T06:08Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "3yzd20mf9c15",
+   "title": "System-Wide Outage",
+   "impact": "major",
+   "start": "2019-10-03T13:51Z",
+   "end": "2019-10-03T14:22Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "rxbnfwldg4r6",
+   "title": "Systemwide Functionality Issues",
+   "impact": "major",
+   "start": "2019-10-02T14:21Z",
+   "end": "2019-10-02T15:46Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "snh428gst21p",
+   "title": "Order Cancellation Delays",
+   "impact": "minor",
+   "start": "2019-09-24T14:12Z",
+   "end": "2019-09-24T17:29Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "4f2wxfgnnvkj",
+   "title": "Reduced Buying Power",
+   "impact": "minor",
+   "start": "2019-09-18T14:15Z",
+   "end": "2019-09-19T12:34Z",
+   "minutes": 1339,
+   "approx": false
+  },
+  {
+   "code": "fscgc4d43m87",
+   "title": "Bank Transfer Issues",
+   "impact": "major",
+   "start": "2019-09-17T13:44Z",
+   "end": "2019-09-17T17:35Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "6tpmr7bzlh6x",
+   "title": "Market Data Issue",
+   "impact": "minor",
+   "start": "2019-09-11T14:18Z",
+   "end": "2019-09-11T14:59Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "2qbtg8lsy797",
+   "title": "Bank Transfer Issues",
+   "impact": "critical",
+   "start": "2019-09-06T12:44Z",
+   "end": "2019-09-06T23:01Z",
+   "minutes": 617,
+   "approx": false
+  },
+  {
+   "code": "mshppxd23hy1",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2019-09-05T00:28Z",
+   "end": "2019-09-05T00:59Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "lsqt9s9x1qzd",
+   "title": "Equities and Crypto Trading Issue",
+   "impact": "major",
+   "start": "2019-08-22T20:30Z",
+   "end": "2019-08-22T20:59Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "fw4xcp9b18tk",
+   "title": "System-Wide Outage",
+   "impact": "major",
+   "start": "2019-07-31T01:11Z",
+   "end": "2019-07-31T01:23Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "72zg9hcp08zy",
+   "title": "System-Wide Outage",
+   "impact": "major",
+   "start": "2019-07-31T00:49Z",
+   "end": "2019-07-31T00:51Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "sg4mrpdrcfpg",
+   "title": "Market Data Issue",
+   "impact": "minor",
+   "start": "2019-07-02T14:05Z",
+   "end": "2019-07-02T17:17Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "k61tnp7hhzjk",
+   "title": "Robinhood Crypto Unavailable on Desktop",
+   "impact": "major",
+   "start": "2019-06-28T19:32Z",
+   "end": "2019-06-28T20:22Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "p7x37v985cv2",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2019-06-28T19:09Z",
+   "end": "2019-06-30T19:55Z",
+   "minutes": 2926,
+   "approx": false
+  },
+  {
+   "code": "d37wv2c8ggct",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2019-06-26T21:01Z",
+   "end": "2019-06-26T22:44Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "842gwf6jbss2",
+   "title": "Market Data Issue",
+   "impact": "minor",
+   "start": "2019-06-11T13:42Z",
+   "end": "2019-06-11T13:49Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "mn8mg6bdzvg3",
+   "title": "Margin Restriction Issue",
+   "impact": "minor",
+   "start": "2019-05-24T13:52Z",
+   "end": "2019-05-24T17:14Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "rkxspfnmby01",
+   "title": "Margin Restriction Issue",
+   "impact": "minor",
+   "start": "2019-05-22T14:24Z",
+   "end": "2019-05-22T16:28Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "q7ysd578s1vl",
+   "title": "Options Trading on Web",
+   "impact": "minor",
+   "start": "2019-05-16T13:36Z",
+   "end": "2019-05-16T15:03Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "hl8xm96sv04j",
+   "title": "Erroneous ACH Transfer Failure Messages",
+   "impact": "minor",
+   "start": "2019-05-15T13:28Z",
+   "end": "2019-05-15T14:19Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "wcxdg97b28dc",
+   "title": "Order Issue",
+   "impact": "critical",
+   "start": "2019-05-03T01:14Z",
+   "end": "2019-05-03T01:16Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "jfqf78ykxkqx",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2019-05-03T01:09Z",
+   "end": "2019-05-03T01:16Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "l7h4bjn4mnyl",
+   "title": "Options Market Data",
+   "impact": "major",
+   "start": "2019-04-09T14:21Z",
+   "end": "2019-04-09T16:01Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "klc3c0fmrbvx",
+   "title": "Crypto Trading Issue",
+   "impact": "critical",
+   "start": "2019-04-03T13:59Z",
+   "end": "2019-04-03T14:51Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "s1hbgw5k39wd",
+   "title": "Order Status Issue",
+   "impact": "major",
+   "start": "2019-03-26T16:26Z",
+   "end": "2019-03-26T16:37Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "7x6gcvz2tgl7",
+   "title": "BSV Orders Not Executing",
+   "impact": "minor",
+   "start": "2019-02-14T16:16Z",
+   "end": "2019-02-14T16:23Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "2vz6rqdf5f4h",
+   "title": "System Latency",
+   "impact": "minor",
+   "start": "2019-01-31T14:35Z",
+   "end": "2019-01-31T15:02Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "72ybl2cjdhkv",
+   "title": "Web App Outage",
+   "impact": "major",
+   "start": "2019-01-29T19:37Z",
+   "end": "2019-01-29T19:51Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "s9dl6rc7gc5g",
+   "title": "Web App Outage",
+   "impact": "critical",
+   "start": "2019-01-22T14:56Z",
+   "end": "2019-01-22T15:17Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "2tnp9f9c46xg",
+   "title": "Account Unavailable After Options Trading",
+   "impact": "minor",
+   "start": "2018-12-13T14:09Z",
+   "end": "2018-12-14T01:37Z",
+   "minutes": 688,
+   "approx": false
+  },
+  {
+   "code": "xdv1z4zb8ckm",
+   "title": "System Outage",
+   "impact": "critical",
+   "start": "2018-12-13T06:10Z",
+   "end": "2018-12-13T06:14Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "nvbl0h5g6m08",
+   "title": "Account Unavailable After Options Trading",
+   "impact": "critical",
+   "start": "2018-12-12T19:53Z",
+   "end": "2018-12-13T14:08Z",
+   "minutes": 1095,
+   "approx": false
+  },
+  {
+   "code": "hr39r6rmr12t",
+   "title": "Options Showing Erroneous Executions",
+   "impact": "critical",
+   "start": "2018-12-12T15:02Z",
+   "end": "2018-12-12T19:49Z",
+   "minutes": 287,
+   "approx": false
+  },
+  {
+   "code": "4787hgq151sn",
+   "title": "Incorrect Account Balances",
+   "impact": "minor",
+   "start": "2018-11-24T03:53Z",
+   "end": "2018-11-24T16:05Z",
+   "minutes": 732,
+   "approx": false
+  },
+  {
+   "code": "bzfxsgxzwwlc",
+   "title": "Delayed Dividend Payments (11/12 - 11/21 Pay Dates)",
+   "impact": "minor",
+   "start": "2018-11-21T18:10Z",
+   "end": "2018-11-23T14:53Z",
+   "minutes": 2683,
+   "approx": false
+  },
+  {
+   "code": "57s88wffn61l",
+   "title": "Cryptocurrency trading is currently down.",
+   "impact": "critical",
+   "start": "2018-11-08T04:05Z",
+   "end": "2018-11-08T04:22Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "xsqxvjvl78v9",
+   "title": "Error at login attempt",
+   "impact": "minor",
+   "start": "2018-11-02T19:43Z",
+   "end": "2018-11-02T20:40Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "dw8gpq8mjhh0",
+   "title": "Options trading experiencing degraded performance",
+   "impact": "minor",
+   "start": "2018-11-02T14:41Z",
+   "end": "2018-11-02T15:48Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "0qh1kjvqyc73",
+   "title": "Cryptocurrency trading is currently down.",
+   "impact": "critical",
+   "start": "2018-10-30T02:36Z",
+   "end": "2018-10-30T02:50Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "pxfgyvy139tj",
+   "title": "Degraded Options Market Data",
+   "impact": "minor",
+   "start": "2018-10-26T14:20Z",
+   "end": "2018-10-26T14:46Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "lpf4tlg10c6l",
+   "title": "Cryptocurrency trading is currently halted",
+   "impact": "critical",
+   "start": "2018-10-09T20:18Z",
+   "end": "2018-10-09T20:33Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "wt40pfl9zljk",
+   "title": "DOGE order issue",
+   "impact": "major",
+   "start": "2018-09-28T22:25Z",
+   "end": "2018-09-28T23:41Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "qtcqqj071ygz",
+   "title": "Crypto Order Cancellation Issues",
+   "impact": "major",
+   "start": "2018-09-28T14:32Z",
+   "end": "2018-09-28T15:18Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "z8fzf95dpdlk",
+   "title": "Degraded Market Data",
+   "impact": "minor",
+   "start": "2018-08-27T15:40Z",
+   "end": "2018-08-27T16:40Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "3l44271flls0",
+   "title": "Delayed Email Support",
+   "impact": "minor",
+   "start": "2018-08-17T15:49Z",
+   "end": "2018-08-17T19:38Z",
+   "minutes": 229,
+   "approx": false
+  },
+  {
+   "code": "j6kc5jrh0bt8",
+   "title": "Order Status Issue",
+   "impact": "minor",
+   "start": "2017-06-05T13:14Z",
+   "end": "2017-06-05T14:01Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "kqn94bjs9t3c",
+   "title": "Order Status",
+   "impact": "minor",
+   "start": "2017-05-31T15:05Z",
+   "end": "2017-05-31T15:47Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "gpwz2q60n9mg",
+   "title": "Order Health",
+   "impact": "minor",
+   "start": "2017-05-01T16:49Z",
+   "end": "2017-05-01T17:03Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "2w9dgbjxxv5z",
+   "title": "Instruments Untradable",
+   "impact": "minor",
+   "start": "2017-03-15T14:25Z",
+   "end": "2017-03-15T16:22Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "w4yt8r1vz5kg",
+   "title": "Order Status",
+   "impact": "minor",
+   "start": "2017-03-10T14:38Z",
+   "end": "2017-03-10T14:46Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "yz066v58cnn1",
+   "title": "Order Status",
+   "impact": "minor",
+   "start": "2017-03-01T19:27Z",
+   "end": "2017-03-01T19:28Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "hxzlhchhw1f4",
+   "title": "Market Data Issue",
+   "impact": "minor",
+   "start": "2016-09-16T18:40Z",
+   "end": "2016-09-16T19:10Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "2hn1j458hc7z",
+   "title": "Order System Outage",
+   "impact": "major",
+   "start": "2016-09-15T13:31Z",
+   "end": "2016-09-15T13:42Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "166fnqq5r9vq",
+   "title": "Update",
+   "impact": "minor",
+   "start": "2016-07-20T14:56Z",
+   "end": "2016-07-20T15:24Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "qgsmqcl1969w",
+   "title": "New Order Issue",
+   "impact": "minor",
+   "start": "2016-07-19T18:30Z",
+   "end": "2016-07-19T22:53Z",
+   "minutes": 263,
+   "approx": false
+  }
+ ]
+}

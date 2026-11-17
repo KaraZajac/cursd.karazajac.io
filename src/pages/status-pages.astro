@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Level from '../components/Level.astro';
+import StatusBars from '../components/StatusBars.astro';
+import { services, sectors, sectorById, statusAsOf, feeds } from '../lib/data.js';
+import { assessStatus, quarterly } from '../lib/analysis.js';
+import { fmtDate, fmtNum, fmtInt } from '../lib/format.js';
+const W = 90;
+const rows = services.map((svc) => ({ svc, a: assessStatus(svc, { asOf: statusAsOf, W }), q: quarterly(svc, { asOf: statusAsOf }) }));
+const order = Object.fromEntries(sectors.map((s, i) => [s.id, i]));
+rows.sort((x, y) => order[x.svc.sector] - order[y.svc.sector] || (y.a.level?.rank ?? -1) - (x.a.level?.rank ?? -1) || x.svc.name.localeCompare(y.svc.name));
+const judged = rows.filter((r) => !r.a.tooShort);
+const up = judged.filter((r) => r.a.level.rank >= 1);
+const total = rows.reduce((n, r) => n + r.svc.incidents.length, 0);
+const feedRows = feeds.map((f) => ({ f, n: f.records.length, first: f.records.map((r) => r.start).filter(Boolean).sort()[0] }));
+---
+<Base title="What the status pages say" description="Incident histories from 30 public company status pages since 2016, and whether the last 90 days are above each company's usual rate.">
+  <p class="eyebrow">Read {fmtDate(statusAsOf, { long: true })}</p>
+  <h1>What the status pages say</h1>
+  <p class="lede" style="margin-top:0.6rem">
+    The outage catalog comes from the news. This is a second, independent signal: {rows.length} companies that publish their
+    whole incident history on a public status page, {fmtInt(total)} incidents since 2016. {up.length} of {judged.length} are above their usual
+    rate of major or critical incidents in the last {W} days.
+  </p>
+  <div class="callout">
+    These are the companies' own words. Each one decides what to post and how to rate it, and some post far more than others, so
+    compare a company with its own past, not with another company. Microsoft, Apple, Amazon, Google and the big banks do not
+    publish a full history this way; their recent incidents are collected below from the feeds they do publish, starting {fmtDate('2026-11-17')}.
+  </div>
+
+  {sectors.filter((s) => rows.some((r) => r.svc.sector === s.id)).map((s) => (
+    <section aria-labelledby={`sp-${s.id}`}>
+      <h2 id={`sp-${s.id}`} style="margin-bottom:0.8rem"><a href={`/sectors/${s.id}/`} style="color:inherit;text-decoration:none">{s.name}</a></h2>
+      <div class="svc-grid">
+        {rows.filter((r) => r.svc.sector === s.id).map(({ svc, a, q }) => (
+          <div class="card svc-card">
+            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : <Level level={a.level} />}</div>
+            <p class="figs">
+              {a.tooShort
+                ? `History starts ${fmtDate(svc.first_incident ?? svc.since)}; 18 months are needed.`
+                : <>{a.score} major or critical in {W} days · typical {fmtNum(a.baseline.median)} · {fmtInt(svc.incidents.length)} incidents since {svc.first_incident?.slice(0, 4)}</>}
+            </p>
+            <StatusBars rows={q} label={`${svc.name}: incidents per quarter since ${svc.first_incident?.slice(0, 4)}`} />
+          </div>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <div class="chart-foot" style="margin:-1.5rem 0 2.5rem">
+    <span class="legend">
+      <span class="key"><span class="sw" style="background:var(--sev5)"></span>Critical</span>
+      <span class="key"><span class="sw" style="background:var(--sev4)"></span>Major</span>
+      <span class="key"><span class="sw" style="background:var(--sev2)"></span>Minor</span>
+    </span>
+    <span>Incidents per quarter, as each company rated them. The last quarter is partial.</span>
+  </div>
+
+  <section aria-labelledby="feeds-h">
+    <h2 id="feeds-h" style="margin-bottom:0.6rem">Feeds that only show the recent past</h2>
+    <p class="muted" style="max-width:75ch">These publish a rolling window, so CURSD keeps a copy every day and their history grows from here.</p>
+    <div class="card table-card">
+      <div class="scroll-x">
+        <table class="data">
+          <thead><tr><th>Feed</th><th>Sector</th><th class="n">Incidents kept</th><th>Earliest</th><th>Kept since</th></tr></thead>
+          <tbody>
+            {feedRows.map(({ f, n, first }) => (
+              <tr><td><a href={f.source} rel="noopener noreferrer">{f.name}</a></td><td>{sectorById[f.sector]?.short}</td><td class="n">{n}</td><td>{first ? fmtDate(first) : '–'}</td><td>{fmtDate(f.tracking_since)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</Base>

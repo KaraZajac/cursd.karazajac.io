@@ -1,0 +1,159 @@
+---
+import '../styles/global.css';
+import { reviewed, buildInfo } from '../lib/data.js';
+import { fmtDate, url } from '../lib/format.js';
+import { ONION } from '../lib/site.js';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Leave the "· CURSD" suffix off the <title> (the home page). */
+  bare?: boolean;
+}
+const { title, description, bare = false } = Astro.props;
+
+const info = buildInfo();
+
+const site = Astro.site ?? new URL('https://cursd.karazajac.io');
+const path = Astro.url.pathname;
+const canonical = new URL(path, site).href;
+const fullTitle = bare ? title : `${title} · CURSD`;
+const desc =
+  description ||
+  'CURSD tracks ten years of major IT outages (Outlook and Microsoft 365, banks, the FAA, Apple, cloud, telecom) and says whether the latest ones are business as usual or abnormal.';
+
+const nav = [
+  ['/', 'Dashboard'],
+  ['/outages/', 'Outages'],
+  ['/sectors/', 'Sectors'],
+  ['/status-pages/', 'Status pages'],
+  ['/method/', 'Method'],
+  ['/data/', 'Data'],
+];
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(href));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#eff1f5" />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+    <link rel="preload" href={url('/fonts/inter-latin.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="sitemap" href={url('/sitemap-index.xml')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CURSD" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <script is:inline>
+      // Before first paint: the reader's theme (Latte unless they chose Mocha, like karazajac.io).
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        try {
+          var t = localStorage.getItem('cursd-theme');
+          if (t === 'mocha' || t === 'latte') d.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href={url('/')} aria-label="CURSD home">
+          <svg width="30" height="18" viewBox="0 0 30 18" aria-hidden="true">
+            <path d="M1 12h6l3-8 4 12 3-7h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M23 9h6" fill="none" stroke="var(--critical)" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 3" />
+          </svg>
+          <span>CURSD</span>
+          <span class="brand-sub">Cyber Uptime Reliability Standard Disruptor</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Site">
+          {nav.map(([href, label]) => <a href={url(href)} aria-current={isCurrent(href) ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        <div class="head-tools">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">Theme</button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <slot />
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap cols">
+        <div>
+          <h4>CURSD</h4>
+          <p>
+            Cyber Uptime Reliability Standard Disruptor: ten years of major IT outages, scored, so the latest ones can be judged
+            against the past instead of the headlines. By <a href="https://karazajac.io">Kara Zajac</a>.
+          </p>
+          <p>
+            Outage catalog reviewed {fmtDate(reviewed)} · status pages read daily · built {fmtDate(info.built)}
+            {info.commit !== 'local' && <> from <code>{info.commit.slice(0, 7)}</code></>}
+          </p>
+          <div class="onion-line">
+            <span class="onion-label">Also on Tor</span>
+            <a href={`http://${ONION}`}>{ONION}</a>
+          </div>
+        </div>
+        <div>
+          <h4>Dashboard</h4>
+          <ul>
+            {nav.map(([href, label]) => <li><a href={url(href)}>{label}</a></li>)}
+          </ul>
+        </div>
+        <div>
+          <h4>Open</h4>
+          <ul>
+            <li><a href={url('/data/')}>Download the data</a></li>
+            <li><a href={url('/method/')}>How the levels are set</a></li>
+            <li><a href="https://karazajac.io/projects/">More from Kara Zajac</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div id="tip" role="tooltip" hidden></div>
+
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+        var tb = document.getElementById('theme-toggle');
+        function theme() { return d.dataset.theme === 'mocha' ? 'mocha' : 'latte'; }
+        function paint() {
+          tb.textContent = theme() === 'mocha' ? 'Light' : 'Dark';
+          tb.setAttribute('aria-label', theme() === 'mocha' ? 'Switch to the light theme' : 'Switch to the dark theme');
+          var tc = document.querySelector('meta[name="theme-color"]');
+          if (tc) tc.setAttribute('content', theme() === 'mocha' ? '#1e1e2e' : '#eff1f5');
+        }
+        tb.addEventListener('click', function () {
+          d.dataset.theme = theme() === 'mocha' ? 'latte' : 'mocha';
+          store('cursd-theme', d.dataset.theme);
+          paint();
+        });
+        paint();
+        var mt = document.getElementById('menu-toggle'), nav = document.getElementById('site-nav');
+        mt.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          mt.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      })();
+    </script>
+    <script>
+      import '../scripts/tip.js';
+    </script>
+  </body>
+</html>

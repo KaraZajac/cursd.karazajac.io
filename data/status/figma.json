@@ -1,0 +1,698 @@
+{
+ "id": "figma",
+ "name": "Figma",
+ "page_name": "Figma",
+ "host": "status.figma.com",
+ "sector": "workplace",
+ "page_created": "2016-09-15",
+ "since": "2016-09-15",
+ "first_incident": "2017-07-06",
+ "collected": "2026-11-17T18:44:50Z",
+ "pages_read": 42,
+ "incidents": [
+  {
+   "code": "fnnhpdx1nbgw",
+   "title": "Figma agent and Figma Make increased errors rates.",
+   "impact": "minor",
+   "start": "2026-10-13T10:25Z",
+   "end": "2026-10-13T10:52Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "l376b3fy6y47",
+   "title": "Service disruption",
+   "impact": "critical",
+   "start": "2026-09-27T01:04Z",
+   "end": "2026-09-27T02:32Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "bzgyp689s7cy",
+   "title": "Figma MCP Disruption",
+   "impact": "major",
+   "start": "2026-08-26T12:08Z",
+   "end": "2026-08-26T16:19Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "gf388g8vqg02",
+   "title": "Figma service disruption",
+   "impact": "minor",
+   "start": "2025-10-20T19:55Z",
+   "end": "2025-10-21T06:53Z",
+   "minutes": 658,
+   "approx": false
+  },
+  {
+   "code": "70s0lrwdxw5m",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2024-09-10T07:57Z",
+   "end": "2024-09-10T11:24Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "dzqjnn9bg6g9",
+   "title": "Service disruption - images not loading",
+   "impact": "minor",
+   "start": "2024-09-09T22:06Z",
+   "end": "2024-09-09T23:25Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "6wdtxztlh74l",
+   "title": "Service Disruption",
+   "impact": "minor",
+   "start": "2024-09-09T12:02Z",
+   "end": "2024-09-09T13:30Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "t8pdbxsjx00y",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2024-07-22T13:58Z",
+   "end": "2024-07-22T14:58Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "6f8ktkwhqyg3",
+   "title": "FigJam AI features disruption",
+   "impact": "minor",
+   "start": "2024-02-14T15:59Z",
+   "end": "2024-02-14T21:03Z",
+   "minutes": 304,
+   "approx": false
+  },
+  {
+   "code": "7pv5g1mprtgc",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2023-12-10T04:18Z",
+   "end": "2023-12-10T04:18Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "6zm2kmz2gwzn",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2023-11-15T20:55Z",
+   "end": "2023-11-15T22:33Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "xjxdrbxd2njc",
+   "title": "FigJam AI features disruption",
+   "impact": "minor",
+   "start": "2023-11-08T20:15Z",
+   "end": "2023-11-08T20:52Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "g30w85xhp8wf",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2023-10-16T18:53Z",
+   "end": "2023-10-16T20:04Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "k2rgjh56bddy",
+   "title": "Service Disruption",
+   "impact": "minor",
+   "start": "2023-09-25T12:46Z",
+   "end": "2023-09-25T15:29Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "58jnld8j24qq",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2023-09-13T20:35Z",
+   "end": "2023-09-14T00:32Z",
+   "minutes": 237,
+   "approx": false
+  },
+  {
+   "code": "j7t3nh1xfj10",
+   "title": "Service disruption",
+   "impact": "critical",
+   "start": "2023-07-10T17:42Z",
+   "end": "2023-07-10T18:54Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "pz94n6jfjyz0",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2023-06-16T08:00Z",
+   "end": "2023-06-16T08:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "9rxdyy1zf9qy",
+   "title": "Figma Mirror disruption",
+   "impact": "minor",
+   "start": "2023-06-16T07:01Z",
+   "end": "2023-06-16T07:55Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "p773n7sc73p2",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2023-06-12T22:36Z",
+   "end": "2023-06-12T23:21Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "l0kxtksncqk8",
+   "title": "File sharing disruption",
+   "impact": "minor",
+   "start": "2023-05-30T18:51Z",
+   "end": "2023-05-30T19:17Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "z52kjtz8jpwh",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2023-05-09T20:02Z",
+   "end": "2023-05-09T20:08Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "gmknw5hfnwxl",
+   "title": "Plugin/widget disruption in FigJam for developers",
+   "impact": "minor",
+   "start": "2023-03-30T22:01Z",
+   "end": "2023-03-30T22:29Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "kd01p329h51p",
+   "title": "FigJam disruption for Organizations with an approved widgets list",
+   "impact": "major",
+   "start": "2023-02-28T22:11Z",
+   "end": "2023-02-28T22:29Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "ycty28759lvm",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2023-02-17T22:49Z",
+   "end": "2023-02-17T23:31Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "wtrzvqddj7xb",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2023-01-05T15:39Z",
+   "end": "2023-01-05T17:30Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "s1bynqqr5hyn",
+   "title": "Service Disruption",
+   "impact": "minor",
+   "start": "2022-12-09T16:49Z",
+   "end": "2022-12-10T02:45Z",
+   "minutes": 596,
+   "approx": false
+  },
+  {
+   "code": "0lzx4khsvx9l",
+   "title": "Saved plugin disruption",
+   "impact": "minor",
+   "start": "2022-12-07T21:38Z",
+   "end": "2022-12-07T22:58Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "5kkh9324zswc",
+   "title": "Search performance disruption",
+   "impact": "minor",
+   "start": "2022-10-04T17:16Z",
+   "end": "2022-10-04T17:54Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "1ptkfr5gzdz8",
+   "title": "Plugin publishing disruption",
+   "impact": "minor",
+   "start": "2022-09-28T18:40Z",
+   "end": "2022-09-28T21:45Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "7llk2hbjzn8w",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2022-07-29T19:36Z",
+   "end": "2022-07-29T20:04Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "2ht48p1tj0s5",
+   "title": "Issue uploading images to Figma",
+   "impact": "minor",
+   "start": "2022-07-03T10:15Z",
+   "end": "2022-07-03T14:26Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "wrhxynqr95bf",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2022-06-07T06:43Z",
+   "end": "2022-06-10T17:04Z",
+   "minutes": 4941,
+   "approx": false
+  },
+  {
+   "code": "2nrskrq7fgbk",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2022-06-03T00:56Z",
+   "end": "2022-06-03T01:07Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "5y7kkwnk7kyv",
+   "title": "Service disruption",
+   "impact": "critical",
+   "start": "2022-05-17T22:26Z",
+   "end": "2022-05-17T22:32Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "nm5sr7bwmt06",
+   "title": "REST API Issue",
+   "impact": "minor",
+   "start": "2022-03-14T20:07Z",
+   "end": "2022-03-15T02:15Z",
+   "minutes": 368,
+   "approx": false
+  },
+  {
+   "code": "bfwm9dlxyw4q",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2022-03-14T02:37Z",
+   "end": "2022-03-14T03:48Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "rbqhsxymglkd",
+   "title": "Team member tab issues",
+   "impact": "minor",
+   "start": "2022-02-23T22:58Z",
+   "end": "2022-02-24T00:24Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "xgd7wf7sy7k2",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2021-12-03T01:07Z",
+   "end": "2021-12-03T01:14Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "2jwmcsfv6pzh",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2021-12-02T00:05Z",
+   "end": "2021-12-02T00:16Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "9g507wtmm9xf",
+   "title": "File embed issues",
+   "impact": "minor",
+   "start": "2021-12-01T22:56Z",
+   "end": "2021-12-01T23:32Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "4ccd2mbglkb4",
+   "title": "Figma Community service disruption",
+   "impact": "major",
+   "start": "2021-11-30T21:33Z",
+   "end": "2021-11-30T22:13Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "f7bbtyt4hfft",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2021-11-30T21:15Z",
+   "end": "2021-11-30T22:04Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "7wvf8czc2lwx",
+   "title": "Service outage",
+   "impact": "critical",
+   "start": "2021-11-19T01:16Z",
+   "end": "2021-11-19T01:26Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "0dx8cw31b0yb",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2021-11-18T19:08Z",
+   "end": "2021-11-20T06:29Z",
+   "minutes": 2121,
+   "approx": false
+  },
+  {
+   "code": "rkvrr2cr5ybn",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2021-10-29T16:39Z",
+   "end": "2021-10-29T17:16Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "gp5rq2jsl8jc",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2021-10-27T18:13Z",
+   "end": "2021-10-27T18:39Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "sz8l71wr5nhn",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2021-09-20T22:07Z",
+   "end": "2021-09-20T22:19Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "l0rdqyd4m806",
+   "title": "Service Disruption",
+   "impact": "major",
+   "start": "2021-09-15T01:54Z",
+   "end": "2021-09-15T02:33Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "1r8ks3s8n44s",
+   "title": "Service disruption",
+   "impact": "minor",
+   "start": "2021-09-01T20:57Z",
+   "end": "2021-09-01T21:16Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "yn6kk6r4bzmw",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2021-08-31T18:21Z",
+   "end": "2021-08-31T20:30Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "579m4057ym6t",
+   "title": "Service Disruption",
+   "impact": "major",
+   "start": "2021-08-31T14:29Z",
+   "end": "2021-08-31T14:53Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "1gctq32djrpn",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2021-08-13T17:11Z",
+   "end": "2021-08-13T18:34Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "4k40d50f33mn",
+   "title": "Service disruption",
+   "impact": "critical",
+   "start": "2021-07-14T22:44Z",
+   "end": "2021-07-14T23:09Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "rpln865pznhy",
+   "title": "Commenting degraded",
+   "impact": "minor",
+   "start": "2021-06-18T08:14Z",
+   "end": "2021-06-18T08:51Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "qd1tfppdwk8v",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2021-06-14T05:05Z",
+   "end": "2021-06-14T05:26Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "kv2znx730s6t",
+   "title": "Developer API issue",
+   "impact": "minor",
+   "start": "2021-02-19T01:45Z",
+   "end": "2021-02-19T01:56Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "mr4fqwt72ygy",
+   "title": "Site outage",
+   "impact": "critical",
+   "start": "2021-02-04T07:36Z",
+   "end": "2021-02-04T12:12Z",
+   "minutes": 276,
+   "approx": false
+  },
+  {
+   "code": "ywr19wcc5gn6",
+   "title": "Site Degraded",
+   "impact": "minor",
+   "start": "2021-01-27T21:53Z",
+   "end": "2021-01-27T22:52Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "r5g7p8vjvszl",
+   "title": "Real-time collaboration server: partial outage",
+   "impact": "major",
+   "start": "2021-01-13T22:56Z",
+   "end": "2021-01-13T23:40Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "h246jg5sr98l",
+   "title": "Degraded performance",
+   "impact": "minor",
+   "start": "2020-11-24T23:51Z",
+   "end": "2020-11-25T03:07Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "1p58rjyddcyj",
+   "title": "Problems loading Figma",
+   "impact": "major",
+   "start": "2020-11-04T22:39Z",
+   "end": "2020-11-04T22:52Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "z0pl6hd29grl",
+   "title": "Degraded performance",
+   "impact": "minor",
+   "start": "2020-10-13T14:52Z",
+   "end": "2020-10-13T15:39Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "6mlpxhkld97k",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2020-06-17T17:50Z",
+   "end": "2020-06-17T18:10Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "1p71cbzz04rn",
+   "title": "Service disruption",
+   "impact": "critical",
+   "start": "2020-06-17T00:35Z",
+   "end": "2020-06-17T01:26Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "647wcvvs7xfb",
+   "title": "Service disruption",
+   "impact": "major",
+   "start": "2020-05-15T06:36Z",
+   "end": "2020-05-15T07:50Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "kw0wycw1hp0f",
+   "title": "Figma Service Disruption",
+   "impact": "critical",
+   "start": "2020-04-29T18:50Z",
+   "end": "2020-04-29T22:08Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "hyw0mxt3f6ks",
+   "title": "Degraded performance with images and team libraries",
+   "impact": "minor",
+   "start": "2020-03-18T15:20Z",
+   "end": "2020-03-18T21:47Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "zg24tmwn0dkd",
+   "title": "Figma is experiencing a service disruption",
+   "impact": "major",
+   "start": "2020-01-22T20:02Z",
+   "end": "2020-01-23T05:05Z",
+   "minutes": 543,
+   "approx": false
+  },
+  {
+   "code": "r05kqbf3495w",
+   "title": "Figma is experiencing a service disruption.",
+   "impact": "minor",
+   "start": "2020-01-21T14:31Z",
+   "end": "2020-01-21T15:21Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "jdhb7ryvwhc1",
+   "title": "General degraded performance",
+   "impact": "minor",
+   "start": "2019-12-12T19:23Z",
+   "end": "2019-12-12T19:36Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "fgb5s0kwngbg",
+   "title": "General degraded performance",
+   "impact": "minor",
+   "start": "2019-11-12T08:38Z",
+   "end": "2019-11-12T09:03Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "tdgcm2dwpzsq",
+   "title": "AWS Connectivity Issue for Orange ISP",
+   "impact": "major",
+   "start": "2019-02-06T19:49Z",
+   "end": "2019-02-07T19:53Z",
+   "minutes": 1444,
+   "approx": false
+  },
+  {
+   "code": "41415yk2j25j",
+   "title": "Application unavailability",
+   "impact": "major",
+   "start": "2018-12-11T16:45Z",
+   "end": "2018-12-11T16:45Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "zqf37n820wnx",
+   "title": "Some EU-based users having issues connecting to Figma",
+   "impact": "minor",
+   "start": "2018-09-16T21:31Z",
+   "end": "2018-09-17T01:23Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "073s8w4lvwbk",
+   "title": "Website response times elevated",
+   "impact": "minor",
+   "start": "2018-07-12T01:38Z",
+   "end": "2018-07-12T02:49Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "sf6zgf8lyrng",
+   "title": "Issues saving your work in Figma",
+   "impact": "minor",
+   "start": "2017-07-06T17:35Z",
+   "end": "2017-07-06T17:53Z",
+   "minutes": 18,
+   "approx": false
+  }
+ ]
+}

@@ -1,0 +1,4532 @@
+{
+ "id": "vercel",
+ "name": "Vercel",
+ "page_name": "Vercel",
+ "host": "www.vercel-status.com",
+ "sector": "cloud",
+ "page_created": "2020-04-21",
+ "since": "2020-04-21",
+ "first_incident": "2020-05-22",
+ "collected": "2026-11-17T18:49:03Z",
+ "pages_read": 28,
+ "incidents": [
+  {
+   "code": "5m8qxy05bly7",
+   "title": "Elevated Sandbox and Blob request latency and errors",
+   "impact": "minor",
+   "start": "2026-11-10T21:04Z",
+   "end": "2026-11-10T21:04Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "w661l7k3kf4p",
+   "title": "Build delays and degraded Vercel Dashboard performance",
+   "impact": "minor",
+   "start": "2026-11-05T18:25Z",
+   "end": "2026-11-05T18:50Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "4lgcbsr7l8xn",
+   "title": "Delays in Logs and Observability data",
+   "impact": "minor",
+   "start": "2026-10-23T16:31Z",
+   "end": "2026-10-23T17:32Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "sps6n39gm4sg",
+   "title": "Increased build and deployment failures",
+   "impact": "major",
+   "start": "2026-10-12T13:35Z",
+   "end": "2026-10-12T20:11Z",
+   "minutes": 396,
+   "approx": false
+  },
+  {
+   "code": "bpzq72pgngc7",
+   "title": "Delays in Drains, Observability, and Workflow in Washington (iad1)",
+   "impact": "major",
+   "start": "2026-10-10T00:15Z",
+   "end": "2026-10-10T01:37Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "1dp8c0nfchtg",
+   "title": "Vercel Auth login failures for pages with Deployment Protection enabled",
+   "impact": "major",
+   "start": "2026-10-06T16:10Z",
+   "end": "2026-10-06T16:26Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "xr8lx0kncx0g",
+   "title": "Elevated Sandbox error rates in Paris (cdg1)",
+   "impact": "minor",
+   "start": "2026-10-06T09:12Z",
+   "end": "2026-10-06T09:36Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "yy1sm6x5l83q",
+   "title": "Build failures and 500 errors for functions using Edge runtime",
+   "impact": "minor",
+   "start": "2026-09-28T13:44Z",
+   "end": "2026-09-28T14:11Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "5c1lswm68bkg",
+   "title": "Deployment stuck in initializing state",
+   "impact": "minor",
+   "start": "2026-09-18T21:36Z",
+   "end": "2026-09-18T22:31Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "bwkmw4hmrgmk",
+   "title": "Elevated Errors Triggering Deployments",
+   "impact": "major",
+   "start": "2026-09-18T20:32Z",
+   "end": "2026-09-18T21:22Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "w1jqw8bwk6xc",
+   "title": "Missing Web Analytics and Speed Insights data",
+   "impact": "minor",
+   "start": "2026-09-16T14:00Z",
+   "end": "2026-09-16T14:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "mf04gp4lrfz0",
+   "title": "Elevated error rate on Connect and Passport",
+   "impact": "major",
+   "start": "2026-09-10T17:42Z",
+   "end": "2026-09-10T19:16Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "b6s5qz7tj35w",
+   "title": "Elevated latency in VCR, Blob, and Sandbox API",
+   "impact": "minor",
+   "start": "2026-09-04T19:11Z",
+   "end": "2026-09-04T20:27Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "1z2qkcjgfx3y",
+   "title": "Increased deployment failures",
+   "impact": "major",
+   "start": "2026-09-01T19:59Z",
+   "end": "2026-09-01T20:58Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "75b4vyf7cm69",
+   "title": "Failures logging in with Vercel CLI",
+   "impact": "major",
+   "start": "2026-08-26T03:06Z",
+   "end": "2026-08-26T04:28Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "s6hljjh3n822",
+   "title": "Elevated build initialization times",
+   "impact": "minor",
+   "start": "2026-08-25T19:27Z",
+   "end": "2026-08-25T20:05Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "w8r0qkm97p1c",
+   "title": "New container functions are failing",
+   "impact": "major",
+   "start": "2026-08-20T17:46Z",
+   "end": "2026-08-20T18:34Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "g5svdyg45c5b",
+   "title": "Logs unavailable to query in Dashboard",
+   "impact": "major",
+   "start": "2026-08-20T11:14Z",
+   "end": "2026-08-20T11:25Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "nxvrk1jk0zyb",
+   "title": "Partial disruption of Observability, Analytics, Firewall, Usage, and Login in Dashboard",
+   "impact": "minor",
+   "start": "2026-08-17T14:30Z",
+   "end": "2026-08-17T21:25Z",
+   "minutes": 415,
+   "approx": false
+  },
+  {
+   "code": "vbxl834x9l7q",
+   "title": "Delays delivering log drains",
+   "impact": "minor",
+   "start": "2026-08-06T16:37Z",
+   "end": "2026-08-06T18:29Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "1s8rqbswvwqc",
+   "title": "Telemetry data loss for Drains",
+   "impact": "major",
+   "start": "2026-07-23T19:00Z",
+   "end": "2026-07-23T19:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bwyq88fxt57g",
+   "title": "Timeouts loading charts and observability data in Dashboard",
+   "impact": "major",
+   "start": "2026-07-23T07:33Z",
+   "end": "2026-07-23T08:18Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "zxb1gkbxnktp",
+   "title": "Dashboard authentication errors",
+   "impact": "critical",
+   "start": "2026-07-23T06:47Z",
+   "end": "2026-07-23T07:41Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "mskkl0ryk3zn",
+   "title": "Increased invocation failures for Hobby Team functions",
+   "impact": "minor",
+   "start": "2026-07-17T14:12Z",
+   "end": "2026-07-17T15:19Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "vqndbxzgzhx9",
+   "title": "GitHub-linked deployments and authentication affected",
+   "impact": "minor",
+   "start": "2026-07-16T23:09Z",
+   "end": "2026-07-17T00:42Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "nw8xv7ypn7y0",
+   "title": "SAML Single Sign-On (SSO) errors",
+   "impact": "major",
+   "start": "2026-07-16T08:39Z",
+   "end": "2026-07-16T10:45Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "xfkn71bbvc99",
+   "title": "Missing Build CPU Minutes Usage Data",
+   "impact": "minor",
+   "start": "2026-07-16T06:07Z",
+   "end": "2026-07-16T09:27Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "ydqg5447j7j0",
+   "title": "Errors accessing teams that require 2FA",
+   "impact": "minor",
+   "start": "2026-07-15T23:04Z",
+   "end": "2026-07-15T23:34Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "j0ll7yc1jscj",
+   "title": "Increased Build failure rates",
+   "impact": "minor",
+   "start": "2026-07-10T21:22Z",
+   "end": "2026-07-10T23:28Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "458cy54l4d6d",
+   "title": "Erroneous budget notifications",
+   "impact": "minor",
+   "start": "2026-07-10T19:15Z",
+   "end": "2026-07-10T22:36Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "lf0pm7scd74x",
+   "title": "Delays Processing Builds",
+   "impact": "minor",
+   "start": "2026-07-08T18:05Z",
+   "end": "2026-07-08T19:13Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "bgmdgj7m7bgm",
+   "title": "Degraded performance on CDN, Dashboard, Functions in Washington, Cleveland (iad1, cle1)",
+   "impact": "minor",
+   "start": "2026-07-02T16:31Z",
+   "end": "2026-07-02T16:46Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "kndhly1hl696",
+   "title": "Increase in Workflow runs stuck in pending, failed",
+   "impact": "minor",
+   "start": "2026-07-01T16:57Z",
+   "end": "2026-07-01T18:30Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "9mwnzxknwysy",
+   "title": "Intermittent Login Failures on Vercel Dashboard",
+   "impact": "major",
+   "start": "2026-06-26T13:08Z",
+   "end": "2026-06-26T15:14Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "x4ngbgzymq4h",
+   "title": "Increase in Workflow runs stuck as pending",
+   "impact": "major",
+   "start": "2026-06-25T07:45Z",
+   "end": "2026-06-25T13:43Z",
+   "minutes": 358,
+   "approx": false
+  },
+  {
+   "code": "bc8kw6cjklny",
+   "title": "Degraded Domain Search in Vercel Dashboard",
+   "impact": "minor",
+   "start": "2026-06-23T23:24Z",
+   "end": "2026-06-23T23:34Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "fyjmwj5qy4vz",
+   "title": "Partial disruption of Observability, Analytics, Firewall, and Usage in dashboard",
+   "impact": "minor",
+   "start": "2026-06-16T13:39Z",
+   "end": "2026-06-16T15:39Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "2f4kf430rmlz",
+   "title": "Elevated latency and errors in FRA1 Vercel Region (Frankfurt, Germany)",
+   "impact": "major",
+   "start": "2026-06-14T21:03Z",
+   "end": "2026-06-15T01:24Z",
+   "minutes": 261,
+   "approx": false
+  },
+  {
+   "code": "l7m81jfvmv0v",
+   "title": "Elevated Build Errors for Secure Compute/Static IPs Projects",
+   "impact": "major",
+   "start": "2026-06-09T14:09Z",
+   "end": "2026-06-09T14:46Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "yzhdk6nhy1kx",
+   "title": "Elevated Functions Invocation Errors in DUB1 (Dublin, Ireland) Region",
+   "impact": "minor",
+   "start": "2026-06-08T18:57Z",
+   "end": "2026-06-08T20:00Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "s3625k1ftc1b",
+   "title": "Elevated Errors Creating New Deployments",
+   "impact": "minor",
+   "start": "2026-06-01T19:21Z",
+   "end": "2026-06-01T20:02Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "yqvf53mhyb78",
+   "title": "Elevated Function Invocation Errors in Stockholm region (ARN1)",
+   "impact": "minor",
+   "start": "2026-05-28T16:00Z",
+   "end": "2026-05-28T16:59Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "rqs9fn6trp82",
+   "title": "Elevated Errors on Vercel Dashboard (Project Overview Page)",
+   "impact": "minor",
+   "start": "2026-05-27T04:50Z",
+   "end": "2026-05-27T05:02Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "xxfj4qsz4qk6",
+   "title": "Delays Loading Runtime Logs",
+   "impact": "minor",
+   "start": "2026-05-25T14:58Z",
+   "end": "2026-05-25T16:22Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "jmrsg4wcbtnn",
+   "title": "Elevated Build Failures (GitHub connected projects)",
+   "impact": "minor",
+   "start": "2026-05-23T10:43Z",
+   "end": "2026-05-23T18:44Z",
+   "minutes": 481,
+   "approx": false
+  },
+  {
+   "code": "4pv662qvyqhv",
+   "title": "Elevated Build Errors",
+   "impact": "minor",
+   "start": "2026-05-21T15:01Z",
+   "end": "2026-05-21T21:31Z",
+   "minutes": 390,
+   "approx": false
+  },
+  {
+   "code": "0qjk7n7347h8",
+   "title": "Missing Build CPU Minutes Usage Data",
+   "impact": "minor",
+   "start": "2026-05-20T20:07Z",
+   "end": "2026-05-21T06:08Z",
+   "minutes": 601,
+   "approx": false
+  },
+  {
+   "code": "0pl74z9tcpmk",
+   "title": "Increased Function Invocation Errors - ERR_MODULE_NOT_FOUND",
+   "impact": "minor",
+   "start": "2026-05-18T21:42Z",
+   "end": "2026-05-18T23:52Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "qngjxgf9x5w5",
+   "title": "Support cases cannot be submitted",
+   "impact": "minor",
+   "start": "2026-05-18T15:00Z",
+   "end": "2026-05-18T15:41Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "m8v3dqtrx9wh",
+   "title": "Workflow usage amounts are incorrectly calculated",
+   "impact": "minor",
+   "start": "2026-05-15T10:34Z",
+   "end": "2026-05-15T16:18Z",
+   "minutes": 344,
+   "approx": false
+  },
+  {
+   "code": "g2s8l4dkcy0p",
+   "title": "Vercel Queues, and Vercel Workflow runs were delayed",
+   "impact": "minor",
+   "start": "2026-05-09T04:45Z",
+   "end": "2026-05-09T05:40Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "418yk87trzt0",
+   "title": "Delays Processing Builds",
+   "impact": "minor",
+   "start": "2026-05-08T16:30Z",
+   "end": "2026-05-08T16:41Z",
+   "minutes": 11,
+   "approx": false
+  },
+  {
+   "code": "c5zv0h9jh4g4",
+   "title": "Elevated errors across multiple services in IAD1 (Washington, D.C., USA)",
+   "impact": "minor",
+   "start": "2026-05-08T01:18Z",
+   "end": "2026-05-08T06:39Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "ks5fxkbhnznp",
+   "title": "Elevated Errors Creating New Deployments",
+   "impact": "minor",
+   "start": "2026-05-07T21:14Z",
+   "end": "2026-05-07T21:48Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "d5nm9qbpj2gq",
+   "title": "Increased error rate in Workflows",
+   "impact": "major",
+   "start": "2026-05-05T23:30Z",
+   "end": "2026-05-06T00:19Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "x2jxfxb8cnlf",
+   "title": "Failures to load data across multiple services on the Vercel dashboard, API, and CLI",
+   "impact": "minor",
+   "start": "2026-05-05T15:15Z",
+   "end": "2026-05-06T00:38Z",
+   "minutes": 563,
+   "approx": false
+  },
+  {
+   "code": "th8nmsd7nnqh",
+   "title": "Request Failures in ICN1 (Seoul, South Korea)",
+   "impact": "major",
+   "start": "2026-05-04T21:30Z",
+   "end": "2026-05-04T21:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "225xm7lsvrdz",
+   "title": "Elevated Build Errors",
+   "impact": "minor",
+   "start": "2026-04-30T18:57Z",
+   "end": "2026-04-30T19:45Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "dkxw71p59755",
+   "title": "Elevated Build Errors for Secure Compute/Static IPs Projects",
+   "impact": "minor",
+   "start": "2026-04-30T17:30Z",
+   "end": "2026-04-30T18:00Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "j7fqlhkhmng6",
+   "title": "Elevated Domains Errors",
+   "impact": "minor",
+   "start": "2026-04-29T15:28Z",
+   "end": "2026-04-29T16:42Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "fj1l831cmjlk",
+   "title": "Errors Deploying Templates",
+   "impact": "minor",
+   "start": "2026-04-28T15:46Z",
+   "end": "2026-04-28T16:53Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "gp7hyv3p9lh7",
+   "title": "Delayed Usage Data for Observability Events",
+   "impact": "minor",
+   "start": "2026-04-28T09:00Z",
+   "end": "2026-04-28T09:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "r98wgd6yk2q7",
+   "title": "Errors Purchasing Domains, AI Gateway Credits",
+   "impact": "minor",
+   "start": "2026-04-25T00:39Z",
+   "end": "2026-04-25T04:19Z",
+   "minutes": 220,
+   "approx": false
+  },
+  {
+   "code": "jzslkpxzv3x1",
+   "title": "Partial Observability Outage Affecting Compute Telemetry",
+   "impact": "minor",
+   "start": "2026-04-22T23:00Z",
+   "end": "2026-04-22T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "rmjrmx866ytg",
+   "title": "Delays Loading Logs",
+   "impact": "minor",
+   "start": "2026-04-22T18:25Z",
+   "end": "2026-04-23T01:12Z",
+   "minutes": 407,
+   "approx": false
+  },
+  {
+   "code": "0yxcg01fmkrt",
+   "title": "Elevated errors on Vercel Dashboard",
+   "impact": "minor",
+   "start": "2026-04-21T13:51Z",
+   "end": "2026-04-21T14:41Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "mq881xjms6bq",
+   "title": "Elevated errors on Vercel Dashboard and API endpoints",
+   "impact": "minor",
+   "start": "2026-04-20T19:40Z",
+   "end": "2026-04-20T20:56Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "lk2q4f19llwb",
+   "title": "Unaccessible runtime logs in the dashboard",
+   "impact": "major",
+   "start": "2026-04-20T10:10Z",
+   "end": "2026-04-20T10:36Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "d6v8pn1phpky",
+   "title": "Observability Alerts degraded",
+   "impact": "minor",
+   "start": "2026-04-20T09:38Z",
+   "end": "2026-04-20T22:18Z",
+   "minutes": 760,
+   "approx": false
+  },
+  {
+   "code": "y0nj9lwzywk3",
+   "title": "Delays Loading Observability, Analytics and Speed Insights",
+   "impact": "minor",
+   "start": "2026-04-19T20:43Z",
+   "end": "2026-04-19T21:39Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "bnsx15h1zws7",
+   "title": "Elevated queue times for deployments on the Hobby plan",
+   "impact": "minor",
+   "start": "2026-04-07T18:06Z",
+   "end": "2026-04-07T18:56Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "xp5s28zds60n",
+   "title": "Builds logs stuck in loading state in iad1",
+   "impact": "minor",
+   "start": "2026-04-07T07:19Z",
+   "end": "2026-04-07T08:37Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "820l7jdlx34z",
+   "title": "Elevated INTERNAL_UNEXPECTED_ERROR error rates for some deployments",
+   "impact": "minor",
+   "start": "2026-04-02T18:39Z",
+   "end": "2026-04-02T23:09Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "5r9bp5y8rql2",
+   "title": "Elevated errors (SIGSEGV) for Vercel Functions running Node.js 20 in cle1 and dub1 regions",
+   "impact": "minor",
+   "start": "2026-04-02T14:10Z",
+   "end": "2026-04-02T18:53Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "3lm82hkft7tg",
+   "title": "Elevated errors creating deployments with integrations and increased delays in delivering webhooks",
+   "impact": "minor",
+   "start": "2026-04-01T20:48Z",
+   "end": "2026-04-01T22:17Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "ly8p39yx244w",
+   "title": "Elevated Errors Creating Deployments",
+   "impact": "major",
+   "start": "2026-03-31T21:11Z",
+   "end": "2026-03-31T21:23Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "9ks3dc1z7th0",
+   "title": "Degraded Support Case Submission",
+   "impact": "major",
+   "start": "2026-03-31T13:10Z",
+   "end": "2026-03-31T13:29Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "dqhgwhqy8rcm",
+   "title": "Elevated Dashboard Errors",
+   "impact": "minor",
+   "start": "2026-03-25T16:32Z",
+   "end": "2026-03-25T17:31Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "wlpkbhxlkxqf",
+   "title": "Elevated Errors Loading Deployments on Dashboard",
+   "impact": "minor",
+   "start": "2026-03-24T15:19Z",
+   "end": "2026-03-24T16:31Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "p1n63rfd8yvm",
+   "title": "Elevated errors creating Vercel Functions in sin1 (Singapore)",
+   "impact": "minor",
+   "start": "2026-03-24T03:43Z",
+   "end": "2026-03-24T05:01Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "85wwyvtyqs91",
+   "title": "Elevated Build Errors",
+   "impact": "major",
+   "start": "2026-03-13T22:32Z",
+   "end": "2026-03-13T23:15Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "4sn7csnxsgrj",
+   "title": "Elevated Latency on Queue Messages, Increased Message Retry Latency in iad1",
+   "impact": "minor",
+   "start": "2026-03-06T20:53Z",
+   "end": "2026-03-06T21:22Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "963t8qqbk77b",
+   "title": "Elevated Errors on Middleware Invocations",
+   "impact": "minor",
+   "start": "2026-03-06T15:25Z",
+   "end": "2026-03-06T21:38Z",
+   "minutes": 373,
+   "approx": false
+  },
+  {
+   "code": "80qvc1mrnr8f",
+   "title": "Delays Loading Observability, Usage, Analytics, and Speed Insights Data",
+   "impact": "minor",
+   "start": "2026-03-03T17:10Z",
+   "end": "2026-03-03T21:10Z",
+   "minutes": 240,
+   "approx": false
+  },
+  {
+   "code": "20v5r3njkcwc",
+   "title": "Dubai region (dxb1) is unavailable and traffic is being re-routed",
+   "impact": "minor",
+   "start": "2026-03-02T15:29Z",
+   "end": "2026-03-16T18:44Z",
+   "minutes": 20355,
+   "approx": false
+  },
+  {
+   "code": "0gvst51d9c21",
+   "title": "Degraded Logs and Traces in Dubai region (dxb1)",
+   "impact": "minor",
+   "start": "2026-03-02T06:54Z",
+   "end": "2026-03-02T12:08Z",
+   "minutes": 314,
+   "approx": false
+  },
+  {
+   "code": "nt2llc4k0p41",
+   "title": "Elevated deployment and function invocations failures",
+   "impact": "minor",
+   "start": "2026-03-02T06:06Z",
+   "end": "2026-03-02T15:20Z",
+   "minutes": 554,
+   "approx": false
+  },
+  {
+   "code": "rw896k7wm3nf",
+   "title": "Deployments are failing for customers using Static IPs in Dubai region (dxb1)",
+   "impact": "major",
+   "start": "2026-03-01T21:17Z",
+   "end": "2026-03-02T00:22Z",
+   "minutes": 185,
+   "approx": false
+  },
+  {
+   "code": "z7qsk02wx9m1",
+   "title": "Delayed Firewall Observability Data",
+   "impact": "minor",
+   "start": "2026-02-12T22:41Z",
+   "end": "2026-02-13T02:56Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "3ry5v1645f12",
+   "title": "Problems Loading Dashboard & Elevated Builds Error Rate",
+   "impact": "major",
+   "start": "2026-02-07T08:38Z",
+   "end": "2026-02-07T11:18Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "q88l5787p3qw",
+   "title": "Delays Loading Firewall, Billing, and Observability Data",
+   "impact": "minor",
+   "start": "2026-02-05T16:11Z",
+   "end": "2026-02-05T20:51Z",
+   "minutes": 280,
+   "approx": false
+  },
+  {
+   "code": "cdr3g3fpw8qt",
+   "title": "Elevated latency creating new deployments",
+   "impact": "minor",
+   "start": "2026-02-03T20:48Z",
+   "end": "2026-02-03T21:36Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "dgdbzr1rh74s",
+   "title": "Elevated Error Rates on Sandboxes",
+   "impact": "minor",
+   "start": "2026-02-03T18:38Z",
+   "end": "2026-02-03T21:54Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "l2dzfxmss51w",
+   "title": "Elevated Errors on API & Dashboard, Delayed Builds",
+   "impact": "major",
+   "start": "2026-02-03T15:22Z",
+   "end": "2026-02-03T17:30Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "ycfd8q0x22zy",
+   "title": "Elevated git clone duration at build time",
+   "impact": "minor",
+   "start": "2026-01-29T16:00Z",
+   "end": "2026-01-30T11:08Z",
+   "minutes": 1148,
+   "approx": false
+  },
+  {
+   "code": "xdv869lr3x7n",
+   "title": "Elevated Connection Latency in dub1 (Dublin, Ireland) Edge Region",
+   "impact": "minor",
+   "start": "2026-01-28T17:19Z",
+   "end": "2026-01-28T20:21Z",
+   "minutes": 182,
+   "approx": false
+  },
+  {
+   "code": "262wldl871w4",
+   "title": "Delayed Dashboard Data Across Multiple Services",
+   "impact": "minor",
+   "start": "2026-01-26T14:50Z",
+   "end": "2026-01-26T17:57Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "7kjxsr1slq31",
+   "title": "Some domain purchases are failing",
+   "impact": "minor",
+   "start": "2026-01-23T03:35Z",
+   "end": "2026-01-23T04:28Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "x6v2pmf14f75",
+   "title": "Elevated build failure rates",
+   "impact": "major",
+   "start": "2026-01-13T22:45Z",
+   "end": "2026-01-14T10:50Z",
+   "minutes": 725,
+   "approx": false
+  },
+  {
+   "code": "yrsff7d94p2j",
+   "title": "Errors creating Support Center cases",
+   "impact": "minor",
+   "start": "2025-12-12T13:12Z",
+   "end": "2025-12-12T15:34Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "rx73drs78r1k",
+   "title": "Web Analytics and Speed insights data not recorded on some projects",
+   "impact": "minor",
+   "start": "2025-12-12T10:17Z",
+   "end": "2025-12-12T11:47Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "db1pqrk5q4kn",
+   "title": "Elevated error rates across new deployments and Vercel API",
+   "impact": "major",
+   "start": "2025-12-10T06:16Z",
+   "end": "2025-12-10T06:22Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "sgbxyh308td3",
+   "title": "Elevated errors creating deployments with Neon and Supabase integrations",
+   "impact": "minor",
+   "start": "2025-12-09T00:31Z",
+   "end": "2025-12-09T05:51Z",
+   "minutes": 320,
+   "approx": false
+  },
+  {
+   "code": "dq4zyz3zydsq",
+   "title": "Speed Insights elevated errors",
+   "impact": "minor",
+   "start": "2025-12-07T23:40Z",
+   "end": "2025-12-07T23:55Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "3fsq3yfsdlxn",
+   "title": "Elevated Error Rates for Domain Registrations",
+   "impact": "major",
+   "start": "2025-12-02T09:51Z",
+   "end": "2025-12-02T11:06Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "mnsqk2ycm04z",
+   "title": "Elevated errors creating deployments",
+   "impact": "minor",
+   "start": "2025-11-26T18:31Z",
+   "end": "2025-11-26T19:02Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "7dtnnxp0z9vn",
+   "title": "Elevated error rate for domain search and registration",
+   "impact": "minor",
+   "start": "2025-11-18T13:29Z",
+   "end": "2025-11-18T15:52Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "h54pgd2pqdrn",
+   "title": "Builds and Deployments were Temporarily in a Queued State",
+   "impact": "minor",
+   "start": "2025-11-17T10:30Z",
+   "end": "2025-11-17T10:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "yyty5qj2l5g0",
+   "title": "Builds and Deployments are Currently in a Queued State",
+   "impact": "minor",
+   "start": "2025-11-16T18:54Z",
+   "end": "2025-11-16T19:29Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "0jd0h783r2ck",
+   "title": "Elevated errors serving traffic in dub1 Edge Region",
+   "impact": "minor",
+   "start": "2025-11-14T21:01Z",
+   "end": "2025-11-14T21:14Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "hx671bdp3j1n",
+   "title": "Builds and Deployments are Currently in a Queued State",
+   "impact": "critical",
+   "start": "2025-11-11T18:43Z",
+   "end": "2025-11-11T19:25Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "0yhb4d2sr850",
+   "title": "AI Gateway is unavailable",
+   "impact": "major",
+   "start": "2025-11-04T20:00Z",
+   "end": "2025-11-04T20:47Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "qckr492dq4v8",
+   "title": "Intermittent errors affecting APIs and new builds",
+   "impact": "minor",
+   "start": "2025-10-30T17:15Z",
+   "end": "2025-10-30T18:00Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "fzmp75wtjhdk",
+   "title": "Issues upgrading v0 plans and adding v0 credits",
+   "impact": "major",
+   "start": "2025-10-23T01:34Z",
+   "end": "2025-10-23T01:41Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "1x2wqn9l3lwt",
+   "title": "Major outage on API, Dashboard, and Builds",
+   "impact": "critical",
+   "start": "2025-10-20T20:00Z",
+   "end": "2025-10-21T00:04Z",
+   "minutes": 244,
+   "approx": false
+  },
+  {
+   "code": "5m5fd7ljhf26",
+   "title": "Elevated errors across multiple services",
+   "impact": "major",
+   "start": "2025-10-20T07:30Z",
+   "end": "2025-10-21T07:32Z",
+   "minutes": 1442,
+   "approx": false
+  },
+  {
+   "code": "r640861vk32j",
+   "title": "Domain details for domains owned by account scopes can't be accessed",
+   "impact": "minor",
+   "start": "2025-10-16T05:25Z",
+   "end": "2025-10-16T09:20Z",
+   "minutes": 235,
+   "approx": false
+  },
+  {
+   "code": "tcqxqlzspxg1",
+   "title": "AI SDK and Next.js Learn are unable to sign in to Vercel",
+   "impact": "minor",
+   "start": "2025-10-10T02:37Z",
+   "end": "2025-10-10T03:10Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "605hykn7nwf2",
+   "title": "Delay in builds for deployments",
+   "impact": "minor",
+   "start": "2025-10-05T10:00Z",
+   "end": "2025-10-05T10:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "5g0clrrkmc5y",
+   "title": "Elevated Dashboard and API Errors",
+   "impact": "major",
+   "start": "2025-09-23T13:41Z",
+   "end": "2025-09-23T16:40Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "mpt1wjd0v63h",
+   "title": "Build and Deployment Errors When Creating New Deployments",
+   "impact": "critical",
+   "start": "2025-09-23T13:39Z",
+   "end": "2025-09-23T16:40Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
+   "code": "pv6b34pr8hd5",
+   "title": "DNS record updates are delayed for domains using Vercel Nameservers",
+   "impact": "minor",
+   "start": "2025-09-16T19:02Z",
+   "end": "2025-09-17T14:30Z",
+   "minutes": 1168,
+   "approx": false
+  },
+  {
+   "code": "7tl9rbls0hvn",
+   "title": "Edge Config Service Degradation",
+   "impact": "minor",
+   "start": "2025-09-05T17:39Z",
+   "end": "2025-09-05T18:14Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "wvp7v618cp72",
+   "title": "User Registration Service Degradation",
+   "impact": "minor",
+   "start": "2025-09-03T10:54Z",
+   "end": "2025-09-03T13:42Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "7trsvsn119kf",
+   "title": "Secure Compute builds failing to start",
+   "impact": "major",
+   "start": "2025-08-26T15:44Z",
+   "end": "2025-08-26T17:07Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "6zfls8vbstlq",
+   "title": "npm package installs failing",
+   "impact": "minor",
+   "start": "2025-08-21T19:05Z",
+   "end": "2025-08-21T19:59Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "xr6dvhyc2fth",
+   "title": "Deployment Creation Errors from GitLab commits",
+   "impact": "minor",
+   "start": "2025-08-21T11:24Z",
+   "end": "2025-08-21T15:05Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "gpd0y2wlqp23",
+   "title": "Intermittent deployment failures and elevated dashboard latency",
+   "impact": "minor",
+   "start": "2025-08-12T17:24Z",
+   "end": "2025-08-12T17:43Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "hqzkygtfsjhg",
+   "title": "Elevated error rate for builds",
+   "impact": "major",
+   "start": "2025-08-06T21:16Z",
+   "end": "2025-08-06T22:17Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "wsfb63k09l64",
+   "title": "Issues accessing Documentation, Guides, and Support Forms",
+   "impact": "minor",
+   "start": "2025-08-05T13:08Z",
+   "end": "2025-08-05T13:47Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "29mvwp7pw02j",
+   "title": "GitLab integration authentication and deployment issues",
+   "impact": "minor",
+   "start": "2025-08-01T05:27Z",
+   "end": "2025-08-01T08:49Z",
+   "minutes": 202,
+   "approx": false
+  },
+  {
+   "code": "q825c2dh8wgm",
+   "title": "Elevated MODULE_NOT_FOUND Errors While Deploying",
+   "impact": "minor",
+   "start": "2025-07-29T20:47Z",
+   "end": "2025-07-29T21:41Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "gpds4sqnmyxg",
+   "title": "Delay in issuing SSL certificates for new deployments.",
+   "impact": "minor",
+   "start": "2025-07-21T19:28Z",
+   "end": "2025-07-22T02:31Z",
+   "minutes": 423,
+   "approx": false
+  },
+  {
+   "code": "3pyxpt9kc7tw",
+   "title": "Increased 5xx errors in Vercel API, vercel.com, and v0.dev",
+   "impact": "critical",
+   "start": "2025-07-21T17:53Z",
+   "end": "2025-07-21T18:26Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "vwlnztl6h2rn",
+   "title": "Reports of queued builds",
+   "impact": "minor",
+   "start": "2025-07-04T15:49Z",
+   "end": "2025-07-04T16:30Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "4dswlwtdrt8d",
+   "title": "Degraded External API Calls and Edge Config usage",
+   "impact": "minor",
+   "start": "2025-07-03T14:36Z",
+   "end": "2025-07-03T15:46Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "zdzvkn2ffckk",
+   "title": "Intermittent Issues Affecting Team Creation and Billing Details Access",
+   "impact": "major",
+   "start": "2025-06-30T15:37Z",
+   "end": "2025-06-30T15:58Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "j8c0gzj1nw4q",
+   "title": "Increased 5xx errors in multiple regions",
+   "impact": "minor",
+   "start": "2025-06-18T13:55Z",
+   "end": "2025-06-18T15:11Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "jv8tw9j90vyg",
+   "title": "Service Disruption: Billing, Team Management, and Plan Upgrades",
+   "impact": "major",
+   "start": "2025-06-17T15:57Z",
+   "end": "2025-06-17T16:58Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "f178g47czd0m",
+   "title": "npm package installs failing with 5xx errors",
+   "impact": "minor",
+   "start": "2025-06-12T18:29Z",
+   "end": "2025-06-12T21:19Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "nskwp29gt4tx",
+   "title": "Vercel Dashboard not accessible",
+   "impact": "critical",
+   "start": "2025-06-09T18:43Z",
+   "end": "2025-06-09T19:18Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "zgs5kg32qj2d",
+   "title": "Vercel Dashboard Errors",
+   "impact": "minor",
+   "start": "2025-06-05T00:00Z",
+   "end": "2025-06-05T03:37Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "gcp6wyhkxhx0",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2025-05-26T08:07Z",
+   "end": "2025-05-26T10:02Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "qf34d3pd3qvq",
+   "title": "Errors loading dashboard",
+   "impact": "minor",
+   "start": "2025-05-23T18:36Z",
+   "end": "2025-05-23T19:42Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "vx6ctwkwjd1w",
+   "title": "DNS Verification Issue",
+   "impact": "minor",
+   "start": "2025-05-16T17:53Z",
+   "end": "2025-05-16T19:57Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "p7gc6bscn5hl",
+   "title": "Elevated errors while deploying",
+   "impact": "minor",
+   "start": "2025-05-15T18:57Z",
+   "end": "2025-05-15T19:49Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "bsmll3bc7tvz",
+   "title": "Builds degraded",
+   "impact": "minor",
+   "start": "2025-05-15T07:50Z",
+   "end": "2025-05-15T09:04Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "n1zp3k51thj9",
+   "title": "Builds degraded",
+   "impact": "minor",
+   "start": "2025-05-05T12:59Z",
+   "end": "2025-05-05T14:17Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "nc1t1hhjv1rk",
+   "title": "Elevated errors while deploying",
+   "impact": "minor",
+   "start": "2025-05-01T13:13Z",
+   "end": "2025-05-01T13:47Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "9y9l4sf6kjrj",
+   "title": "Builds with functions in iad1 are failing",
+   "impact": "minor",
+   "start": "2025-04-28T11:58Z",
+   "end": "2025-04-28T13:25Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "gkvbbm6b9vsh",
+   "title": "Private npm package installs failing with 4xx errors",
+   "impact": "major",
+   "start": "2025-04-11T02:37Z",
+   "end": "2025-04-11T15:17Z",
+   "minutes": 760,
+   "approx": false
+  },
+  {
+   "code": "5jxdrgctv78h",
+   "title": "Elevated reports of projects being paused",
+   "impact": "minor",
+   "start": "2025-04-10T13:14Z",
+   "end": "2025-04-10T15:17Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "yjkwtm9rf9rg",
+   "title": "Vercel Community unavailable",
+   "impact": "major",
+   "start": "2025-04-08T20:08Z",
+   "end": "2025-04-08T20:23Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "7fjs75vdmxvj",
+   "title": "Missing OTEL Traces for Datadog Exports",
+   "impact": "minor",
+   "start": "2025-04-07T22:33Z",
+   "end": "2025-04-08T02:00Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "zlz2c20c2k7l",
+   "title": "Vercel Integrations Page is Unavailable",
+   "impact": "major",
+   "start": "2025-04-07T15:15Z",
+   "end": "2025-04-07T17:05Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "b54tqk8g4mx4",
+   "title": "Elevated latency in CPT1",
+   "impact": "minor",
+   "start": "2025-04-07T09:43Z",
+   "end": "2025-04-07T11:49Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "2kcd15b30b7q",
+   "title": "Some Enhanced Build Machines are queued",
+   "impact": "minor",
+   "start": "2025-04-03T15:00Z",
+   "end": "2025-04-03T15:31Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "nrf97yhg3gx0",
+   "title": "Intermittent issues serving traffic out of Washington D.C. iad1 region.",
+   "impact": "minor",
+   "start": "2025-04-03T01:37Z",
+   "end": "2025-04-03T04:45Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "0bdyq5l090wc",
+   "title": "Delayed runtime logs on bom1 and pdx1 regions",
+   "impact": "minor",
+   "start": "2025-03-30T05:20Z",
+   "end": "2025-03-30T09:05Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "hpnzryvvb4f3",
+   "title": "Ignore Build Step triggered erroneously on some builds",
+   "impact": "minor",
+   "start": "2025-03-21T13:23Z",
+   "end": "2025-03-21T13:53Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "krt5zyy2fmqx",
+   "title": "Blob Storage error rates",
+   "impact": "critical",
+   "start": "2025-03-18T18:25Z",
+   "end": "2025-03-18T18:33Z",
+   "minutes": 8,
+   "approx": false
+  },
+  {
+   "code": "q3fc27hh55f2",
+   "title": "Vercel Marketplace and Integrations Pages are Unavailable",
+   "impact": "major",
+   "start": "2025-03-18T16:17Z",
+   "end": "2025-03-18T17:44Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "wrhwtt1h3vz9",
+   "title": "Elevated request latency and errors",
+   "impact": "minor",
+   "start": "2025-03-11T16:34Z",
+   "end": "2025-03-11T16:57Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "8wm253tkxylf",
+   "title": "Increased latency and connection errors in multiple regions",
+   "impact": "minor",
+   "start": "2025-03-11T06:25Z",
+   "end": "2025-03-11T07:25Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "1yw1kcyb93ld",
+   "title": "Issue with DNS Record Propagation",
+   "impact": "major",
+   "start": "2025-03-09T14:38Z",
+   "end": "2025-03-09T15:33Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "vg8s7kw47sm4",
+   "title": "Elevated latency in services (Vercel dashboard, API, v0)",
+   "impact": "critical",
+   "start": "2025-02-28T15:27Z",
+   "end": "2025-02-28T19:07Z",
+   "minutes": 220,
+   "approx": false
+  },
+  {
+   "code": "85d5m6bn529r",
+   "title": "Increased INTERNAL_FUNCTION_SERVICE_UNAVAILABLE Errors",
+   "impact": "major",
+   "start": "2025-02-26T11:26Z",
+   "end": "2025-02-26T12:00Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "n7bzcslvbts0",
+   "title": "SSL certificate issues causing SSL/TLS errors",
+   "impact": "major",
+   "start": "2025-02-26T05:31Z",
+   "end": "2025-02-26T06:26Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "84n487h0vyy5",
+   "title": "Some Outlook / Microsoft Exchange users are not receiving Vercel login verification emails",
+   "impact": "minor",
+   "start": "2025-02-18T19:12Z",
+   "end": "2025-02-20T23:17Z",
+   "minutes": 3125,
+   "approx": false
+  },
+  {
+   "code": "wd4wmw0yw1wy",
+   "title": "Traffic rerouted from Stockholm (arn1) to Frankfurt (fra1)",
+   "impact": "minor",
+   "start": "2025-02-13T23:49Z",
+   "end": "2025-02-14T06:17Z",
+   "minutes": 388,
+   "approx": false
+  },
+  {
+   "code": "lhqsww7bwbng",
+   "title": "Vercel Dashboard Observability delayed information",
+   "impact": "minor",
+   "start": "2025-02-12T22:15Z",
+   "end": "2025-02-13T02:30Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "bghbnl43ylfn",
+   "title": "Log Drains are delayed",
+   "impact": "critical",
+   "start": "2025-02-11T17:11Z",
+   "end": "2025-02-11T18:24Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "pvdf0whc0684",
+   "title": "Customers are unable to log in or sign up via email",
+   "impact": "minor",
+   "start": "2025-02-11T12:40Z",
+   "end": "2025-02-11T12:40Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "mxmmkg82mfj3",
+   "title": "Vercel Functions and Edge Middleware errors in the sin1 region",
+   "impact": "minor",
+   "start": "2025-02-10T11:35Z",
+   "end": "2025-02-10T15:26Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "fjmm79ncq8t6",
+   "title": "Errors in the Vercel dashboard",
+   "impact": "minor",
+   "start": "2025-02-07T21:38Z",
+   "end": "2025-02-07T22:00Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "9qs880fbgqlm",
+   "title": "Elevated error rates with Vercel Community authentication",
+   "impact": "major",
+   "start": "2025-02-07T18:58Z",
+   "end": "2025-02-07T20:00Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "1vm4thf86m38",
+   "title": "Delay in Cron Job updates after deploying",
+   "impact": "minor",
+   "start": "2025-02-06T21:06Z",
+   "end": "2025-02-06T22:20Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "cqcrj9q9bkxc",
+   "title": "Error when purchasing domains via dashboard",
+   "impact": "minor",
+   "start": "2025-02-06T20:34Z",
+   "end": "2025-02-06T23:52Z",
+   "minutes": 198,
+   "approx": false
+  },
+  {
+   "code": "gshltkhnlkph",
+   "title": "Error when updating team roles",
+   "impact": "minor",
+   "start": "2025-02-06T20:20Z",
+   "end": "2025-02-07T00:53Z",
+   "minutes": 273,
+   "approx": false
+  },
+  {
+   "code": "qm7tzy9h8yv2",
+   "title": "Vercel Data Cache purge issue",
+   "impact": "minor",
+   "start": "2025-02-05T13:06Z",
+   "end": "2025-02-05T22:16Z",
+   "minutes": 550,
+   "approx": false
+  },
+  {
+   "code": "cjy2glkmwpb5",
+   "title": "Cron jobs not updating for new deployments",
+   "impact": "major",
+   "start": "2025-02-05T05:00Z",
+   "end": "2025-02-05T07:03Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "w0rwkmldy1r2",
+   "title": "Unable to add domain to Preview Environments",
+   "impact": "minor",
+   "start": "2025-01-30T19:58Z",
+   "end": "2025-01-30T20:30Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "1s20rf2ptwp9",
+   "title": "GitHub deployment and API errors",
+   "impact": "minor",
+   "start": "2025-01-30T14:52Z",
+   "end": "2025-01-30T19:36Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "6rkfkwwq02fs",
+   "title": "Issues displaying projects on Vercel Dashboard",
+   "impact": "major",
+   "start": "2025-01-28T14:41Z",
+   "end": "2025-01-28T15:00Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "rb0179q9tp73",
+   "title": "Delayed Build processing",
+   "impact": "minor",
+   "start": "2025-01-19T15:53Z",
+   "end": "2025-01-19T17:15Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "qrbgs4vkhl6j",
+   "title": "Issue with purchasing domain from Vercel Dashboard",
+   "impact": "minor",
+   "start": "2025-01-15T07:38Z",
+   "end": "2025-01-15T08:50Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "svbmstf7syfc",
+   "title": "Vercel Dashboard issue",
+   "impact": "minor",
+   "start": "2025-01-14T08:59Z",
+   "end": "2025-01-14T11:08Z",
+   "minutes": 129,
+   "approx": false
+  },
+  {
+   "code": "9dk5pqv4dt0k",
+   "title": "Elevated error rates for Builds",
+   "impact": "minor",
+   "start": "2025-01-08T23:27Z",
+   "end": "2025-01-09T00:58Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "826bw0wfymx0",
+   "title": "Vercel Dashboard and API degradation",
+   "impact": "minor",
+   "start": "2024-12-17T04:06Z",
+   "end": "2024-12-17T10:13Z",
+   "minutes": 367,
+   "approx": false
+  },
+  {
+   "code": "ldw6zgs2h6tr",
+   "title": "Blob deliveries failing in some situations",
+   "impact": "minor",
+   "start": "2024-12-13T10:15Z",
+   "end": "2024-12-13T11:32Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "pq6xjx5s345g",
+   "title": "SSL Certificate Generation Delays",
+   "impact": "minor",
+   "start": "2024-12-12T12:11Z",
+   "end": "2024-12-12T14:13Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "40vbd1gqhqz1",
+   "title": "Delays Issuing New SSL Certificates",
+   "impact": "minor",
+   "start": "2024-11-26T11:12Z",
+   "end": "2024-11-26T12:00Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "qp40nj8kxncf",
+   "title": "Increased latency and error rate",
+   "impact": "minor",
+   "start": "2024-11-21T14:55Z",
+   "end": "2024-11-21T16:44Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "zz5lt90fqhvn",
+   "title": "Delayed Usage Data",
+   "impact": "minor",
+   "start": "2024-11-14T17:18Z",
+   "end": "2024-11-14T20:08Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "bz4d0qg7fn63",
+   "title": "Performance Degradation in the FRA1 Region",
+   "impact": "minor",
+   "start": "2024-11-13T14:21Z",
+   "end": "2024-11-13T14:38Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "cwrpxkjpnq7c",
+   "title": "Incorrect IP information in request logs",
+   "impact": "minor",
+   "start": "2024-11-08T23:40Z",
+   "end": "2024-11-09T00:55Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "gb3j4g20q6y0",
+   "title": "Performance degradation in the CPT1 region",
+   "impact": "minor",
+   "start": "2024-11-08T22:56Z",
+   "end": "2024-11-08T23:49Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "hpmzp997zs8w",
+   "title": "Issue with inviting new team members and deleting accounts",
+   "impact": "minor",
+   "start": "2024-11-07T17:21Z",
+   "end": "2024-11-07T18:12Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "05744f67lrk7",
+   "title": "Increased Request Latency in Frankfurt, Germany (fra1)",
+   "impact": "minor",
+   "start": "2024-10-26T12:21Z",
+   "end": "2024-10-26T16:15Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "94122td1yngd",
+   "title": "Increased Request Latency in São Paulo, Brazil (gru1)",
+   "impact": "minor",
+   "start": "2024-10-24T14:55Z",
+   "end": "2024-10-24T18:09Z",
+   "minutes": 194,
+   "approx": false
+  },
+  {
+   "code": "n8fncn7fmjnw",
+   "title": "Delayed log drains for traffic from all regions",
+   "impact": "minor",
+   "start": "2024-10-23T14:03Z",
+   "end": "2024-10-23T18:53Z",
+   "minutes": 290,
+   "approx": false
+  },
+  {
+   "code": "08s5kt8m3w8l",
+   "title": "Increased INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED Errors",
+   "impact": "minor",
+   "start": "2024-10-16T15:23Z",
+   "end": "2024-10-16T16:30Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "mzwy9mwlwwsh",
+   "title": "Email login into Vercel blocked",
+   "impact": "minor",
+   "start": "2024-10-15T23:08Z",
+   "end": "2024-10-15T23:38Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "x5bx7tbv4621",
+   "title": "Intermittent traffic blocked",
+   "impact": "minor",
+   "start": "2024-10-11T22:53Z",
+   "end": "2024-10-11T23:41Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "pcqls07fngd2",
+   "title": "Degradation of requests on Edge Network LHR1 (London, UK) and CDG1 (Paris, France, Europe)",
+   "impact": "minor",
+   "start": "2024-10-10T02:33Z",
+   "end": "2024-10-10T04:38Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "sxfvdhf3zxsq",
+   "title": "Queued builds issue",
+   "impact": "major",
+   "start": "2024-10-08T00:21Z",
+   "end": "2024-10-08T02:04Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "924r4ykbns9h",
+   "title": "Elevated errors logging in via SAML SSO",
+   "impact": "major",
+   "start": "2024-10-07T12:56Z",
+   "end": "2024-10-07T13:34Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "rrsjyyf8brp7",
+   "title": "Elevated errors creating new Postgres databases",
+   "impact": "minor",
+   "start": "2024-10-03T14:28Z",
+   "end": "2024-10-03T15:41Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "vswxk2kmxlt1",
+   "title": "Intermittent increased edge function timeouts and failures in iad1 (Washington, D.C.) and cle1 (Cleveland, OH) regions",
+   "impact": "minor",
+   "start": "2024-09-26T16:44Z",
+   "end": "2024-09-26T20:49Z",
+   "minutes": 245,
+   "approx": false
+  },
+  {
+   "code": "61yxmd7cc2g5",
+   "title": "Increased INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+   "impact": "minor",
+   "start": "2024-09-26T14:50Z",
+   "end": "2024-09-26T14:52Z",
+   "minutes": 2,
+   "approx": false
+  },
+  {
+   "code": "22vcftfpvgtj",
+   "title": "Missing Build Logs",
+   "impact": "major",
+   "start": "2024-09-25T02:57Z",
+   "end": "2024-09-25T04:44Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "kh8x308p9v0d",
+   "title": "Increased timeouts and 500 errors in the Dublin, Ireland region",
+   "impact": "major",
+   "start": "2024-09-18T17:14Z",
+   "end": "2024-09-18T18:00Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "mnzxf8xbkgw4",
+   "title": "Some Hobby customers are currently experiencing delayed builds",
+   "impact": "minor",
+   "start": "2024-09-18T11:57Z",
+   "end": "2024-09-18T12:11Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "1f2fj6c32zck",
+   "title": "Delayed information in Speed Insights, Web Analytics, Runtime Logs, Monitoring, and Firewall observability",
+   "impact": "minor",
+   "start": "2024-08-29T16:00Z",
+   "end": "2024-08-29T23:15Z",
+   "minutes": 435,
+   "approx": false
+  },
+  {
+   "code": "2ypwnq84kd4n",
+   "title": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors in cle1 (Cleveland, USA)",
+   "impact": "major",
+   "start": "2024-08-27T13:31Z",
+   "end": "2024-08-27T14:24Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "6k0kb86prwzs",
+   "title": "Azure DevOps Extension hangs on deployment step",
+   "impact": "minor",
+   "start": "2024-08-23T11:39Z",
+   "end": "2024-08-23T14:24Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "3ch37x23h54g",
+   "title": "Missing Build Logs",
+   "impact": "major",
+   "start": "2024-08-21T02:38Z",
+   "end": "2024-08-21T04:27Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "thpqyk7dsgls",
+   "title": "New deployments are in a queued state",
+   "impact": "minor",
+   "start": "2024-08-15T18:54Z",
+   "end": "2024-08-15T18:54Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "8xfd60mnp0j3",
+   "title": "Postgres Database unavailable for some users",
+   "impact": "minor",
+   "start": "2024-08-14T18:04Z",
+   "end": "2024-08-14T19:50Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "3y5wwg18rrmt",
+   "title": "Blob Storage Creation Errors",
+   "impact": "minor",
+   "start": "2024-08-13T08:35Z",
+   "end": "2024-08-13T14:08Z",
+   "minutes": 333,
+   "approx": false
+  },
+  {
+   "code": "f6b2blrl5f5f",
+   "title": "Increased 400s across Middleware and Edge Function invocations",
+   "impact": "minor",
+   "start": "2024-08-07T19:13Z",
+   "end": "2024-08-07T20:18Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "jt9x66nfcybp",
+   "title": "Environment Variable modification errors",
+   "impact": "major",
+   "start": "2024-07-30T14:34Z",
+   "end": "2024-07-30T17:26Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "84swknxjs18c",
+   "title": "Increased edge middleware and edge functions failures",
+   "impact": "major",
+   "start": "2024-07-24T19:21Z",
+   "end": "2024-07-24T20:03Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "cd88l8gl91mh",
+   "title": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+   "impact": "minor",
+   "start": "2024-07-24T03:00Z",
+   "end": "2024-07-24T03:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "wtsztbrmqw6r",
+   "title": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+   "impact": "minor",
+   "start": "2024-07-17T20:11Z",
+   "end": "2024-07-18T00:08Z",
+   "minutes": 237,
+   "approx": false
+  },
+  {
+   "code": "5tm0yllx40bm",
+   "title": "Builds using pnpm with Node.js 20 intermittently encountering error",
+   "impact": "major",
+   "start": "2024-07-17T03:50Z",
+   "end": "2024-07-17T04:48Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "v2dmlhxxx2hk",
+   "title": "Elevated error rates for deploying serverless functions",
+   "impact": "major",
+   "start": "2024-07-15T15:10Z",
+   "end": "2024-07-15T16:14Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "d960v5739qdb",
+   "title": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+   "impact": "minor",
+   "start": "2024-07-10T22:00Z",
+   "end": "2024-07-11T04:43Z",
+   "minutes": 403,
+   "approx": false
+  },
+  {
+   "code": "7svxyp760r48",
+   "title": "Vercel Dashboard failing to load",
+   "impact": "major",
+   "start": "2024-06-28T17:23Z",
+   "end": "2024-06-28T18:22Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "x0jmvhwzp6bq",
+   "title": "Intermittent empty 200 responses on ISR pages",
+   "impact": "minor",
+   "start": "2024-06-24T19:07Z",
+   "end": "2024-06-25T01:58Z",
+   "minutes": 411,
+   "approx": false
+  },
+  {
+   "code": "q22p6rtzsq7z",
+   "title": "Broken Assets",
+   "impact": "major",
+   "start": "2024-06-18T17:33Z",
+   "end": "2024-06-18T20:43Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "97r5fy81v3hc",
+   "title": "Vercel Postgres outage in the SIN1 region",
+   "impact": "major",
+   "start": "2024-06-18T13:50Z",
+   "end": "2024-06-18T14:44Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "ddgdx4h1w58p",
+   "title": "Environment Variable modification errors",
+   "impact": "critical",
+   "start": "2024-05-29T18:31Z",
+   "end": "2024-05-29T20:56Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "s2knk903wpng",
+   "title": "Delayed Runtime Logs",
+   "impact": "minor",
+   "start": "2024-05-28T09:06Z",
+   "end": "2024-05-28T13:50Z",
+   "minutes": 284,
+   "approx": false
+  },
+  {
+   "code": "wj3q7t7zyyws",
+   "title": "Delayed SSL Certificate Issuance/Update by Letsencrypt",
+   "impact": "minor",
+   "start": "2024-05-18T23:12Z",
+   "end": "2024-05-19T14:52Z",
+   "minutes": 940,
+   "approx": false
+  },
+  {
+   "code": "9twxvphwx48c",
+   "title": "Issues connecting to MongoDB Atlas",
+   "impact": "minor",
+   "start": "2024-05-17T17:19Z",
+   "end": "2024-05-17T21:49Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "jn7flywl9v5r",
+   "title": "New environment variables not appearing in deployments",
+   "impact": "minor",
+   "start": "2024-05-16T17:55Z",
+   "end": "2024-05-16T21:03Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "ldjr6cy94jv8",
+   "title": "Delayed monitoring data",
+   "impact": "major",
+   "start": "2024-05-14T11:54Z",
+   "end": "2024-05-15T04:30Z",
+   "minutes": 996,
+   "approx": false
+  },
+  {
+   "code": "5dnxlflzb3y8",
+   "title": "Delayed Build Processing for Pro users",
+   "impact": "minor",
+   "start": "2024-05-09T10:18Z",
+   "end": "2024-05-09T11:44Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "k85qmdyhlt7g",
+   "title": "Issues creating new KV stores",
+   "impact": "minor",
+   "start": "2024-05-08T22:20Z",
+   "end": "2024-05-08T23:01Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "4f6ph2k7yvr6",
+   "title": "DNS Update Delays",
+   "impact": "minor",
+   "start": "2024-05-04T17:34Z",
+   "end": "2024-05-04T19:34Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "2kwztwkt6r3f",
+   "title": "Elevated Edge Function & Middleware 500 errors in iad",
+   "impact": "minor",
+   "start": "2024-04-19T17:47Z",
+   "end": "2024-04-19T20:00Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "g4rb355bclp0",
+   "title": "Missing Build Logs",
+   "impact": "major",
+   "start": "2024-04-18T18:48Z",
+   "end": "2024-04-18T21:36Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "n4nlylx05n0s",
+   "title": "Increased Edge Function & Middleware 5xx errors in sfo1 (San Francisco, USA)",
+   "impact": "minor",
+   "start": "2024-04-09T03:37Z",
+   "end": "2024-04-09T06:01Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "r6c3pwhgrt47",
+   "title": "Some Builds with Edge Functions and Middleware Failing",
+   "impact": "minor",
+   "start": "2024-04-09T03:26Z",
+   "end": "2024-04-09T04:27Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "j2crjvd1wjl1",
+   "title": "Elevated latencies when serving static assets",
+   "impact": "minor",
+   "start": "2024-04-07T16:15Z",
+   "end": "2024-04-07T18:09Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "xq42ybnmy5ps",
+   "title": "Elevated Edge Function Latencies and Failures in arn1 (Stockholm, Sweden - North)",
+   "impact": "minor",
+   "start": "2024-04-02T14:59Z",
+   "end": "2024-04-02T20:04Z",
+   "minutes": 305,
+   "approx": false
+  },
+  {
+   "code": "mmcspr8qt6hm",
+   "title": "Delayed Build Processing for Hobby users",
+   "impact": "minor",
+   "start": "2024-03-28T11:27Z",
+   "end": "2024-03-28T12:16Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "q93stnxj3rkg",
+   "title": "Missing Speed Insights and Web Analytics data",
+   "impact": "minor",
+   "start": "2024-03-20T16:26Z",
+   "end": "2024-03-20T21:35Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "p77z6nn8m2tb",
+   "title": "DNS Record and Wildcard Cert Issue Delays",
+   "impact": "minor",
+   "start": "2024-03-19T18:58Z",
+   "end": "2024-03-19T19:12Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "3ynqlcn5s4jp",
+   "title": "Delayed log drains for traffic from `cpt1` region",
+   "impact": "minor",
+   "start": "2024-03-14T13:17Z",
+   "end": "2024-03-14T18:38Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "t7yzms2bk7n5",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2024-03-12T14:53Z",
+   "end": "2024-03-12T19:40Z",
+   "minutes": 287,
+   "approx": false
+  },
+  {
+   "code": "tqx3tcqppczf",
+   "title": "Vercel KV Connectivity Issues - Global eu-central-1",
+   "impact": "minor",
+   "start": "2024-03-12T09:44Z",
+   "end": "2024-03-12T09:51Z",
+   "minutes": 7,
+   "approx": false
+  },
+  {
+   "code": "mf537rc2lj4y",
+   "title": "Vercel KV Connectivity Issues - Global Ap-Southeast-1",
+   "impact": "minor",
+   "start": "2024-03-12T07:07Z",
+   "end": "2024-03-12T08:10Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "8mh1wk6fcx7z",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2024-03-01T14:54Z",
+   "end": "2024-03-01T16:35Z",
+   "minutes": 101,
+   "approx": false
+  },
+  {
+   "code": "lys7p9x86gh7",
+   "title": "GitHub webhook intermittent outage",
+   "impact": "minor",
+   "start": "2024-02-29T11:44Z",
+   "end": "2024-02-29T12:42Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "s8d0zc1j7c7x",
+   "title": "Elevated Build Queue Times",
+   "impact": "minor",
+   "start": "2024-02-19T19:01Z",
+   "end": "2024-02-19T19:56Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "3bdtz2c7pyft",
+   "title": "GitHub Webhook intermittent outage",
+   "impact": "minor",
+   "start": "2024-02-09T11:14Z",
+   "end": "2024-02-09T11:30Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "qlxvvlc0h1tr",
+   "title": "Delayed Log Drains, Build, and Runtime Logs in cle1",
+   "impact": "minor",
+   "start": "2024-01-26T16:50Z",
+   "end": "2024-01-26T18:30Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "3v9gv2ps16qr",
+   "title": "Elevated build queue times for Enterprise customers",
+   "impact": "minor",
+   "start": "2024-01-21T08:43Z",
+   "end": "2024-01-21T09:39Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "cnywbl7zfyq5",
+   "title": "Issues accessing new KV stores",
+   "impact": "minor",
+   "start": "2024-01-19T13:17Z",
+   "end": "2024-01-19T15:00Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "lc3y7qs7gtzj",
+   "title": "Builds with Edge Functions Failing",
+   "impact": "major",
+   "start": "2024-01-19T09:31Z",
+   "end": "2024-01-19T11:55Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "3ly94g3wbqtl",
+   "title": "Elevated reports of 500 error rates on edge requests",
+   "impact": "minor",
+   "start": "2024-01-17T21:39Z",
+   "end": "2024-01-17T23:03Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "3n4zb4kt88k3",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2024-01-12T09:44Z",
+   "end": "2024-01-12T10:20Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "l7yx03dwk2dh",
+   "title": "GitHub webhook intermittent outage",
+   "impact": "minor",
+   "start": "2024-01-09T13:31Z",
+   "end": "2024-01-09T14:46Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "p1zsvb8vgnjz",
+   "title": "Deployment Creation Errors",
+   "impact": "minor",
+   "start": "2024-01-08T12:08Z",
+   "end": "2024-01-08T14:07Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "snybsxv4v0vc",
+   "title": "Elevated error rates when accessing Environment Variables",
+   "impact": "minor",
+   "start": "2024-01-03T12:16Z",
+   "end": "2024-01-03T13:11Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "xs8s8y55vldx",
+   "title": "Speed Insights data not visible in dashboard",
+   "impact": "major",
+   "start": "2024-01-03T02:20Z",
+   "end": "2024-01-03T12:56Z",
+   "minutes": 636,
+   "approx": false
+  },
+  {
+   "code": "7r0g3nnr23nb",
+   "title": "Elevated Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2023-12-28T20:17Z",
+   "end": "2023-12-28T22:01Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "36p6wnj7yrsy",
+   "title": "Elevated 405 responses for PATCH requests to Middleware",
+   "impact": "minor",
+   "start": "2023-12-24T05:08Z",
+   "end": "2023-12-24T07:01Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "chv6qxv3szlm",
+   "title": "Elevated OG Image Generation Error Rates",
+   "impact": "minor",
+   "start": "2023-12-21T16:51Z",
+   "end": "2023-12-21T18:38Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "d5pdfgsphds7",
+   "title": "Increased Edge Function Invocation Failures in sfo1",
+   "impact": "minor",
+   "start": "2023-12-15T22:04Z",
+   "end": "2023-12-15T23:15Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "3dfzv0qgks3y",
+   "title": "Postgres Performance Degraded",
+   "impact": "minor",
+   "start": "2023-12-12T17:07Z",
+   "end": "2023-12-12T21:30Z",
+   "minutes": 263,
+   "approx": false
+  },
+  {
+   "code": "rwljfx6qrhw0",
+   "title": "Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors",
+   "impact": "major",
+   "start": "2023-12-12T03:36Z",
+   "end": "2023-12-12T05:02Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "r5g9zq84v4rl",
+   "title": "Issues accessing new KV stores",
+   "impact": "minor",
+   "start": "2023-12-08T12:46Z",
+   "end": "2023-12-09T04:34Z",
+   "minutes": 948,
+   "approx": false
+  },
+  {
+   "code": "sfrbn1scg6wn",
+   "title": "Elevated TLS handshake times",
+   "impact": "major",
+   "start": "2023-12-07T17:16Z",
+   "end": "2023-12-07T17:47Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "b9838csyf1xs",
+   "title": "Delayed Monitoring, Runtime, and Usage Logs",
+   "impact": "minor",
+   "start": "2023-12-01T21:56Z",
+   "end": "2023-12-02T00:37Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "3cgg0wbzpdfw",
+   "title": "Github Webhooks",
+   "impact": "minor",
+   "start": "2023-11-28T17:18Z",
+   "end": "2023-11-28T18:37Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "gks1w1cz6pd8",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2023-11-28T09:55Z",
+   "end": "2023-11-28T10:44Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "s8zlxglkh4k0",
+   "title": "Increased TLS handshake latency",
+   "impact": "minor",
+   "start": "2023-11-28T08:06Z",
+   "end": "2023-11-28T09:49Z",
+   "minutes": 103,
+   "approx": false
+  },
+  {
+   "code": "jj22fx0qdmgk",
+   "title": "Elevated Image Optimization Error Rates",
+   "impact": "minor",
+   "start": "2023-11-20T21:15Z",
+   "end": "2023-11-20T23:06Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "2wznw9rqnxyt",
+   "title": "Delayed Runtime Logs",
+   "impact": "minor",
+   "start": "2023-11-18T10:01Z",
+   "end": "2023-11-18T10:32Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "ws1cd6qq8pzx",
+   "title": "Elevated build queue times for Hobby customers",
+   "impact": "minor",
+   "start": "2023-11-11T03:29Z",
+   "end": "2023-11-11T05:03Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "q8d0t94q4vr7",
+   "title": "Vercel Dashboard errors",
+   "impact": "major",
+   "start": "2023-11-10T13:16Z",
+   "end": "2023-11-10T13:22Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "b3vvfgsqscbb",
+   "title": "DNS Record and Wildcard Cert Issue Delays",
+   "impact": "minor",
+   "start": "2023-11-08T15:33Z",
+   "end": "2023-11-08T20:11Z",
+   "minutes": 278,
+   "approx": false
+  },
+  {
+   "code": "y42twddjx0sf",
+   "title": "Deployment logs not available for some customers",
+   "impact": "minor",
+   "start": "2023-11-07T21:57Z",
+   "end": "2023-11-08T02:46Z",
+   "minutes": 289,
+   "approx": false
+  },
+  {
+   "code": "nq0b19pkd4l4",
+   "title": "Elevated Build Errors with Edge Functions",
+   "impact": "minor",
+   "start": "2023-11-06T19:15Z",
+   "end": "2023-11-06T20:11Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "4xz55lqkdp33",
+   "title": "Github Deployment and API Errors",
+   "impact": "minor",
+   "start": "2023-11-03T19:17Z",
+   "end": "2023-11-03T19:29Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "3j8qv86t7lz3",
+   "title": "Blob Stores are Experiencing Degradation",
+   "impact": "minor",
+   "start": "2023-11-03T10:38Z",
+   "end": "2023-11-03T23:57Z",
+   "minutes": 799,
+   "approx": false
+  },
+  {
+   "code": "2258cblmqhkd",
+   "title": "Edge Config Update Propagation Delayed",
+   "impact": "minor",
+   "start": "2023-11-03T04:30Z",
+   "end": "2023-11-03T15:38Z",
+   "minutes": 668,
+   "approx": false
+  },
+  {
+   "code": "y3q60vnpczsc",
+   "title": "Increased error rate when creating Edge Functions",
+   "impact": "major",
+   "start": "2023-11-02T12:17Z",
+   "end": "2023-11-03T04:34Z",
+   "minutes": 977,
+   "approx": false
+  },
+  {
+   "code": "hwp9kvs86fxt",
+   "title": "Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors",
+   "impact": "minor",
+   "start": "2023-11-01T10:21Z",
+   "end": "2023-11-03T04:37Z",
+   "minutes": 2536,
+   "approx": false
+  },
+  {
+   "code": "d9c2yq00rd5t",
+   "title": "Degraded Builds",
+   "impact": "minor",
+   "start": "2023-10-30T20:23Z",
+   "end": "2023-10-30T20:49Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "b3xcr0xpthtq",
+   "title": "Degraded performance in SFO1, CLE1 and IAD1 regions",
+   "impact": "minor",
+   "start": "2023-10-27T15:59Z",
+   "end": "2023-10-27T18:38Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "3flvkh7ghv9k",
+   "title": "Unable to create support cases via Support Center",
+   "impact": "minor",
+   "start": "2023-10-27T15:19Z",
+   "end": "2023-10-27T17:20Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "nkdrqtv8y7r0",
+   "title": "Postgres is Experiencing Degradation",
+   "impact": "minor",
+   "start": "2023-10-27T13:34Z",
+   "end": "2023-10-27T14:59Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "mz0ghb4sdxsm",
+   "title": "Postgres is Experiencing Degradation",
+   "impact": "minor",
+   "start": "2023-10-26T15:19Z",
+   "end": "2023-10-26T16:05Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "4crk7jsddhjg",
+   "title": "Increased error rate for creating Edge Functions",
+   "impact": "minor",
+   "start": "2023-10-25T15:39Z",
+   "end": "2023-10-25T17:57Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "ndnw1mxqjkh8",
+   "title": "Assignment of Domains to Deployments are Experiencing Degradation",
+   "impact": "major",
+   "start": "2023-10-24T18:48Z",
+   "end": "2023-10-24T19:55Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "9b80q2hfbg27",
+   "title": "Delayed SSL Certificate Issuance/Update",
+   "impact": "minor",
+   "start": "2023-10-19T10:04Z",
+   "end": "2023-10-19T12:53Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "b3vb3mbkb53b",
+   "title": "Postgres is Experiencing Degradation",
+   "impact": "minor",
+   "start": "2023-10-18T11:49Z",
+   "end": "2023-10-18T14:47Z",
+   "minutes": 178,
+   "approx": false
+  },
+  {
+   "code": "mj79vg0ttyvw",
+   "title": "Elevated INTERNAL_INVALID_FUNCTION_REGION errors",
+   "impact": "minor",
+   "start": "2023-10-17T09:06Z",
+   "end": "2023-10-17T09:40Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "1r2s1yh1spdq",
+   "title": "Builds Queued",
+   "impact": "minor",
+   "start": "2023-10-10T15:49Z",
+   "end": "2023-10-10T16:12Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "6zzfgq5m2jqs",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2023-10-10T10:45Z",
+   "end": "2023-10-10T12:58Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
+   "code": "y1fn4l553q85",
+   "title": "Function Execution Issue Causing Infinite Loading",
+   "impact": "minor",
+   "start": "2023-10-05T18:30Z",
+   "end": "2023-10-05T20:16Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "rx2lkcxzj43p",
+   "title": "Builds Degraded",
+   "impact": "minor",
+   "start": "2023-10-03T17:39Z",
+   "end": "2023-10-03T18:58Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "87m1ypq44hf0",
+   "title": "Builds Queued",
+   "impact": "critical",
+   "start": "2023-09-26T12:24Z",
+   "end": "2023-09-26T17:22Z",
+   "minutes": 298,
+   "approx": false
+  },
+  {
+   "code": "8tpqhhs7hjg3",
+   "title": "Increased middleware and edge function failures in pdx1",
+   "impact": "minor",
+   "start": "2023-09-17T00:09Z",
+   "end": "2023-09-17T04:47Z",
+   "minutes": 278,
+   "approx": false
+  },
+  {
+   "code": "n17vmvxknmtk",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2023-09-13T19:26Z",
+   "end": "2023-09-13T20:04Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "10g3kbhblq9r",
+   "title": "KV is Experiencing Partial Degradation",
+   "impact": "major",
+   "start": "2023-09-07T14:38Z",
+   "end": "2023-09-07T16:25Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "zrqc2grftznj",
+   "title": "Postgres (Beta) is Experiencing Degradation",
+   "impact": "major",
+   "start": "2023-09-06T13:24Z",
+   "end": "2023-09-06T14:00Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "g11p65bpl2hx",
+   "title": "Elevated Runtime Errors",
+   "impact": "minor",
+   "start": "2023-09-01T21:40Z",
+   "end": "2023-09-01T22:35Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "6ryn3yfx9vwr",
+   "title": "Github Webhooks",
+   "impact": "minor",
+   "start": "2023-08-30T18:15Z",
+   "end": "2023-08-31T00:28Z",
+   "minutes": 373,
+   "approx": false
+  },
+  {
+   "code": "r7md342b3d39",
+   "title": "Incident with Github Webhooks",
+   "impact": "minor",
+   "start": "2023-08-29T18:06Z",
+   "end": "2023-08-30T21:58Z",
+   "minutes": 1672,
+   "approx": false
+  },
+  {
+   "code": "kj3c16z9cxyg",
+   "title": "Elevated Serverless Function Errors in Fra1",
+   "impact": "critical",
+   "start": "2023-08-29T17:55Z",
+   "end": "2023-08-29T18:34Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "440j6wgw60n5",
+   "title": "Build Failure",
+   "impact": "major",
+   "start": "2023-08-25T11:03Z",
+   "end": "2023-08-25T13:39Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "2pkvrgvrxf0t",
+   "title": "Elevated error rate for Streaming Serverless Functions",
+   "impact": "minor",
+   "start": "2023-08-19T03:14Z",
+   "end": "2023-08-19T04:24Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "w3xvg82z1blb",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2023-08-15T17:49Z",
+   "end": "2023-08-15T22:01Z",
+   "minutes": 252,
+   "approx": false
+  },
+  {
+   "code": "zy6g0dwwn0v5",
+   "title": "Issue with Support Center",
+   "impact": "minor",
+   "start": "2023-08-09T02:36Z",
+   "end": "2023-08-09T03:41Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "jh1091tgh2kt",
+   "title": "Image optimization Usage Delayed",
+   "impact": "minor",
+   "start": "2023-08-07T19:27Z",
+   "end": "2023-08-09T00:18Z",
+   "minutes": 1731,
+   "approx": false
+  },
+  {
+   "code": "md7nskdfmncw",
+   "title": "Increase in Queued Builds",
+   "impact": "minor",
+   "start": "2023-08-03T20:22Z",
+   "end": "2023-08-03T21:56Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "7m3glr7p3pmb",
+   "title": "Elevated build errors due to incorrect Serverless Function execution limit validation",
+   "impact": "minor",
+   "start": "2023-07-21T15:09Z",
+   "end": "2023-07-21T19:07Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "tp22kxv7rfcm",
+   "title": "Intermittent GitHub Login Issues Due to Rate Limit Errors",
+   "impact": "minor",
+   "start": "2023-07-18T15:53Z",
+   "end": "2023-07-21T15:16Z",
+   "minutes": 4283,
+   "approx": false
+  },
+  {
+   "code": "590pcktngq7z",
+   "title": "GitHub Login Issues Due to Rate Limit Errors",
+   "impact": "minor",
+   "start": "2023-07-17T13:42Z",
+   "end": "2023-07-17T20:33Z",
+   "minutes": 411,
+   "approx": false
+  },
+  {
+   "code": "89pmr949jhtj",
+   "title": "DNS Update Delays",
+   "impact": "minor",
+   "start": "2023-07-14T23:53Z",
+   "end": "2023-07-15T00:46Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "3xls7vlwkgh5",
+   "title": "Elevated Error Rates for Builds",
+   "impact": "minor",
+   "start": "2023-07-14T21:07Z",
+   "end": "2023-07-14T22:07Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "hgn8mjjjh3xb",
+   "title": "Delayed Certificate Issuance",
+   "impact": "minor",
+   "start": "2023-07-13T23:57Z",
+   "end": "2023-07-14T04:21Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "60j31v6y99lk",
+   "title": "Missing Speed Insights and Web Analytics data",
+   "impact": "major",
+   "start": "2023-07-11T14:34Z",
+   "end": "2023-07-11T15:15Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "cm338r669v85",
+   "title": "Degradation in Domain Purchase",
+   "impact": "minor",
+   "start": "2023-07-07T01:47Z",
+   "end": "2023-07-07T03:41Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "qvwqfrr2kp3l",
+   "title": "Builds Queued",
+   "impact": "minor",
+   "start": "2023-07-03T06:13Z",
+   "end": "2023-07-03T07:24Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "s9kgsb1mnjx9",
+   "title": "Elevated Errors for Uncached Images",
+   "impact": "minor",
+   "start": "2023-06-30T19:45Z",
+   "end": "2023-06-30T20:50Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "y22xq4cpdggr",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2023-06-29T18:02Z",
+   "end": "2023-06-29T18:42Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "hyxqrbmy5mgj",
+   "title": "DNS Record and Wildcard Certificate Delays",
+   "impact": "minor",
+   "start": "2023-06-28T15:22Z",
+   "end": "2023-06-28T15:39Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "d8p2x6x841m6",
+   "title": "Missing Speed Insights and Web Analytics data",
+   "impact": "critical",
+   "start": "2023-06-19T16:47Z",
+   "end": "2023-06-19T17:30Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "cqkdqrzqkspm",
+   "title": "Elevated Serverless Function Errors",
+   "impact": "major",
+   "start": "2023-06-13T19:02Z",
+   "end": "2023-06-13T21:59Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "xwny29pltgzj",
+   "title": "Edge Network degraded in multiple regions",
+   "impact": "minor",
+   "start": "2023-06-10T22:27Z",
+   "end": "2023-06-11T00:54Z",
+   "minutes": 147,
+   "approx": false
+  },
+  {
+   "code": "dkh8cls94mwg",
+   "title": "Postgres connections failed for some customers in US-West region",
+   "impact": "minor",
+   "start": "2023-06-10T16:00Z",
+   "end": "2023-06-10T16:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "0t59wvr17drc",
+   "title": "Issue with GitHub Deployment",
+   "impact": "minor",
+   "start": "2023-06-07T17:22Z",
+   "end": "2023-06-07T18:45Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "wv4xn9qbb3l3",
+   "title": "Increased 500s to Streaming Serverless Functions",
+   "impact": "minor",
+   "start": "2023-06-06T15:51Z",
+   "end": "2023-06-06T15:51Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "4fmzhqrbx6x1",
+   "title": "Investigating Elevated 404 Errors",
+   "impact": "minor",
+   "start": "2023-06-02T05:34Z",
+   "end": "2023-06-02T06:58Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "dftjj2m1wnb2",
+   "title": "Degraded Build Logs",
+   "impact": "minor",
+   "start": "2023-05-31T21:14Z",
+   "end": "2023-06-01T05:45Z",
+   "minutes": 511,
+   "approx": false
+  },
+  {
+   "code": "zygb6nfq5mh9",
+   "title": "Elevated Dashboard Errors on Usage page",
+   "impact": "minor",
+   "start": "2023-05-29T16:46Z",
+   "end": "2023-05-29T18:46Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "11bpz3p876tf",
+   "title": "Increased latency and delayed build queues",
+   "impact": "minor",
+   "start": "2023-05-26T16:30Z",
+   "end": "2023-05-26T18:38Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "8w42qmnv83cj",
+   "title": "Investigating DNS timeouts on Google Console",
+   "impact": "minor",
+   "start": "2023-05-25T18:44Z",
+   "end": "2023-05-26T18:36Z",
+   "minutes": 1432,
+   "approx": false
+  },
+  {
+   "code": "nvftyfvh18s2",
+   "title": "Builds Queued",
+   "impact": "minor",
+   "start": "2023-05-24T19:25Z",
+   "end": "2023-05-24T22:25Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "mg87wqkq22nt",
+   "title": "Elevated INTERNAL_ROUTER_CANNOT_GET_PATH error rates",
+   "impact": "minor",
+   "start": "2023-05-20T15:45Z",
+   "end": "2023-05-20T18:53Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "rn3z83ftyjnb",
+   "title": "Investigating issues deploying Builds",
+   "impact": "minor",
+   "start": "2023-05-17T21:33Z",
+   "end": "2023-05-18T00:18Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "pvy58sglqdpl",
+   "title": "Elevated Error Rates in ICN1 Region",
+   "impact": "minor",
+   "start": "2023-05-17T09:41Z",
+   "end": "2023-05-17T18:36Z",
+   "minutes": 535,
+   "approx": false
+  },
+  {
+   "code": "kr3zf7pl15sm",
+   "title": "Builds Queued",
+   "impact": "minor",
+   "start": "2023-05-12T15:54Z",
+   "end": "2023-05-12T16:54Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "dlzt86jmfvkv",
+   "title": "Degradation in Runtime Logs UI",
+   "impact": "minor",
+   "start": "2023-05-11T17:24Z",
+   "end": "2023-05-11T19:55Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "y4srpc3w4bdv",
+   "title": "Vercel Dashboard degraded",
+   "impact": "minor",
+   "start": "2023-05-10T02:17Z",
+   "end": "2023-05-10T02:55Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "nmhp4dbwy07b",
+   "title": "GitHub Service Outage: Upstream Integrations Failing",
+   "impact": "major",
+   "start": "2023-05-09T11:52Z",
+   "end": "2023-05-09T13:06Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "mj596gzq35xw",
+   "title": "Elevated INTERNAL_FUNCTION_INVOCATION_FAILED error rates",
+   "impact": "minor",
+   "start": "2023-05-08T12:11Z",
+   "end": "2023-05-08T13:15Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "kqbjd2bmvbbc",
+   "title": "GitHub Service Outage: Upstream Integrations Failing",
+   "impact": "major",
+   "start": "2023-05-04T16:16Z",
+   "end": "2023-05-04T16:47Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "z01svsnlrhcz",
+   "title": "Elevated Queued Build Times",
+   "impact": "minor",
+   "start": "2023-04-25T19:18Z",
+   "end": "2023-04-25T19:51Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "891y1b1vp5h9",
+   "title": "Degradation in Build Logs",
+   "impact": "minor",
+   "start": "2023-04-24T16:54Z",
+   "end": "2023-04-24T18:10Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "f4njvdpl00xb",
+   "title": "Degraded Deployment Status",
+   "impact": "minor",
+   "start": "2023-04-22T17:11Z",
+   "end": "2023-04-22T20:36Z",
+   "minutes": 205,
+   "approx": false
+  },
+  {
+   "code": "gmzr597mt95w",
+   "title": "Delayed Certificate Issuance",
+   "impact": "minor",
+   "start": "2023-04-17T01:59Z",
+   "end": "2023-04-17T04:02Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "ktnq1hq3x23x",
+   "title": "Delayed Certificate Issuance",
+   "impact": "minor",
+   "start": "2023-04-05T20:51Z",
+   "end": "2023-04-06T03:52Z",
+   "minutes": 421,
+   "approx": false
+  },
+  {
+   "code": "q3drts5bzpbv",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2023-03-27T13:01Z",
+   "end": "2023-03-27T13:50Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "5l95czzbd2gf",
+   "title": "Degraded Analytics Intake",
+   "impact": "minor",
+   "start": "2023-03-23T14:01Z",
+   "end": "2023-03-23T15:35Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "8znd1f8hfw1g",
+   "title": "Errors with Logging In Region iad1",
+   "impact": "minor",
+   "start": "2023-03-22T20:13Z",
+   "end": "2023-03-22T21:23Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "892gdgr37m36",
+   "title": "Errors In Region FRA1",
+   "impact": "minor",
+   "start": "2023-03-15T21:00Z",
+   "end": "2023-03-15T22:49Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "pkxnz0t466pj",
+   "title": "Vercel Builds and Function Invocations Experiencing Degradation",
+   "impact": "minor",
+   "start": "2023-03-13T16:11Z",
+   "end": "2023-03-13T17:50Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "jrx9b9px5dr8",
+   "title": "Elevated Team Creation Errors",
+   "impact": "minor",
+   "start": "2023-03-09T20:08Z",
+   "end": "2023-03-09T21:30Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "46w8h8pvgjt5",
+   "title": "Vercel Dashboard, Builds, and API are experiencing degradation",
+   "impact": "major",
+   "start": "2023-03-09T14:22Z",
+   "end": "2023-03-09T17:12Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "2fffznqq2rhp",
+   "title": "Builds And Deployments Degraded",
+   "impact": "minor",
+   "start": "2023-02-16T20:08Z",
+   "end": "2023-02-16T21:00Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "nf256llqt5hw",
+   "title": "Increased TLS handshake failures in arn1 region",
+   "impact": "minor",
+   "start": "2023-02-13T10:42Z",
+   "end": "2023-02-13T14:02Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "v3v42mt79pwn",
+   "title": "Delayed Build Logs Delivery",
+   "impact": "minor",
+   "start": "2023-02-08T23:15Z",
+   "end": "2023-02-08T23:55Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "3bmz80lvdqzv",
+   "title": "Degraded Build Processing",
+   "impact": "minor",
+   "start": "2023-02-03T12:50Z",
+   "end": "2023-02-03T15:02Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "4gyl0x5r8wgh",
+   "title": "Builds And Deployments Degraded",
+   "impact": "minor",
+   "start": "2023-02-01T16:17Z",
+   "end": "2023-02-01T17:09Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "j5h5zqjld4mm",
+   "title": "Vercel Dashboard, Builds, and API are experiencing degradation",
+   "impact": "minor",
+   "start": "2023-01-31T13:27Z",
+   "end": "2023-01-31T15:39Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "v8qxv4mv74nx",
+   "title": "Delayed Build Processing",
+   "impact": "major",
+   "start": "2023-01-18T19:45Z",
+   "end": "2023-01-18T20:36Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "mbx65fl3v34g",
+   "title": "Elevated Error Rates While Redeploying",
+   "impact": "major",
+   "start": "2023-01-18T18:25Z",
+   "end": "2023-01-18T20:20Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "40419pgmmrkl",
+   "title": "Elevated error rates in Serverless Function invocations",
+   "impact": "major",
+   "start": "2022-12-11T00:20Z",
+   "end": "2022-12-11T01:35Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "fz1gchg47kkb",
+   "title": "DNS Record and Wildcard Cert issue Delays",
+   "impact": "minor",
+   "start": "2022-12-08T23:40Z",
+   "end": "2022-12-09T00:46Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "spj330qr5qq4",
+   "title": "Build Pipeline Degradation",
+   "impact": "minor",
+   "start": "2022-12-07T09:25Z",
+   "end": "2022-12-07T10:58Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "zs3dltplbnfv",
+   "title": "Build Pipeline Degradation",
+   "impact": "minor",
+   "start": "2022-11-30T09:42Z",
+   "end": "2022-11-30T10:33Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "wk539v9sh0bw",
+   "title": "Elevated Traffic Error Rates",
+   "impact": "major",
+   "start": "2022-11-30T03:03Z",
+   "end": "2022-11-30T04:53Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "94ft0svs4y9t",
+   "title": "Queued Builds",
+   "impact": "minor",
+   "start": "2022-11-17T00:34Z",
+   "end": "2022-11-17T01:17Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "fdn6hhb43l2g",
+   "title": "Queued Builds",
+   "impact": "minor",
+   "start": "2022-10-31T19:55Z",
+   "end": "2022-10-31T20:29Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "86840k3bvvwk",
+   "title": "Elevated errors on new deployments",
+   "impact": "major",
+   "start": "2022-10-26T01:04Z",
+   "end": "2022-10-26T02:46Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "pc0b56ptyq94",
+   "title": "OG Images Incompletely Loading",
+   "impact": "minor",
+   "start": "2022-10-22T20:55Z",
+   "end": "2022-10-22T23:13Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "tnrdjcqfbxd7",
+   "title": "Errors In Region ICN1",
+   "impact": "minor",
+   "start": "2022-10-15T05:15Z",
+   "end": "2022-10-15T06:06Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "k4wp7nql1cmh",
+   "title": "Delayed Build Processing",
+   "impact": "critical",
+   "start": "2022-10-13T14:48Z",
+   "end": "2022-10-13T15:15Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "qgxyw00n8zz6",
+   "title": "Builds reported as queued",
+   "impact": "major",
+   "start": "2022-10-05T15:49Z",
+   "end": "2022-10-05T18:17Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "xwlkf736v3x9",
+   "title": "Elevated Dashboard Errors",
+   "impact": "minor",
+   "start": "2022-10-05T14:47Z",
+   "end": "2022-10-05T15:57Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "8bb26zh7xjsf",
+   "title": "GitHub commits not building",
+   "impact": "major",
+   "start": "2022-10-05T13:53Z",
+   "end": "2022-10-05T17:57Z",
+   "minutes": 244,
+   "approx": false
+  },
+  {
+   "code": "l06z132sfmvm",
+   "title": "DNS Record Update Delays",
+   "impact": "minor",
+   "start": "2022-10-03T16:36Z",
+   "end": "2022-10-03T22:32Z",
+   "minutes": 356,
+   "approx": false
+  },
+  {
+   "code": "70299yrb1rm0",
+   "title": "Bitbucket deployment errors",
+   "impact": "major",
+   "start": "2022-09-25T16:20Z",
+   "end": "2022-09-25T22:32Z",
+   "minutes": 372,
+   "approx": false
+  },
+  {
+   "code": "qfdqtsm8w8ck",
+   "title": "DNS Record and Wildcard Cert issue Delays",
+   "impact": "minor",
+   "start": "2022-09-19T17:11Z",
+   "end": "2022-09-19T18:21Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "dcvccs0q7y54",
+   "title": "SSL Certificate Generation Delays",
+   "impact": "minor",
+   "start": "2022-09-16T06:33Z",
+   "end": "2022-09-16T08:55Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "mm1hl8x9gpbd",
+   "title": "\"Unexpected Token\" Build Failures",
+   "impact": "minor",
+   "start": "2022-08-26T16:24Z",
+   "end": "2022-08-26T17:01Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "lz19nrd7pfg6",
+   "title": "Queued Builds",
+   "impact": "minor",
+   "start": "2022-08-24T20:53Z",
+   "end": "2022-08-24T21:13Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "4ff3h89mx9hk",
+   "title": "Builds with edge functions failing to deploy",
+   "impact": "major",
+   "start": "2022-08-24T09:15Z",
+   "end": "2022-08-24T09:49Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "9zlpl9kj2r34",
+   "title": "Delays in Certificate and DNS Changes",
+   "impact": "minor",
+   "start": "2022-08-06T20:06Z",
+   "end": "2022-08-06T21:25Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "sn4qxmd0jqgn",
+   "title": "Builds failing in CLE1 region",
+   "impact": "minor",
+   "start": "2022-08-03T15:22Z",
+   "end": "2022-08-03T16:41Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "fslzr31mwqw8",
+   "title": "Elevated Dashboard Errors",
+   "impact": "minor",
+   "start": "2022-08-01T22:46Z",
+   "end": "2022-08-01T23:40Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "hv573bndmqym",
+   "title": "Domain Purchase Search Degraded",
+   "impact": "minor",
+   "start": "2022-07-29T17:54Z",
+   "end": "2022-07-29T19:20Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "6rv3fgpznd92",
+   "title": "Elevated error rates in CLE1 region",
+   "impact": "major",
+   "start": "2022-07-28T17:39Z",
+   "end": "2022-07-29T03:07Z",
+   "minutes": 568,
+   "approx": false
+  },
+  {
+   "code": "pm1dvhpdngfj",
+   "title": "Preview Screenshots Degraded",
+   "impact": "minor",
+   "start": "2022-07-28T02:02Z",
+   "end": "2022-07-29T19:48Z",
+   "minutes": 2506,
+   "approx": false
+  },
+  {
+   "code": "kx5rjhwyrwp7",
+   "title": "Edge Middleware Error Rates",
+   "impact": "minor",
+   "start": "2022-06-29T15:53Z",
+   "end": "2022-06-29T15:53Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "0vzbnds1288r",
+   "title": "Issue with Build Processing and Edge Functions",
+   "impact": "minor",
+   "start": "2022-06-21T07:04Z",
+   "end": "2022-06-21T08:23Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "4hwgw34qsvwf",
+   "title": "GitHub Deployment Errors",
+   "impact": "minor",
+   "start": "2022-06-20T20:53Z",
+   "end": "2022-06-20T23:23Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "hfbqmbc1jgyx",
+   "title": "Elevated Dashboard and Build Errors",
+   "impact": "major",
+   "start": "2022-06-17T13:38Z",
+   "end": "2022-06-17T15:54Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "2z0gcbt1x8bm",
+   "title": "GitLab Integration Errors",
+   "impact": "minor",
+   "start": "2022-05-17T10:25Z",
+   "end": "2022-05-17T20:07Z",
+   "minutes": 582,
+   "approx": false
+  },
+  {
+   "code": "78869ywfbvj0",
+   "title": "Elevated Team Creation Errors",
+   "impact": "minor",
+   "start": "2022-05-14T12:55Z",
+   "end": "2022-05-14T13:31Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "dggw3v4hwzj0",
+   "title": "Queued builds",
+   "impact": "minor",
+   "start": "2022-05-09T07:29Z",
+   "end": "2022-05-09T08:30Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "2070g1nqnc9q",
+   "title": "Queued builds for some customers",
+   "impact": "minor",
+   "start": "2022-05-08T20:24Z",
+   "end": "2022-05-08T21:33Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "5d8zwgnvqhbn",
+   "title": "Middleware builds are failing",
+   "impact": "major",
+   "start": "2022-04-21T08:17Z",
+   "end": "2022-04-21T08:46Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "yw00ph8wlwvp",
+   "title": "Delayed Builds",
+   "impact": "minor",
+   "start": "2022-03-31T01:25Z",
+   "end": "2022-03-31T01:35Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "zf81tx5gn9b2",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2022-03-29T17:00Z",
+   "end": "2022-03-29T19:45Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "2lxvldt3spsq",
+   "title": "Installed Integrations Unavailable",
+   "impact": "minor",
+   "start": "2022-03-24T13:19Z",
+   "end": "2022-03-24T20:53Z",
+   "minutes": 454,
+   "approx": false
+  },
+  {
+   "code": "r01jp3lrlfbk",
+   "title": "Missing Build Logs",
+   "impact": "minor",
+   "start": "2022-03-21T09:02Z",
+   "end": "2022-03-21T12:12Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "qtglhz2z0s57",
+   "title": "GitLab Deployment Errors",
+   "impact": "minor",
+   "start": "2022-01-28T11:59Z",
+   "end": "2022-01-28T14:02Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "sf0h3wkt6dhf",
+   "title": "Delayed Builds and Logs",
+   "impact": "minor",
+   "start": "2022-01-25T02:44Z",
+   "end": "2022-01-25T05:12Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "rkq7118k7wd7",
+   "title": "DNS Record and Wildcard Cert issue Delays",
+   "impact": "minor",
+   "start": "2022-01-20T19:47Z",
+   "end": "2022-01-20T20:28Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "ycc4flzrtmdn",
+   "title": "Errors In Region FRA1",
+   "impact": "minor",
+   "start": "2022-01-17T11:11Z",
+   "end": "2022-01-17T13:16Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "fm0jtm29f9rl",
+   "title": "Errors In Region FRA1",
+   "impact": "minor",
+   "start": "2022-01-16T20:13Z",
+   "end": "2022-01-17T03:58Z",
+   "minutes": 465,
+   "approx": false
+  },
+  {
+   "code": "gd2trgcmlk44",
+   "title": "Login and Signup through Github degraded",
+   "impact": "minor",
+   "start": "2022-01-14T18:45Z",
+   "end": "2022-01-14T18:51Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "6jxnpmnqr65f",
+   "title": "Elevated Dashboard Errors",
+   "impact": "minor",
+   "start": "2022-01-13T19:36Z",
+   "end": "2022-01-13T19:49Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "mnl2zbydkvz3",
+   "title": "Elevated Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2022-01-12T22:42Z",
+   "end": "2022-01-12T23:53Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "jfn0y16cd7ls",
+   "title": "Elevated Image Optimization Error Rate",
+   "impact": "minor",
+   "start": "2022-01-12T20:26Z",
+   "end": "2022-01-12T23:03Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "j8cn7nwycvr6",
+   "title": "Deployment Creation Errors",
+   "impact": "minor",
+   "start": "2022-01-04T15:16Z",
+   "end": "2022-01-05T10:24Z",
+   "minutes": 1148,
+   "approx": false
+  },
+  {
+   "code": "hczhkt20p6hj",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-12-20T23:15Z",
+   "end": "2021-12-20T23:54Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "2tnl7n1t9lrm",
+   "title": "Increased Error Rates within Build Pipeline, Serverless Functions, and Edge middleware",
+   "impact": "minor",
+   "start": "2021-12-16T20:43Z",
+   "end": "2021-12-16T21:08Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "thsw6v4nlnv2",
+   "title": "Increased Error Rates within Build Pipeline and Serverless Functions",
+   "impact": "minor",
+   "start": "2021-12-15T15:12Z",
+   "end": "2021-12-15T16:31Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "0ph51tpqjd98",
+   "title": "SSL Certificate Generation Delays",
+   "impact": "minor",
+   "start": "2021-12-02T19:42Z",
+   "end": "2021-12-02T22:13Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "73ksj45vhvfv",
+   "title": "DNS Record and Wildcard Cert issue Delays",
+   "impact": "minor",
+   "start": "2021-11-30T20:42Z",
+   "end": "2021-11-30T21:07Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "dxnpw3q7m0zq",
+   "title": "Degraded Performance In Region IAD1",
+   "impact": "minor",
+   "start": "2021-11-30T19:44Z",
+   "end": "2021-11-30T23:10Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "93st8m7hnxv7",
+   "title": "Elevated Serverless Function Errors in CLE1",
+   "impact": "minor",
+   "start": "2021-11-24T19:29Z",
+   "end": "2021-11-24T20:20Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "f55d18yjhrrj",
+   "title": "GitLab Deployment and API Errors",
+   "impact": "minor",
+   "start": "2021-11-22T16:27Z",
+   "end": "2021-11-22T18:39Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "vp5yrlc4mtd8",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2021-11-05T11:00Z",
+   "end": "2021-11-05T11:31Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "0985z5mh0fry",
+   "title": "DNS Record and Wilcard Cert issue Delays",
+   "impact": "minor",
+   "start": "2021-10-29T18:11Z",
+   "end": "2021-10-29T18:39Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "9p8922kf3prq",
+   "title": "DNS Record and Wilcard Cert issue Delays",
+   "impact": "minor",
+   "start": "2021-10-13T18:06Z",
+   "end": "2021-10-13T19:03Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "gh185j3chlkq",
+   "title": "Delayed Analytics Data",
+   "impact": "minor",
+   "start": "2021-10-13T16:14Z",
+   "end": "2021-10-13T18:58Z",
+   "minutes": 164,
+   "approx": false
+  },
+  {
+   "code": "2w5d9664z6zy",
+   "title": "SSL Certificate Generation Delays",
+   "impact": "major",
+   "start": "2021-10-11T22:47Z",
+   "end": "2021-10-12T01:01Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "dtmzmybbbzyh",
+   "title": "Package Registry Errors - npm",
+   "impact": "minor",
+   "start": "2021-10-07T16:55Z",
+   "end": "2021-10-07T20:05Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "zb0wg74xdnn9",
+   "title": "Delayed Build and Realtime Request Logs",
+   "impact": "minor",
+   "start": "2021-10-04T16:46Z",
+   "end": "2021-10-04T18:21Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "vd4xc66q4dhj",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2021-10-01T14:46Z",
+   "end": "2021-10-01T15:49Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "hbq4tl8lcw3j",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2021-09-29T19:49Z",
+   "end": "2021-09-29T23:15Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "79k5rmqc8ff6",
+   "title": "Elevated Image Optimization Error Rate",
+   "impact": "minor",
+   "start": "2021-09-13T15:25Z",
+   "end": "2021-09-13T17:20Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "fp8zf0jjj78f",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-08-31T19:09Z",
+   "end": "2021-08-31T23:52Z",
+   "minutes": 283,
+   "approx": false
+  },
+  {
+   "code": "fgmz3s2zvyjm",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-08-24T10:59Z",
+   "end": "2021-08-24T13:42Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "wkpqccz84sjs",
+   "title": "Increased GeoIP Error Rates",
+   "impact": "minor",
+   "start": "2021-08-20T10:12Z",
+   "end": "2021-08-20T13:14Z",
+   "minutes": 182,
+   "approx": false
+  },
+  {
+   "code": "sw2ckr7yr7mn",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-08-13T03:17Z",
+   "end": "2021-08-13T04:47Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "ysn4yyxkh3mr",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-08-11T14:09Z",
+   "end": "2021-08-11T15:10Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "652167b43q3t",
+   "title": "Elevated Image Optimization Error Rates",
+   "impact": "minor",
+   "start": "2021-08-10T21:59Z",
+   "end": "2021-08-11T00:35Z",
+   "minutes": 156,
+   "approx": false
+  },
+  {
+   "code": "0ryv3dx05s3b",
+   "title": "GitHub Deployment Delays",
+   "impact": "minor",
+   "start": "2021-08-10T15:45Z",
+   "end": "2021-08-10T17:01Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "czqqw2gwnv1l",
+   "title": "Errors In Region - Germany",
+   "impact": "minor",
+   "start": "2021-08-06T23:04Z",
+   "end": "2021-08-07T08:21Z",
+   "minutes": 557,
+   "approx": false
+  },
+  {
+   "code": "4b84x6gxlg9m",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-07-20T22:49Z",
+   "end": "2021-07-20T23:31Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "3vj8pq1c0jqk",
+   "title": "Elevated Build Errors",
+   "impact": "minor",
+   "start": "2021-07-07T11:27Z",
+   "end": "2021-07-07T13:44Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "vkk3np61wqd1",
+   "title": "Deployment Creation Errors",
+   "impact": "minor",
+   "start": "2021-07-01T10:17Z",
+   "end": "2021-07-01T12:02Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "j30gwh7dbtt1",
+   "title": "Elevated Dashboard Errors",
+   "impact": "major",
+   "start": "2021-06-10T22:35Z",
+   "end": "2021-06-10T23:16Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "fvvyn2k8l4vq",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "major",
+   "start": "2021-06-09T07:26Z",
+   "end": "2021-06-09T08:20Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "1y1xqp45vsj6",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-06-08T09:01Z",
+   "end": "2021-06-08T09:51Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "zbdxc3476tgp",
+   "title": "SSL Certificate Generation Delays",
+   "impact": "minor",
+   "start": "2021-06-08T08:22Z",
+   "end": "2021-06-08T15:37Z",
+   "minutes": 435,
+   "approx": false
+  },
+  {
+   "code": "vsljc431rl23",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2021-06-02T08:58Z",
+   "end": "2021-06-02T10:21Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "njx9rdjkn6kt",
+   "title": "Delayed Certificate Issuance",
+   "impact": "minor",
+   "start": "2021-05-10T18:14Z",
+   "end": "2021-05-10T19:18Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "1y1ttn2gfyr7",
+   "title": "Elevated Traffic Timeout Rates",
+   "impact": "minor",
+   "start": "2021-05-04T20:48Z",
+   "end": "2021-05-04T21:53Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "dgtrh72683nf",
+   "title": "Elevated Traffic Error Rates",
+   "impact": "minor",
+   "start": "2021-04-28T12:02Z",
+   "end": "2021-04-28T12:39Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "n9rlyrmcf5tp",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2021-04-06T21:10Z",
+   "end": "2021-04-06T22:24Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "7zfv4ww9ddjz",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "major",
+   "start": "2021-04-06T03:31Z",
+   "end": "2021-04-06T04:33Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "63yg67n8b5js",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2021-04-01T21:36Z",
+   "end": "2021-04-02T02:24Z",
+   "minutes": 288,
+   "approx": false
+  },
+  {
+   "code": "92q30mrhy60t",
+   "title": "Delayed DNS updates",
+   "impact": "minor",
+   "start": "2021-03-30T11:17Z",
+   "end": "2021-03-30T12:04Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "gdvgqvm3g48l",
+   "title": "Elevated Traffic Error Rates",
+   "impact": "minor",
+   "start": "2021-03-15T13:16Z",
+   "end": "2021-03-15T14:48Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "4nyfbyyjv007",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2021-03-12T18:49Z",
+   "end": "2021-03-12T19:43Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "yntcwh62lzz0",
+   "title": "Elevated Traffic Timeout Rates",
+   "impact": "minor",
+   "start": "2021-03-09T23:30Z",
+   "end": "2021-03-10T00:04Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "n5ss938bxzm0",
+   "title": "GitLab Deployment and API Errors",
+   "impact": "minor",
+   "start": "2021-03-09T06:09Z",
+   "end": "2021-03-09T10:08Z",
+   "minutes": 239,
+   "approx": false
+  },
+  {
+   "code": "vhdpt0k9t84d",
+   "title": "Delayed updates for Vercel comments & deployment status with the Vercel GitHub integration",
+   "impact": "minor",
+   "start": "2021-03-05T19:27Z",
+   "end": "2021-03-05T22:27Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "73jm5r7p0rkd",
+   "title": "Elevated API and Dashboard Error Rates",
+   "impact": "major",
+   "start": "2021-02-12T00:35Z",
+   "end": "2021-02-12T06:05Z",
+   "minutes": 330,
+   "approx": false
+  },
+  {
+   "code": "r2642jph4rzf",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2021-02-09T16:26Z",
+   "end": "2021-02-09T17:27Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "h8532k18nxwq",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2021-02-03T18:15Z",
+   "end": "2021-02-03T18:58Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "gvb19vqmch7m",
+   "title": "Delayed Build and Realtime Request Logs on IAD1",
+   "impact": "minor",
+   "start": "2021-01-26T02:25Z",
+   "end": "2021-01-26T08:22Z",
+   "minutes": 357,
+   "approx": false
+  },
+  {
+   "code": "ss4qyd9nkl4r",
+   "title": "Delayed Builds and Logs",
+   "impact": "minor",
+   "start": "2021-01-07T21:04Z",
+   "end": "2021-01-07T22:49Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "yjfgyvv5gg4z",
+   "title": "Errors In Parts of Europe",
+   "impact": "minor",
+   "start": "2020-12-17T16:39Z",
+   "end": "2020-12-17T17:36Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "6s38jbltqgf6",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-12-15T00:31Z",
+   "end": "2020-12-15T01:41Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "xpgbnt3wmx5q",
+   "title": "Delayed Builds and Logs Delivery",
+   "impact": "minor",
+   "start": "2020-11-25T16:24Z",
+   "end": "2020-11-26T15:19Z",
+   "minutes": 1375,
+   "approx": false
+  },
+  {
+   "code": "5d5yg2yw2lbn",
+   "title": "Degraded performance on GRU1",
+   "impact": "minor",
+   "start": "2020-11-20T01:00Z",
+   "end": "2020-11-20T01:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "vzcjdf4sycdt",
+   "title": "Integration Configurations Not Visible on Dashboard",
+   "impact": "minor",
+   "start": "2020-10-19T18:04Z",
+   "end": "2020-10-19T20:46Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "4p1f15g2bylt",
+   "title": "Elevated Dashboard Error Rates",
+   "impact": "minor",
+   "start": "2020-10-11T00:51Z",
+   "end": "2020-10-11T03:33Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "fw601jxscl7c",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-10-09T22:40Z",
+   "end": "2020-10-10T00:26Z",
+   "minutes": 106,
+   "approx": false
+  },
+  {
+   "code": "nl5np6t5796k",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-10-06T13:46Z",
+   "end": "2020-10-06T15:30Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "91w4c39bng7m",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-09-29T11:41Z",
+   "end": "2020-09-29T12:18Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "v41c3jb2795n",
+   "title": "Increased Latency in Specific Regions",
+   "impact": "minor",
+   "start": "2020-09-17T16:00Z",
+   "end": "2020-09-17T16:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "rjxqwdfryvz5",
+   "title": "Increased Latency for Traffic Ingestion",
+   "impact": "minor",
+   "start": "2020-09-14T11:28Z",
+   "end": "2020-09-14T12:08Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "wz9zghncy2k7",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-09-10T18:45Z",
+   "end": "2020-09-10T19:22Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "brxsfgc4dt0y",
+   "title": "Elevated Dashboard and API Errors",
+   "impact": "minor",
+   "start": "2020-08-21T13:39Z",
+   "end": "2020-08-21T15:42Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "hcsqmlgnzc9q",
+   "title": "Elevated Dashboard and API Errors",
+   "impact": "minor",
+   "start": "2020-08-20T01:52Z",
+   "end": "2020-08-20T02:55Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "fl012ll8j6y7",
+   "title": "Degraded performance on GRU1",
+   "impact": "minor",
+   "start": "2020-08-10T23:06Z",
+   "end": "2020-08-11T02:01Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "6vhm0flc33w7",
+   "title": "Elevated errors on builds",
+   "impact": "minor",
+   "start": "2020-08-07T16:35Z",
+   "end": "2020-08-07T18:33Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "ww3tzr4v8rvx",
+   "title": "Package Registry Errors - npm",
+   "impact": "major",
+   "start": "2020-08-06T10:07Z",
+   "end": "2020-08-06T12:35Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "7m17hqkz26yt",
+   "title": "GitHub deployment errors.",
+   "impact": "major",
+   "start": "2020-08-01T08:50Z",
+   "end": "2020-08-01T09:27Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "mrbdjfyrxy7l",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-07-29T00:59Z",
+   "end": "2020-07-29T01:42Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "bm0rsw529v0y",
+   "title": "Issues Accessing vercel.app Domains",
+   "impact": "minor",
+   "start": "2020-07-28T16:38Z",
+   "end": "2020-07-28T16:54Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "1q6hbl4nf2gc",
+   "title": "GitHub Deployment and API Errors",
+   "impact": "minor",
+   "start": "2020-07-15T16:14Z",
+   "end": "2020-07-15T19:08Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "bs89b2p01mtn",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-07-13T15:58Z",
+   "end": "2020-07-13T16:24Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "qfcpr0r00fbf",
+   "title": "Delayed Build Processing",
+   "impact": "minor",
+   "start": "2020-06-26T18:09Z",
+   "end": "2020-06-26T22:28Z",
+   "minutes": 259,
+   "approx": false
+  },
+  {
+   "code": "z6hnplqwpm2b",
+   "title": "Delayed build processing times in the YUL1 region",
+   "impact": "minor",
+   "start": "2020-06-01T19:30Z",
+   "end": "2020-06-01T19:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "4wf2f4nfbghg",
+   "title": "Elevated routing error rates",
+   "impact": "minor",
+   "start": "2020-05-29T16:30Z",
+   "end": "2020-05-29T16:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "h2l8y11vt8zy",
+   "title": "API latency spikes",
+   "impact": "minor",
+   "start": "2020-05-25T05:00Z",
+   "end": "2020-05-25T05:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "wmnbj8gpszxv",
+   "title": "Delayed build processing times",
+   "impact": "minor",
+   "start": "2020-05-22T22:30Z",
+   "end": "2020-05-22T22:30Z",
+   "minutes": 0,
+   "approx": false
+  }
+ ]
+}

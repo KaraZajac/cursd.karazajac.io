@@ -1,0 +1,20 @@
+{
+  "name": "cursd",
+  "private": true,
+  "type": "module",
+  "description": "CURSD: Cyber Uptime Reliability Standard Disruptor. Are recent outages business as usual, or abnormal?",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/check-events.mjs && astro build",
+    "preview": "astro preview",
+    "collect": "node scripts/collect-statuspage.mjs && node scripts/collect-feeds.mjs",
+    "check": "node scripts/check-events.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "3.7.4",
+    "astro": "7.4.11"
+  }
+}

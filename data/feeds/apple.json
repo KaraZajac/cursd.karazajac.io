@@ -1,0 +1,87 @@
+{
+ "id": "apple",
+ "name": "Apple System Status",
+ "sector": "consumer",
+ "source": "https://www.apple.com/support/systemstatus/data/system_status_en_US.js",
+ "tracking_since": "2026-11-17",
+ "records": [
+  {
+   "key": "2000005804-1794940800000",
+   "start": "2026-11-17T18:40Z",
+   "end": null,
+   "severity": "Outage",
+   "impact": "Some users are affected",
+   "service": "Apple Business, Apple School Manager, Schoolwork",
+   "services": [
+    "Apple Business",
+    "Apple School Manager",
+    "Schoolwork"
+   ],
+   "title": "This service may be slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "ongoing",
+   "first_seen": "2026-11-17T18:58:16Z"
+  },
+  {
+   "key": "3274-1794933900000",
+   "start": "2026-11-17T16:45Z",
+   "end": null,
+   "severity": "Outage",
+   "impact": null,
+   "service": "App Store, Apple Music",
+   "services": [
+    "App Store",
+    "Apple Music"
+   ],
+   "title": "This service may be slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "ongoing",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "1000005986-1794933900000",
+   "start": "2026-11-17T16:45Z",
+   "end": null,
+   "severity": "Issue",
+   "impact": "All users are affected",
+   "service": "iCloud Account & Sign In",
+   "services": [
+    "iCloud Account & Sign In"
+   ],
+   "title": "This service may be slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "ongoing",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "2000005801-1794932100000",
+   "start": "2026-11-17T16:15Z",
+   "end": null,
+   "severity": "Outage",
+   "impact": "All users are affected",
+   "service": "AppleCare on Device",
+   "services": [
+    "AppleCare on Device"
+   ],
+   "title": "AppleCare purchase is temporarily unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "ongoing",
+   "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "2000005799-1794852360000",
+   "start": "2026-11-16T18:06Z",
+   "end": "2026-11-16T19:23Z",
+   "severity": "Outage",
+   "impact": "Some users were affected",
+   "service": "Volume Purchase Program",
+   "services": [
+    "Volume Purchase Program"
+   ],
+   "title": "We performed routine maintenance, with no user impact.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-17T18:42:24Z"
+  }
+ ]
+}

@@ -1,0 +1,2399 @@
+{
+ "id": "duo",
+ "name": "Cisco Duo",
+ "page_name": "Duo",
+ "host": "status.duo.com",
+ "sector": "cloud",
+ "page_created": "2013-10-28",
+ "since": "2016-01-01",
+ "first_incident": "2016-01-14",
+ "collected": "2026-11-17T18:47:26Z",
+ "pages_read": 44,
+ "incidents": [
+  {
+   "code": "lf1wpctdvt9t",
+   "title": "Duo - Partial Hardware Token Authentication Issues - United States",
+   "impact": "minor",
+   "start": "2026-09-03T22:04Z",
+   "end": "2026-09-03T23:24Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "x43js1zg9smk",
+   "title": "Duo Phone Call Authentication Failures - United States",
+   "impact": "minor",
+   "start": "2026-08-08T21:13Z",
+   "end": "2026-08-09T00:07Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "m27w69v42k6m",
+   "title": "VoIP and SMS Delivery Issues in Israel",
+   "impact": "minor",
+   "start": "2026-07-23T18:02Z",
+   "end": "2026-07-27T20:41Z",
+   "minutes": 5919,
+   "approx": false
+  },
+  {
+   "code": "rhfxsmts5bqr",
+   "title": "Duo - Phone call and SMS authentication issues - Australia",
+   "impact": "minor",
+   "start": "2026-07-07T23:15Z",
+   "end": "2026-07-08T15:01Z",
+   "minutes": 946,
+   "approx": false
+  },
+  {
+   "code": "bnd0hf1c3dfb",
+   "title": "UAE Telephony SMS issue",
+   "impact": "minor",
+   "start": "2026-06-23T03:58Z",
+   "end": "2026-06-23T14:21Z",
+   "minutes": 623,
+   "approx": false
+  },
+  {
+   "code": "ckxfcgkwfq8g",
+   "title": "AI Assistant Service Disruption in US-W1",
+   "impact": "minor",
+   "start": "2026-06-10T14:17Z",
+   "end": "2026-06-10T15:35Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "2j9xpvrz4bhn",
+   "title": "All US Deployments: AI Assistant failures",
+   "impact": "minor",
+   "start": "2026-05-18T18:37Z",
+   "end": "2026-05-18T20:30Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "wm7wj8s9myys",
+   "title": "Authentication failures",
+   "impact": "minor",
+   "start": "2026-05-13T13:22Z",
+   "end": "2026-05-13T16:03Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "fpz0mlt3xd98",
+   "title": "AI Assistant First-Time Access Failures for EU Administrators",
+   "impact": "minor",
+   "start": "2026-05-07T14:17Z",
+   "end": "2026-05-07T22:40Z",
+   "minutes": 503,
+   "approx": false
+  },
+  {
+   "code": "nrdnc6ybvn75",
+   "title": "Desktop Authenticator Enrollment Degradation",
+   "impact": "minor",
+   "start": "2026-04-30T17:54Z",
+   "end": "2026-04-30T18:07Z",
+   "minutes": 13,
+   "approx": false
+  },
+  {
+   "code": "nn7nz3166fcw",
+   "title": "Elevated Authentication Latency in DUO6",
+   "impact": "major",
+   "start": "2026-04-28T14:22Z",
+   "end": "2026-04-28T15:26Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "13075r5dz299",
+   "title": "SMS Delivery Failures",
+   "impact": "major",
+   "start": "2026-04-18T04:30Z",
+   "end": "2026-04-18T07:09Z",
+   "minutes": 159,
+   "approx": false
+  },
+  {
+   "code": "rqggjvbqfld0",
+   "title": "Service Outage on DUO81",
+   "impact": "critical",
+   "start": "2026-03-02T08:30Z",
+   "end": "2026-03-03T23:46Z",
+   "minutes": 2356,
+   "approx": false
+  },
+  {
+   "code": "5f2nlfg0rtvh",
+   "title": "Service degradation on DUO81",
+   "impact": "minor",
+   "start": "2026-03-01T13:29Z",
+   "end": "2026-03-01T16:39Z",
+   "minutes": 190,
+   "approx": false
+  },
+  {
+   "code": "byd2vdlp1rff",
+   "title": "All Deployments - Entra 504 Gateway Timeouts",
+   "impact": "minor",
+   "start": "2026-02-23T15:04Z",
+   "end": "2026-02-23T17:52Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "3kdz9zv7t4tc",
+   "title": "[US Deployments]: Duo Phone Call Authentication Failures for US Region",
+   "impact": "minor",
+   "start": "2026-02-23T14:02Z",
+   "end": "2026-02-23T18:20Z",
+   "minutes": 258,
+   "approx": false
+  },
+  {
+   "code": "g681kmd01pl6",
+   "title": "[Multiple Deployments] AI Assistant not available in India",
+   "impact": "minor",
+   "start": "2026-02-19T14:46Z",
+   "end": "2026-02-19T18:01Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "6rtq8y10j25r",
+   "title": "[All Deployments] AI Assistant Outage for new users",
+   "impact": "minor",
+   "start": "2026-02-19T14:35Z",
+   "end": "2026-02-19T22:32Z",
+   "minutes": 477,
+   "approx": false
+  },
+  {
+   "code": "f16dry2zhlbl",
+   "title": "[All Deployments] AI Assistant Outage for new users",
+   "impact": "minor",
+   "start": "2026-02-18T18:28Z",
+   "end": "2026-02-19T01:31Z",
+   "minutes": 423,
+   "approx": false
+  },
+  {
+   "code": "nv3594x624dc",
+   "title": "[DUO4] Authentication Failures",
+   "impact": "major",
+   "start": "2026-01-22T18:36Z",
+   "end": "2026-01-22T20:18Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "tymgyq32v7dw",
+   "title": "All Deployments: Authentication Failures for Newly Created MSP Sub-Accounts",
+   "impact": "minor",
+   "start": "2026-01-21T21:38Z",
+   "end": "2026-01-21T23:32Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "3yfs6q3vrz35",
+   "title": "SMS, Phone Call, Push delivery failures due to ongoing carrier outages",
+   "impact": "minor",
+   "start": "2026-01-14T19:35Z",
+   "end": "2026-01-15T06:16Z",
+   "minutes": 641,
+   "approx": false
+  },
+  {
+   "code": "yk5g5nw2hpdy",
+   "title": "Duo Support Phone System Issue",
+   "impact": "major",
+   "start": "2025-12-23T07:35Z",
+   "end": "2025-12-23T08:59Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "1bgb0xf5cfv6",
+   "title": "All Deployments: Duo Phone Call and SMS Delivery Failure",
+   "impact": "major",
+   "start": "2025-10-20T08:29Z",
+   "end": "2025-10-20T11:06Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "x8s8xwlhrkkz",
+   "title": "All Deployments: Email delivery issues",
+   "impact": "minor",
+   "start": "2025-10-20T07:54Z",
+   "end": "2025-10-20T11:20Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "x4rhwn31ptv1",
+   "title": "[All Deployments] Duo Desktop not being recognized on Windows 11 24H2/25H2",
+   "impact": "minor",
+   "start": "2025-10-15T12:19Z",
+   "end": "2025-10-15T20:01Z",
+   "minutes": 462,
+   "approx": false
+  },
+  {
+   "code": "hw98mjf7fkth",
+   "title": "[DUO34] Full Deployment Outage",
+   "impact": "critical",
+   "start": "2025-10-07T19:13Z",
+   "end": "2025-10-07T19:56Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "p219xb831h21",
+   "title": "[All Deployments] Entra ID Failing to Sync Custom Attributes",
+   "impact": "minor",
+   "start": "2025-09-29T09:46Z",
+   "end": "2025-09-29T16:52Z",
+   "minutes": 426,
+   "approx": false
+  },
+  {
+   "code": "fc8rsrvx2d33",
+   "title": "[Multiple Deployments] Administrators unable to access the Duo AI Assistant for the first time",
+   "impact": "minor",
+   "start": "2025-09-26T14:54Z",
+   "end": "2025-09-26T22:41Z",
+   "minutes": 467,
+   "approx": false
+  },
+  {
+   "code": "bszjdyzv9cw6",
+   "title": "[Multiple Deployments] Admin Panel Login Failures",
+   "impact": "major",
+   "start": "2025-09-09T16:44Z",
+   "end": "2025-09-09T17:09Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "mf87dg8t793c",
+   "title": "[Multiple Deployments] - Issues with User Management in Admin Panel",
+   "impact": "minor",
+   "start": "2025-08-26T14:43Z",
+   "end": "2025-08-26T14:58Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "m66vjc576tzy",
+   "title": "Admin functions impacted when accessing Users and AD Sync on certain deployments",
+   "impact": "critical",
+   "start": "2025-08-26T08:08Z",
+   "end": "2025-08-26T11:43Z",
+   "minutes": 215,
+   "approx": false
+  },
+  {
+   "code": "kn69hzprgq06",
+   "title": "T-Mobile Services SMS Delivery Issue",
+   "impact": "minor",
+   "start": "2025-08-26T06:29Z",
+   "end": "2025-08-26T10:21Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "9qllw3sslrpr",
+   "title": "India VoIP Failures",
+   "impact": "minor",
+   "start": "2025-08-18T11:25Z",
+   "end": "2025-08-18T15:27Z",
+   "minutes": 242,
+   "approx": false
+  },
+  {
+   "code": "q8z3b0bh24b3",
+   "title": "US SMS delivery delays and failures",
+   "impact": "major",
+   "start": "2025-08-06T04:40Z",
+   "end": "2025-08-06T08:06Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "j0bvmlzlzjtt",
+   "title": "[DUO41] Admin Panel Login Failures",
+   "impact": "major",
+   "start": "2025-08-06T00:03Z",
+   "end": "2025-08-06T00:26Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "ndj8zzxbhv87",
+   "title": "All US Deployments: AI Assistant failures",
+   "impact": "critical",
+   "start": "2025-08-01T00:16Z",
+   "end": "2025-08-01T03:27Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "wnbc9k4w8g8z",
+   "title": "India VoIP Failures",
+   "impact": "minor",
+   "start": "2025-07-31T12:04Z",
+   "end": "2025-07-31T23:50Z",
+   "minutes": 706,
+   "approx": false
+  },
+  {
+   "code": "f83jkqqnxgr7",
+   "title": "India VoIP Failures",
+   "impact": "minor",
+   "start": "2025-07-30T09:30Z",
+   "end": "2025-07-30T11:14Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "gbw4sglbry11",
+   "title": "India VoIP failures",
+   "impact": "minor",
+   "start": "2025-07-28T12:00Z",
+   "end": "2025-07-28T13:51Z",
+   "minutes": 111,
+   "approx": false
+  },
+  {
+   "code": "ft0p122cv79t",
+   "title": "GB VoIP Failures",
+   "impact": "major",
+   "start": "2025-07-24T13:44Z",
+   "end": "2025-07-25T00:43Z",
+   "minutes": 659,
+   "approx": false
+  },
+  {
+   "code": "2pw3gdgpc37d",
+   "title": "Duo AI Assistant Intermittent failures",
+   "impact": "minor",
+   "start": "2025-07-23T22:33Z",
+   "end": "2025-07-24T12:33Z",
+   "minutes": 840,
+   "approx": false
+  },
+  {
+   "code": "32pr74zyz3s7",
+   "title": "Issues Loading Admin Panel SSO Pages",
+   "impact": "minor",
+   "start": "2025-07-17T20:42Z",
+   "end": "2025-07-17T21:04Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "v263twb9rrm2",
+   "title": "Duo Support: Phone Routing Issues",
+   "impact": "minor",
+   "start": "2025-07-17T15:44Z",
+   "end": "2025-07-17T19:05Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "sv1mjy5zf085",
+   "title": "Possible Duo SSO login failures",
+   "impact": "minor",
+   "start": "2025-07-14T22:01Z",
+   "end": "2025-07-14T22:46Z",
+   "minutes": 45,
+   "approx": false
+  },
+  {
+   "code": "ympszv27kskf",
+   "title": "Duo Support Phone Number Unable to Detect Key Press",
+   "impact": "minor",
+   "start": "2025-06-30T15:18Z",
+   "end": "2025-06-30T20:55Z",
+   "minutes": 337,
+   "approx": false
+  },
+  {
+   "code": "81g6vh34wykv",
+   "title": "Issue with Admin Panel Activity Logs Access",
+   "impact": "minor",
+   "start": "2025-06-19T07:27Z",
+   "end": "2025-06-24T13:02Z",
+   "minutes": 7535,
+   "approx": false
+  },
+  {
+   "code": "vrz1hfr0ytrx",
+   "title": "All Deployments: Duo Phone Call Authentication Failure for India Region",
+   "impact": "minor",
+   "start": "2025-06-11T08:33Z",
+   "end": "2025-06-11T09:21Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "z9v21l6xtghg",
+   "title": "[DUO50] Admin Panel Login Failures",
+   "impact": "major",
+   "start": "2025-06-06T13:27Z",
+   "end": "2025-06-06T14:13Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "3j12b1xzfbwj",
+   "title": "SMS Delivery Issues to Netherlands & Australia Phone Numbers",
+   "impact": "minor",
+   "start": "2025-06-06T06:57Z",
+   "end": "2025-06-06T10:49Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "2pnvwmbvr9n2",
+   "title": "DUO64: Authentication failures for some users",
+   "impact": "major",
+   "start": "2025-06-02T18:17Z",
+   "end": "2025-06-02T19:51Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "fngsnknmxqmz",
+   "title": "SMS Delivery Issues to Greece Phone Numbers",
+   "impact": "minor",
+   "start": "2025-05-28T10:17Z",
+   "end": "2025-05-28T12:17Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "2qwy7dpn6fwk",
+   "title": "Password Reset Failure for Duo SSO Logins using Active Directory",
+   "impact": "minor",
+   "start": "2025-05-19T23:20Z",
+   "end": "2025-05-20T01:04Z",
+   "minutes": 104,
+   "approx": false
+  },
+  {
+   "code": "5nhn32y0vc2d",
+   "title": "[Multiple Deployments] Authentication Delays for Duo SSO Logins using Active Directory",
+   "impact": "minor",
+   "start": "2025-05-19T12:24Z",
+   "end": "2025-05-19T13:46Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "xy4gfqdpzz87",
+   "title": "All Deployments: Degradation in India VOIP services",
+   "impact": "minor",
+   "start": "2025-05-13T14:54Z",
+   "end": "2025-05-13T20:31Z",
+   "minutes": 337,
+   "approx": false
+  },
+  {
+   "code": "4hdlcjgzr7yv",
+   "title": "All Deployments: Duo SMS Passcode Authentication Failures for US region",
+   "impact": "minor",
+   "start": "2025-04-22T14:18Z",
+   "end": "2025-04-22T15:05Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "cll2738xdbmv",
+   "title": "All Deployments: Duo Phone Call Authentication Failures for India",
+   "impact": "minor",
+   "start": "2025-04-02T13:54Z",
+   "end": "2025-04-02T14:14Z",
+   "minutes": 20,
+   "approx": false
+  },
+  {
+   "code": "55n6pscgwwm5",
+   "title": "All Deployments: Duo Phone Call Authentication Failure for US Region",
+   "impact": "minor",
+   "start": "2025-03-31T15:49Z",
+   "end": "2025-03-31T16:20Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "zr21kmjhq74s",
+   "title": "All Deployments: Admin Panel Login Issues",
+   "impact": "major",
+   "start": "2025-02-24T15:17Z",
+   "end": "2025-02-24T16:57Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "h7lht3g1zv9w",
+   "title": "All Deployments: Core Authentication Service, Admin Panel logins, Device Management Portal, Risk-based Authentication, and Telephony Authentication",
+   "impact": "major",
+   "start": "2025-02-13T18:45Z",
+   "end": "2025-02-14T01:43Z",
+   "minutes": 418,
+   "approx": false
+  },
+  {
+   "code": "w41n76j7l3yf",
+   "title": "Multiple Deployments: Duo SSO Authentication Failures for some customers",
+   "impact": "minor",
+   "start": "2025-02-11T15:10Z",
+   "end": "2025-02-11T16:40Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "jlr0qkz142sq",
+   "title": "Multiple Deployments: Duo SSO Authentication Failures for some customers",
+   "impact": "minor",
+   "start": "2025-01-30T18:27Z",
+   "end": "2025-01-30T18:55Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "76cy9wrqtp2m",
+   "title": "Authentication failures for the India region",
+   "impact": "minor",
+   "start": "2025-01-29T00:21Z",
+   "end": "2025-01-29T01:10Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "qj87sy4tgq7m",
+   "title": "Intermittent Phone Call MFA failures for the UK region",
+   "impact": "minor",
+   "start": "2025-01-23T14:43Z",
+   "end": "2025-01-24T12:57Z",
+   "minutes": 1334,
+   "approx": false
+  },
+  {
+   "code": "2m81jqk7zy0t",
+   "title": "SMS Delivery Issues: UAE",
+   "impact": "minor",
+   "start": "2025-01-17T11:13Z",
+   "end": "2025-02-05T17:12Z",
+   "minutes": 27719,
+   "approx": false
+  },
+  {
+   "code": "2x1v4vpt7n42",
+   "title": "Multiple Deployments: Admin Panel Log Delays for Some Customers",
+   "impact": "minor",
+   "start": "2025-01-07T23:22Z",
+   "end": "2025-01-08T03:06Z",
+   "minutes": 224,
+   "approx": false
+  },
+  {
+   "code": "s3y8lyww11zc",
+   "title": "Duo Support Phone System Issue",
+   "impact": "minor",
+   "start": "2024-12-19T15:26Z",
+   "end": "2024-12-19T16:09Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "cpf6x4bd76hc",
+   "title": "Multiple Deployments: Intermittent SSO log retrieval failure",
+   "impact": "minor",
+   "start": "2024-12-06T20:23Z",
+   "end": "2024-12-06T21:51Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "63lgkjf2v944",
+   "title": "All Deployments: Duo SMS Delivery Failure for some Australian customers",
+   "impact": "minor",
+   "start": "2024-11-29T00:05Z",
+   "end": "2024-11-29T02:54Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "w10s17nrz4dw",
+   "title": "[Multiple Deployments] Activity and Telephony Log Retrieval Errors",
+   "impact": "minor",
+   "start": "2024-11-05T18:33Z",
+   "end": "2024-11-05T19:50Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "29gxgdnb0991",
+   "title": "[Federal Deployments] Authentication issues using Yubikey tokens",
+   "impact": "critical",
+   "start": "2024-11-05T00:24Z",
+   "end": "2024-11-05T01:04Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "sjt1z8rsj9g7",
+   "title": "[Multiple Deployments] Activity Log delivery and retrieval failures",
+   "impact": "minor",
+   "start": "2024-10-24T21:43Z",
+   "end": "2024-10-24T23:04Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "6h2nxm7msb3n",
+   "title": "DUO78: Core Authentication Service failures",
+   "impact": "minor",
+   "start": "2024-10-13T22:14Z",
+   "end": "2024-10-14T01:06Z",
+   "minutes": 172,
+   "approx": false
+  },
+  {
+   "code": "ldx3hbbqk1j6",
+   "title": "[Multiple Deployments] Admin Panel Login Issues",
+   "impact": "minor",
+   "start": "2024-09-30T15:10Z",
+   "end": "2024-09-30T18:55Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "2y8kg6dmvdwt",
+   "title": "Multiple Deployments: Directory sync page access failure within the Admin Panel",
+   "impact": "minor",
+   "start": "2024-09-24T16:42Z",
+   "end": "2024-09-24T18:32Z",
+   "minutes": 110,
+   "approx": false
+  },
+  {
+   "code": "sh051vwndxz3",
+   "title": "Multiple Deployments] Admin Panel log and API log delivery and retrieval failures",
+   "impact": "minor",
+   "start": "2024-09-19T19:22Z",
+   "end": "2024-09-19T20:47Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "yw6c4b3mpz8g",
+   "title": "[DUO19] Duo Authentication Failures",
+   "impact": "critical",
+   "start": "2024-09-17T00:44Z",
+   "end": "2024-09-17T00:53Z",
+   "minutes": 9,
+   "approx": false
+  },
+  {
+   "code": "y6zbqj07pvsx",
+   "title": "[Mulitple Deployments] Authentication issues using Duo Push",
+   "impact": "minor",
+   "start": "2024-09-05T23:45Z",
+   "end": "2024-09-06T00:53Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "nxkl5pgjvvs8",
+   "title": "27-08-2024 GB SMS delivery issue",
+   "impact": "minor",
+   "start": "2024-08-27T08:04Z",
+   "end": "2024-08-27T09:26Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "nhvbgyqvcsmm",
+   "title": "[DUO57] Intermittent Authentication Failures",
+   "impact": "major",
+   "start": "2024-08-19T12:12Z",
+   "end": "2024-08-19T12:43Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "b7gqb423hhyf",
+   "title": "[Multiple Deployments] Core Authentication Service Degraded Performance",
+   "impact": "minor",
+   "start": "2024-08-14T13:17Z",
+   "end": "2024-08-14T13:44Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "q498qly5wr9j",
+   "title": "DUO1: Core Authentication Service degraded performance",
+   "impact": "minor",
+   "start": "2024-08-13T15:05Z",
+   "end": "2024-08-13T16:19Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "1kjcrmdbhn01",
+   "title": "Duo Support Phone System Issue",
+   "impact": "major",
+   "start": "2024-07-31T16:14Z",
+   "end": "2024-07-31T16:56Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "t3bd7fj0dwf4",
+   "title": "All Deployments: Duo SMS Passcode Authentication Failures for India",
+   "impact": "major",
+   "start": "2024-07-25T12:40Z",
+   "end": "2024-07-25T20:38Z",
+   "minutes": 478,
+   "approx": false
+  },
+  {
+   "code": "56w0yc5kfyr2",
+   "title": "Duo Support Phone System Issue",
+   "impact": "minor",
+   "start": "2024-07-24T13:46Z",
+   "end": "2024-07-24T15:40Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "lcn4b2sdm0gd",
+   "title": "Duo15: Core Authentication Service outage",
+   "impact": "minor",
+   "start": "2024-07-22T21:16Z",
+   "end": "2024-07-22T21:16Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "w478jnm9w69l",
+   "title": "All Deployments: Duo SMS Passcode Authentication Failures for India",
+   "impact": "minor",
+   "start": "2024-07-18T13:54Z",
+   "end": "2024-07-18T16:20Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "qrtz5rz2vs6t",
+   "title": "Duo Support Phone System Issue",
+   "impact": "minor",
+   "start": "2024-07-09T15:00Z",
+   "end": "2024-07-09T18:13Z",
+   "minutes": 193,
+   "approx": false
+  },
+  {
+   "code": "fbjbcgrzcttm",
+   "title": "Duo Admin Panel: Delay Retrieving Authentication Logs",
+   "impact": "minor",
+   "start": "2024-06-29T15:45Z",
+   "end": "2024-06-29T20:54Z",
+   "minutes": 309,
+   "approx": false
+  },
+  {
+   "code": "vq956n8cgsx4",
+   "title": "DUO13: Intermittent Authentication Failures",
+   "impact": "minor",
+   "start": "2024-06-28T12:13Z",
+   "end": "2024-06-28T14:50Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "dsyq6lh30zvk",
+   "title": "DUO79: Intermittent Passwordless Authentication Failures",
+   "impact": "minor",
+   "start": "2024-06-27T16:17Z",
+   "end": "2024-06-27T16:36Z",
+   "minutes": 19,
+   "approx": false
+  },
+  {
+   "code": "3pgrgx21b125",
+   "title": "VOIP and SMS delivery failures",
+   "impact": "minor",
+   "start": "2024-06-26T16:22Z",
+   "end": "2024-06-26T16:32Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "w3th4cpp6z0d",
+   "title": "DUO61: IP Address Location Discrepancies",
+   "impact": "minor",
+   "start": "2024-06-17T16:30Z",
+   "end": "2024-06-17T19:11Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "fhklvhtky855",
+   "title": "All Deployments: Endpoints showing untrusted with Microsoft Intune",
+   "impact": "minor",
+   "start": "2024-06-14T17:10Z",
+   "end": "2024-06-14T21:27Z",
+   "minutes": 257,
+   "approx": false
+  },
+  {
+   "code": "nmd9qyllmlnk",
+   "title": "DUO79: Authentication failures for a small number of customers",
+   "impact": "critical",
+   "start": "2024-06-12T23:21Z",
+   "end": "2024-06-13T00:48Z",
+   "minutes": 87,
+   "approx": false
+  },
+  {
+   "code": "ts46p6r96d5d",
+   "title": "Duo Access and Authentication Failures on DUO69",
+   "impact": "critical",
+   "start": "2024-06-04T21:21Z",
+   "end": "2024-06-04T21:33Z",
+   "minutes": 12,
+   "approx": false
+  },
+  {
+   "code": "xxdzq5v60sxt",
+   "title": "Degraded performance impacting authentications on Duo52",
+   "impact": "minor",
+   "start": "2024-06-03T13:24Z",
+   "end": "2024-06-03T14:26Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "q1w7j9bj4tvh",
+   "title": "Duo Authentication Failures in the Singapore region",
+   "impact": "critical",
+   "start": "2024-05-24T12:16Z",
+   "end": "2024-05-24T12:57Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "s1j49frg03z0",
+   "title": "Duo Authentication Delivery Failures",
+   "impact": "major",
+   "start": "2024-05-13T19:31Z",
+   "end": "2024-05-13T21:42Z",
+   "minutes": 131,
+   "approx": false
+  },
+  {
+   "code": "qg3ng7000x77",
+   "title": "All Deployments: SMS Delivery Degraded within Great Britain",
+   "impact": "minor",
+   "start": "2024-04-29T15:19Z",
+   "end": "2024-04-29T17:43Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "mmjl3xnnjptm",
+   "title": "Multiple Deployments: Intermittent Duo Authentication and Admin Panel access failures.",
+   "impact": "minor",
+   "start": "2024-04-21T05:50Z",
+   "end": "2024-04-21T06:55Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "3164qjxsr34m",
+   "title": "Duo Admin Panel access issue using Duo Mobile app passcodes",
+   "impact": "minor",
+   "start": "2024-04-03T05:06Z",
+   "end": "2024-04-03T15:18Z",
+   "minutes": 612,
+   "approx": false
+  },
+  {
+   "code": "q7wbhzxgffrg",
+   "title": "Blocked authentications with certificate-based Trusted Endpoints",
+   "impact": "major",
+   "start": "2024-03-28T13:14Z",
+   "end": "2024-03-28T21:18Z",
+   "minutes": 484,
+   "approx": false
+  },
+  {
+   "code": "kqwmmln2xqv5",
+   "title": "US SMS Delivery Issues",
+   "impact": "minor",
+   "start": "2024-03-26T12:50Z",
+   "end": "2024-03-26T14:26Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "fxhbzrjq56w2",
+   "title": "Data inconsistency on Admin panel",
+   "impact": "minor",
+   "start": "2024-03-05T11:59Z",
+   "end": "2024-03-05T12:52Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "b51gz4k7q9yq",
+   "title": "Duo US deployments degraded service with telephony VoIP and SMS",
+   "impact": "minor",
+   "start": "2024-02-22T09:52Z",
+   "end": "2024-02-22T20:56Z",
+   "minutes": 664,
+   "approx": false
+  },
+  {
+   "code": "l5x61w6qhw17",
+   "title": "All Deployments: US phone call authentication failure",
+   "impact": "major",
+   "start": "2024-02-16T10:25Z",
+   "end": "2024-02-16T12:33Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "vt76gkmm465s",
+   "title": "Phone Call Authentication Delivery Failures",
+   "impact": "major",
+   "start": "2023-12-15T15:28Z",
+   "end": "2023-12-15T16:49Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "qvwbg0d0jsq8",
+   "title": "Intermittent User Authentication and Admin Panel Access Issues",
+   "impact": "major",
+   "start": "2023-12-14T15:43Z",
+   "end": "2023-12-14T21:54Z",
+   "minutes": 371,
+   "approx": false
+  },
+  {
+   "code": "1t0rtx7mdt7m",
+   "title": "Multiple Deployments: Issues with Activity log being retrieved via Admin API",
+   "impact": "minor",
+   "start": "2023-12-07T23:45Z",
+   "end": "2023-12-13T18:35Z",
+   "minutes": 8330,
+   "approx": false
+  },
+  {
+   "code": "jd7qfbcfly1z",
+   "title": "Authentication issues on DUO61",
+   "impact": "critical",
+   "start": "2023-12-07T00:55Z",
+   "end": "2023-12-07T02:07Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "5k68bfh7949x",
+   "title": "Authentication issues on the Duo57 deployment",
+   "impact": "major",
+   "start": "2023-12-04T21:17Z",
+   "end": "2023-12-05T13:26Z",
+   "minutes": 969,
+   "approx": false
+  },
+  {
+   "code": "cmx1jhfgj3ks",
+   "title": "Duo SSO performance degradation on certain deployments",
+   "impact": "minor",
+   "start": "2023-11-09T14:48Z",
+   "end": "2023-11-09T15:15Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "9ppsgbfxw0r9",
+   "title": "All Deployments: Telephony services for carrier Optus in Australia impacted",
+   "impact": "minor",
+   "start": "2023-11-07T21:59Z",
+   "end": "2023-11-08T08:09Z",
+   "minutes": 610,
+   "approx": false
+  },
+  {
+   "code": "d4b566xk4znl",
+   "title": "Administrators unable to access \"Settings\" tab in the Admin Panel",
+   "impact": "minor",
+   "start": "2023-10-27T15:04Z",
+   "end": "2023-10-27T17:54Z",
+   "minutes": 170,
+   "approx": false
+  },
+  {
+   "code": "v60q8129jyw7",
+   "title": "All Deployments: User notification issues on Android Devices",
+   "impact": "major",
+   "start": "2023-10-05T14:08Z",
+   "end": "2023-10-06T04:12Z",
+   "minutes": 844,
+   "approx": false
+  },
+  {
+   "code": "nyxp6wl00275",
+   "title": "Authentication slowness or failure to load Duo Prompt on DUO62",
+   "impact": "critical",
+   "start": "2023-10-04T21:29Z",
+   "end": "2023-10-05T00:11Z",
+   "minutes": 162,
+   "approx": false
+  },
+  {
+   "code": "jbz2mj9kmmt0",
+   "title": "Multiple Deployments: Issues with Authentication and SSO Logs being displayed in the Admin Panel and via Admin API",
+   "impact": "minor",
+   "start": "2023-09-18T23:37Z",
+   "end": "2023-09-19T02:15Z",
+   "minutes": 158,
+   "approx": false
+  },
+  {
+   "code": "cp1rl1hw2zpx",
+   "title": "DUO67: Issues with Authentication and SSO Logs being displayed in the Admin Panel and via Admin API",
+   "impact": "minor",
+   "start": "2023-09-11T18:26Z",
+   "end": "2023-09-12T10:27Z",
+   "minutes": 961,
+   "approx": false
+  },
+  {
+   "code": "ps20kjfdw2xh",
+   "title": "Authentication Failures on DUO39",
+   "impact": "major",
+   "start": "2023-09-07T19:43Z",
+   "end": "2023-09-07T20:17Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "dq65hmq7h3cy",
+   "title": "Multiple Deployments: Directory Sync and user deletion failures",
+   "impact": "minor",
+   "start": "2023-09-07T04:40Z",
+   "end": "2023-09-07T08:19Z",
+   "minutes": 219,
+   "approx": false
+  },
+  {
+   "code": "2prcc28y7q80",
+   "title": "Multiple Deployments: Slow Active Directory authentications with Duo SSO",
+   "impact": "minor",
+   "start": "2023-09-01T18:15Z",
+   "end": "2023-09-01T19:33Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "2s11gbps25y5",
+   "title": "All Deployments: Some Android Devices Erroneously being flagged as Tampered during Auth",
+   "impact": "major",
+   "start": "2023-08-23T18:08Z",
+   "end": "2023-08-23T19:17Z",
+   "minutes": 69,
+   "approx": false
+  },
+  {
+   "code": "2cb98k6c8wj1",
+   "title": "Azure Auth authentication errors",
+   "impact": "major",
+   "start": "2023-08-21T15:35Z",
+   "end": "2023-08-21T17:17Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "rw7g0q7ztj8f",
+   "title": "Authentication slowness or failure to load Duo Prompt on DUO1",
+   "impact": "critical",
+   "start": "2023-08-21T13:34Z",
+   "end": "2023-08-21T22:01Z",
+   "minutes": 507,
+   "approx": false
+  },
+  {
+   "code": "t7vyhpmpdv1p",
+   "title": "SMS/Phone call delivery and Risk-Based Factor Selection failures on multiple deployments",
+   "impact": "major",
+   "start": "2023-08-17T12:31Z",
+   "end": "2023-08-17T15:43Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "dyssvsw07xy2",
+   "title": "Operating System Policy incorrectly blocking iOS versions",
+   "impact": "minor",
+   "start": "2023-07-25T12:49Z",
+   "end": "2023-07-25T20:04Z",
+   "minutes": 435,
+   "approx": false
+  },
+  {
+   "code": "v4hgyl4k1xck",
+   "title": "Multiple Deployments: Duo SSO Intermittent Connectivity Issues",
+   "impact": "minor",
+   "start": "2023-06-30T16:07Z",
+   "end": "2023-06-30T17:40Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "pythwncm9hkv",
+   "title": "Duo Admin Panel: delay retrieving Authentication and SSO log",
+   "impact": "minor",
+   "start": "2023-06-15T02:14Z",
+   "end": "2023-06-15T02:52Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "3pj21vbrmqms",
+   "title": "Auth Proxy SSO intermittent authentication failures",
+   "impact": "minor",
+   "start": "2023-06-12T14:36Z",
+   "end": "2023-06-12T18:16Z",
+   "minutes": 220,
+   "approx": false
+  },
+  {
+   "code": "d9kyfqls3yc1",
+   "title": "SMS delivery issues to users in the UK region",
+   "impact": "minor",
+   "start": "2023-05-16T15:43Z",
+   "end": "2023-05-16T20:40Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "58jwjc2zz7jz",
+   "title": "SMS delivery issues to users in India",
+   "impact": "minor",
+   "start": "2023-05-15T19:41Z",
+   "end": "2023-05-16T04:01Z",
+   "minutes": 500,
+   "approx": false
+  },
+  {
+   "code": "pfc8tqd3gvzg",
+   "title": "All Deployments: Delayed SMS Delivery to AT&T and Google Voice",
+   "impact": "minor",
+   "start": "2023-05-09T14:31Z",
+   "end": "2023-05-10T00:31Z",
+   "minutes": 600,
+   "approx": false
+  },
+  {
+   "code": "gs9kdlgpwnbz",
+   "title": "Authentication failures when requiring Duo Device Health App presence",
+   "impact": "major",
+   "start": "2023-05-03T20:34Z",
+   "end": "2023-05-04T01:32Z",
+   "minutes": 298,
+   "approx": false
+  },
+  {
+   "code": "ky032mmjkxkq",
+   "title": "Duo Support Email Support System Issue",
+   "impact": "minor",
+   "start": "2023-03-30T18:01Z",
+   "end": "2023-03-30T20:11Z",
+   "minutes": 130,
+   "approx": false
+  },
+  {
+   "code": "dfz2n24f1q66",
+   "title": "SMS delivery issue to T-Mobile US",
+   "impact": "minor",
+   "start": "2023-03-22T00:20Z",
+   "end": "2023-03-22T01:39Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "0m8wg3x30mg1",
+   "title": "DUO55: Push Authentication Failures",
+   "impact": "critical",
+   "start": "2023-02-09T17:45Z",
+   "end": "2023-02-09T18:38Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "8l92hy93tkzb",
+   "title": "DUO58: Authentication Failures",
+   "impact": "minor",
+   "start": "2023-02-03T17:35Z",
+   "end": "2023-02-03T17:50Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "kmnf78v41rfx",
+   "title": "Active Directory Sync Failures",
+   "impact": "minor",
+   "start": "2023-01-31T22:46Z",
+   "end": "2023-02-01T21:07Z",
+   "minutes": 1341,
+   "approx": false
+  },
+  {
+   "code": "9wg7wcqlhjfn",
+   "title": "Limited 2FA options for some Duo integrations on D257",
+   "impact": "major",
+   "start": "2023-01-17T22:36Z",
+   "end": "2023-01-18T22:59Z",
+   "minutes": 1463,
+   "approx": false
+  },
+  {
+   "code": "twphpgprbm93",
+   "title": "All Deployments: Degraded Passwordless Authentication",
+   "impact": "minor",
+   "start": "2023-01-05T23:47Z",
+   "end": "2023-01-06T02:10Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "w3mkcg216cqg",
+   "title": "All Deployments: Trusted Endpoint Certificate Authentication failure",
+   "impact": "critical",
+   "start": "2022-12-21T05:17Z",
+   "end": "2022-12-21T07:33Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "dprd88c63xd6",
+   "title": "Telephony Auth issue in US, GB, and IN",
+   "impact": "minor",
+   "start": "2022-12-14T17:11Z",
+   "end": "2022-12-14T19:16Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "v2ljwjjv5cft",
+   "title": "DUO55: Some authentication failures due to",
+   "impact": "minor",
+   "start": "2022-12-08T07:35Z",
+   "end": "2022-12-08T07:50Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "1sfqgwrld7sp",
+   "title": "All Deployments: Phone Call Delivery to Singapore numbers",
+   "impact": "minor",
+   "start": "2022-12-01T04:36Z",
+   "end": "2022-12-01T11:01Z",
+   "minutes": 385,
+   "approx": false
+  },
+  {
+   "code": "gdf15xgxz3cb",
+   "title": "SMS Message Delivery to some US numbers",
+   "impact": "minor",
+   "start": "2022-11-25T17:49Z",
+   "end": "2022-11-26T03:58Z",
+   "minutes": 609,
+   "approx": false
+  },
+  {
+   "code": "w1kv2mkn54w1",
+   "title": "SMS Message Delivery to some US numbers",
+   "impact": "minor",
+   "start": "2022-11-11T23:29Z",
+   "end": "2022-11-16T17:19Z",
+   "minutes": 6830,
+   "approx": false
+  },
+  {
+   "code": "bq5h9tv8lchq",
+   "title": "Multiple Deployments: US degraded performance - ISP intermittent timeouts",
+   "impact": "minor",
+   "start": "2022-11-01T00:11Z",
+   "end": "2022-11-01T17:21Z",
+   "minutes": 1030,
+   "approx": false
+  },
+  {
+   "code": "xlg84f333tp2",
+   "title": "All Deployments: US degraded performance -  SMS delays",
+   "impact": "minor",
+   "start": "2022-10-29T16:56Z",
+   "end": "2022-10-29T19:25Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "p52bjskqyxb8",
+   "title": "All Deployments: US VOIP call failure",
+   "impact": "minor",
+   "start": "2022-10-28T06:52Z",
+   "end": "2022-10-28T08:06Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "g7ffbkcbwzbd",
+   "title": "Intermittent Authentication Failures for DUO1",
+   "impact": "minor",
+   "start": "2022-09-14T13:27Z",
+   "end": "2022-09-14T14:00Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "d8clp4x425f6",
+   "title": "Authentications failing on application and admin panel logins",
+   "impact": "minor",
+   "start": "2022-09-09T14:28Z",
+   "end": "2022-09-09T16:52Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "rdrk3nl7m03t",
+   "title": "SMS Delivery delays to AT&T Network in US",
+   "impact": "major",
+   "start": "2022-08-31T11:25Z",
+   "end": "2022-08-31T13:12Z",
+   "minutes": 107,
+   "approx": false
+  },
+  {
+   "code": "ztmgjtys2cwb",
+   "title": "SMS Delivery Delays to and from US",
+   "impact": "minor",
+   "start": "2022-08-31T05:39Z",
+   "end": "2022-08-31T08:34Z",
+   "minutes": 175,
+   "approx": false
+  },
+  {
+   "code": "p1xdjgy4sj07",
+   "title": "Multiple Deployments: Single Sign-On Connectivity Errors",
+   "impact": "major",
+   "start": "2022-08-15T13:00Z",
+   "end": "2022-08-15T18:46Z",
+   "minutes": 346,
+   "approx": false
+  },
+  {
+   "code": "zr04v4wznvts",
+   "title": "All Deployments: SMS Delivery to Australian numbers",
+   "impact": "minor",
+   "start": "2022-08-11T23:49Z",
+   "end": "2022-08-12T01:23Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "gqj0ygpv0brm",
+   "title": "Intermittent Network Connectivity Issues",
+   "impact": "major",
+   "start": "2022-08-11T12:26Z",
+   "end": "2022-08-11T13:28Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "38w8w21z898t",
+   "title": "All Deployments: Delayed SMS delivery for phones on the AT&T network",
+   "impact": "minor",
+   "start": "2022-08-11T01:40Z",
+   "end": "2022-08-11T06:06Z",
+   "minutes": 266,
+   "approx": false
+  },
+  {
+   "code": "26833rlypwq9",
+   "title": "All Deployments: GB and India SMS Failures",
+   "impact": "minor",
+   "start": "2022-08-10T14:21Z",
+   "end": "2022-08-10T14:45Z",
+   "minutes": 24,
+   "approx": false
+  },
+  {
+   "code": "4v243ql53mry",
+   "title": "DUO57: ADSync Failures",
+   "impact": "minor",
+   "start": "2022-08-09T13:59Z",
+   "end": "2022-08-09T17:26Z",
+   "minutes": 207,
+   "approx": false
+  },
+  {
+   "code": "ks8mbc4cd629",
+   "title": "All Deployments: Self-Service Billing Issues",
+   "impact": "minor",
+   "start": "2022-08-08T14:04Z",
+   "end": "2022-08-08T15:03Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "v2dnswjrw2dh",
+   "title": "All Deployments: Intermittent Push Notifications Errors to Android devices",
+   "impact": "minor",
+   "start": "2022-07-28T03:13Z",
+   "end": "2022-08-01T20:42Z",
+   "minutes": 6809,
+   "approx": false
+  },
+  {
+   "code": "8rh74x3brxkx",
+   "title": "All Deployments: India Phone Callback Delivery failure",
+   "impact": "minor",
+   "start": "2022-07-26T21:10Z",
+   "end": "2022-07-26T23:18Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "7h7094zt438g",
+   "title": "All Deployments: India SMS delivery failure",
+   "impact": "minor",
+   "start": "2022-07-25T04:42Z",
+   "end": "2022-07-25T05:23Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "0kq63mtdkljf",
+   "title": "All Deployments: India SMS delivery failure",
+   "impact": "minor",
+   "start": "2022-07-22T04:58Z",
+   "end": "2022-07-22T06:53Z",
+   "minutes": 115,
+   "approx": false
+  },
+  {
+   "code": "7zpyygydnz29",
+   "title": "All Deployments: India SMS delivery failure",
+   "impact": "minor",
+   "start": "2022-07-21T05:04Z",
+   "end": "2022-07-21T07:44Z",
+   "minutes": 160,
+   "approx": false
+  },
+  {
+   "code": "8zs11h4yjn29",
+   "title": "Duo Support Calls May Experience One Way Audio",
+   "impact": "minor",
+   "start": "2022-07-15T14:44Z",
+   "end": "2022-07-18T16:50Z",
+   "minutes": 4446,
+   "approx": false
+  },
+  {
+   "code": "xsgp8bv5r6s9",
+   "title": "All Deployments: US SMS delivery failures",
+   "impact": "minor",
+   "start": "2022-07-13T08:34Z",
+   "end": "2022-07-13T09:49Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "prj3nq17p0p9",
+   "title": "DUO70: Authentication Failures",
+   "impact": "critical",
+   "start": "2022-07-10T19:02Z",
+   "end": "2022-07-10T20:40Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "6zl2nlkfvzzz",
+   "title": "All Deployments: Phone Call Delivery issues in Canada",
+   "impact": "major",
+   "start": "2022-07-08T12:09Z",
+   "end": "2022-07-09T13:43Z",
+   "minutes": 1534,
+   "approx": false
+  },
+  {
+   "code": "qhcj8y2g03v9",
+   "title": "All Deployments: Phone Call Delivery",
+   "impact": "minor",
+   "start": "2022-06-30T16:12Z",
+   "end": "2022-07-01T08:53Z",
+   "minutes": 1001,
+   "approx": false
+  },
+  {
+   "code": "f8fsh6871hm7",
+   "title": "All Deployments: India Phone authentication failure",
+   "impact": "minor",
+   "start": "2022-06-30T06:23Z",
+   "end": "2022-06-30T07:02Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "85vsks7v9g9z",
+   "title": "Multiple Deployments: Latency for Reporting in Admin Panel and Admin API",
+   "impact": "minor",
+   "start": "2022-06-17T04:05Z",
+   "end": "2022-06-17T13:40Z",
+   "minutes": 575,
+   "approx": false
+  },
+  {
+   "code": "3d47d4y7j5hw",
+   "title": "All Deployments: UK and India SMS delivery failure",
+   "impact": "major",
+   "start": "2022-05-30T12:39Z",
+   "end": "2022-05-30T15:39Z",
+   "minutes": 180,
+   "approx": false
+  },
+  {
+   "code": "npl596gksdzb",
+   "title": "Multiple Deployments: Latency for Reporting in Admin Panel and Admin API",
+   "impact": "minor",
+   "start": "2022-05-06T19:58Z",
+   "end": "2022-05-09T13:25Z",
+   "minutes": 3927,
+   "approx": false
+  },
+  {
+   "code": "7r8dt0dyb3vm",
+   "title": "Multiple Deployments: Issue with SMS and Calls",
+   "impact": "minor",
+   "start": "2022-05-03T11:53Z",
+   "end": "2022-05-03T12:39Z",
+   "minutes": 46,
+   "approx": false
+  },
+  {
+   "code": "g2j7t6f0jhwv",
+   "title": "Multiple Deployments: Latency for Reporting in Admin Panel and Admin API",
+   "impact": "minor",
+   "start": "2022-04-20T14:44Z",
+   "end": "2022-04-20T21:00Z",
+   "minutes": 376,
+   "approx": false
+  },
+  {
+   "code": "qw1q7623fxwc",
+   "title": "Multiple Deployments: Policy issue affecting login behavior for multiple specific applications",
+   "impact": "major",
+   "start": "2022-04-11T20:31Z",
+   "end": "2022-04-12T01:36Z",
+   "minutes": 305,
+   "approx": false
+  },
+  {
+   "code": "0yw3hhmcllgt",
+   "title": "Duo Support Phone Call Issues",
+   "impact": "major",
+   "start": "2022-04-07T20:44Z",
+   "end": "2022-04-08T01:20Z",
+   "minutes": 276,
+   "approx": false
+  },
+  {
+   "code": "gd4d0jyqtpk3",
+   "title": "Partial Authentication Outage",
+   "impact": "minor",
+   "start": "2022-04-06T15:08Z",
+   "end": "2022-04-06T15:09Z",
+   "minutes": 1,
+   "approx": false
+  },
+  {
+   "code": "xbc3xg62bbff",
+   "title": "DUO66 Deployment: No Internet Connection error in Duo Mobile App",
+   "impact": "major",
+   "start": "2022-04-05T03:15Z",
+   "end": "2022-04-05T05:48Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "8gpwnz9qlh1l",
+   "title": "All Deployments: Phone Call Delivery issues in Great Britain Region",
+   "impact": "minor",
+   "start": "2022-04-01T16:55Z",
+   "end": "2022-04-01T20:32Z",
+   "minutes": 217,
+   "approx": false
+  },
+  {
+   "code": "n3bhvfkfss31",
+   "title": "All Deployments: Telephony Auth Delivery",
+   "impact": "major",
+   "start": "2022-03-28T16:04Z",
+   "end": "2022-03-28T17:15Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "8xng1p7d9zxw",
+   "title": "Phone Support Handling Issue",
+   "impact": "minor",
+   "start": "2022-03-23T16:54Z",
+   "end": "2022-03-23T20:03Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "0jjkps0c1qnk",
+   "title": "Phone Support Handling Issue",
+   "impact": "major",
+   "start": "2022-03-23T00:29Z",
+   "end": "2022-03-23T06:01Z",
+   "minutes": 332,
+   "approx": false
+  },
+  {
+   "code": "z9hqg77kqy2t",
+   "title": "US Deployments: Failed SMS delivery for T-Mobile customers",
+   "impact": "major",
+   "start": "2022-03-21T23:15Z",
+   "end": "2022-03-22T13:39Z",
+   "minutes": 864,
+   "approx": false
+  },
+  {
+   "code": "1ymbvxr660xy",
+   "title": "All Deployments: SMS delivery failures to Great Britain",
+   "impact": "minor",
+   "start": "2022-03-16T13:54Z",
+   "end": "2022-03-16T17:56Z",
+   "minutes": 242,
+   "approx": false
+  },
+  {
+   "code": "tf9fgw6m884y",
+   "title": "Phone Support Handling Issue",
+   "impact": "critical",
+   "start": "2022-03-15T19:59Z",
+   "end": "2022-03-16T02:06Z",
+   "minutes": 367,
+   "approx": false
+  },
+  {
+   "code": "3kmmkjybbdcx",
+   "title": "All Deployments: Call 2FA delivery delay on French logins",
+   "impact": "minor",
+   "start": "2022-03-10T14:40Z",
+   "end": "2022-03-10T18:32Z",
+   "minutes": 232,
+   "approx": false
+  },
+  {
+   "code": "w8t0m6gbbfjw",
+   "title": "MultipleDeployments: AD Sync Issues",
+   "impact": "minor",
+   "start": "2022-03-03T22:58Z",
+   "end": "2022-03-04T08:42Z",
+   "minutes": 584,
+   "approx": false
+  },
+  {
+   "code": "525hxw9ys75m",
+   "title": "Phone Support Handling Issue",
+   "impact": "minor",
+   "start": "2022-03-03T15:41Z",
+   "end": "2022-03-03T18:03Z",
+   "minutes": 142,
+   "approx": false
+  },
+  {
+   "code": "g7hkqsx0rkdj",
+   "title": "DUO55: Issue with Native LDAP integrations communicating to Duo",
+   "impact": "minor",
+   "start": "2022-02-28T21:19Z",
+   "end": "2022-03-01T03:46Z",
+   "minutes": 387,
+   "approx": false
+  },
+  {
+   "code": "69l9bvv77b8l",
+   "title": "Duo Email Support System Issue",
+   "impact": "minor",
+   "start": "2022-02-25T12:44Z",
+   "end": "2022-02-25T17:34Z",
+   "minutes": 290,
+   "approx": false
+  },
+  {
+   "code": "8nnww6w9cfrr",
+   "title": "DUO61: Limited User and Admin Panel Authentication Failures",
+   "impact": "major",
+   "start": "2022-02-10T21:52Z",
+   "end": "2022-02-10T23:46Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "bt37p86j1gvj",
+   "title": "Multiple Deployments: Latency for Reporting in Admin Panel and Admin API",
+   "impact": "minor",
+   "start": "2022-02-04T18:26Z",
+   "end": "2022-02-04T23:41Z",
+   "minutes": 315,
+   "approx": false
+  },
+  {
+   "code": "y03f30n0x7vm",
+   "title": "User authentications showing blank Duo Prompt using older versions of Chrome and Chrome-based web browsers",
+   "impact": "major",
+   "start": "2021-12-22T01:57Z",
+   "end": "2021-12-22T09:50Z",
+   "minutes": 473,
+   "approx": false
+  },
+  {
+   "code": "d77zksddwdkj",
+   "title": "All Deployments: User authentications and Admin Panel access impacted due to connectivity issues within AWS regions.",
+   "impact": "major",
+   "start": "2021-12-15T16:11Z",
+   "end": "2021-12-15T22:42Z",
+   "minutes": 391,
+   "approx": false
+  },
+  {
+   "code": "xbzz1sgbqq26",
+   "title": "All Deployments: Phone call authentications failing to India (+91 numbers)",
+   "impact": "major",
+   "start": "2021-12-15T14:55Z",
+   "end": "2021-12-17T12:01Z",
+   "minutes": 2706,
+   "approx": false
+  },
+  {
+   "code": "p8m8mc4yxk4q",
+   "title": "Multiple Deployments: Intermittent Admin Panel Reporting Issues",
+   "impact": "minor",
+   "start": "2021-12-03T19:20Z",
+   "end": "2021-12-06T01:00Z",
+   "minutes": 3220,
+   "approx": false
+  },
+  {
+   "code": "t75yr7pm5jr4",
+   "title": "Multiple deployments: Authentication latency for some customers",
+   "impact": "minor",
+   "start": "2021-11-02T20:28Z",
+   "end": "2021-11-02T22:59Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "4zg0tsp5fc55",
+   "title": "All Deployments: Phone call authentications failing to +61 numbers",
+   "impact": "minor",
+   "start": "2021-08-19T23:24Z",
+   "end": "2021-08-20T01:59Z",
+   "minutes": 155,
+   "approx": false
+  },
+  {
+   "code": "sbfg1235kx8z",
+   "title": "Multiple deployments - Authentication Failures for some Duo protected applications",
+   "impact": "major",
+   "start": "2021-08-04T17:22Z",
+   "end": "2021-08-06T03:33Z",
+   "minutes": 2051,
+   "approx": false
+  },
+  {
+   "code": "44pnhlw3y82s",
+   "title": "All Deployments: Phone call authentications failing to +31 numbers",
+   "impact": "minor",
+   "start": "2021-06-11T07:29Z",
+   "end": "2021-06-11T13:35Z",
+   "minutes": 366,
+   "approx": false
+  },
+  {
+   "code": "6d9jptspwhx4",
+   "title": "DUO38 and DUO48 Deployments: SSO Authentication Issues",
+   "impact": "critical",
+   "start": "2021-06-10T21:06Z",
+   "end": "2021-06-10T21:41Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "nwvwhcysdv7z",
+   "title": "All Deployments: SMS Delivery Issues",
+   "impact": "minor",
+   "start": "2021-05-28T15:21Z",
+   "end": "2021-05-30T03:30Z",
+   "minutes": 2169,
+   "approx": false
+  },
+  {
+   "code": "mht7k06xj1z2",
+   "title": "Chat Support Handling Issue",
+   "impact": "minor",
+   "start": "2021-05-12T00:26Z",
+   "end": "2021-05-12T04:07Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "n6m8ysm4phkp",
+   "title": "All Deployments: Phone Call Delivery Issues to Chinese Numbers.",
+   "impact": "minor",
+   "start": "2021-04-06T05:02Z",
+   "end": "2021-04-07T06:08Z",
+   "minutes": 1506,
+   "approx": false
+  },
+  {
+   "code": "6gd1qyy7wvp5",
+   "title": "All Deployments: Azure Conditional Access Authentication failures",
+   "impact": "major",
+   "start": "2021-04-01T22:32Z",
+   "end": "2021-04-02T00:44Z",
+   "minutes": 132,
+   "approx": false
+  },
+  {
+   "code": "mg17fsdbb67p",
+   "title": "Azure Conditional Access Authentication failures",
+   "impact": "major",
+   "start": "2021-03-15T19:43Z",
+   "end": "2021-03-16T11:27Z",
+   "minutes": 944,
+   "approx": false
+  },
+  {
+   "code": "3d9kvcqjph0d",
+   "title": "Phone Support Handling Issue",
+   "impact": "minor",
+   "start": "2021-03-10T01:07Z",
+   "end": "2021-03-10T04:22Z",
+   "minutes": 195,
+   "approx": false
+  },
+  {
+   "code": "51tdtdctchrf",
+   "title": "Phone Support Handling Issue",
+   "impact": "minor",
+   "start": "2021-03-05T14:26Z",
+   "end": "2021-03-05T19:27Z",
+   "minutes": 301,
+   "approx": false
+  },
+  {
+   "code": "jy8rss6138jr",
+   "title": "All Deployments: Phone Call Delivery",
+   "impact": "major",
+   "start": "2021-03-01T08:58Z",
+   "end": "2021-03-01T11:47Z",
+   "minutes": 169,
+   "approx": false
+  },
+  {
+   "code": "077jyqh0fv4y",
+   "title": "All Deployments: Intermittent Phone and SMS Delivery Delays",
+   "impact": "minor",
+   "start": "2021-02-26T15:24Z",
+   "end": "2021-02-26T17:17Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "376y6yqc6vvr",
+   "title": "DUO1: Authentication and Admin Panel Access Issues",
+   "impact": "major",
+   "start": "2021-02-25T08:30Z",
+   "end": "2021-02-25T09:59Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "p5gy4yzg5k3h",
+   "title": "All Deployments: Billing Page issues for Credit Card Transactions",
+   "impact": "minor",
+   "start": "2021-02-18T11:46Z",
+   "end": "2021-02-18T18:20Z",
+   "minutes": 394,
+   "approx": false
+  },
+  {
+   "code": "sl66c2qn4qbj",
+   "title": "All Deployments: Phone Call Delivery Issues",
+   "impact": "minor",
+   "start": "2021-01-26T21:09Z",
+   "end": "2021-01-26T23:10Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "qt3ygpgjb3kn",
+   "title": "Phone Support Handling Issue",
+   "impact": "major",
+   "start": "2021-01-07T21:29Z",
+   "end": "2021-01-07T23:03Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "mxhvc17848nh",
+   "title": "All Deployments: Intermittent SMS Delivery Delays to US Phone Numbers",
+   "impact": "minor",
+   "start": "2020-11-30T19:10Z",
+   "end": "2020-12-01T18:22Z",
+   "minutes": 1392,
+   "approx": false
+  },
+  {
+   "code": "q7mzvys9k15q",
+   "title": "Multiple Deployments: AD Sync Issues",
+   "impact": "minor",
+   "start": "2020-10-26T18:50Z",
+   "end": "2020-10-27T00:23Z",
+   "minutes": 333,
+   "approx": false
+  },
+  {
+   "code": "vxykyrbzg2wx",
+   "title": "All Deployments: Unable to update payment information in the Duo Admin Panel",
+   "impact": "minor",
+   "start": "2020-09-09T10:57Z",
+   "end": "2020-09-10T13:06Z",
+   "minutes": 1569,
+   "approx": false
+  },
+  {
+   "code": "bnn692sv3w6x",
+   "title": "All Deployments: Intermittent SMS Delivery Issues",
+   "impact": "minor",
+   "start": "2020-08-31T17:48Z",
+   "end": "2020-08-31T21:14Z",
+   "minutes": 206,
+   "approx": false
+  },
+  {
+   "code": "2kg220rvt0yy",
+   "title": "All Deployments - internet backbone provider outage resulting in failed authentication attempts to integrations and login issues to the Duo Admin Panel",
+   "impact": "major",
+   "start": "2020-08-30T13:22Z",
+   "end": "2020-08-30T15:54Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "r7qvrgdvrx3j",
+   "title": "Multiple Deployments: Authentication Delays and Timeouts",
+   "impact": "minor",
+   "start": "2020-08-20T00:12Z",
+   "end": "2020-08-20T04:10Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "x2pk62cj53hw",
+   "title": "Multiple Deployments: Admin Panel authentication log reporting delay",
+   "impact": "minor",
+   "start": "2020-08-07T17:06Z",
+   "end": "2020-08-08T11:43Z",
+   "minutes": 1117,
+   "approx": false
+  },
+  {
+   "code": "kw6xngwjs5j7",
+   "title": "All Deployments: Impact to phone call authentication delivery and SMS delays in China and the Netherlands",
+   "impact": "minor",
+   "start": "2020-07-17T21:51Z",
+   "end": "2020-07-17T23:07Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "txv7kq6tr0h8",
+   "title": "All Deployments: Phone Call and SMS Delivery issues to T-Mobile phone numbers",
+   "impact": "major",
+   "start": "2020-06-15T20:08Z",
+   "end": "2020-06-16T10:43Z",
+   "minutes": 875,
+   "approx": false
+  },
+  {
+   "code": "66fgj2p9531y",
+   "title": "DUO39: Issues Accessing Admin Panel",
+   "impact": "minor",
+   "start": "2020-05-13T22:44Z",
+   "end": "2020-05-13T23:02Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "4t8xp2r0nxdg",
+   "title": "DUO33, DUO50, DUO56, DUO58, DUO62, and DUO63: Enrollment emails sent out via Directory Sync even if email option is not enabled.",
+   "impact": "minor",
+   "start": "2020-03-17T20:35Z",
+   "end": "2020-03-18T00:47Z",
+   "minutes": 252,
+   "approx": false
+  },
+  {
+   "code": "pb96wssw28mp",
+   "title": "All Deployments: Key presses not registered and audio not being received for phone call authentications to North American phone numbers",
+   "impact": "minor",
+   "start": "2020-02-14T17:29Z",
+   "end": "2020-02-14T18:13Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "4bhxgp27nkyq",
+   "title": "All Deployments: SMS Delivery Degradation to some US numbers",
+   "impact": "minor",
+   "start": "2019-12-05T17:32Z",
+   "end": "2019-12-05T19:07Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "wj486m1pz9n3",
+   "title": "EMEA Issue with Delivery of Phone Call Authentications",
+   "impact": "major",
+   "start": "2019-11-12T12:45Z",
+   "end": "2019-11-12T17:01Z",
+   "minutes": 256,
+   "approx": false
+  },
+  {
+   "code": "r256ggqsdm2z",
+   "title": "All Deployments: Issue with Delivery of Phone Call Authentications",
+   "impact": "major",
+   "start": "2019-11-08T17:17Z",
+   "end": "2019-11-08T22:12Z",
+   "minutes": 295,
+   "approx": false
+  },
+  {
+   "code": "pb4twk50clsl",
+   "title": "All Deployments: Issue with Delivery of Phone Call Authentications",
+   "impact": "major",
+   "start": "2019-11-07T16:53Z",
+   "end": "2019-11-08T01:30Z",
+   "minutes": 517,
+   "approx": false
+  },
+  {
+   "code": "s11bzf8bccrl",
+   "title": "Netherlands Phone Call Delivery",
+   "impact": "minor",
+   "start": "2019-10-04T12:19Z",
+   "end": "2019-10-04T19:55Z",
+   "minutes": 456,
+   "approx": false
+  },
+  {
+   "code": "fps3pz5nsy0d",
+   "title": "All Deployments: Activation SMS Delivery Issues for some Canadian phone numbers",
+   "impact": "minor",
+   "start": "2019-10-02T01:11Z",
+   "end": "2019-10-02T15:57Z",
+   "minutes": 886,
+   "approx": false
+  },
+  {
+   "code": "ldf77jjfrjtv",
+   "title": "All Deployments: Trusted Endpoint Certificate Issuance and Renewal Issues",
+   "impact": "minor",
+   "start": "2019-09-27T17:01Z",
+   "end": "2019-09-30T19:47Z",
+   "minutes": 4486,
+   "approx": false
+  },
+  {
+   "code": "cf775xnw1jh0",
+   "title": "All Deployments: Trusted Endpoint Certificate Issuance and Renewal Issues",
+   "impact": "minor",
+   "start": "2019-09-26T23:57Z",
+   "end": "2019-09-27T15:56Z",
+   "minutes": 959,
+   "approx": false
+  },
+  {
+   "code": "st5x06wqjrmv",
+   "title": "All Deployments: Potentially Delayed Push Delivery on iOS 13 and watchOS 6",
+   "impact": "minor",
+   "start": "2019-09-23T19:32Z",
+   "end": "2019-09-25T17:52Z",
+   "minutes": 2780,
+   "approx": false
+  },
+  {
+   "code": "27lcjy37vfzz",
+   "title": "Possible Active Directory Sync Issues",
+   "impact": "minor",
+   "start": "2019-09-18T13:45Z",
+   "end": "2019-09-18T19:56Z",
+   "minutes": 371,
+   "approx": false
+  },
+  {
+   "code": "4tbf7wkm89p1",
+   "title": "All Deployments: SMS Delivery Issues for some Canadian Customers",
+   "impact": "minor",
+   "start": "2019-09-12T16:00Z",
+   "end": "2019-09-12T20:54Z",
+   "minutes": 294,
+   "approx": false
+  },
+  {
+   "code": "spdpgp418bkl",
+   "title": "All Deployments: SMS delivery issues in the United States",
+   "impact": "minor",
+   "start": "2019-07-01T14:38Z",
+   "end": "2019-07-01T15:08Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "61pzkhdhkrrl",
+   "title": "All Deployments: Intermittent Push Notifications Errors",
+   "impact": "minor",
+   "start": "2019-06-24T12:56Z",
+   "end": "2019-06-24T13:48Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "3w3m8jw803ks",
+   "title": "iOS Push Delivery Latency",
+   "impact": "minor",
+   "start": "2019-03-14T10:05Z",
+   "end": "2019-03-14T10:49Z",
+   "minutes": 44,
+   "approx": false
+  },
+  {
+   "code": "5ythw67bv9q9",
+   "title": "DUO39: Authentication Latency",
+   "impact": "minor",
+   "start": "2019-02-25T15:44Z",
+   "end": "2019-02-25T16:25Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "s0c26yx3krhr",
+   "title": "DUO1 Authentication Issues Resolved Following Load Balancer Failover",
+   "impact": "major",
+   "start": "2019-02-21T16:19Z",
+   "end": "2019-02-21T16:19Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "j895k8f8mwlr",
+   "title": "DUO1 Deployment: Authentication Latency",
+   "impact": "minor",
+   "start": "2019-01-10T21:20Z",
+   "end": "2019-01-10T22:58Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "mbc689bdjmy8",
+   "title": "DUO1 Deployment: Authentication Latency",
+   "impact": "minor",
+   "start": "2019-01-10T20:58Z",
+   "end": "2019-01-10T21:02Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "ksc9vf984hnr",
+   "title": "Multiple Deployments: Duo Activation Code SMS delivery issues for Verizon carrier",
+   "impact": "minor",
+   "start": "2018-12-18T19:33Z",
+   "end": "2018-12-21T19:00Z",
+   "minutes": 4287,
+   "approx": false
+  },
+  {
+   "code": "0nlr83924vjp",
+   "title": "All Deployments: Investigating reports of Azure CA Authentication Failures",
+   "impact": "major",
+   "start": "2018-11-30T02:14Z",
+   "end": "2018-11-30T03:09Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "x15xz0vf8wkn",
+   "title": "Phone Call Authentications Delayed",
+   "impact": "major",
+   "start": "2018-11-05T15:36Z",
+   "end": "2018-11-05T17:00Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "h2220dxsrf6p",
+   "title": "DUO1 Deployment: Duo Prompt experiencing Unknown Error",
+   "impact": "major",
+   "start": "2018-10-16T15:21Z",
+   "end": "2018-10-16T16:21Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "4w07bmvnt359",
+   "title": "Authentication Latency on DUO1 Deployment",
+   "impact": "minor",
+   "start": "2018-08-29T14:38Z",
+   "end": "2018-08-29T17:02Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "ndzn98w5vbg2",
+   "title": "Core Authentication Issues on DUO1",
+   "impact": "critical",
+   "start": "2018-08-20T15:24Z",
+   "end": "2018-08-20T18:18Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "224cry7c1ff7",
+   "title": "Degraded availability on DUO42",
+   "impact": "minor",
+   "start": "2018-01-17T17:10Z",
+   "end": "2018-01-17T17:47Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "4ln9jdfl72l3",
+   "title": "Core Authentication Issues on DUO41",
+   "impact": "minor",
+   "start": "2017-12-21T03:45Z",
+   "end": "2017-12-21T04:11Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "pyk7p0qdz24z",
+   "title": "Core Authentication Issues",
+   "impact": "minor",
+   "start": "2017-12-16T17:47Z",
+   "end": "2017-12-16T18:16Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "bcmmcmhdxmkz",
+   "title": "DUO40, DUO49, DUO33: Authentication failure for some application types",
+   "impact": "minor",
+   "start": "2017-10-19T16:20Z",
+   "end": "2017-10-19T18:24Z",
+   "minutes": 124,
+   "approx": false
+  },
+  {
+   "code": "88g13by6bsww",
+   "title": "Regional network connectivity issues causing performance degradation",
+   "impact": "minor",
+   "start": "2017-10-18T21:23Z",
+   "end": "2017-10-18T21:53Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "5w4h2n0t77wb",
+   "title": "DUO50: Stale Authentication Log Data in Duo Admin Panel",
+   "impact": "minor",
+   "start": "2017-10-16T20:39Z",
+   "end": "2017-10-17T13:20Z",
+   "minutes": 1001,
+   "approx": false
+  },
+  {
+   "code": "cty4cj89s3b2",
+   "title": "DUO39: Authentication Prompt Issues",
+   "impact": "minor",
+   "start": "2017-07-18T13:37Z",
+   "end": "2017-07-18T15:22Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "5wqc1snh0362",
+   "title": "Telephony (SMS) degradation for some Duo customers",
+   "impact": "minor",
+   "start": "2016-12-08T00:42Z",
+   "end": "2016-12-08T05:44Z",
+   "minutes": 302,
+   "approx": false
+  },
+  {
+   "code": "sf7247zmmng8",
+   "title": "Duo Admin Panel Performance Issues",
+   "impact": "minor",
+   "start": "2016-11-09T15:56Z",
+   "end": "2016-11-09T16:28Z",
+   "minutes": 32,
+   "approx": false
+  },
+  {
+   "code": "2mc80n7lvmr6",
+   "title": "Degraded SMS and Phone Callback Performance",
+   "impact": "minor",
+   "start": "2016-05-02T15:36Z",
+   "end": "2016-05-02T15:52Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "gfblpkhbgpcn",
+   "title": "Web-based authentication issues",
+   "impact": "minor",
+   "start": "2016-02-01T16:44Z",
+   "end": "2016-02-01T22:04Z",
+   "minutes": 320,
+   "approx": false
+  },
+  {
+   "code": "jgpbkdngdppg",
+   "title": "SMS Delivery Issues",
+   "impact": "minor",
+   "start": "2016-01-14T22:34Z",
+   "end": "2016-01-14T23:15Z",
+   "minutes": 41,
+   "approx": false
+  }
+ ]
+}

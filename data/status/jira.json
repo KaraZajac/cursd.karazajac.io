@@ -1,0 +1,3641 @@
+{
+ "id": "jira",
+ "name": "Jira",
+ "page_name": "Jira",
+ "host": "jira-software.status.atlassian.com",
+ "sector": "workplace",
+ "page_created": "2018-11-12",
+ "since": "2018-11-12",
+ "first_incident": "2019-02-04",
+ "collected": "2026-11-17T18:42:35Z",
+ "pages_read": 34,
+ "incidents": [
+  {
+   "code": "d5393cmcng14",
+   "title": "Degraded performance with Microsoft incoming emails",
+   "impact": "minor",
+   "start": "2026-11-13T06:01Z",
+   "end": "2026-11-14T06:07Z",
+   "minutes": 1446,
+   "approx": false
+  },
+  {
+   "code": "1blzrf38268l",
+   "title": "Fields missing across Jira Work Items for some users",
+   "impact": "major",
+   "start": "2026-11-02T00:10Z",
+   "end": "2026-11-02T00:38Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "1yh59bb4lw20",
+   "title": "Jira - Project Sidebar Loading Degradation",
+   "impact": "minor",
+   "start": "2026-10-21T14:28Z",
+   "end": "2026-10-21T15:45Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "vwrp378v0zmk",
+   "title": "Job processing and scheduling is degraded affecting multiple Atlassian products",
+   "impact": "major",
+   "start": "2026-10-01T02:55Z",
+   "end": "2026-10-01T07:51Z",
+   "minutes": 296,
+   "approx": false
+  },
+  {
+   "code": "wzv0rl24mm4s",
+   "title": "Degraded Performance Viewing Issues and Boards",
+   "impact": "minor",
+   "start": "2026-09-24T13:54Z",
+   "end": "2026-09-24T15:53Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "kvpmkndcdfyk",
+   "title": "Degraded performance affecting Jira Software and Jira Service Management",
+   "impact": "minor",
+   "start": "2026-09-11T07:46Z",
+   "end": "2026-09-11T08:37Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "ws0393rxcgyl",
+   "title": "Disrupted JIRA availability in US East",
+   "impact": "critical",
+   "start": "2026-09-03T15:57Z",
+   "end": "2026-09-03T17:02Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "2ghgdxhpfx4l",
+   "title": "Degraded performance of JIRA",
+   "impact": "minor",
+   "start": "2026-09-01T17:09Z",
+   "end": "2026-09-01T21:35Z",
+   "minutes": 266,
+   "approx": false
+  },
+  {
+   "code": "yntgmb0w71xn",
+   "title": "Jira - Work Item transition failures",
+   "impact": "minor",
+   "start": "2026-09-01T09:12Z",
+   "end": "2026-09-01T11:44Z",
+   "minutes": 152,
+   "approx": false
+  },
+  {
+   "code": "3w5c3rkxcgwz",
+   "title": "Fetching mails from Microsoft accounts producing errors and preventing email based creation of Jira work items",
+   "impact": "major",
+   "start": "2026-08-31T18:28Z",
+   "end": "2026-09-01T05:18Z",
+   "minutes": 650,
+   "approx": false
+  },
+  {
+   "code": "jv8mdjyh9cn7",
+   "title": "Issues accessing multiple Atlassian products in some regions",
+   "impact": "critical",
+   "start": "2026-08-27T04:22Z",
+   "end": "2026-08-27T05:16Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "l9ryy7d07wky",
+   "title": "Notifications are delayed",
+   "impact": "major",
+   "start": "2026-08-25T08:42Z",
+   "end": "2026-08-25T14:33Z",
+   "minutes": 351,
+   "approx": false
+  },
+  {
+   "code": "fnvv9p58fphf",
+   "title": "Degraded performance of Notifications",
+   "impact": "minor",
+   "start": "2026-08-24T19:22Z",
+   "end": "2026-08-24T23:15Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "tv6rfjx9233y",
+   "title": "Performance and access related issues with Jira",
+   "impact": "critical",
+   "start": "2026-08-07T11:30Z",
+   "end": "2026-08-07T12:52Z",
+   "minutes": 82,
+   "approx": false
+  },
+  {
+   "code": "r2dllgb24x2h",
+   "title": "Degraded performance of JIRA",
+   "impact": "minor",
+   "start": "2026-08-07T01:24Z",
+   "end": "2026-08-07T01:46Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "sd7x009p6h63",
+   "title": "Degraded performance of Jira Automation rules",
+   "impact": "minor",
+   "start": "2026-07-20T20:18Z",
+   "end": "2026-07-22T00:56Z",
+   "minutes": 1718,
+   "approx": false
+  },
+  {
+   "code": "4wxvsr6lwth5",
+   "title": "Degraded performance of Jira Automation rules",
+   "impact": "minor",
+   "start": "2026-07-20T16:03Z",
+   "end": "2026-07-20T17:23Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "qtq461tgf0ky",
+   "title": "Degraded performance of JIRA Automation",
+   "impact": "minor",
+   "start": "2026-07-06T16:11Z",
+   "end": "2026-07-06T18:52Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "4k8mdw0fgzqc",
+   "title": "Reliability issues with Jira and Confluence",
+   "impact": "major",
+   "start": "2026-07-06T09:23Z",
+   "end": "2026-07-06T13:04Z",
+   "minutes": 221,
+   "approx": false
+  },
+  {
+   "code": "wz4nsfzcddyv",
+   "title": "Jira : Incoming emails partial outage",
+   "impact": "major",
+   "start": "2026-06-19T22:46Z",
+   "end": "2026-06-26T05:13Z",
+   "minutes": 9027,
+   "approx": false
+  },
+  {
+   "code": "c436c8y239dv",
+   "title": "Delays in processing incoming Emails, Work Item notifications, and Scheduled Triggers in Marketplace Apps",
+   "impact": "minor",
+   "start": "2026-06-10T04:55Z",
+   "end": "2026-06-10T06:31Z",
+   "minutes": 96,
+   "approx": false
+  },
+  {
+   "code": "jgzp93wzrws3",
+   "title": "Some users experiencing issues viewing boards and work items",
+   "impact": "major",
+   "start": "2026-06-09T05:29Z",
+   "end": "2026-06-09T18:28Z",
+   "minutes": 779,
+   "approx": false
+  },
+  {
+   "code": "zz7l9ggnb181",
+   "title": "Users experiencing issues loading work items in Jira and JSM",
+   "impact": "minor",
+   "start": "2026-06-08T01:53Z",
+   "end": "2026-06-08T02:56Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "hfbts51tbzqr",
+   "title": "Users experiencing issues loading work items in Atlassian products",
+   "impact": "major",
+   "start": "2026-06-06T23:21Z",
+   "end": "2026-06-07T00:13Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "4drnxvxspl0g",
+   "title": "Degraded performance of Jira and JSM automations in US East",
+   "impact": "minor",
+   "start": "2026-06-02T15:32Z",
+   "end": "2026-06-02T16:51Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "4jrw66wzznqx",
+   "title": "For Jira-software viewIssues and viewBoard are degraded",
+   "impact": "major",
+   "start": "2026-06-01T07:40Z",
+   "end": "2026-06-01T13:23Z",
+   "minutes": 343,
+   "approx": false
+  },
+  {
+   "code": "jk8ndk4xkl27",
+   "title": "Forge custom fields are not getting created",
+   "impact": "minor",
+   "start": "2026-05-20T09:17Z",
+   "end": "2026-05-20T14:14Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "zq3f0j7wph20",
+   "title": "Users experiencing issues accessing multiple Atlassian products",
+   "impact": "critical",
+   "start": "2026-05-14T04:54Z",
+   "end": "2026-05-14T06:48Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "90cyzwh234yl",
+   "title": "Automations within Jira, Jira Service Management and JSM Assist experiencing delays for some users",
+   "impact": "major",
+   "start": "2026-05-13T01:37Z",
+   "end": "2026-05-13T09:59Z",
+   "minutes": 502,
+   "approx": false
+  },
+  {
+   "code": "ryvrzdfwh57v",
+   "title": "Multiple Atlassian services are experiencing issues",
+   "impact": "minor",
+   "start": "2026-05-08T01:31Z",
+   "end": "2026-05-08T19:45Z",
+   "minutes": 1094,
+   "approx": false
+  },
+  {
+   "code": "h5692lfkkmgt",
+   "title": "Jira users unable to log time while on business board",
+   "impact": "major",
+   "start": "2026-05-06T03:18Z",
+   "end": "2026-05-06T06:39Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "vbl5kktb1tqy",
+   "title": "The Work Item view experience of Jira is restored",
+   "impact": "critical",
+   "start": "2026-05-02T00:55Z",
+   "end": "2026-05-02T02:48Z",
+   "minutes": 113,
+   "approx": false
+  },
+  {
+   "code": "jr6nwpw15dc4",
+   "title": "Delays in Jira webhook delivery",
+   "impact": "minor",
+   "start": "2026-04-30T08:59Z",
+   "end": "2026-04-30T14:56Z",
+   "minutes": 357,
+   "approx": false
+  },
+  {
+   "code": "brrnrqg73r0s",
+   "title": "Disrupted Rovo availability for Automation rules",
+   "impact": "critical",
+   "start": "2026-04-14T12:12Z",
+   "end": "2026-04-14T16:11Z",
+   "minutes": 239,
+   "approx": false
+  },
+  {
+   "code": "5b6kytgmnt43",
+   "title": "Users experiencing issues with login across Atlassian products",
+   "impact": "minor",
+   "start": "2026-04-13T07:29Z",
+   "end": "2026-04-13T10:17Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "dl5fbnxkfwpn",
+   "title": "Multiple products impacted by search failures",
+   "impact": "critical",
+   "start": "2026-04-08T05:41Z",
+   "end": "2026-04-08T11:43Z",
+   "minutes": 362,
+   "approx": false
+  },
+  {
+   "code": "k3xn13mfw75x",
+   "title": "Automations aren't triggering on work item creation, field updates, or comment additions",
+   "impact": "critical",
+   "start": "2026-03-18T11:29Z",
+   "end": "2026-03-19T04:08Z",
+   "minutes": 999,
+   "approx": false
+  },
+  {
+   "code": "6r753nxv1mqp",
+   "title": "Automation events delayed for some customers in the APAC region",
+   "impact": "major",
+   "start": "2026-03-10T00:06Z",
+   "end": "2026-03-10T00:59Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "0790r1wd2tbp",
+   "title": "Degraded performance of Cloud Products when selecting users or teams",
+   "impact": "minor",
+   "start": "2026-02-19T16:44Z",
+   "end": "2026-02-20T12:26Z",
+   "minutes": 1182,
+   "approx": false
+  },
+  {
+   "code": "2ncm1y5j4vs2",
+   "title": "Groups are not clickable from Groups Page in Atlassian Administration",
+   "impact": "minor",
+   "start": "2026-02-18T10:57Z",
+   "end": "2026-02-18T11:30Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "y5pnbcy4qvjv",
+   "title": "Increased error rates on Jira and Jira Service Management Ecosystem Apps",
+   "impact": "major",
+   "start": "2026-02-12T10:44Z",
+   "end": "2026-02-19T08:04Z",
+   "minutes": 9920,
+   "approx": false
+  },
+  {
+   "code": "7yg61d3jfpdp",
+   "title": "Disrupted JIRA and JSM availability",
+   "impact": "critical",
+   "start": "2026-02-06T20:24Z",
+   "end": "2026-02-07T05:38Z",
+   "minutes": 554,
+   "approx": false
+  },
+  {
+   "code": "zgn6gvq0mdpj",
+   "title": "Some users in us-east-1 region unable to access Jira and JSM.",
+   "impact": "critical",
+   "start": "2026-02-05T14:13Z",
+   "end": "2026-02-05T21:38Z",
+   "minutes": 445,
+   "approx": false
+  },
+  {
+   "code": "myckl60jvppk",
+   "title": "Confluence, Jira Mobile and Forge users may experience authentication issues",
+   "impact": "minor",
+   "start": "2026-02-03T10:19Z",
+   "end": "2026-02-03T10:50Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "sh4h6whwpnlv",
+   "title": "Degraded performance of Jira, JPD, and JSM in eu-west-1",
+   "impact": "minor",
+   "start": "2026-01-28T18:12Z",
+   "end": "2026-01-28T19:42Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "6658fz5mbn8j",
+   "title": "Issue affecting Assets",
+   "impact": "minor",
+   "start": "2026-01-20T19:10Z",
+   "end": "2026-01-20T23:09Z",
+   "minutes": 239,
+   "approx": false
+  },
+  {
+   "code": "mp71pbt7v1ps",
+   "title": "Disrupted create and view issue for some customers",
+   "impact": "major",
+   "start": "2026-01-12T18:23Z",
+   "end": "2026-01-12T23:45Z",
+   "minutes": 322,
+   "approx": false
+  },
+  {
+   "code": "4wt6sbfk5gvp",
+   "title": "Disrupted Automation for Jira triggers not running for some customers",
+   "impact": "major",
+   "start": "2026-01-06T05:18Z",
+   "end": "2026-01-07T11:32Z",
+   "minutes": 1814,
+   "approx": false
+  },
+  {
+   "code": "ly6977b64j2k",
+   "title": "Outbound Email, Mobile Push Notifications, and Support Ticket Delivery Impacting All Cloud Products",
+   "impact": "critical",
+   "start": "2025-12-27T04:42Z",
+   "end": "2025-12-27T05:20Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "qr656w4js8lc",
+   "title": "Degraded performance of Admin Hub, Atlassian Analytics, Confluence Cloud, Focus, Jira, Jira Product Discovery, Jira Service Management, and Rovo",
+   "impact": "minor",
+   "start": "2025-12-15T16:16Z",
+   "end": "2025-12-15T19:01Z",
+   "minutes": 165,
+   "approx": false
+  },
+  {
+   "code": "g1q1t0ljv8nt",
+   "title": "Degraded Performance for Some Jira Users",
+   "impact": "minor",
+   "start": "2025-12-01T17:25Z",
+   "end": "2025-12-01T18:26Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "74w06l8mn8nj",
+   "title": "Multiple Atlassian services experiencing degraded performance",
+   "impact": "minor",
+   "start": "2025-11-21T14:55Z",
+   "end": "2025-11-21T16:49Z",
+   "minutes": 114,
+   "approx": false
+  },
+  {
+   "code": "7bzfkytx11c7",
+   "title": "Custom Fields loses values after submission on Issue Create Screen",
+   "impact": "major",
+   "start": "2025-11-20T21:48Z",
+   "end": "2025-11-20T21:48Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "8z47lzs9vmng",
+   "title": "Forge Custom Fields loses value after submission on Issue Create Screen",
+   "impact": "major",
+   "start": "2025-11-20T20:31Z",
+   "end": "2025-11-20T22:00Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "tw27ry6tzhgz",
+   "title": "Customers are receiving message NO SUCH TRACK intermittently when opening Jira issues",
+   "impact": "major",
+   "start": "2025-11-18T14:43Z",
+   "end": "2025-11-18T17:29Z",
+   "minutes": 166,
+   "approx": false
+  },
+  {
+   "code": "glxm217yw0z8",
+   "title": "Some users are unable to send emails from Jira",
+   "impact": "major",
+   "start": "2025-11-15T16:29Z",
+   "end": "2025-11-17T11:50Z",
+   "minutes": 2601,
+   "approx": false
+  },
+  {
+   "code": "gq5sjw4h5hz6",
+   "title": "Degraded performance and intermittent errors",
+   "impact": "minor",
+   "start": "2025-11-03T16:11Z",
+   "end": "2025-11-03T18:08Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "8h4p2fl65fpv",
+   "title": "Automation rule conditions order change is affecting customers",
+   "impact": "minor",
+   "start": "2025-10-31T02:12Z",
+   "end": "2025-10-31T04:26Z",
+   "minutes": 134,
+   "approx": false
+  },
+  {
+   "code": "76fms2n62kw3",
+   "title": "Degraded performance of Atlassian cloud sites for some customers",
+   "impact": "minor",
+   "start": "2025-10-29T06:47Z",
+   "end": "2025-10-30T02:09Z",
+   "minutes": 1162,
+   "approx": false
+  },
+  {
+   "code": "pb23xhx755dt",
+   "title": "Jira Platform Incident - viewIssue and createIssue Service Disruption",
+   "impact": "minor",
+   "start": "2025-10-27T16:33Z",
+   "end": "2025-10-27T17:50Z",
+   "minutes": 77,
+   "approx": false
+  },
+  {
+   "code": "c3760dps7tcl",
+   "title": "Some users experiencing 'Something went wrong error' message in Jira and JSM",
+   "impact": "major",
+   "start": "2025-10-27T03:00Z",
+   "end": "2025-10-27T03:23Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "x8vw6z01p2q8",
+   "title": "Delay in execution of Automation rules",
+   "impact": "minor",
+   "start": "2025-10-22T06:20Z",
+   "end": "2025-10-22T06:47Z",
+   "minutes": 27,
+   "approx": false
+  },
+  {
+   "code": "khl3w6s9br2g",
+   "title": "Unable to perform UI Operations",
+   "impact": "minor",
+   "start": "2025-10-15T13:43Z",
+   "end": "2025-10-15T16:16Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "spmby8ktytc8",
+   "title": "Error message in Jira when working on issues. Error code Hash 4G7N40",
+   "impact": "minor",
+   "start": "2025-10-03T09:24Z",
+   "end": "2025-10-03T10:13Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "b005ydqj6pd1",
+   "title": "Degraded performance to multiple Atlassian experiences",
+   "impact": "major",
+   "start": "2025-09-22T05:09Z",
+   "end": "2025-09-22T07:17Z",
+   "minutes": 128,
+   "approx": false
+  },
+  {
+   "code": "12t72qx5zmv7",
+   "title": "Xray Testing board fails to load",
+   "impact": "minor",
+   "start": "2025-09-16T09:51Z",
+   "end": "2025-09-16T15:17Z",
+   "minutes": 326,
+   "approx": false
+  },
+  {
+   "code": "qyq05812qg5y",
+   "title": "Duplicate issues being created in Jira Service Management and Jira",
+   "impact": "minor",
+   "start": "2025-09-11T09:41Z",
+   "end": "2025-09-11T09:45Z",
+   "minutes": 4,
+   "approx": false
+  },
+  {
+   "code": "w5mdq1w8lcst",
+   "title": "Duplicate issues being created in Jira Service Management and Jira",
+   "impact": "major",
+   "start": "2025-09-11T09:39Z",
+   "end": "2025-09-24T04:32Z",
+   "minutes": 18413,
+   "approx": false
+  },
+  {
+   "code": "09v34xv3zq55",
+   "title": "Degraded performance in Confluence and Jira for Microsoft Edge users",
+   "impact": "minor",
+   "start": "2025-09-09T10:23Z",
+   "end": "2025-09-15T06:40Z",
+   "minutes": 8417,
+   "approx": false
+  },
+  {
+   "code": "n6qq8lnms8sn",
+   "title": "Disappearing 'account' field for Tempo users",
+   "impact": "minor",
+   "start": "2025-09-08T10:50Z",
+   "end": "2025-09-09T00:40Z",
+   "minutes": 830,
+   "approx": false
+  },
+  {
+   "code": "mbbvlczb95b8",
+   "title": "Users receiving 'something went wrong' or 'Hash MHHY91' Error messages when using Apps",
+   "impact": "major",
+   "start": "2025-09-04T00:53Z",
+   "end": "2025-09-08T05:49Z",
+   "minutes": 6056,
+   "approx": false
+  },
+  {
+   "code": "p7bmhfl57w74",
+   "title": "Users experiencing issues loading Kanban boards in Jira",
+   "impact": "major",
+   "start": "2025-08-13T04:17Z",
+   "end": "2025-08-13T04:45Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "2ps4vd9vtxts",
+   "title": "Custom Fields loses values after submission on Global Issue Create Screen",
+   "impact": "major",
+   "start": "2025-08-07T22:25Z",
+   "end": "2025-08-08T12:18Z",
+   "minutes": 833,
+   "approx": false
+  },
+  {
+   "code": "90625k1g1hyl",
+   "title": "Product invitation emails not being correctly sent to users",
+   "impact": "minor",
+   "start": "2025-08-04T23:44Z",
+   "end": "2025-08-05T04:19Z",
+   "minutes": 275,
+   "approx": false
+  },
+  {
+   "code": "46mf18h7kj88",
+   "title": "Degraded experience adding and accessing media attachments",
+   "impact": "minor",
+   "start": "2025-07-30T07:10Z",
+   "end": "2025-07-30T07:31Z",
+   "minutes": 21,
+   "approx": false
+  },
+  {
+   "code": "t5ngyxvp95g1",
+   "title": "Degraded experience adding and accessing attachments for issues",
+   "impact": "minor",
+   "start": "2025-07-30T07:02Z",
+   "end": "2025-07-30T08:15Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "vsxl49840k6t",
+   "title": "Delays in automation rules execution",
+   "impact": "minor",
+   "start": "2025-07-16T15:34Z",
+   "end": "2025-07-16T18:43Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "7qt4z7bh8rts",
+   "title": "Issues loading Jira pages for some users",
+   "impact": "major",
+   "start": "2025-07-15T01:26Z",
+   "end": "2025-07-15T02:00Z",
+   "minutes": 34,
+   "approx": false
+  },
+  {
+   "code": "dvfqqs0jd2v0",
+   "title": "Intermittent failure in Forge app invocation",
+   "impact": "major",
+   "start": "2025-07-10T08:32Z",
+   "end": "2025-07-10T08:55Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "j7g57xzqp4wf",
+   "title": "Issues affecting user syncing, Atlassian Administration",
+   "impact": "major",
+   "start": "2025-06-25T09:38Z",
+   "end": "2025-06-25T10:57Z",
+   "minutes": 79,
+   "approx": false
+  },
+  {
+   "code": "rm40ps4lt2ws",
+   "title": "Users unable to open their Jira cloud products",
+   "impact": "major",
+   "start": "2025-06-24T12:03Z",
+   "end": "2025-06-24T13:36Z",
+   "minutes": 93,
+   "approx": false
+  },
+  {
+   "code": "z1hkqr6lyyrq",
+   "title": "Users experiencing 'file failed to upload' errors when attempting to upload attachments in work items",
+   "impact": "major",
+   "start": "2025-06-19T03:05Z",
+   "end": "2025-06-19T04:06Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "czsbxccb7l6h",
+   "title": "Child work item panel is not loading intermitently",
+   "impact": "major",
+   "start": "2025-06-17T08:07Z",
+   "end": "2025-06-17T09:31Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "4qkky6vrfv2t",
+   "title": "Jira, JWM and JSM Email Automations delays for some users",
+   "impact": "major",
+   "start": "2025-06-13T05:40Z",
+   "end": "2025-06-13T07:11Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "vxkhkkx303zk",
+   "title": "Jira search impacted by timeouts",
+   "impact": "minor",
+   "start": "2025-06-11T23:50Z",
+   "end": "2025-06-12T00:27Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "8pz81xy76gkm",
+   "title": "Some Third Party Apps Unresponsive",
+   "impact": "major",
+   "start": "2025-06-11T02:45Z",
+   "end": "2025-06-11T06:32Z",
+   "minutes": 227,
+   "approx": false
+  },
+  {
+   "code": "6sw91gc3w2nt",
+   "title": "Forge invocation errors impacting some instances in Singapore region",
+   "impact": "major",
+   "start": "2025-06-10T21:41Z",
+   "end": "2025-06-10T22:34Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "8vf49rhh7b23",
+   "title": "Customers may experience delays receiving emails",
+   "impact": "major",
+   "start": "2025-06-04T17:17Z",
+   "end": "2025-06-04T20:59Z",
+   "minutes": 222,
+   "approx": false
+  },
+  {
+   "code": "wxblctlv668h",
+   "title": "Administration is unreachable",
+   "impact": "critical",
+   "start": "2025-05-27T06:53Z",
+   "end": "2025-05-27T07:56Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "t4lx0q2xcdm7",
+   "title": "Issues with authentication across multiple services",
+   "impact": "minor",
+   "start": "2025-05-26T05:19Z",
+   "end": "2025-05-26T06:27Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "z7dkd8zvbs66",
+   "title": "All Jira products experiencing degradations",
+   "impact": "major",
+   "start": "2025-05-20T14:14Z",
+   "end": "2025-05-21T00:42Z",
+   "minutes": 628,
+   "approx": false
+  },
+  {
+   "code": "2w7ms8rqp4ph",
+   "title": "Users cannot create/update issues in Jira and JSM via Outlook",
+   "impact": "major",
+   "start": "2025-05-19T20:44Z",
+   "end": "2025-05-20T00:55Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "p72dgjs4w0rh",
+   "title": "Issues with data pipelines for customers using GitHub for Jira Connector.",
+   "impact": "minor",
+   "start": "2025-05-15T02:22Z",
+   "end": "2025-05-20T04:07Z",
+   "minutes": 7305,
+   "approx": false
+  },
+  {
+   "code": "lwrp09yjxr5z",
+   "title": "Management of Apps is partially unavailable on different platforms",
+   "impact": "major",
+   "start": "2025-04-28T11:59Z",
+   "end": "2025-04-28T16:12Z",
+   "minutes": 253,
+   "approx": false
+  },
+  {
+   "code": "8l2pc9p1fr04",
+   "title": "Automation Rule execution is delayed",
+   "impact": "minor",
+   "start": "2025-04-23T14:18Z",
+   "end": "2025-04-23T23:35Z",
+   "minutes": 557,
+   "approx": false
+  },
+  {
+   "code": "twcldb43nbzd",
+   "title": "Jira Software sprint field not visible",
+   "impact": "minor",
+   "start": "2025-04-18T04:21Z",
+   "end": "2025-04-18T17:31Z",
+   "minutes": 790,
+   "approx": false
+  },
+  {
+   "code": "jbffb1m5cfz8",
+   "title": "Users experiencing issues loading some Dashboard widgets in Jira",
+   "impact": "major",
+   "start": "2025-04-16T06:59Z",
+   "end": "2025-04-16T22:57Z",
+   "minutes": 958,
+   "approx": false
+  },
+  {
+   "code": "tmrfx3vrd5q3",
+   "title": "Error loading objects for Assets in JSM and Jira for some regions",
+   "impact": "minor",
+   "start": "2025-04-16T00:10Z",
+   "end": "2025-04-16T01:05Z",
+   "minutes": 55,
+   "approx": false
+  },
+  {
+   "code": "lylhwwy3zqk8",
+   "title": "Issues loading Administration across Atlassian Products",
+   "impact": "critical",
+   "start": "2025-04-14T00:37Z",
+   "end": "2025-04-14T01:33Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "6qlm2b93b39j",
+   "title": "Issues accessing Jira and Confluence in some regions",
+   "impact": "minor",
+   "start": "2025-04-04T05:44Z",
+   "end": "2025-04-04T13:14Z",
+   "minutes": 450,
+   "approx": false
+  },
+  {
+   "code": "8p4r9kzpmm2v",
+   "title": "Some customers are experiencing an issue viewing Team field in Jira issue view",
+   "impact": "major",
+   "start": "2025-03-24T17:07Z",
+   "end": "2025-03-24T17:56Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "fkjkwndtq1s7",
+   "title": "Some customers are experiencing an issue viewing Team field in Jira",
+   "impact": "major",
+   "start": "2025-03-19T22:06Z",
+   "end": "2025-03-19T22:58Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "gzl6g8sy321g",
+   "title": "Performance degradation for Jira and Confluence User",
+   "impact": "major",
+   "start": "2025-03-19T15:07Z",
+   "end": "2025-03-19T16:22Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "kmm6nrlmqst9",
+   "title": "Users Encountering a Site Maintenance Message on APAC-Based Jira Sites",
+   "impact": "major",
+   "start": "2025-03-19T07:45Z",
+   "end": "2025-03-19T19:12Z",
+   "minutes": 687,
+   "approx": false
+  },
+  {
+   "code": "c9d7dh9rny5v",
+   "title": "Users may experience performance degradation when loading the issue view",
+   "impact": "minor",
+   "start": "2025-03-18T16:24Z",
+   "end": "2025-03-18T16:42Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "7zr6j37r9zbp",
+   "title": "Automation rule execution are delayed",
+   "impact": "minor",
+   "start": "2025-03-18T15:04Z",
+   "end": "2025-03-18T17:28Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "4tlw46g5l9n6",
+   "title": "Forge app installations failing at an increased rate",
+   "impact": "major",
+   "start": "2025-03-18T08:41Z",
+   "end": "2025-03-18T10:47Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "xwthpprq7mhr",
+   "title": "Service Slowness in Multiple Products",
+   "impact": "major",
+   "start": "2025-03-17T12:43Z",
+   "end": "2025-03-17T22:33Z",
+   "minutes": 590,
+   "approx": false
+  },
+  {
+   "code": "9hx7rnxg7tjb",
+   "title": "Some users are experiencing errors while creating new Jira and Confluence sites",
+   "impact": "minor",
+   "start": "2025-03-14T18:54Z",
+   "end": "2025-03-14T20:46Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "dvvx07yj57r2",
+   "title": "Degraded performance detected in Jira, Jira Work Management and Jira Service Management Issue View experience",
+   "impact": "minor",
+   "start": "2025-03-07T05:11Z",
+   "end": "2025-03-07T14:44Z",
+   "minutes": 573,
+   "approx": false
+  },
+  {
+   "code": "schpzwlhyt2v",
+   "title": "Jira Platform Connection Errors",
+   "impact": "minor",
+   "start": "2025-03-06T16:26Z",
+   "end": "2025-03-07T05:17Z",
+   "minutes": 771,
+   "approx": false
+  },
+  {
+   "code": "4cz2dx2hcgfr",
+   "title": "Forge distrubution tab doesn't work for some Forge applications",
+   "impact": "minor",
+   "start": "2025-02-27T10:51Z",
+   "end": "2025-02-27T10:56Z",
+   "minutes": 5,
+   "approx": false
+  },
+  {
+   "code": "lgmp6kvx375y",
+   "title": "403 Errors experienced by iOS users when IP Allowlist and Mobile App policy with Allow access from any IP address are enabled",
+   "impact": "minor",
+   "start": "2025-02-26T05:02Z",
+   "end": "2025-02-28T01:46Z",
+   "minutes": 2684,
+   "approx": false
+  },
+  {
+   "code": "hyc9z5d8wgsn",
+   "title": "Email processing failing for Jira/Jira Service Management",
+   "impact": "minor",
+   "start": "2025-02-13T09:57Z",
+   "end": "2025-02-13T11:37Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "bqpsppyb555z",
+   "title": "Jira and Confluence has degraded performance - scoped to Brazil only",
+   "impact": "critical",
+   "start": "2025-02-10T17:47Z",
+   "end": "2025-02-10T19:26Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "0g08w3s3xd87",
+   "title": "Jira is slow or inaccessible for some users",
+   "impact": "minor",
+   "start": "2025-02-05T10:44Z",
+   "end": "2025-02-06T21:44Z",
+   "minutes": 2100,
+   "approx": false
+  },
+  {
+   "code": "9m147l6xgg4w",
+   "title": "Jira is slow or inaccessible for some users",
+   "impact": "major",
+   "start": "2025-02-03T10:15Z",
+   "end": "2025-02-03T12:52Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "ymw02dfswl6h",
+   "title": "Service access disruptions",
+   "impact": "major",
+   "start": "2025-01-27T09:35Z",
+   "end": "2025-01-27T13:35Z",
+   "minutes": 240,
+   "approx": false
+  },
+  {
+   "code": "txdscyz28ty0",
+   "title": "Issue with Adding Jira Products to Existing Sites",
+   "impact": "minor",
+   "start": "2025-01-23T14:14Z",
+   "end": "2025-01-23T14:51Z",
+   "minutes": 37,
+   "approx": false
+  },
+  {
+   "code": "gq93w4gfvy44",
+   "title": "Issues linking Confluence spaces to Jira Project",
+   "impact": "minor",
+   "start": "2025-01-23T13:10Z",
+   "end": "2025-01-24T03:00Z",
+   "minutes": 830,
+   "approx": false
+  },
+  {
+   "code": "317rp26hhqtb",
+   "title": "Issues linking Confluence spaces to Jira Project",
+   "impact": "minor",
+   "start": "2025-01-23T00:09Z",
+   "end": "2025-01-23T01:44Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "zxk5jvp9qq9s",
+   "title": "Intermittent login failures for Jira, Confluence and JSM customers",
+   "impact": "minor",
+   "start": "2025-01-14T05:34Z",
+   "end": "2025-01-14T07:52Z",
+   "minutes": 138,
+   "approx": false
+  },
+  {
+   "code": "66ncttmwn9q3",
+   "title": "Automation drop-down menu not rendering correctly",
+   "impact": "major",
+   "start": "2025-01-10T00:06Z",
+   "end": "2025-01-10T03:13Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "m550yf95z0l4",
+   "title": "Component field value not available",
+   "impact": "major",
+   "start": "2025-01-09T21:55Z",
+   "end": "2025-01-10T04:00Z",
+   "minutes": 365,
+   "approx": false
+  },
+  {
+   "code": "lk9b693x5hpn",
+   "title": "Smart values not replaced in Automation rules with Send web request action",
+   "impact": "major",
+   "start": "2024-12-23T14:22Z",
+   "end": "2024-12-23T16:27Z",
+   "minutes": 125,
+   "approx": false
+  },
+  {
+   "code": "p0tnky9690qg",
+   "title": "Advanced Roadmaps displaying Something went wrong",
+   "impact": "major",
+   "start": "2024-12-23T02:53Z",
+   "end": "2024-12-23T03:36Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "034h0znxpv2f",
+   "title": "Issues with attachments, including viewing previews, downloading and uploading",
+   "impact": "minor",
+   "start": "2024-12-18T12:52Z",
+   "end": "2024-12-18T13:35Z",
+   "minutes": 43,
+   "approx": false
+  },
+  {
+   "code": "6ydtl9d49719",
+   "title": "View Remaining XX comments is missing and users are not able to load more comments.",
+   "impact": "minor",
+   "start": "2024-12-13T13:27Z",
+   "end": "2024-12-13T23:49Z",
+   "minutes": 622,
+   "approx": false
+  },
+  {
+   "code": "g0ssjm9rr6y7",
+   "title": "Automation match() smart value with regex is not working",
+   "impact": "major",
+   "start": "2024-11-28T02:03Z",
+   "end": "2024-11-28T04:44Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "5tnv3q22xd5q",
+   "title": "previews are not available in some cases",
+   "impact": "minor",
+   "start": "2024-11-22T11:11Z",
+   "end": "2024-11-22T16:22Z",
+   "minutes": 311,
+   "approx": false
+  },
+  {
+   "code": "nthmdff23zsq",
+   "title": "Epic panel items don’t load or have performance problems.",
+   "impact": "minor",
+   "start": "2024-11-21T15:04Z",
+   "end": "2024-11-21T15:34Z",
+   "minutes": 30,
+   "approx": false
+  },
+  {
+   "code": "vxj4v0yrd5jt",
+   "title": "Jira migrations including AR plans are getting stuck on JCMA 1.12.10",
+   "impact": "major",
+   "start": "2024-11-06T17:27Z",
+   "end": "2024-11-06T21:58Z",
+   "minutes": 271,
+   "approx": false
+  },
+  {
+   "code": "7kg80x2xwb0r",
+   "title": "Automation logs are not accessible and delayed",
+   "impact": "major",
+   "start": "2024-11-06T06:11Z",
+   "end": "2024-11-06T09:59Z",
+   "minutes": 228,
+   "approx": false
+  },
+  {
+   "code": "fjw4vd2nftp2",
+   "title": "Unified EPIC colors on Jira Software Board and timeline",
+   "impact": "minor",
+   "start": "2024-11-05T21:55Z",
+   "end": "2024-11-05T23:55Z",
+   "minutes": 120,
+   "approx": false
+  },
+  {
+   "code": "hcr9n10xyvbf",
+   "title": "Automation limits are incorrect for some Cloud customers",
+   "impact": "major",
+   "start": "2024-11-05T12:43Z",
+   "end": "2024-11-06T08:46Z",
+   "minutes": 1203,
+   "approx": false
+  },
+  {
+   "code": "d342w8m11mkz",
+   "title": "Jira dashboards and gadgets not loading",
+   "impact": "major",
+   "start": "2024-11-05T10:11Z",
+   "end": "2024-11-05T12:09Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "1yqsgvhz4vng",
+   "title": "Jira responding with 500 error for some Jira customers",
+   "impact": "major",
+   "start": "2024-11-04T10:08Z",
+   "end": "2024-11-04T13:53Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "tmlz4s4j4hkl",
+   "title": "Unable to invite new users due to missing recaptcha token",
+   "impact": "major",
+   "start": "2024-11-04T09:37Z",
+   "end": "2024-11-04T12:02Z",
+   "minutes": 145,
+   "approx": false
+  },
+  {
+   "code": "tstjn90zbn26",
+   "title": "Issue with Team Fields and User Picker",
+   "impact": "major",
+   "start": "2024-10-29T09:43Z",
+   "end": "2024-10-29T10:25Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "8zxkfs4twvdc",
+   "title": "Jira Migrations Failing",
+   "impact": "major",
+   "start": "2024-10-24T21:05Z",
+   "end": "2024-10-25T07:28Z",
+   "minutes": 623,
+   "approx": false
+  },
+  {
+   "code": "fqxl6l9d1lrd",
+   "title": "Something went wrong on our end",
+   "impact": "minor",
+   "start": "2024-10-07T17:37Z",
+   "end": "2024-10-07T19:17Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "50c77g3fb4y3",
+   "title": "Scheduled automation rules are not triggered",
+   "impact": "minor",
+   "start": "2024-10-07T10:08Z",
+   "end": "2024-10-08T06:56Z",
+   "minutes": 1248,
+   "approx": false
+  },
+  {
+   "code": "9kvjw6snfqrw",
+   "title": "Something went wrong error in Jira",
+   "impact": "major",
+   "start": "2024-10-07T06:26Z",
+   "end": "2024-10-07T09:19Z",
+   "minutes": 173,
+   "approx": false
+  },
+  {
+   "code": "lb04yjdct854",
+   "title": "Jira Plans - Inconsistencies in the UI",
+   "impact": "major",
+   "start": "2024-10-03T19:48Z",
+   "end": "2024-10-03T23:04Z",
+   "minutes": 196,
+   "approx": false
+  },
+  {
+   "code": "wcs79hfp1npb",
+   "title": "Issue with dev info sync from Bitbucket and GitHub",
+   "impact": "major",
+   "start": "2024-10-02T18:13Z",
+   "end": "2024-10-04T02:35Z",
+   "minutes": 1942,
+   "approx": false
+  },
+  {
+   "code": "3zypprm2ktfl",
+   "title": "Server to Cloud and Cloud to Cloud migrations are not progressing for US-East customers",
+   "impact": "major",
+   "start": "2024-09-30T13:17Z",
+   "end": "2024-10-01T14:55Z",
+   "minutes": 1538,
+   "approx": false
+  },
+  {
+   "code": "fcwg62qcy5p7",
+   "title": "Jira workflow provisioning is slower for some customers",
+   "impact": "minor",
+   "start": "2024-09-25T17:25Z",
+   "end": "2024-09-25T19:53Z",
+   "minutes": 148,
+   "approx": false
+  },
+  {
+   "code": "dmkhldfgnzyx",
+   "title": "Users with Create Issue permission are unable to create tickets",
+   "impact": "minor",
+   "start": "2024-09-24T14:51Z",
+   "end": "2024-09-24T23:03Z",
+   "minutes": 492,
+   "approx": false
+  },
+  {
+   "code": "ktjsk8b8qgbd",
+   "title": "Left navigation panel is not visible in the JIRA issue view",
+   "impact": "major",
+   "start": "2024-09-19T01:11Z",
+   "end": "2024-09-19T03:18Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "f3njwpm2bs99",
+   "title": "Reports of slowdown in Jira",
+   "impact": "minor",
+   "start": "2024-09-16T21:52Z",
+   "end": "2024-09-17T02:00Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "1xl17pwy2vlm",
+   "title": "Performance issues with Jira",
+   "impact": "minor",
+   "start": "2024-09-16T09:37Z",
+   "end": "2024-09-16T14:38Z",
+   "minutes": 301,
+   "approx": false
+  },
+  {
+   "code": "tys7fdqnxk6l",
+   "title": "Missing Automation Rules",
+   "impact": "major",
+   "start": "2024-09-12T12:25Z",
+   "end": "2024-09-12T21:28Z",
+   "minutes": 543,
+   "approx": false
+  },
+  {
+   "code": "v5jkxyxqdqq5",
+   "title": "Issue creation failure",
+   "impact": "major",
+   "start": "2024-09-12T05:51Z",
+   "end": "2024-09-12T23:51Z",
+   "minutes": 1080,
+   "approx": false
+  },
+  {
+   "code": "nlcd7zyblkkv",
+   "title": "Users are experiencing reCaptcha errors while signing up",
+   "impact": "critical",
+   "start": "2024-09-12T02:08Z",
+   "end": "2024-09-12T03:28Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "ss4b9g5h9bk9",
+   "title": "Jira customers won't be able to install apps from pages other than embedded marketplace.",
+   "impact": "minor",
+   "start": "2024-09-11T06:59Z",
+   "end": "2024-09-11T08:51Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "sxp1qnv35rhf",
+   "title": "Degraded Experience",
+   "impact": "major",
+   "start": "2024-08-29T09:43Z",
+   "end": "2024-08-29T11:22Z",
+   "minutes": 99,
+   "approx": false
+  },
+  {
+   "code": "mjqlsrycngyw",
+   "title": "View Issue capability impacting some customers",
+   "impact": "major",
+   "start": "2024-08-27T06:42Z",
+   "end": "2024-08-27T07:15Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "qr6wgkpkp881",
+   "title": "Atlassian Cloud login is timing out for some customers",
+   "impact": "major",
+   "start": "2024-08-22T18:38Z",
+   "end": "2024-08-22T19:26Z",
+   "minutes": 48,
+   "approx": false
+  },
+  {
+   "code": "2shbvgzl7ljn",
+   "title": "Jira Team managed projects, Boards & Backlogs not loading correctly",
+   "impact": "major",
+   "start": "2024-08-19T07:27Z",
+   "end": "2024-08-19T10:21Z",
+   "minutes": 174,
+   "approx": false
+  },
+  {
+   "code": "slwn5qjsjkdf",
+   "title": "Jira Workflows schemes return error when being edited",
+   "impact": "minor",
+   "start": "2024-08-15T14:45Z",
+   "end": "2024-08-15T23:06Z",
+   "minutes": 501,
+   "approx": false
+  },
+  {
+   "code": "n2h95xyxj5kk",
+   "title": "Blank screen is shown in Jira",
+   "impact": "minor",
+   "start": "2024-08-12T15:51Z",
+   "end": "2024-08-13T15:34Z",
+   "minutes": 1423,
+   "approx": false
+  },
+  {
+   "code": "py594m4dk46x",
+   "title": "Mobile notifications on Android - some notifications are not being delivered",
+   "impact": "minor",
+   "start": "2024-08-02T14:24Z",
+   "end": "2024-08-06T00:48Z",
+   "minutes": 4944,
+   "approx": false
+  },
+  {
+   "code": "psjvdglrk67v",
+   "title": "When attempting to configure an  application in Jira you are redirected to the project list",
+   "impact": "critical",
+   "start": "2024-07-22T01:05Z",
+   "end": "2024-07-22T05:41Z",
+   "minutes": 276,
+   "approx": false
+  },
+  {
+   "code": "flq6bdblhgg0",
+   "title": "Some users may experience delays in receiving email notifications",
+   "impact": "major",
+   "start": "2024-07-10T00:49Z",
+   "end": "2024-07-10T08:54Z",
+   "minutes": 485,
+   "approx": false
+  },
+  {
+   "code": "228mh0w84zm5",
+   "title": "Some products are hard down",
+   "impact": "major",
+   "start": "2024-07-03T20:51Z",
+   "end": "2024-07-04T00:36Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "0qnqh908519h",
+   "title": "Jira Webhooks for some tenants are not running",
+   "impact": "major",
+   "start": "2024-06-18T21:02Z",
+   "end": "2024-06-19T01:08Z",
+   "minutes": 246,
+   "approx": false
+  },
+  {
+   "code": "cykb2gltss6c",
+   "title": "Jira may crash when trying to create an issue",
+   "impact": "major",
+   "start": "2024-06-07T05:18Z",
+   "end": "2024-06-07T07:17Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "6zvfcm26z79n",
+   "title": "Error responses across multiple Cloud products",
+   "impact": "major",
+   "start": "2024-06-03T23:11Z",
+   "end": "2024-06-04T00:35Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "h6rv80btf5x0",
+   "title": "Recurrence of text fields not allowing users to type in text",
+   "impact": "critical",
+   "start": "2024-05-15T03:53Z",
+   "end": "2024-05-15T04:44Z",
+   "minutes": 51,
+   "approx": false
+  },
+  {
+   "code": "7c8832gjydnx",
+   "title": "Text fields not allowing users to type in text",
+   "impact": "critical",
+   "start": "2024-05-14T01:01Z",
+   "end": "2024-05-14T03:30Z",
+   "minutes": 149,
+   "approx": false
+  },
+  {
+   "code": "rch4fv3g7r2f",
+   "title": "Automation rules not triggered",
+   "impact": "minor",
+   "start": "2024-05-10T08:31Z",
+   "end": "2024-05-10T09:44Z",
+   "minutes": 73,
+   "approx": false
+  },
+  {
+   "code": "vt3n0fl2lgg9",
+   "title": "Some enterprise customers are unable to create new sites",
+   "impact": "major",
+   "start": "2024-05-08T07:11Z",
+   "end": "2024-05-08T09:59Z",
+   "minutes": 168,
+   "approx": false
+  },
+  {
+   "code": "z38831vq68rz",
+   "title": "Customers unable to install apps on some sites",
+   "impact": "major",
+   "start": "2024-04-22T11:49Z",
+   "end": "2024-04-22T12:27Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "dgnxr568zl4l",
+   "title": "Data residency migrations cannot be scheduled",
+   "impact": "minor",
+   "start": "2024-03-29T07:35Z",
+   "end": "2024-03-29T08:40Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "1jbgfp2yyqwq",
+   "title": "Issue with creating issues and transitions",
+   "impact": "major",
+   "start": "2024-03-20T22:05Z",
+   "end": "2024-03-20T22:41Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "qn7x71skgz18",
+   "title": "Performance issues in Jira",
+   "impact": "minor",
+   "start": "2024-03-07T13:14Z",
+   "end": "2024-03-07T14:24Z",
+   "minutes": 70,
+   "approx": false
+  },
+  {
+   "code": "svwnx60sfc2q",
+   "title": "Issue with incoming email handler",
+   "impact": "major",
+   "start": "2024-03-06T00:12Z",
+   "end": "2024-03-06T05:50Z",
+   "minutes": 338,
+   "approx": false
+  },
+  {
+   "code": "lpgsb3mm1fhn",
+   "title": "Configuration data discrepancies in automation rules",
+   "impact": "major",
+   "start": "2024-02-29T08:22Z",
+   "end": "2024-03-06T04:53Z",
+   "minutes": 8431,
+   "approx": false
+  },
+  {
+   "code": "m6qjg9fkmc95",
+   "title": "Investigating new product purchasing",
+   "impact": "minor",
+   "start": "2024-02-29T01:27Z",
+   "end": "2024-02-29T02:53Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "sfb8xzg080jf",
+   "title": "Issue with Automation and Connect Apps",
+   "impact": "critical",
+   "start": "2024-02-28T13:40Z",
+   "end": "2024-02-28T17:16Z",
+   "minutes": 216,
+   "approx": false
+  },
+  {
+   "code": "x5vlpp7m6lv0",
+   "title": "Intermittent 503 errors",
+   "impact": "minor",
+   "start": "2024-02-21T10:10Z",
+   "end": "2024-02-21T11:10Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "37x99g8k7nh2",
+   "title": "Increased authentication errors across multiple products",
+   "impact": "major",
+   "start": "2024-02-21T03:41Z",
+   "end": "2024-02-21T04:57Z",
+   "minutes": 76,
+   "approx": false
+  },
+  {
+   "code": "xw1vql601jzz",
+   "title": "Intermittent 503 errors",
+   "impact": "minor",
+   "start": "2024-02-20T12:49Z",
+   "end": "2024-02-20T13:14Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "kqg3s7c4d7n5",
+   "title": "User mention in issues' Description shown as @User instead of user name",
+   "impact": "minor",
+   "start": "2024-02-13T02:12Z",
+   "end": "2024-02-13T06:27Z",
+   "minutes": 255,
+   "approx": false
+  },
+  {
+   "code": "6mjz45zh3n0v",
+   "title": "Service Disruptions Affecting Jira Software",
+   "impact": "minor",
+   "start": "2024-02-12T15:03Z",
+   "end": "2024-02-12T20:00Z",
+   "minutes": 297,
+   "approx": false
+  },
+  {
+   "code": "mcd7bb7rz0pg",
+   "title": "High number of sandboxes being suspended",
+   "impact": "major",
+   "start": "2024-01-23T14:24Z",
+   "end": "2024-01-24T07:29Z",
+   "minutes": 1025,
+   "approx": false
+  },
+  {
+   "code": "qgkhbd45spzq",
+   "title": "Perfomance degradation for Jira instances affecting small cohort of customers",
+   "impact": "minor",
+   "start": "2024-01-22T18:13Z",
+   "end": "2024-01-23T00:07Z",
+   "minutes": 354,
+   "approx": false
+  },
+  {
+   "code": "z9kvvpkbngws",
+   "title": "Jira Family is unavailable across shards",
+   "impact": "critical",
+   "start": "2024-01-18T08:35Z",
+   "end": "2024-01-18T15:56Z",
+   "minutes": 441,
+   "approx": false
+  },
+  {
+   "code": "6dz1s8nfbkln",
+   "title": "The limited number of Jira sites were not receiving comment_updated webhooks",
+   "impact": "minor",
+   "start": "2024-01-10T23:00Z",
+   "end": "2024-01-10T23:00Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "pvspgnd0rfj3",
+   "title": "Delayed SCIM provisioning syncs of users and groups from Identity Providers",
+   "impact": "minor",
+   "start": "2024-01-09T22:03Z",
+   "end": "2024-01-12T17:13Z",
+   "minutes": 4030,
+   "approx": false
+  },
+  {
+   "code": "5jbxr9rtjzl5",
+   "title": "Jira Software was not loading or infrequently loading for select users in AP and EU regions",
+   "impact": "minor",
+   "start": "2023-12-13T16:24Z",
+   "end": "2023-12-13T16:34Z",
+   "minutes": 10,
+   "approx": false
+  },
+  {
+   "code": "fg4q5l8kmhl0",
+   "title": "Forge Function Invocations outage impacting Smartlinks",
+   "impact": "minor",
+   "start": "2023-11-29T05:57Z",
+   "end": "2023-11-29T05:57Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "vb3ccwyyl1h4",
+   "title": "Notification emails sent with @unknown mentions",
+   "impact": "minor",
+   "start": "2023-11-22T08:10Z",
+   "end": "2023-11-22T09:18Z",
+   "minutes": 68,
+   "approx": false
+  },
+  {
+   "code": "7v64dyzmw0cr",
+   "title": "Links to designs are missing for customers using Figma for Jira integration",
+   "impact": "minor",
+   "start": "2023-11-17T18:09Z",
+   "end": "2023-11-17T19:03Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "ydvyt6pv944c",
+   "title": "Users unable to access boards, projects and issues in Jira Cloud",
+   "impact": "minor",
+   "start": "2023-11-07T21:19Z",
+   "end": "2023-11-07T21:48Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "hcmscvb500k6",
+   "title": "Email domain unverified",
+   "impact": "minor",
+   "start": "2023-10-24T23:27Z",
+   "end": "2023-10-26T04:37Z",
+   "minutes": 1750,
+   "approx": false
+  },
+  {
+   "code": "66dthj4991q8",
+   "title": "Email domain unverified",
+   "impact": "major",
+   "start": "2023-10-24T00:22Z",
+   "end": "2023-10-24T10:01Z",
+   "minutes": 579,
+   "approx": false
+  },
+  {
+   "code": "24fsb594d3sr",
+   "title": "Atlassian Account Invite Issues",
+   "impact": "minor",
+   "start": "2023-10-23T21:30Z",
+   "end": "2023-10-23T23:54Z",
+   "minutes": 144,
+   "approx": false
+  },
+  {
+   "code": "31zcnjfqkp8k",
+   "title": "Consistent problems to access some instances",
+   "impact": "minor",
+   "start": "2023-10-17T17:28Z",
+   "end": "2023-10-18T16:06Z",
+   "minutes": 1358,
+   "approx": false
+  },
+  {
+   "code": "jmdsxjl8t4ys",
+   "title": "Users may face slowness/delays when adding new users or customers to their products",
+   "impact": "minor",
+   "start": "2023-10-12T15:05Z",
+   "end": "2023-10-12T18:25Z",
+   "minutes": 200,
+   "approx": false
+  },
+  {
+   "code": "bdt07fph09x0",
+   "title": "Jira is not accessible for some users due CORS errors",
+   "impact": "minor",
+   "start": "2023-10-10T11:37Z",
+   "end": "2023-10-10T14:30Z",
+   "minutes": 173,
+   "approx": false
+  },
+  {
+   "code": "v06f88jbpxxz",
+   "title": "Outages in Cloud products for a specific region",
+   "impact": "major",
+   "start": "2023-09-27T17:56Z",
+   "end": "2023-09-28T00:38Z",
+   "minutes": 402,
+   "approx": false
+  },
+  {
+   "code": "ftvbv76d3plt",
+   "title": "Invalid child issues are shown for some parent issues",
+   "impact": "major",
+   "start": "2023-09-22T05:30Z",
+   "end": "2023-09-22T06:23Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "lymlz2lg0ys7",
+   "title": "Degraded performance in Cloud",
+   "impact": "minor",
+   "start": "2023-09-19T02:53Z",
+   "end": "2023-09-19T07:23Z",
+   "minutes": 270,
+   "approx": false
+  },
+  {
+   "code": "gv3md5sc9fww",
+   "title": "Degraded performance in Cloud",
+   "impact": "minor",
+   "start": "2023-09-18T20:08Z",
+   "end": "2023-09-18T22:25Z",
+   "minutes": 137,
+   "approx": false
+  },
+  {
+   "code": "d6yfsxrfgwl3",
+   "title": "Atlassian Account login issues",
+   "impact": "major",
+   "start": "2023-09-13T14:08Z",
+   "end": "2023-09-13T19:32Z",
+   "minutes": 324,
+   "approx": false
+  },
+  {
+   "code": "820fn0s8vj0k",
+   "title": "Automation rules execution delayed",
+   "impact": "minor",
+   "start": "2023-09-12T16:21Z",
+   "end": "2023-09-12T18:13Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "jj968nv0qkvf",
+   "title": "Delayed execution of Automation Rules",
+   "impact": "minor",
+   "start": "2023-09-01T15:06Z",
+   "end": "2023-09-01T20:27Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "f97z7dc85b5v",
+   "title": "Delayed execution of Automation Rules",
+   "impact": "minor",
+   "start": "2023-08-31T16:08Z",
+   "end": "2023-09-01T08:04Z",
+   "minutes": 956,
+   "approx": false
+  },
+  {
+   "code": "b2mvc4m0cbp4",
+   "title": "Media outage affecting multiple Atlassian services",
+   "impact": "critical",
+   "start": "2023-08-24T07:10Z",
+   "end": "2023-08-24T07:38Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "q0qf58v56hgg",
+   "title": "Small cohort of customers are unable to access JSW/JWM/JSM/JPD",
+   "impact": "major",
+   "start": "2023-08-22T05:39Z",
+   "end": "2023-08-22T16:26Z",
+   "minutes": 647,
+   "approx": false
+  },
+  {
+   "code": "h531v0f088sz",
+   "title": "Some customers may experience outdated DevOps data",
+   "impact": "minor",
+   "start": "2023-08-18T01:19Z",
+   "end": "2023-08-19T07:04Z",
+   "minutes": 1785,
+   "approx": false
+  },
+  {
+   "code": "gt1rv2vs56yx",
+   "title": "Google Workspace integration causing group deletion from Atlassian",
+   "impact": "major",
+   "start": "2023-08-15T10:46Z",
+   "end": "2023-08-17T21:15Z",
+   "minutes": 3509,
+   "approx": false
+  },
+  {
+   "code": "324jpl49wvqt",
+   "title": "Reports of Lost Permissions for Google-Synced Groups",
+   "impact": "major",
+   "start": "2023-08-10T15:15Z",
+   "end": "2023-08-10T22:00Z",
+   "minutes": 405,
+   "approx": false
+  },
+  {
+   "code": "klfdlzhgjj7r",
+   "title": "Intermittent reports of no available options for single select drop down custom fields, i.e. Select List (single choice)",
+   "impact": "minor",
+   "start": "2023-08-08T23:41Z",
+   "end": "2023-08-09T23:08Z",
+   "minutes": 1407,
+   "approx": false
+  },
+  {
+   "code": "kgq484ssj224",
+   "title": "Intermittent errors during login for some customers",
+   "impact": "major",
+   "start": "2023-07-06T08:38Z",
+   "end": "2023-07-06T13:32Z",
+   "minutes": 294,
+   "approx": false
+  },
+  {
+   "code": "y2sqxcwszyzl",
+   "title": "Jira platform failing to send webhook notifications for some events",
+   "impact": "minor",
+   "start": "2023-06-22T14:26Z",
+   "end": "2023-06-26T07:30Z",
+   "minutes": 5344,
+   "approx": false
+  },
+  {
+   "code": "gp03d3st55l2",
+   "title": "Customers may receive 403 Access denied -> Access by unmanaged users not allowed",
+   "impact": "minor",
+   "start": "2023-06-15T11:47Z",
+   "end": "2023-06-15T15:41Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "g84s6dz9frd0",
+   "title": "Automations and rules issue",
+   "impact": "major",
+   "start": "2023-06-13T19:59Z",
+   "end": "2023-06-14T03:02Z",
+   "minutes": 423,
+   "approx": false
+  },
+  {
+   "code": "yrv286qyldpr",
+   "title": "Issues in new product activations, user management and user imports",
+   "impact": "major",
+   "start": "2023-06-13T12:04Z",
+   "end": "2023-06-13T20:23Z",
+   "minutes": 499,
+   "approx": false
+  },
+  {
+   "code": "0hfr94prsq6z",
+   "title": "Issues with user management and user import",
+   "impact": "minor",
+   "start": "2023-06-12T17:10Z",
+   "end": "2023-06-13T06:16Z",
+   "minutes": 786,
+   "approx": false
+  },
+  {
+   "code": "qmgv26v06gtm",
+   "title": "Jira projects are not being accessible",
+   "impact": "critical",
+   "start": "2023-06-02T05:29Z",
+   "end": "2023-06-02T07:21Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "ynw94kzp71r3",
+   "title": "Some pages are not loading for projects in Jira software",
+   "impact": "major",
+   "start": "2023-06-01T06:10Z",
+   "end": "2023-06-01T06:45Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "0sf9mc56rn97",
+   "title": "Issues with User Search for some APAC users",
+   "impact": "minor",
+   "start": "2023-05-31T22:56Z",
+   "end": "2023-06-01T00:08Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "2wywflq010m9",
+   "title": "Unable to rank issues by drag and drop in backlog",
+   "impact": "major",
+   "start": "2023-05-30T00:46Z",
+   "end": "2023-05-30T03:07Z",
+   "minutes": 141,
+   "approx": false
+  },
+  {
+   "code": "0xf111gqp3n7",
+   "title": "Unable to rank issues by drag and drop in backlog",
+   "impact": "major",
+   "start": "2023-05-29T01:26Z",
+   "end": "2023-05-29T05:59Z",
+   "minutes": 273,
+   "approx": false
+  },
+  {
+   "code": "qhw1jvsg3zl7",
+   "title": "Left side navigation error",
+   "impact": "major",
+   "start": "2023-05-22T02:50Z",
+   "end": "2023-05-22T04:47Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "b7ch86y0850g",
+   "title": "Media capabilities degraded",
+   "impact": "major",
+   "start": "2023-05-15T03:39Z",
+   "end": "2023-05-15T04:51Z",
+   "minutes": 72,
+   "approx": false
+  },
+  {
+   "code": "j6ys8yh73r6h",
+   "title": "Jira and Confluence Signup Failures",
+   "impact": "critical",
+   "start": "2023-04-26T06:11Z",
+   "end": "2023-04-26T07:53Z",
+   "minutes": 102,
+   "approx": false
+  },
+  {
+   "code": "01692vsfpxvg",
+   "title": "Error HTTP 403, 401 when accessing Jira/Confluence",
+   "impact": "minor",
+   "start": "2023-04-13T01:06Z",
+   "end": "2023-04-13T09:14Z",
+   "minutes": 488,
+   "approx": false
+  },
+  {
+   "code": "jm45l1xffxxl",
+   "title": "File previews are not rendering for attachments",
+   "impact": "minor",
+   "start": "2023-04-05T22:37Z",
+   "end": "2023-04-05T23:44Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "sywv93pwdgcf",
+   "title": "Degraded performance impacting Search capabilities and signups",
+   "impact": "minor",
+   "start": "2023-04-03T02:54Z",
+   "end": "2023-04-03T03:08Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "jz02836pc5s8",
+   "title": "Elevated Internal Server Errors 500 for some tenants",
+   "impact": "major",
+   "start": "2023-03-20T20:16Z",
+   "end": "2023-03-23T19:21Z",
+   "minutes": 4265,
+   "approx": false
+  },
+  {
+   "code": "xkp08y92hhfr",
+   "title": "Wide ranging performance regression",
+   "impact": "minor",
+   "start": "2023-03-16T00:45Z",
+   "end": "2023-03-21T00:01Z",
+   "minutes": 7156,
+   "approx": false
+  },
+  {
+   "code": "w9bdy401x5xh",
+   "title": "Unable to start or complete sprint due to 'Internal Server Error'",
+   "impact": "major",
+   "start": "2023-03-06T04:34Z",
+   "end": "2023-03-06T08:57Z",
+   "minutes": 263,
+   "approx": false
+  },
+  {
+   "code": "lcqbmkyvkjyd",
+   "title": "Intermittent ability to load the automation page(s)",
+   "impact": "minor",
+   "start": "2023-02-27T11:32Z",
+   "end": "2023-02-27T13:30Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "mcd33t08w7l4",
+   "title": "Atlassian cloud product signup timeout",
+   "impact": "minor",
+   "start": "2023-02-27T09:36Z",
+   "end": "2023-02-27T09:52Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "m6wd2h8rl3qf",
+   "title": "Unable to perform backup",
+   "impact": "major",
+   "start": "2023-02-19T21:50Z",
+   "end": "2023-02-20T00:31Z",
+   "minutes": 161,
+   "approx": false
+  },
+  {
+   "code": "bkdmq32rf5kg",
+   "title": "Site outage and access slowness",
+   "impact": "major",
+   "start": "2023-02-16T16:13Z",
+   "end": "2023-02-20T16:27Z",
+   "minutes": 5774,
+   "approx": false
+  },
+  {
+   "code": "8zghbhgzwkh2",
+   "title": "Partial outage with Incoming Mail feature",
+   "impact": "major",
+   "start": "2023-02-10T12:41Z",
+   "end": "2023-02-13T23:26Z",
+   "minutes": 4965,
+   "approx": false
+  },
+  {
+   "code": "fmq4zlnzyqqw",
+   "title": "Inability to create issues for CMP projects",
+   "impact": "major",
+   "start": "2023-02-10T08:38Z",
+   "end": "2023-02-10T13:56Z",
+   "minutes": 318,
+   "approx": false
+  },
+  {
+   "code": "q6q5df85568d",
+   "title": "Email delivery is degraded",
+   "impact": "minor",
+   "start": "2023-02-09T19:44Z",
+   "end": "2023-02-09T23:35Z",
+   "minutes": 231,
+   "approx": false
+  },
+  {
+   "code": "0k311ynjjqhk",
+   "title": "Issues with the Zendesk App integration in Jira",
+   "impact": "minor",
+   "start": "2023-01-25T16:39Z",
+   "end": "2023-01-25T17:02Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "9llfh7vchqp5",
+   "title": "Errors when deactivating managed accounts for Atlassian Access customers",
+   "impact": "major",
+   "start": "2022-12-19T05:52Z",
+   "end": "2022-12-19T07:55Z",
+   "minutes": 123,
+   "approx": false
+  },
+  {
+   "code": "hr06yz6j3x8n",
+   "title": "Media platform issue affecting multiple features",
+   "impact": "major",
+   "start": "2022-12-16T15:49Z",
+   "end": "2022-12-16T16:54Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "v4kh8mg0jll6",
+   "title": "HTTP 500 error when accessing Jira site.",
+   "impact": "major",
+   "start": "2022-11-28T15:23Z",
+   "end": "2022-11-29T00:31Z",
+   "minutes": 548,
+   "approx": false
+  },
+  {
+   "code": "tj9h41kd54yt",
+   "title": "Jira Cloud website outage",
+   "impact": "major",
+   "start": "2022-11-22T20:46Z",
+   "end": "2022-11-22T23:29Z",
+   "minutes": 163,
+   "approx": false
+  },
+  {
+   "code": "qkd6swdlxswh",
+   "title": "Degraded user experience in Jira issue view",
+   "impact": "major",
+   "start": "2022-11-18T20:34Z",
+   "end": "2022-11-19T00:28Z",
+   "minutes": 234,
+   "approx": false
+  },
+  {
+   "code": "mx2f7cth8n7c",
+   "title": "Android users of Jira, Confluence and Opsgenie app with Compromised device check feature turned on is getting locked out of their app",
+   "impact": "major",
+   "start": "2022-11-11T21:02Z",
+   "end": "2022-11-12T00:01Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "gfn5j8h06bvp",
+   "title": "Automation rules are showing as disabled",
+   "impact": "minor",
+   "start": "2022-10-20T23:15Z",
+   "end": "2022-10-21T00:08Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "mcq9pp120z95",
+   "title": "Intermittent Notification Delay/Failure",
+   "impact": "minor",
+   "start": "2022-09-28T20:30Z",
+   "end": "2022-09-29T00:20Z",
+   "minutes": 230,
+   "approx": false
+  },
+  {
+   "code": "z7qm00v9639m",
+   "title": "Application modules - e.g. general page - may fail to render for some Connect Apps",
+   "impact": "major",
+   "start": "2022-09-27T13:07Z",
+   "end": "2022-09-27T14:22Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "m9qm9tt2gyq1",
+   "title": "Missing panels from Issue View",
+   "impact": "major",
+   "start": "2022-09-27T02:58Z",
+   "end": "2022-09-27T03:31Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "62n2r30whffq",
+   "title": "Intermittent errors when trying to open Attachments (Docs, PDFs, Spreadsheets)",
+   "impact": "minor",
+   "start": "2022-09-20T18:39Z",
+   "end": "2022-09-21T00:00Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "2gkmr4r5x2r6",
+   "title": "Data residency location shows global on Admin panel UI instead of pinned location on few sites",
+   "impact": "minor",
+   "start": "2022-09-15T08:06Z",
+   "end": "2022-09-16T08:37Z",
+   "minutes": 1471,
+   "approx": false
+  },
+  {
+   "code": "y2vyz9p9jdx9",
+   "title": "Non-English language in site and app notifications contain strange characters",
+   "impact": "minor",
+   "start": "2022-09-14T03:33Z",
+   "end": "2022-09-14T10:44Z",
+   "minutes": 431,
+   "approx": false
+  },
+  {
+   "code": "n6s8h80w74td",
+   "title": "Error while creating Subtask on a ticket",
+   "impact": "major",
+   "start": "2022-09-06T03:30Z",
+   "end": "2022-09-06T05:26Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "tsm4vgk69yn9",
+   "title": "Internal Server Errors appearing for some Jira customers",
+   "impact": "minor",
+   "start": "2022-08-17T15:54Z",
+   "end": "2022-08-17T17:22Z",
+   "minutes": 88,
+   "approx": false
+  },
+  {
+   "code": "clf0h5k5h52r",
+   "title": "Performance issues - 5xx errors",
+   "impact": "minor",
+   "start": "2022-08-10T15:34Z",
+   "end": "2022-08-12T14:13Z",
+   "minutes": 2799,
+   "approx": false
+  },
+  {
+   "code": "wy4bf2vy87zw",
+   "title": "Some Jira sub-task creations failing when using custom validators",
+   "impact": "major",
+   "start": "2022-08-05T03:23Z",
+   "end": "2022-08-05T03:41Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "n27m57jjspxd",
+   "title": "Some customers encounter errors when trying to create issues",
+   "impact": "major",
+   "start": "2022-07-18T06:47Z",
+   "end": "2022-07-18T12:19Z",
+   "minutes": 332,
+   "approx": false
+  },
+  {
+   "code": "htz7jdrzj0m8",
+   "title": "Allow Access consent loop",
+   "impact": "major",
+   "start": "2022-07-18T02:18Z",
+   "end": "2022-07-21T07:16Z",
+   "minutes": 4618,
+   "approx": false
+  },
+  {
+   "code": "nrsh89wb3v0w",
+   "title": "Investigating",
+   "impact": "major",
+   "start": "2022-07-18T02:16Z",
+   "end": "2022-07-18T07:02Z",
+   "minutes": 286,
+   "approx": false
+  },
+  {
+   "code": "zb5kv1l1shy5",
+   "title": "Some customers encounter errors when trying to create issues",
+   "impact": "major",
+   "start": "2022-07-12T01:03Z",
+   "end": "2022-07-12T04:10Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "0m3mhynf49tq",
+   "title": "Issues with incoming mail handlers duplicating",
+   "impact": "major",
+   "start": "2022-06-23T19:44Z",
+   "end": "2022-06-30T05:45Z",
+   "minutes": 9241,
+   "approx": false
+  },
+  {
+   "code": "jjwk5x209bj3",
+   "title": "Issues with focusing editable fields while in Atlassian Connect modals",
+   "impact": "minor",
+   "start": "2022-06-23T13:47Z",
+   "end": "2022-06-23T14:36Z",
+   "minutes": 49,
+   "approx": false
+  },
+  {
+   "code": "rr4l7pm7m4rh",
+   "title": "Blank page when viewing the filters, dashboards, and accessing People page in a company-managed project configuration",
+   "impact": "major",
+   "start": "2022-06-02T02:14Z",
+   "end": "2022-06-02T03:20Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "ddg45kc467nt",
+   "title": "admin.atlassian.com is not accessible",
+   "impact": "critical",
+   "start": "2022-05-26T11:17Z",
+   "end": "2022-05-26T12:55Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "8n801jklt78c",
+   "title": "Some Atlassian and Marketplace app features are intermittently failing due to an underlying platform issue",
+   "impact": "major",
+   "start": "2022-05-26T02:35Z",
+   "end": "2022-05-26T03:13Z",
+   "minutes": 38,
+   "approx": false
+  },
+  {
+   "code": "ddxtr8634kjp",
+   "title": "Jira Automation is unavailable",
+   "impact": "critical",
+   "start": "2022-05-23T00:49Z",
+   "end": "2022-05-23T01:14Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "f0zmjvc8y81x",
+   "title": "Users are not able to search users, assign fields, and user mention",
+   "impact": "minor",
+   "start": "2022-05-03T14:19Z",
+   "end": "2022-05-04T04:18Z",
+   "minutes": 839,
+   "approx": false
+  },
+  {
+   "code": "gms0m979jxbr",
+   "title": "Multiple sites showing down/under maintenance",
+   "impact": "minor",
+   "start": "2022-04-05T09:03Z",
+   "end": "2022-04-18T23:56Z",
+   "minutes": 19613,
+   "approx": false
+  },
+  {
+   "code": "49nlklgyqvr2",
+   "title": "JWM, JSM, JSW users do not receiving mobile notifications via iOS App",
+   "impact": "major",
+   "start": "2022-03-31T00:45Z",
+   "end": "2022-03-31T03:51Z",
+   "minutes": 186,
+   "approx": false
+  },
+  {
+   "code": "ktjkpnc1cn7w",
+   "title": "Errors on Advanced Roadmaps",
+   "impact": "minor",
+   "start": "2022-03-28T05:15Z",
+   "end": "2022-03-28T06:08Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "0wqjnrr4tx8c",
+   "title": "Various features are not working for some Atlassian Cloud customer",
+   "impact": "minor",
+   "start": "2022-03-21T03:48Z",
+   "end": "2022-03-21T07:43Z",
+   "minutes": 235,
+   "approx": false
+  },
+  {
+   "code": "40l7vdrhcrk8",
+   "title": "Intermittent errors for some Jira Cloud customers",
+   "impact": "major",
+   "start": "2022-03-09T21:18Z",
+   "end": "2022-03-09T22:52Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "p8pfv5w5n0cj",
+   "title": "Unable to manage webhooks in the Jira administration console",
+   "impact": "minor",
+   "start": "2022-01-27T10:34Z",
+   "end": "2022-01-29T08:08Z",
+   "minutes": 2734,
+   "approx": false
+  },
+  {
+   "code": "5j5754ghwmsl",
+   "title": "Jira Cloud failing with Redux Devtools extension enabled",
+   "impact": "major",
+   "start": "2022-01-19T14:59Z",
+   "end": "2022-01-20T05:05Z",
+   "minutes": 846,
+   "approx": false
+  },
+  {
+   "code": "mg8sgdq8jprb",
+   "title": "Some Cloud users getting errors during the signups",
+   "impact": "major",
+   "start": "2022-01-10T19:02Z",
+   "end": "2022-01-10T19:30Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "cn5ylprqyd8l",
+   "title": "Jira Cloud products experiencing elevated error rates for cloud customers",
+   "impact": "major",
+   "start": "2021-12-22T13:08Z",
+   "end": "2021-12-22T15:45Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "z1v22j28zm2m",
+   "title": "Degraded performance for Atlassian Cloud services",
+   "impact": "major",
+   "start": "2021-12-08T03:41Z",
+   "end": "2021-12-08T04:17Z",
+   "minutes": 36,
+   "approx": false
+  },
+  {
+   "code": "sprsv2gy9xbn",
+   "title": "Degraded functionality for Automation for Jira",
+   "impact": "major",
+   "start": "2021-12-08T03:36Z",
+   "end": "2021-12-08T04:15Z",
+   "minutes": 39,
+   "approx": false
+  },
+  {
+   "code": "c7r8fv9f74mj",
+   "title": "Multiple products experiencing elevated error rates for cloud customers",
+   "impact": "critical",
+   "start": "2021-12-07T18:25Z",
+   "end": "2021-12-08T01:55Z",
+   "minutes": 450,
+   "approx": false
+  },
+  {
+   "code": "j6bcmb5tn0mj",
+   "title": "Jira is down for some customer in single AWS region",
+   "impact": "critical",
+   "start": "2021-12-07T17:37Z",
+   "end": "2021-12-07T17:43Z",
+   "minutes": 6,
+   "approx": false
+  },
+  {
+   "code": "zql6kff1bq42",
+   "title": "Intermittent Errors in Jira Cloud",
+   "impact": "minor",
+   "start": "2021-12-06T19:09Z",
+   "end": "2021-12-07T16:23Z",
+   "minutes": 1274,
+   "approx": false
+  },
+  {
+   "code": "s8vzm33tl6b7",
+   "title": "Performance degradation in US East",
+   "impact": "minor",
+   "start": "2021-11-16T15:32Z",
+   "end": "2021-11-16T18:39Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "26c9spky68bv",
+   "title": "Jira personal settings page is not loading",
+   "impact": "major",
+   "start": "2021-11-16T10:41Z",
+   "end": "2021-11-16T11:40Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "y0k6p75qg9rz",
+   "title": "User searches in EU West failing",
+   "impact": "minor",
+   "start": "2021-11-02T14:24Z",
+   "end": "2021-11-02T18:48Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "xtyyqz696jxw",
+   "title": "Delayed Email Notifications",
+   "impact": "minor",
+   "start": "2021-10-28T18:39Z",
+   "end": "2021-10-29T02:30Z",
+   "minutes": 471,
+   "approx": false
+  },
+  {
+   "code": "gbwr8c5ym3dd",
+   "title": "Performance issue affecting some Jira cloud instances",
+   "impact": "major",
+   "start": "2021-10-27T11:59Z",
+   "end": "2021-10-27T13:03Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "qql5q1s0mwgk",
+   "title": "Missing users in quick search for 10 percent of requests in Europe",
+   "impact": "major",
+   "start": "2021-10-19T10:24Z",
+   "end": "2021-10-19T11:31Z",
+   "minutes": 67,
+   "approx": false
+  },
+  {
+   "code": "rvhpmpt53ylq",
+   "title": "Unable to send email using Automation for Jira",
+   "impact": "minor",
+   "start": "2021-10-14T08:15Z",
+   "end": "2021-10-14T10:48Z",
+   "minutes": 153,
+   "approx": false
+  },
+  {
+   "code": "tf7tgjw116fx",
+   "title": "Fix version field isn't showing any values",
+   "impact": "minor",
+   "start": "2021-10-11T14:35Z",
+   "end": "2021-10-11T16:09Z",
+   "minutes": 94,
+   "approx": false
+  },
+  {
+   "code": "5jzy1nsymdfs",
+   "title": "Premium functionality is unavailable",
+   "impact": "critical",
+   "start": "2021-09-27T14:41Z",
+   "end": "2021-09-27T16:04Z",
+   "minutes": 83,
+   "approx": false
+  },
+  {
+   "code": "dbdbdfz9t0hs",
+   "title": "Jira Cloud performance degraded across all browsers",
+   "impact": "minor",
+   "start": "2021-09-22T14:44Z",
+   "end": "2021-09-22T23:47Z",
+   "minutes": 543,
+   "approx": false
+  },
+  {
+   "code": "g5r6k4txmws5",
+   "title": "Jira Cloud performance degraded",
+   "impact": "minor",
+   "start": "2021-09-21T18:42Z",
+   "end": "2021-09-22T06:40Z",
+   "minutes": 718,
+   "approx": false
+  },
+  {
+   "code": "h8zq0z6sz00g",
+   "title": "Unable to load Boards and Backlog",
+   "impact": "major",
+   "start": "2021-09-20T09:17Z",
+   "end": "2021-09-20T11:40Z",
+   "minutes": 143,
+   "approx": false
+  },
+  {
+   "code": "t2j8cg07yj15",
+   "title": "Outlook users not receiving emails from Jira products",
+   "impact": "minor",
+   "start": "2021-09-15T19:38Z",
+   "end": "2021-09-16T03:08Z",
+   "minutes": 450,
+   "approx": false
+  },
+  {
+   "code": "wh79x080brvq",
+   "title": "Degraded performance on Chrome 92 Windows with Crowdstrike agent",
+   "impact": "minor",
+   "start": "2021-09-10T03:38Z",
+   "end": "2021-09-23T02:05Z",
+   "minutes": 18627,
+   "approx": false
+  },
+  {
+   "code": "rv1d3fh05r2q",
+   "title": "Provisioning of new instances is failing",
+   "impact": "major",
+   "start": "2021-09-07T22:59Z",
+   "end": "2021-09-08T05:20Z",
+   "minutes": 381,
+   "approx": false
+  },
+  {
+   "code": "x6bhs7gw22t0",
+   "title": "Automation for Jira rules are not processing",
+   "impact": "major",
+   "start": "2021-08-19T10:42Z",
+   "end": "2021-08-19T11:22Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "n5v61q3xn882",
+   "title": "Some automation events are delayed",
+   "impact": "minor",
+   "start": "2021-08-17T21:47Z",
+   "end": "2021-08-18T03:34Z",
+   "minutes": 347,
+   "approx": false
+  },
+  {
+   "code": "gpld565cc29x",
+   "title": "Marketplace apps fail to load for a few jira customers",
+   "impact": "minor",
+   "start": "2021-08-02T09:09Z",
+   "end": "2021-08-03T03:57Z",
+   "minutes": 1128,
+   "approx": false
+  },
+  {
+   "code": "hzw1g8dd4jc0",
+   "title": "Unable to access Jira projects and boards",
+   "impact": "major",
+   "start": "2021-07-26T09:18Z",
+   "end": "2021-07-26T12:27Z",
+   "minutes": 189,
+   "approx": false
+  },
+  {
+   "code": "q05tdsfy7nyp",
+   "title": "Performance degradation for Jira Software viewing linked branches on an issue",
+   "impact": "minor",
+   "start": "2021-07-09T08:35Z",
+   "end": "2021-07-09T10:34Z",
+   "minutes": 119,
+   "approx": false
+  },
+  {
+   "code": "lj7x7ljztfdj",
+   "title": "Users unable to drag and drop issues in board's backlog",
+   "impact": "major",
+   "start": "2021-07-09T00:55Z",
+   "end": "2021-07-09T04:03Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "nqq12j9l7qt4",
+   "title": "Increased latency in user and content search across products",
+   "impact": "minor",
+   "start": "2021-06-24T09:50Z",
+   "end": "2021-06-24T11:25Z",
+   "minutes": 95,
+   "approx": false
+  },
+  {
+   "code": "fdh40qlrd94j",
+   "title": "Problem logging time in issues where time has been previously logged and user language is not English",
+   "impact": "major",
+   "start": "2021-06-10T14:41Z",
+   "end": "2021-06-10T15:43Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "vy7tk24frbyv",
+   "title": "Authentication failures impacting multiple Atlassian Cloud products",
+   "impact": "major",
+   "start": "2021-05-31T05:30Z",
+   "end": "2021-05-31T05:30Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "bd8vc7fdy2lg",
+   "title": "Option to sort comments is temporarily disabled in the new issue view.",
+   "impact": "minor",
+   "start": "2021-04-07T23:19Z",
+   "end": "2021-04-09T05:14Z",
+   "minutes": 1795,
+   "approx": false
+  },
+  {
+   "code": "wfff0fmcfv1v",
+   "title": "Epic Name system field not showing up in new issue view",
+   "impact": "minor",
+   "start": "2021-03-25T14:21Z",
+   "end": "2021-03-26T04:22Z",
+   "minutes": 841,
+   "approx": false
+  },
+  {
+   "code": "4z9zgp6sj68g",
+   "title": "No access to Jira Cloud - ERROR I6HQNH",
+   "impact": "major",
+   "start": "2021-03-23T13:03Z",
+   "end": "2021-03-25T17:53Z",
+   "minutes": 3170,
+   "approx": false
+  },
+  {
+   "code": "6w0z2j3gpb04",
+   "title": "Media functionality across multiple products is affected",
+   "impact": "major",
+   "start": "2021-03-18T05:33Z",
+   "end": "2021-03-18T07:21Z",
+   "minutes": 108,
+   "approx": false
+  },
+  {
+   "code": "f13m94h8lq44",
+   "title": "History in issue view not showing dates",
+   "impact": "minor",
+   "start": "2021-02-18T18:11Z",
+   "end": "2021-02-18T18:26Z",
+   "minutes": 15,
+   "approx": false
+  },
+  {
+   "code": "07tntd6l8738",
+   "title": "Sprint name and goal cannot be edited",
+   "impact": "major",
+   "start": "2021-02-12T17:03Z",
+   "end": "2021-02-12T21:27Z",
+   "minutes": 264,
+   "approx": false
+  },
+  {
+   "code": "vxmb8rz3fp91",
+   "title": "Unable to view attachments in Jira old issue view",
+   "impact": "major",
+   "start": "2021-02-12T03:17Z",
+   "end": "2021-02-12T04:42Z",
+   "minutes": 85,
+   "approx": false
+  },
+  {
+   "code": "2m1sgrmy0mz1",
+   "title": "Time out errors seen with Jira-slack integration App",
+   "impact": "major",
+   "start": "2021-02-10T13:07Z",
+   "end": "2021-02-10T15:44Z",
+   "minutes": 157,
+   "approx": false
+  },
+  {
+   "code": "83vw8tk3y9dr",
+   "title": "Applications unable to attach attachments to issues",
+   "impact": "major",
+   "start": "2021-02-05T14:32Z",
+   "end": "2021-02-05T22:39Z",
+   "minutes": 487,
+   "approx": false
+  },
+  {
+   "code": "xg0yn6svzhm2",
+   "title": "Broken views when using Safari browser",
+   "impact": "major",
+   "start": "2021-02-03T04:11Z",
+   "end": "2021-02-03T09:41Z",
+   "minutes": 330,
+   "approx": false
+  },
+  {
+   "code": "fzmxqmq4fvry",
+   "title": "Unable to view/edit fields or info in tabs via new issue view",
+   "impact": "major",
+   "start": "2021-01-27T02:05Z",
+   "end": "2021-01-27T06:15Z",
+   "minutes": 250,
+   "approx": false
+  },
+  {
+   "code": "pms2l59vcq6q",
+   "title": "It is not possible to create Jira issues",
+   "impact": "major",
+   "start": "2021-01-22T03:24Z",
+   "end": "2021-01-22T04:20Z",
+   "minutes": 56,
+   "approx": false
+  },
+  {
+   "code": "yfw59qbgb0qf",
+   "title": "Email notifications are not being sent to users for Jira Software",
+   "impact": "major",
+   "start": "2021-01-05T08:02Z",
+   "end": "2021-01-05T11:19Z",
+   "minutes": 197,
+   "approx": false
+  },
+  {
+   "code": "8fn8ykv1c972",
+   "title": "Delay for newly created fields availability and usage",
+   "impact": "major",
+   "start": "2020-12-23T03:16Z",
+   "end": "2020-12-23T14:10Z",
+   "minutes": 654,
+   "approx": false
+  },
+  {
+   "code": "kfxzs5c39c3d",
+   "title": "Degraded performance",
+   "impact": "minor",
+   "start": "2020-12-18T21:48Z",
+   "end": "2020-12-18T23:02Z",
+   "minutes": 74,
+   "approx": false
+  },
+  {
+   "code": "zjms6gsv9zz9",
+   "title": "Partial outage of user lookups, mentions, search, SLA calculations for some customers",
+   "impact": "major",
+   "start": "2020-12-07T22:18Z",
+   "end": "2020-12-08T03:26Z",
+   "minutes": 308,
+   "approx": false
+  },
+  {
+   "code": "z84fn0j04829",
+   "title": "Jira outage for some customers in Asia Pacific",
+   "impact": "critical",
+   "start": "2020-11-11T22:53Z",
+   "end": "2020-11-12T00:42Z",
+   "minutes": 109,
+   "approx": false
+  },
+  {
+   "code": "ms019fjgp7xv",
+   "title": "500 errors when accessing Jira",
+   "impact": "major",
+   "start": "2020-10-09T07:42Z",
+   "end": "2020-10-09T11:40Z",
+   "minutes": 238,
+   "approx": false
+  },
+  {
+   "code": "z044fllspvm2",
+   "title": "Jira Outage",
+   "impact": "major",
+   "start": "2020-10-06T13:44Z",
+   "end": "2020-10-06T15:42Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "7tsqjvkldmpr",
+   "title": "Automation for Jira rules are not being triggered",
+   "impact": "minor",
+   "start": "2020-09-30T14:49Z",
+   "end": "2020-10-01T04:10Z",
+   "minutes": 801,
+   "approx": false
+  },
+  {
+   "code": "spjnnb88c5xx",
+   "title": "Login / Signup with Microsoft not working",
+   "impact": "major",
+   "start": "2020-09-28T23:39Z",
+   "end": "2020-09-29T01:03Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "nktm7drv4rlt",
+   "title": "Incorrectly displayed multibyte characters",
+   "impact": "minor",
+   "start": "2020-09-02T11:27Z",
+   "end": "2020-09-03T11:52Z",
+   "minutes": 1465,
+   "approx": false
+  },
+  {
+   "code": "b06y52dmc2lz",
+   "title": "Issues with media for Confluence, Jira Core, Jira Service Desk, Jira Software, and Bitbucket pipeline builds",
+   "impact": "major",
+   "start": "2020-08-26T14:48Z",
+   "end": "2020-08-26T16:03Z",
+   "minutes": 75,
+   "approx": false
+  },
+  {
+   "code": "knyh4ym4694b",
+   "title": "View Bill Page is blank on mobile clients.",
+   "impact": "major",
+   "start": "2020-08-24T07:28Z",
+   "end": "2020-08-25T01:00Z",
+   "minutes": 1052,
+   "approx": false
+  },
+  {
+   "code": "whzkrjbfy7mp",
+   "title": "Unable to load Jira board and Jira navigation",
+   "impact": "major",
+   "start": "2020-08-18T08:15Z",
+   "end": "2020-08-18T10:13Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "vmn194mmnqx9",
+   "title": "Issue with bulk editing issues",
+   "impact": "major",
+   "start": "2020-08-10T06:08Z",
+   "end": "2020-08-10T07:10Z",
+   "minutes": 62,
+   "approx": false
+  },
+  {
+   "code": "tzcnc60rk4s8",
+   "title": "Jira Unavailable For Some Customers with 500 errors",
+   "impact": "major",
+   "start": "2020-06-22T13:16Z",
+   "end": "2020-06-22T13:56Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "tmgmpk56phb4",
+   "title": "Degraded functionality for Confluence and Jira European customers",
+   "impact": "major",
+   "start": "2020-06-02T02:55Z",
+   "end": "2020-06-02T04:47Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "h823jqy1mjvb",
+   "title": "Purchasing and Licensing Outage",
+   "impact": "critical",
+   "start": "2020-05-07T07:11Z",
+   "end": "2020-05-07T12:50Z",
+   "minutes": 339,
+   "approx": false
+  },
+  {
+   "code": "zg45312j8zxz",
+   "title": "Backlog is not loading on Jira Mobile app",
+   "impact": "minor",
+   "start": "2020-04-28T04:21Z",
+   "end": "2020-04-28T07:17Z",
+   "minutes": 176,
+   "approx": false
+  },
+  {
+   "code": "kys3pmsb6k6l",
+   "title": "Errors for some users when attempting to create issues",
+   "impact": "major",
+   "start": "2020-04-08T19:59Z",
+   "end": "2020-04-09T16:00Z",
+   "minutes": 1201,
+   "approx": false
+  },
+  {
+   "code": "4rstk9lzhvvv",
+   "title": "No Jira or Confluence product connected to accounts",
+   "impact": "minor",
+   "start": "2020-03-17T11:44Z",
+   "end": "2020-03-17T13:02Z",
+   "minutes": 78,
+   "approx": false
+  },
+  {
+   "code": "3z8kxpdnk153",
+   "title": "Customer and User search is failing for some Atlassian Cloud instances.",
+   "impact": "major",
+   "start": "2020-03-09T03:49Z",
+   "end": "2020-03-09T14:42Z",
+   "minutes": 653,
+   "approx": false
+  },
+  {
+   "code": "wttcrl38152j",
+   "title": "Some Jira instances are throwing 500 errors and cannot be accessed",
+   "impact": "major",
+   "start": "2020-03-01T07:11Z",
+   "end": "2020-03-01T11:04Z",
+   "minutes": 233,
+   "approx": false
+  },
+  {
+   "code": "mm7qg46wj88f",
+   "title": "Failure to log in using 'Continue with Microsoft'",
+   "impact": "major",
+   "start": "2020-02-22T03:11Z",
+   "end": "2020-02-22T05:08Z",
+   "minutes": 117,
+   "approx": false
+  },
+  {
+   "code": "mrqr7wyyqqlv",
+   "title": "Issue with Pie Chart in Dashboards",
+   "impact": "major",
+   "start": "2020-02-20T11:05Z",
+   "end": "2020-02-20T12:26Z",
+   "minutes": 81,
+   "approx": false
+  },
+  {
+   "code": "1fjyb57q2t5t",
+   "title": "Microsoft logins experiencing issues",
+   "impact": "major",
+   "start": "2020-02-05T17:17Z",
+   "end": "2020-02-06T03:53Z",
+   "minutes": 636,
+   "approx": false
+  },
+  {
+   "code": "yqpv3nqhsh6v",
+   "title": "Issue open and uploading files",
+   "impact": "major",
+   "start": "2020-02-05T16:00Z",
+   "end": "2020-02-05T17:24Z",
+   "minutes": 84,
+   "approx": false
+  },
+  {
+   "code": "9czdzwbqj28j",
+   "title": "User search is failing for some Atlassian users.",
+   "impact": "major",
+   "start": "2020-01-23T02:52Z",
+   "end": "2020-01-23T08:09Z",
+   "minutes": 317,
+   "approx": false
+  },
+  {
+   "code": "p55ck6gycznh",
+   "title": "Increased latency in user searches",
+   "impact": "major",
+   "start": "2020-01-22T22:19Z",
+   "end": "2020-01-22T23:11Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "7wtvbh1rvn18",
+   "title": "User assignment is degraded in some regions",
+   "impact": "major",
+   "start": "2020-01-22T14:57Z",
+   "end": "2020-01-22T20:18Z",
+   "minutes": 321,
+   "approx": false
+  },
+  {
+   "code": "3mf4hqn4bsm9",
+   "title": "User search is currently operating in a degraded state in some regions",
+   "impact": "minor",
+   "start": "2020-01-22T06:32Z",
+   "end": "2020-01-22T10:32Z",
+   "minutes": 240,
+   "approx": false
+  },
+  {
+   "code": "wsjlc05ssgyx",
+   "title": "Boards unable to load",
+   "impact": "major",
+   "start": "2020-01-20T12:27Z",
+   "end": "2020-01-20T18:45Z",
+   "minutes": 378,
+   "approx": false
+  },
+  {
+   "code": "bwk5v9mtph70",
+   "title": "Atlassian Cloud Partial Outage",
+   "impact": "major",
+   "start": "2019-11-20T11:41Z",
+   "end": "2019-11-20T12:09Z",
+   "minutes": 28,
+   "approx": false
+  },
+  {
+   "code": "k3q62z3zmjfj",
+   "title": "Creating new OAuth credentials degraded",
+   "impact": "minor",
+   "start": "2019-10-17T02:30Z",
+   "end": "2019-10-17T23:04Z",
+   "minutes": 1234,
+   "approx": false
+  },
+  {
+   "code": "dwv0xgn14kjx",
+   "title": "Emails sent to Jira Cloud mailbox are rejected",
+   "impact": "minor",
+   "start": "2019-09-10T04:52Z",
+   "end": "2019-09-10T05:14Z",
+   "minutes": 22,
+   "approx": false
+  },
+  {
+   "code": "7j11ntvy71d6",
+   "title": "Jira issue view intermittently unresponsive on Chrome browser",
+   "impact": "minor",
+   "start": "2019-09-09T04:45Z",
+   "end": "2019-09-10T03:36Z",
+   "minutes": 1371,
+   "approx": false
+  },
+  {
+   "code": "jnygk8kr6f1t",
+   "title": "Some user avatars are missing for JSW Cloud users",
+   "impact": "major",
+   "start": "2019-08-29T04:36Z",
+   "end": "2019-08-29T08:56Z",
+   "minutes": 260,
+   "approx": false
+  },
+  {
+   "code": "h0tv4f42hypw",
+   "title": "Elevated API errors in US West  region",
+   "impact": "major",
+   "start": "2019-08-28T06:15Z",
+   "end": "2019-08-28T06:32Z",
+   "minutes": 17,
+   "approx": false
+  },
+  {
+   "code": "1jtb5qyw7ntz",
+   "title": "Elevated API errors in EU Central (Frankfurt) region",
+   "impact": "major",
+   "start": "2019-08-23T09:24Z",
+   "end": "2019-08-23T12:49Z",
+   "minutes": 205,
+   "approx": false
+  },
+  {
+   "code": "1vjxk04d4120",
+   "title": "Errors when accessing Jira Cloud",
+   "impact": "major",
+   "start": "2019-08-12T18:29Z",
+   "end": "2019-08-12T19:35Z",
+   "minutes": 66,
+   "approx": false
+  },
+  {
+   "code": "mvpxzprry967",
+   "title": "Intermittent errors retrieving user details in Jira",
+   "impact": "major",
+   "start": "2019-08-01T15:20Z",
+   "end": "2019-08-02T14:52Z",
+   "minutes": 1412,
+   "approx": false
+  },
+  {
+   "code": "h7dhyg341s13",
+   "title": "Instabilites in user retrieval",
+   "impact": "major",
+   "start": "2019-07-31T15:51Z",
+   "end": "2019-07-31T17:11Z",
+   "minutes": 80,
+   "approx": false
+  },
+  {
+   "code": "n2nyjd5bhh5x",
+   "title": "Performance degradation in JSW affecting editing issue fields",
+   "impact": "minor",
+   "start": "2019-07-17T03:06Z",
+   "end": "2019-07-17T05:04Z",
+   "minutes": 118,
+   "approx": false
+  },
+  {
+   "code": "6m1rggqz1z7m",
+   "title": "Attachment upload failures for some customers",
+   "impact": "minor",
+   "start": "2019-07-16T01:32Z",
+   "end": "2019-07-16T05:40Z",
+   "minutes": 248,
+   "approx": false
+  },
+  {
+   "code": "znrwpw6nkr9n",
+   "title": "Increased error rate in US East for Atlassian Jira, Confluence and Access customers",
+   "impact": "minor",
+   "start": "2019-07-15T15:42Z",
+   "end": "2019-07-15T17:08Z",
+   "minutes": 86,
+   "approx": false
+  },
+  {
+   "code": "zfpp02khwd0h",
+   "title": "Between 06:00 UTC to 09:00 UTC, we experienced issues with user search service for Jira and confluence. The issue has been resolved and the service is operating normally.",
+   "impact": "major",
+   "start": "2019-07-12T10:03Z",
+   "end": "2019-07-12T10:03Z",
+   "minutes": 0,
+   "approx": false
+  },
+  {
+   "code": "cgrxb3kg8r9t",
+   "title": "App switcher not loading in Jira and Confluence for some customers",
+   "impact": "major",
+   "start": "2019-07-01T09:03Z",
+   "end": "2019-07-01T11:05Z",
+   "minutes": 122,
+   "approx": false
+  },
+  {
+   "code": "3m7yrs1873j9",
+   "title": "Jira Cloud partial outage",
+   "impact": "major",
+   "start": "2019-06-24T06:16Z",
+   "end": "2019-06-24T06:56Z",
+   "minutes": 40,
+   "approx": false
+  },
+  {
+   "code": "tx32gp51tvnf",
+   "title": "Jira Cloud partial outage",
+   "impact": "major",
+   "start": "2019-06-24T00:29Z",
+   "end": "2019-06-24T01:23Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "32jytt0kvr3n",
+   "title": "Jira Cloud partial outage",
+   "impact": "major",
+   "start": "2019-06-23T11:20Z",
+   "end": "2019-06-23T12:20Z",
+   "minutes": 60,
+   "approx": false
+  },
+  {
+   "code": "yznhzvf5jhy3",
+   "title": "Atlassian Cloud email notifications issue",
+   "impact": "major",
+   "start": "2019-06-19T11:59Z",
+   "end": "2019-06-20T00:03Z",
+   "minutes": 724,
+   "approx": false
+  },
+  {
+   "code": "3b8ttx104v08",
+   "title": "Connect Add-Ons Redirecting to The Wrong URL",
+   "impact": "major",
+   "start": "2019-06-11T10:23Z",
+   "end": "2019-06-11T11:22Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "w3jpd6vs6pnt",
+   "title": "Jira Software release information not being displayed for users",
+   "impact": "major",
+   "start": "2019-06-04T15:31Z",
+   "end": "2019-06-04T17:23Z",
+   "minutes": 112,
+   "approx": false
+  },
+  {
+   "code": "pfxw0w1qmbgj",
+   "title": "Jira outage for some Cloud customers",
+   "impact": "major",
+   "start": "2019-06-04T01:03Z",
+   "end": "2019-06-04T01:26Z",
+   "minutes": 23,
+   "approx": false
+  },
+  {
+   "code": "wx5q0c0dzqyf",
+   "title": "Jira Software Outage",
+   "impact": "major",
+   "start": "2019-05-29T15:27Z",
+   "end": "2019-05-29T17:53Z",
+   "minutes": 146,
+   "approx": false
+  },
+  {
+   "code": "pzwqfm0926zp",
+   "title": "Jira and Confluence Outage",
+   "impact": "critical",
+   "start": "2019-05-27T04:16Z",
+   "end": "2019-05-27T05:21Z",
+   "minutes": 65,
+   "approx": false
+  },
+  {
+   "code": "8gf06ldw4fzq",
+   "title": "Delay with notifications for some Jira Cloud customers",
+   "impact": "minor",
+   "start": "2019-05-24T18:54Z",
+   "end": "2019-05-24T20:25Z",
+   "minutes": 91,
+   "approx": false
+  },
+  {
+   "code": "xzyt2j82ysk7",
+   "title": "Atlassian Cloud users experiencing outages",
+   "impact": "critical",
+   "start": "2019-05-14T08:57Z",
+   "end": "2019-05-14T11:04Z",
+   "minutes": 127,
+   "approx": false
+  },
+  {
+   "code": "htggrf3lpfm5",
+   "title": "Jira Users Receiving HTTP 500 Errors",
+   "impact": "major",
+   "start": "2019-05-10T14:10Z",
+   "end": "2019-05-10T14:36Z",
+   "minutes": 26,
+   "approx": false
+  },
+  {
+   "code": "37qyptb43svr",
+   "title": "Attachments on Jira Issues may not be downloading correctly",
+   "impact": "minor",
+   "start": "2019-05-07T19:15Z",
+   "end": "2019-05-08T06:54Z",
+   "minutes": 699,
+   "approx": false
+  },
+  {
+   "code": "y5g6qhwx6487",
+   "title": "Jira Cloud degraded performance",
+   "impact": "minor",
+   "start": "2019-05-06T16:16Z",
+   "end": "2019-05-06T16:57Z",
+   "minutes": 41,
+   "approx": false
+  },
+  {
+   "code": "zlgwvmdvr96j",
+   "title": "Projects page in Jira Cloud not loading",
+   "impact": "major",
+   "start": "2019-05-01T14:57Z",
+   "end": "2019-05-01T17:56Z",
+   "minutes": 179,
+   "approx": false
+  },
+  {
+   "code": "2nh70422p6wz",
+   "title": "Knowledge Base search is not working from Help Centre for Jira Service Desk customer accounts",
+   "impact": "minor",
+   "start": "2019-04-30T23:42Z",
+   "end": "2019-05-01T02:13Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "lkyrd27n1qd0",
+   "title": "Jira assign to user feature stopped working",
+   "impact": "major",
+   "start": "2019-04-24T10:29Z",
+   "end": "2019-04-24T12:35Z",
+   "minutes": 126,
+   "approx": false
+  },
+  {
+   "code": "2xg2xjgjy3sb",
+   "title": "Problems with granting users access to Jira",
+   "impact": "major",
+   "start": "2019-04-12T09:18Z",
+   "end": "2019-04-12T10:50Z",
+   "minutes": 92,
+   "approx": false
+  },
+  {
+   "code": "c5q0hcxk9qmf",
+   "title": "Problem loading JIRA pages in Internet Explorer 11",
+   "impact": "minor",
+   "start": "2019-03-29T07:26Z",
+   "end": "2019-03-29T11:11Z",
+   "minutes": 225,
+   "approx": false
+  },
+  {
+   "code": "pnrzt1jj0s3v",
+   "title": "Site Administration degraded",
+   "impact": "major",
+   "start": "2019-03-27T06:43Z",
+   "end": "2019-03-27T07:08Z",
+   "minutes": 25,
+   "approx": false
+  },
+  {
+   "code": "hwy29w5rjr0r",
+   "title": "Manage Subscription Issues Impacting Adding or Managing Atlassian Products",
+   "impact": "minor",
+   "start": "2019-03-21T08:24Z",
+   "end": "2019-03-22T01:17Z",
+   "minutes": 1013,
+   "approx": false
+  },
+  {
+   "code": "jfs9mybh5j1f",
+   "title": "Manage Subscription Issues Impacting Adding or Managing Atlassian Products",
+   "impact": "minor",
+   "start": "2019-03-20T15:40Z",
+   "end": "2019-03-20T18:10Z",
+   "minutes": 150,
+   "approx": false
+  },
+  {
+   "code": "3kpwwfp7gyb5",
+   "title": "Some Jira Service Desk agents may not able to invite new customers",
+   "impact": "minor",
+   "start": "2019-03-14T05:53Z",
+   "end": "2019-03-14T12:26Z",
+   "minutes": 393,
+   "approx": false
+  },
+  {
+   "code": "xvf8ggsg8j6v",
+   "title": "Identity issues impacting several cloud products",
+   "impact": "major",
+   "start": "2019-03-07T11:18Z",
+   "end": "2019-03-07T17:41Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
+   "code": "b6x5vpvwb4dk",
+   "title": "Login issues with Atlassian Access",
+   "impact": "major",
+   "start": "2019-03-06T01:39Z",
+   "end": "2019-03-06T14:05Z",
+   "minutes": 746,
+   "approx": false
+  },
+  {
+   "code": "53nwgn1qcv8h",
+   "title": "Media Service issues in  Jira/Confluence Cloud & Bitbucket pipelines",
+   "impact": "minor",
+   "start": "2019-03-01T18:53Z",
+   "end": "2019-03-01T19:56Z",
+   "minutes": 63,
+   "approx": false
+  },
+  {
+   "code": "chp5ykjmm4xv",
+   "title": "Attachments not working in Jira for some customers",
+   "impact": "minor",
+   "start": "2019-02-26T17:24Z",
+   "end": "2019-02-26T19:25Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "yt67jjdpqcc2",
+   "title": "Unable to scroll in Jira issue view and unable to load Jira Service Desk's queue for some Jira Cloud customers",
+   "impact": "minor",
+   "start": "2019-02-19T11:30Z",
+   "end": "2019-02-19T14:53Z",
+   "minutes": 203,
+   "approx": false
+  },
+  {
+   "code": "kr73wrbwx4cx",
+   "title": "Issue creation and transitions not working on workflows with Stride post functions",
+   "impact": "minor",
+   "start": "2019-02-19T03:33Z",
+   "end": "2019-02-19T05:29Z",
+   "minutes": 116,
+   "approx": false
+  },
+  {
+   "code": "92vk90kmbvtj",
+   "title": "Smart Commits and workflow triggers are failing for some Jira Cloud customers",
+   "impact": "major",
+   "start": "2019-02-14T07:20Z",
+   "end": "2019-02-14T07:55Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "kwvswc7jpkkm",
+   "title": "Incorrect user mentions in comments for Jira Cloud",
+   "impact": "minor",
+   "start": "2019-02-14T05:02Z",
+   "end": "2019-02-14T06:00Z",
+   "minutes": 58,
+   "approx": false
+  },
+  {
+   "code": "0c2w6xhqkg7m",
+   "title": "Signup and Billing errors",
+   "impact": "major",
+   "start": "2019-02-12T23:49Z",
+   "end": "2019-02-13T01:50Z",
+   "minutes": 121,
+   "approx": false
+  },
+  {
+   "code": "7gfvm6t5c830",
+   "title": "JAC (jira.atlassian.com) degraded performance",
+   "impact": "minor",
+   "start": "2019-02-12T23:41Z",
+   "end": "2019-02-13T00:45Z",
+   "minutes": 64,
+   "approx": false
+  },
+  {
+   "code": "19tldbhqjqq0",
+   "title": "Emails are not being processed by Jira Service Desk in some instances",
+   "impact": "major",
+   "start": "2019-02-08T22:26Z",
+   "end": "2019-02-09T03:07Z",
+   "minutes": 281,
+   "approx": false
+  },
+  {
+   "code": "xk7pnpsk37d2",
+   "title": "Jira Cloud degraded performance",
+   "impact": "major",
+   "start": "2019-02-04T17:50Z",
+   "end": "2019-02-04T19:20Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "7swbhmw63fwx",
+   "title": "Partial Jira Cloud Outage",
+   "impact": "major",
+   "start": "2019-02-04T17:09Z",
+   "end": "2019-02-04T17:09Z",
+   "minutes": 0,
+   "approx": false
+  }
+ ]
+}
