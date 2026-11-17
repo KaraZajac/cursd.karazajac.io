@@ -1,4 +1,4 @@
-# Read the public status pages and feeds every six hours and commit what changed.
+# Read the public status pages, feeds and monthly series every six hours and commit what changed.
 # A commit to main makes the server rebuild the site (cursd-sync on the server, every
 # 10 minutes). Quiet runs change nothing and commit nothing, except the daily date stamp.
 name: Collect status data
@@ -28,11 +28,13 @@ jobs:
         run: node scripts/collect-statuspage.mjs
       - name: Rolling feeds (Google Cloud, Workspace, Slack, AWS, Apple)
         run: node scripts/collect-feeds.mjs
+      - name: Monthly cyber and attention series (CISA KEV, NVD, ransomware.live, Hacker News)
+        run: node scripts/collect-series.mjs
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/status data/feeds data/collected.json
+          git add data/status data/feeds data/series data/collected.json
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

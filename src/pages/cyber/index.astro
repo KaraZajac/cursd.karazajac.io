@@ -1,0 +1,137 @@
+---
+import Base from '../../layouts/Base.astro';
+import Level from '../../components/Level.astro';
+import RollingChart from '../../components/RollingChart.astro';
+import YearBars from '../../components/YearBars.astro';
+import Timeline from '../../components/Timeline.astro';
+import SeriesCard from '../../components/SeriesCard.astro';
+import { cyber, cyberReviewed, series, sectorById } from '../../lib/data.js';
+import { assessEvents, annual, poissonTrend, LEVELS } from '../../lib/analysis.js';
+import { KIND, KIND_LANES, DISRUPTION, ACTOR } from '../../lib/cyber.js';
+import { fmtDate, fmtMonth, fmtNum, fmtPct, plural, SEVERITY } from '../../lib/format.js';
+
+const START = '2006-01-01';
+const asOf = cyberReviewed;
+const have = cyber.length > 0;
+const a30 = have ? assessEvents(cyber, { asOf, W: 30, start: START }) : null;
+const a90 = have ? assessEvents(cyber, { asOf, W: 90, start: START }) : null;
+const rows = have ? annual(cyber, { asOf, from: 2006 }) : [];
+const trend = have ? poissonTrend(rows.filter((r) => !r.partial)) : null;
+const thisYear = rows.at(-1);
+const full = rows.filter((r) => !r.partial);
+const last10 = full.slice(-10);
+const avg = (k) => last10.reduce((a, r) => a + r[k], 0) / Math.max(1, last10.length);
+const outageShare = (list) => (list.length ? list.filter((e) => e.disruption === 'outage').length / list.length : 0);
+const kinds = Object.keys(KIND).map((k) => ({
+  k,
+  all: cyber.filter((e) => e.kind === k && e.severity >= 3).length,
+  recent: cyber.filter((e) => e.kind === k && e.severity >= 3 && e.date >= `${Number(asOf.slice(0, 4)) - 4}-01-01`).length,
+})).sort((a, b) => b.all - a.all);
+const kmax = Math.max(1, ...kinds.map((k) => k.all));
+const lv = a30?.level ?? LEVELS.normal;
+const answer = {
+  normal: 'Yes. The last 30 days look like business as usual.',
+  elevated: 'Mostly. The last 30 days were busier than usual, but not rare.',
+  high: 'Not quite. The last 30 days were busier than 95% of 30-day stretches in the past five years.',
+  abnormal: 'No. The last 30 days were busier than 99% of 30-day stretches in the past five years.',
+}[lv.id];
+const recent = a90 ? [...a90.events].sort((a, b) => (a.date < b.date ? 1 : -1)) : [];
+---
+<Base title="Cyber events" description="Twenty years of major cyberattacks, compromises and mass exploitation that caused or could have caused disruption, scored so the latest can be judged against the past.">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Cyber events since 2006 · as of {fmtDate(asOf, { long: true })}</p>
+      <h1>Are recent cyber events business as usual?</h1>
+    </div>
+    {have ? (
+      <>
+        <div class="verdict"><Level level={lv} big /><span class="verdict-text">{answer}</span></div>
+        <p class="lede">
+          {plural(a30.count, 'significant cyber event')} in the last 30 days scored {fmtNum(a30.score)} points on the same scale as outages.
+          A typical 30 days in the past five years scored {fmtNum(a30.baseline.median)}; three in four scored {fmtNum(a30.baseline.p75)} or less.
+          {a30.highestSinceStart ? ' No 30 days since 2006 scored this high.' : a30.lastAsHigh ? ` The last 30-day stretch to score this high ended in ${fmtMonth(a30.lastAsHigh)}.` : ''}
+        </p>
+        <div class="tiles">
+          <div class="tile"><div class="tile-label">Last 30 days</div><div class="tile-value"><Level level={a30.level} /></div><div class="tile-sub">score {fmtNum(a30.score)} · typical {fmtNum(a30.baseline.median)} · Abnormal from {fmtNum(a30.thresholds?.abnormal)}</div></div>
+          <div class="tile"><div class="tile-label">Last 90 days</div><div class="tile-value"><Level level={a90.level} /></div><div class="tile-sub">score {fmtNum(a90.score)} · typical {fmtNum(a90.baseline.median)} · {plural(a90.count, 'significant event')}</div></div>
+          <div class="tile"><div class="tile-label">Rated 4 or 5 in {thisYear.year}</div><div class="tile-value">{thisYear.s4 + thisYear.s5}</div><div class="tile-sub">{fmtNum(avg('s4') + avg('s5'))} a year on average {last10[0]?.year}–{last10.at(-1)?.year}</div></div>
+          <div class="tile"><div class="tile-label">Took systems down</div><div class="tile-value">{fmtPct(outageShare(cyber.filter((e) => e.date.startsWith(thisYear.year))))}</div><div class="tile-sub">of {thisYear.year}'s events, against {fmtPct(outageShare(cyber.filter((e) => e.date < `${thisYear.year}-01-01` && e.date >= `${thisYear.year - 10}-01-01`)))} in the ten years before</div></div>
+        </div>
+      </>
+    ) : <p class="lede">The cyber-event catalog is being researched; this page fills in when it is merged.</p>}
+  </section>
+
+  {have && (
+    <>
+      <section aria-labelledby="recent-h">
+        <h2 id="recent-h" style="margin-bottom:0.8rem">The last 90 days</h2>
+        {recent.length ? (
+          <ul class="event-list">
+            {recent.map((e) => (
+              <li>
+                <div class="when">{fmtDate(e.date)}</div>
+                <div class="what">
+                  <a href={`/cyber/events/#${e.id}`}><strong>{e.title}</strong></a>
+                  <div class="meta">
+                    <span class={`sev sev-${e.severity}`}>{SEVERITY[e.severity].label} ({e.severity})</span>
+                    <span class="tag">{KIND[e.kind]?.short}</span>
+                    <span>{DISRUPTION[e.disruption]}</span>
+                    {e.actor_type !== 'unknown' && <span>{ACTOR[e.actor_type]}</span>}
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : <p class="muted">No cyber events in the catalog for the last 90 days.</p>}
+      </section>
+
+      <section aria-labelledby="rolling-h">
+        <div class="section-head"><div><h2 id="rolling-h">The cyber score since 2006</h2><p>Every point is the score of the 30 days up to that date. The coloured lines are the bars the last 30 days had to clear, from the five years before them.</p></div></div>
+        <div class="card"><RollingChart events={cyber} asOf={asOf} W={30} assessment={a30} start={START} what="Cyber-event" label="30-day cyber-event score since 2006" /></div>
+      </section>
+
+      <section aria-labelledby="timeline-h">
+        <div class="section-head"><div><h2 id="timeline-h">Twenty years of cyber events</h2><p>Every event in the catalog by kind. Bigger and darker dots are more severe. Hover for details.</p></div></div>
+        <div class="card"><Timeline events={cyber} sectors={KIND_LANES} field="kind" start={START} asOf={asOf} W={30} link="/cyber/events/" label="Timeline of cyber events by kind since 2006" /></div>
+      </section>
+
+      <section aria-labelledby="years-h">
+        <div class="section-head"><div><h2 id="years-h">Per year</h2><p>Cyber events rated 3 to 5 each year. Older events are harder to find and less documented, so the early years are a floor.</p></div></div>
+        <div class="card"><YearBars rows={rows} trend={trend} label="Significant cyber events per year by severity since 2006" /></div>
+      </section>
+
+      <section aria-labelledby="kinds-h">
+        <div class="section-head"><div><h2 id="kinds-h">What kind of attacks</h2><p>Events rated 3 or higher, since 2006 and in the last five calendar years.</p></div></div>
+        <div class="card">
+          <div class="bars-h">
+            {kinds.map((k) => (
+              <div class="row" data-tip={JSON.stringify({ v: `${k.all} since 2006`, t: KIND[k.k].label, s: [`${k.recent} since ${Number(asOf.slice(0, 4)) - 4}`] })}>
+                <span class="name">{KIND[k.k].label}</span>
+                <span class="bar-track"><span class="bar-fill" style={`display:block;width:${(k.all / kmax) * 100}%`}></span></span>
+                <span class="num">{k.all}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  )}
+
+  <section aria-labelledby="measured-h">
+    <div class="section-head"><div><h2 id="measured-h">Measured activity</h2><p>Monthly counts from open data, refreshed every six hours. Each card compares the last complete month with the five years before it.</p></div></div>
+    <div class="svc-grid">
+      <SeriesCard s={series['ransomware']} title="Ransomware leak-site posts" note="Victims posted on ransomware groups' leak sites (counts only). Paid victims are never posted, and the tracker has added groups over the years, so compare recent months more than distant ones." />
+      <SeriesCard s={series['kev']} title="Exploited flaws added by CISA" note="Vulnerabilities CISA confirmed as exploited in the wild and added to its KEV catalog (started November 2021)." />
+      <SeriesCard s={series['nvd']} title="New CVEs published" note="CVE records first published in NIST's National Vulnerability Database. Volume of disclosed flaws, not attacks." />
+      <SeriesCard s={series['hn-cyber']} title="Cyberattacks on Hacker News" note="Stories with 100+ points about ransomware, cyberattacks, hacks or DDoS: what reached tech news." />
+      <SeriesCard s={series['hn-outage']} title="Outages on Hacker News" note="Stories with 100+ points about outages: what reached tech news." />
+    </div>
+  </section>
+
+  {have && (
+    <section aria-labelledby="all-h">
+      <h2 id="all-h" style="margin-bottom:0.6rem">Every cyber event</h2>
+      <p class="muted" style="max-width:75ch">All {cyber.length} events since 2006, with summaries, attributions and sources, are on <a href="/cyber/events/">one filterable page</a>, and in <a href="/data/cyber.json">cyber.json</a> and <a href="/data/cyber.csv">cyber.csv</a>.</p>
+    </section>
+  )}
+</Base>

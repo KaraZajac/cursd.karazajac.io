@@ -7,7 +7,8 @@ import YearBars from '../components/YearBars.astro';
 import Timeline from '../components/Timeline.astro';
 import EventList from '../components/EventList.astro';
 import ContextCards from '../components/ContextCards.astro';
-import { events, sectors, reviewed, services, statusAsOf, context } from '../lib/data.js';
+import { events, sectors, reviewed, services, statusAsOf, context, cyber, cyberReviewed } from '../lib/data.js';
+import { KIND, DISRUPTION } from '../lib/cyber.js';
 import { assessEvents, assessStatus, annual, poissonTrend, latestWeek, statusBreadth, LEVELS } from '../lib/analysis.js';
 import { fmtDate, fmtMonth, fmtNum, fmtPct, fmtInt, plural } from '../lib/format.js';
 
@@ -27,8 +28,10 @@ const avgSevere = fullYears.reduce((a, r) => a + r.s5, 0) / Math.max(1, fullYear
 
 const status = services
   .map((svc) => ({ svc, a: assessStatus(svc, { asOf: statusAsOf, W: 90 }) }))
-  .filter((x) => !x.a.tooShort);
+  .filter((x) => !x.a.tooShort && !x.a.stale);
 const breadth = statusBreadth(status.map((x) => x.a));
+const c30 = cyber.length ? assessEvents(cyber, { asOf: cyberReviewed, W: 30, start: '2006-01-01' }) : null;
+const cyberRecent = c30 ? [...c30.events].sort((a, b) => b.severity - a.severity || (a.date < b.date ? 1 : -1)).slice(0, 6) : [];
 const te = latestWeek((Array.isArray(context) ? context : []).find((s) => s.id === 'thousandeyes-weekly-global-outages'));
 
 const lv = all30.level ?? LEVELS.normal;
@@ -83,6 +86,13 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
         <div class="tile-value"><Level level={breadth.level} /></div>
         <div class="tile-sub">{breadth.k} of {breadth.n} above their usual rate; about {Math.round(breadth.expected)} would be by chance · <a href="/status-pages/">see them</a></div>
       </div>
+      {c30 && (
+        <div class="tile">
+          <div class="tile-label">Cyber events, last 30 days</div>
+          <div class="tile-value"><Level level={c30.level} /></div>
+          <div class="tile-sub">score {fmtNum(c30.score)} · typical {fmtNum(c30.baseline.median)} · against five years of a 20-year catalog · <a href="/cyber/">see them</a></div>
+        </div>
+      )}
       {te && (
         <div class="tile">
           <div class="tile-label">Internet outages, latest week</div>
@@ -92,8 +102,8 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
       )}
     </div>
     <p class="small muted" style="margin:0">
-      The first three come from the outage catalog, built from news reports. The last two are independent: what companies post on
-      their own status pages, and what an internet monitor measures. <a href="/method/">How each is judged</a>.
+      The first three come from the outage catalog, built from news reports, and the cyber tile from the cyber-event catalog. The
+      status pages and the internet monitor are independent of both. <a href="/method/">How each is judged</a>.
     </p>
   </section>
 
@@ -128,6 +138,32 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
     </div>
     <EventList events={[...top, ...all30.events.filter((e) => e.severity < 3)]} />
   </section>
+
+  {cyberRecent.length > 0 && (
+    <section aria-labelledby="cyber-h">
+      <div class="section-head">
+        <div>
+          <h2 id="cyber-h">Cyber events in the last 30 days</h2>
+          <p>Attacks, compromises and mass exploitation that caused or could have caused disruption. <a href="/cyber/">Twenty years of them</a>.</p>
+        </div>
+      </div>
+      <ul class="event-list">
+        {cyberRecent.map((e) => (
+          <li>
+            <div class="when">{fmtDate(e.date)}</div>
+            <div class="what">
+              <a href={`/cyber/events/#${e.id}`}><strong>{e.title}</strong></a>
+              <div class="meta">
+                <span class={`sev sev-${e.severity}`}>Severity {e.severity}</span>
+                <span class="tag">{KIND[e.kind]?.short}</span>
+                <span>{DISRUPTION[e.disruption]}</span>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <section aria-labelledby="rolling-h">
     <div class="section-head">

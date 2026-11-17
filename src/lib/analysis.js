@@ -126,10 +126,10 @@ function assessSeries(items, { asOf, W, years, start, dayOf, value, count }) {
 }
 
 /** Assess the catalog for one sector (or all, sector = null) over the last W days. */
-export function assessEvents(events, { asOf, W = 30, years = 5, sector = null }) {
+export function assessEvents(events, { asOf, W = 30, years = 5, sector = null, start = START }) {
   const sel = events.filter((e) => inSector(e, sector));
   const res = assessSeries(sel, {
-    asOf, W, years, start: START, dayOf: (e) => toDay(e.date), value: weightOf, count: (e) => (e.severity >= 3 ? 1 : 0),
+    asOf, W, years, start, dayOf: (e) => toDay(e.date), value: weightOf, count: (e) => (e.severity >= 3 ? 1 : 0),
   });
   const from = res.from;
   res.events = sel.filter((e) => e.date >= from && e.date <= asOf).sort((a, b) => (a.date < b.date ? 1 : -1));
@@ -143,6 +143,10 @@ export function assessStatus(svc, { asOf, W = 90, years = 5 }) {
   const incidents = svc.incidents.filter((i) => i.impact === 'major' || i.impact === 'critical');
   const historyYears = (toDay(asOf) - toDay(first)) / YEAR;
   if (historyYears < 1.5) return { id: svc.id, tooShort: true, historyYears };
+  // A page that has posted nothing at all for a year has stopped being used; its quiet
+  // last 90 days say nothing about the company's reliability.
+  const lastPost = svc.incidents.reduce((m, i) => (i.start > m ? i.start : m), '').slice(0, 10);
+  if (!lastPost || toDay(asOf) - toDay(lastPost) > 365) return { id: svc.id, stale: true, lastPost, historyYears };
   const res = assessSeries(incidents, {
     asOf, W, years, start: first, dayOf: (i) => toDay(i.start), value: () => 1, count: () => 1,
   });
@@ -168,9 +172,9 @@ export function rollingSeries(items, { asOf, W, start = START, dayOf, value, cou
   }
   return out.reverse();
 }
-export const eventSeries = (events, { asOf, W, sector = null }) =>
+export const eventSeries = (events, { asOf, W, sector = null, start = START }) =>
   rollingSeries(events.filter((e) => inSector(e, sector)), {
-    asOf, W, dayOf: (e) => toDay(e.date), value: weightOf, count: (e) => (e.severity >= 3 ? 1 : 0),
+    asOf, W, start, dayOf: (e) => toDay(e.date), value: weightOf, count: (e) => (e.severity >= 3 ? 1 : 0),
   });
 export const statusSeries = (svc, { asOf, W }) => {
   const first = [svc.first_incident, START].filter(Boolean).sort().at(-1);
@@ -286,7 +290,7 @@ export function latestWeek(series) {
  * period about one page in four is Elevated or higher by chance alone.
  */
 export function statusBreadth(assessments) {
-  const judged = assessments.filter((a) => a && !a.tooShort && a.level);
+  const judged = assessments.filter((a) => a && !a.tooShort && !a.stale && a.level);
   const n = judged.length;
   const k = judged.filter((a) => a.level.rank >= 1).length;
   const p = 0.25;
@@ -296,4 +300,20 @@ export function statusBreadth(assessments) {
   const logC = (a, b) => lgamma(a + 1) - lgamma(b + 1) - lgamma(a - b + 1);
   for (let i = k; i <= n; i++) tail += Math.exp(logC(n, i) + i * Math.log(p) + (n - i) * Math.log(1 - p));
   return { n, k, expected: n * p, tail, level: levelFor(k > n * p ? 1 : 0, tail) };
+}
+
+/**
+ * A monthly series: the last complete month against the 60 complete months before it
+ * (or as many as exist, at least 24). Returns null when there is too little history.
+ */
+export function latestMonth(series, { months = 60, min = 24 } = {}) {
+  if (!series?.values?.length) return null;
+  const vals = series.values.filter((v) => v.period < (series.partial_month ?? '9999'));
+  if (vals.length < min + 1) return null;
+  const last = vals.at(-1);
+  const prev = vals.slice(-(months + 1), -1);
+  const exceed = prev.filter((v) => v.value >= last.value).length / prev.length;
+  const sorted = prev.map((v) => v.value).sort((a, b) => a - b);
+  const current = series.values.find((v) => v.period === series.partial_month) ?? null;
+  return { last, prev, exceed, median: sorted[Math.floor(sorted.length / 2)], level: levelFor(last.value, exceed), current };
 }

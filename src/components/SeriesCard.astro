@@ -1,0 +1,42 @@
+---
+// One monthly series: the last complete month against the five years before it, with a
+// line of the last ten years. Text in the card carries every number the line shows.
+import Level from './Level.astro';
+import { latestMonth } from '../lib/analysis.js';
+import { fmtInt, fmtMonth, fmtPct } from '../lib/format.js';
+interface Props { s: any; title?: string; note?: string }
+const { s, title, note } = Astro.props;
+const lm = latestMonth(s);
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+const vals = (s?.values ?? []).filter((v) => v.period < (s.partial_month ?? '9999')).slice(-120);
+const w = 300, h = 60, pad = 4;
+const vmax = Math.max(1, ...vals.map((v) => v.value));
+const x = (i) => pad + (i / Math.max(1, vals.length - 1)) * (w - 2 * pad);
+const y = (v) => h - pad - (v / vmax) * (h - 2 * pad);
+const path = vals.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v.value).toFixed(1)}`).join('');
+const first = vals[0]?.period, last = vals.at(-1)?.period;
+---
+{s && (
+  <div class="card svc-card">
+    <div class="row"><h3>{title ?? s.name}</h3>{lm ? <Level level={lm.level} /> : <span class="level level-none">Too new</span>}</div>
+    {lm ? (
+      <p class="figs">
+        {fmtInt(lm.last.value)} in {fmtMonth(lm.last.period)}; the past {lm.prev.length} months' typical was {fmtInt(lm.median)}, and
+        {' '}{fmtPct(lm.exceed)} of them had as many.{lm.current && <> {fmtMonth(lm.current.period)} so far: {fmtInt(lm.current.value)}.</>}
+      </p>
+    ) : <p class="figs">Not enough months yet to judge.</p>}
+    {vals.length > 2 && (
+      <div class="chart">
+        <svg viewBox={`0 0 ${w} ${h + 14}`} role="img" aria-label={`${s.name}, monthly, ${first} to ${last}`}>
+          <line class="baseline" x1={pad} x2={w - pad} y1={h - pad + 0.5} y2={h - pad + 0.5} />
+          <path class="line" d={path} style="stroke-width:1.5" />
+          <circle class="xdot" cx={x(vals.length - 1)} cy={y(vals.at(-1).value)} r="3.5" />
+          <text x={pad} y={h + 11} style="font-size:9px">{first?.slice(0, 4)}</text>
+          <text x={w - pad} y={h + 11} text-anchor="end" style="font-size:9px">{last?.slice(0, 4)}</text>
+          <text x={w - pad} y={9} text-anchor="end" style="font-size:9px">max {fmtInt(vmax)}</text>
+        </svg>
+      </div>
+    )}
+    <p class="small muted" style="margin:0.45rem 0 0">{note ?? s.note} <a href={s.source}>{host(s.source)}</a> · <a href={`/data/series/${s.id}.json`}>data</a></p>
+  </div>
+)}

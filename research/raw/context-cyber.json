@@ -1,0 +1,3319 @@
+[
+ {
+  "id": "fbi-ic3-complaints",
+  "publisher": "FBI Internet Crime Complaint Center (IC3)",
+  "title": "Complaints received by the FBI's Internet Crime Complaint Center per year (all internet crime types)",
+  "unit": "complaints",
+  "values": [
+   {
+    "period": "2000",
+    "value": 16838,
+    "note": "IC3 opened in May 2000 (part year); 2011 report chart 'Yearly Comparison of Complaints'",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2001",
+    "value": 50412,
+    "note": "2011 and 2013 report charts; the 2025 report's 25-year chart labels 2001 as 49,711",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2002",
+    "value": 75064,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2003",
+    "value": 124449,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2004",
+    "value": 207449,
+    "note": "2011 report chart; the 2013 report chart labels 2004 as 207,492 (same label as 2006, apparently a copy error)",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2005",
+    "value": 231493,
+    "note": "also labelled in the 2025 report chart",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2006",
+    "value": 207492,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2007",
+    "value": 206884,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2008",
+    "value": 275284,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2009",
+    "value": 336655,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2010",
+    "value": 303809,
+    "note": "also labelled in the 2025 report chart",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2011",
+    "value": 314246,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2012",
+    "value": 289874,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2012_IC3Report.pdf"
+   },
+   {
+    "period": "2013",
+    "value": 262813,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2013_IC3Report.pdf"
+   },
+   {
+    "period": "2014",
+    "value": 269422,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2014_IC3Report.pdf"
+   },
+   {
+    "period": "2015",
+    "value": 288012,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2015_IC3Report.pdf"
+   },
+   {
+    "period": "2016",
+    "value": 298728,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2016_IC3Report.pdf"
+   },
+   {
+    "period": "2017",
+    "value": 301580,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2017_IC3Report.pdf"
+   },
+   {
+    "period": "2018",
+    "value": 351937,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2018_IC3Report.pdf"
+   },
+   {
+    "period": "2019",
+    "value": 467361,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2019_IC3Report.pdf"
+   },
+   {
+    "period": "2020",
+    "value": 791790,
+    "note": "'a 69% increase in total complaints from 2019' (pandemic-era surge)",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2020_IC3Report.pdf"
+   },
+   {
+    "period": "2021",
+    "value": 847376,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2021_IC3Report.pdf"
+   },
+   {
+    "period": "2022",
+    "value": 800944,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2022_IC3Report.pdf"
+   },
+   {
+    "period": "2023",
+    "value": 880418,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3Report.pdf"
+   },
+   {
+    "period": "2024",
+    "value": 859532,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 1008597,
+    "note": "first year above one million"
+   }
+  ],
+  "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "notes": "Each year's figure is from that year's IC3 Internet Crime Report (2011-2025 PDFs on ic3.gov); 2000-2010 from the yearly chart in the 2011 report. Reports before 2011 are not on ic3.gov. Self-reported complaints, mostly fraud and scams (2025: 'cyber-enabled fraud' was 45% of complaints and 85% of losses), not a count of cyber incidents; mainly US victims (complaints came from more than 200 countries in 2025). Reporting grows with awareness: the 2020 jump (+69%) coincides with the pandemic. The 2025 report's own 25-year chart labels 2001 as 49,711 and highlights 2005, 2010, 2015, 2020 and 2025 only."
+ },
+ {
+  "id": "fbi-ic3-losses",
+  "publisher": "FBI Internet Crime Complaint Center (IC3)",
+  "title": "Losses reported in complaints to IC3 per year",
+  "unit": "US$ billion",
+  "values": [
+   {
+    "period": "2001",
+    "value": 0.0178,
+    "note": "$17.8 million, label on the 2025 report's 'Losses by Year' chart"
+   },
+   {
+    "period": "2005",
+    "value": 0.183,
+    "note": "$183 million, label on the 2025 report's chart"
+   },
+   {
+    "period": "2011",
+    "value": 0.4853,
+    "note": "'adjusted dollar loss' $485.3 million",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2011_IC3Report.pdf"
+   },
+   {
+    "period": "2012",
+    "value": 0.5254,
+    "note": "$525,441,110 (the 2013 report misquotes 2012 as $581,441,110)",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2012_IC3Report.pdf"
+   },
+   {
+    "period": "2013",
+    "value": 0.7818,
+    "note": "$781,841,611",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2013_IC3Report.pdf"
+   },
+   {
+    "period": "2014",
+    "value": 0.8005,
+    "note": "$800,492,073",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2014_IC3Report.pdf"
+   },
+   {
+    "period": "2015",
+    "value": 1.0707,
+    "note": "$1,070,711,522",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2015_IC3Report.pdf"
+   },
+   {
+    "period": "2016",
+    "value": 1.33,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2016_IC3Report.pdf"
+   },
+   {
+    "period": "2017",
+    "value": 1.4,
+    "note": "'reported losses exceeding $1.4 Billion'",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2017_IC3Report.pdf"
+   },
+   {
+    "period": "2018",
+    "value": 2.71,
+    "note": "$2.71 billion ('losses exceeding $2.7 Billion')",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2018_IC3Report.pdf"
+   },
+   {
+    "period": "2019",
+    "value": 3.5,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2019_IC3Report.pdf"
+   },
+   {
+    "period": "2020",
+    "value": 4.2,
+    "note": "'Total losses of $4.2 billion' (foreword: 'exceeding $4.1 billion')",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2020_IC3Report.pdf"
+   },
+   {
+    "period": "2021",
+    "value": 6.9,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2021_IC3Report.pdf"
+   },
+   {
+    "period": "2022",
+    "value": 10.3,
+    "note": "key-statistics page: $10.3 billion (foreword: 'more than $10.2 billion')",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2022_IC3Report.pdf"
+   },
+   {
+    "period": "2023",
+    "value": 12.5,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3Report.pdf"
+   },
+   {
+    "period": "2024",
+    "value": 16.6,
+    "note": "'a 33 percent increase from 2023'",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 20.877,
+    "note": "26% increase from 2024"
+   }
+  ],
+  "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "notes": "Victim-reported losses (adjusted by IC3: losses over $100,000 are reviewed), nominal dollars. 2001 and 2005 are labels on the 2025 report's 'Losses by Year' chart; 2002-2004 and 2006-2010 were not found in any report on ic3.gov. The 2025 chart also labels 2010 as $1.1 billion, but the 2016 report's 2010-2016 chart shows 2010 losses below 2011's $485 million, so 2010 is left out. Recent totals are driven by fraud: investment fraud was the largest loss in 2025 ($7.2 billion) and business e-mail compromise caused $2.9 billion in 2023."
+ },
+ {
+  "id": "fbi-ic3-ransomware-complaints",
+  "publisher": "FBI Internet Crime Complaint Center (IC3)",
+  "title": "Ransomware complaints received by IC3 per year",
+  "unit": "complaints",
+  "values": [
+   {
+    "period": "2015",
+    "value": 2453,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2015_IC3Report.pdf"
+   },
+   {
+    "period": "2016",
+    "value": 2673,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2016_IC3Report.pdf"
+   },
+   {
+    "period": "2017",
+    "value": 1783,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2017_IC3Report.pdf"
+   },
+   {
+    "period": "2018",
+    "value": 1493,
+    "note": "crime-type table",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2018_IC3Report.pdf"
+   },
+   {
+    "period": "2019",
+    "value": 2047,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2019_IC3Report.pdf"
+   },
+   {
+    "period": "2020",
+    "value": 2474,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2020_IC3Report.pdf"
+   },
+   {
+    "period": "2021",
+    "value": 3729,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2021_IC3Report.pdf"
+   },
+   {
+    "period": "2022",
+    "value": 2385,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2022_IC3Report.pdf"
+   },
+   {
+    "period": "2023",
+    "value": 2825,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3Report.pdf"
+   },
+   {
+    "period": "2024",
+    "value": 3156,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 3611,
+    "note": "crime-type table; text: 'more than 3,600 complaints reporting ransomware'"
+   }
+  ],
+  "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "notes": "From each year's report (text, or the crime-type table, which the later reports repeat for the two previous years without revisions). Only what victims report to IC3; the FBI says many victims do not report and that reports to field offices are not counted. The 2014 report gives 1,402 ransomware complaints for June-December 2014 only (Appendix VI), so 2014 is omitted."
+ },
+ {
+  "id": "fbi-ic3-ransomware-losses",
+  "publisher": "FBI Internet Crime Complaint Center (IC3)",
+  "title": "Adjusted losses reported in ransomware complaints to IC3 per year",
+  "unit": "US$ million",
+  "values": [
+   {
+    "period": "2015",
+    "value": 1.6,
+    "note": "'losses of over $1.6 million'",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2015_IC3Report.pdf"
+   },
+   {
+    "period": "2016",
+    "value": 2.4,
+    "note": "'losses of over $2.4 million'",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2016_IC3Report.pdf"
+   },
+   {
+    "period": "2017",
+    "value": 2.344,
+    "note": "$2,344,365",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2017_IC3Report.pdf"
+   },
+   {
+    "period": "2018",
+    "value": 3.622,
+    "note": "$3,621,857",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2018_IC3Report.pdf"
+   },
+   {
+    "period": "2019",
+    "value": 8.966,
+    "note": "$8,965,847",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2019_IC3Report.pdf"
+   },
+   {
+    "period": "2020",
+    "value": 29.157,
+    "note": "$29,157,405 (3-year table in the 2020 report)",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2020_IC3Report.pdf"
+   },
+   {
+    "period": "2021",
+    "value": 49.208,
+    "note": "$49,207,908",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2021_IC3Report.pdf"
+   },
+   {
+    "period": "2022",
+    "value": 34.353,
+    "note": "$34,353,237",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2022_IC3Report.pdf"
+   },
+   {
+    "period": "2023",
+    "value": 59.641,
+    "note": "$59,641,384",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3Report.pdf"
+   },
+   {
+    "period": "2024",
+    "value": 12.473,
+    "note": "$12,473,156",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 32.32,
+    "note": "$32,320,105"
+   }
+  ],
+  "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "notes": "FBI caveat in every report since 2018: the figure 'does not include estimates of lost business, time, wages, files, or equipment, or any third-party remediation services', and some victims report no loss, 'creating an artificially low overall ransomware loss rate'. Use for direction only; it is far below ransom-payment totals tracked by blockchain analysts (see Chainalysis)."
+ },
+ {
+  "id": "fbi-ic3-critical-infrastructure-ransomware",
+  "publisher": "FBI Internet Crime Complaint Center (IC3)",
+  "title": "Ransomware complaints to IC3 from organisations in the 16 US critical-infrastructure sectors",
+  "unit": "complaints",
+  "values": [
+   {
+    "period": "2021",
+    "value": 649,
+    "note": "tracking began June 2021, so part year",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2021_IC3Report.pdf"
+   },
+   {
+    "period": "2022",
+    "value": 870,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2022_IC3Report.pdf"
+   },
+   {
+    "period": "2023",
+    "value": 1193,
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2023_IC3Report.pdf"
+   },
+   {
+    "period": "2024",
+    "value": 1403,
+    "note": "agent's sum of the 14 per-sector ransomware labels in the 'Cyber Threats to Critical Infrastructure' chart; the report's foreword says CI ransomware complaints rose 9% from 2023, which would be about 1,300, so treat as approximate",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 2118,
+    "note": "agent's sum of the per-sector ransomware labels in the 2025 chart (data-breach complaints from CI, same chart: 1,119); consistent with 3,611 ransomware complaints of which 'more than 1,400' came from non-critical sectors"
+   }
+  ],
+  "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "notes": "2021-2023 are stated in the reports' text ('complaints that indicated organizations belonging to a critical infrastructure sector were victims of a ransomware attack'); 2024 and 2025 are the agent's sums of chart labels (2024 report p.12, 2025 report p.16). The 2024 report also gives 4,878 complaints from critical-infrastructure organisations for all cyber threats (ransomware, data breach, malware, DoS and others). Most-hit sectors: healthcare and public health, critical manufacturing, government facilities, financial services, IT."
+ },
+ {
+  "id": "ncsc-incidents-supported-2017-2021",
+  "publisher": "UK National Cyber Security Centre (NCSC)",
+  "title": "Cyber incidents the NCSC dealt with per annual-review year, 2017-2021 (original series)",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2017",
+    "value": 590,
+    "note": "NCSC's first review year ('commenced operations in 2016')"
+   },
+   {
+    "period": "2018",
+    "value": 557
+   },
+   {
+    "period": "2019",
+    "value": 658,
+    "note": "Sep 2018-Aug 2019; 2019 review: 'the 658 incidents we supported this year'"
+   },
+   {
+    "period": "2020",
+    "value": 723
+   },
+   {
+    "period": "2021",
+    "value": 777,
+    "note": "'a record year for incidents dealt with by the NCSC'"
+   }
+  ],
+  "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2021/the-threat/incident-management",
+  "notes": "From the 2021 Annual Review: 'since the NCSC commenced operations in 2016, the organisation has co-ordinated the UK's response to a total of 3,305 incidents (annual totals of 590, 557, 658, 723 and 777)'. Review years run 1 September to 31 August and are labelled by the review's year. From the 2022 review the NCSC reports 'incidents requiring support' after triage of tips (355 in 2021-22), which is not continuous with this series (777 -> 355 is a change of counting, not a halving of attacks); see ncsc-incidents-handled."
+ },
+ {
+  "id": "ncsc-incidents-handled",
+  "publisher": "UK National Cyber Security Centre (NCSC)",
+  "title": "Incidents handled by the NCSC Incident Management team after triage, per annual-review year (Sep-Aug)",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2022",
+    "value": 355,
+    "note": "Sep 2021-Aug 2022"
+   },
+   {
+    "period": "2023",
+    "value": 371,
+    "note": "Sep 2022-Aug 2023"
+   },
+   {
+    "period": "2024",
+    "value": 430,
+    "note": "Sep 2023-Aug 2024"
+   },
+   {
+    "period": "2025",
+    "value": 429,
+    "note": "Sep 2024-Aug 2025"
+   },
+   {
+    "period": "2026",
+    "value": 337,
+    "note": "Sep 2025-Aug 2026; 1,831 reports triaged into 337 incidents requiring support",
+    "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/understanding-threat/incident-management"
+   }
+  ],
+  "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk/incident-management",
+  "notes": "Table in the 2025 Annual Review (years Sep-Aug, labelled here by the year in which the review year ends); 2026 from the 2026 review. NCSC: 'for many businesses, reporting a breach is not mandatory ... our data is not a true reflection of the number of cyber incidents that impact the UK', and 'incident reporting does not follow a simple year-on-year trend ... peaks in previous years have often been associated with a small number of particularly significant incidents'."
+ },
+ {
+  "id": "ncsc-nationally-significant-incidents",
+  "publisher": "UK National Cyber Security Centre (NCSC)",
+  "title": "Nationally significant cyber incidents handled by the NCSC (categories 1-3 of the UK cyber incident model), per review year",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2022",
+    "value": 63,
+    "note": "Sep 2021-Aug 2022; also 63 in the 2022 and 2023 reviews, but 62 in the 2024 review's table"
+   },
+   {
+    "period": "2023",
+    "value": 62,
+    "note": "Sep 2022-Aug 2023"
+   },
+   {
+    "period": "2024",
+    "value": 89,
+    "note": "Sep 2023-Aug 2024"
+   },
+   {
+    "period": "2025",
+    "value": 204,
+    "note": "Sep 2024-Aug 2025; 48% of incidents handled"
+   },
+   {
+    "period": "2026",
+    "value": 80,
+    "note": "Sep 2025-Aug 2026",
+    "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/understanding-threat/incident-management"
+   }
+  ],
+  "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk/incident-management",
+  "notes": "Categories: 1 national cyber emergency, 2 highly significant, 3 significant. 2025's jump to 204 was driven partly by mass exploitation of a few vulnerabilities (Ivanti Connect Secure CVE-2025-0282, Fortinet FortiManager CVE-2024-47575, SharePoint CVE-2025-53770: 29 incidents between them). 2023 included 13 nationally significant incidents from Citrix CVE-2023-3519 alone."
+ },
+ {
+  "id": "ncsc-highly-significant-incidents",
+  "publisher": "UK National Cyber Security Centre (NCSC)",
+  "title": "Highly significant cyber incidents (category 2) handled by the NCSC, per review year",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2022",
+    "value": 1,
+    "note": "Sep 2021-Aug 2022"
+   },
+   {
+    "period": "2023",
+    "value": 4,
+    "note": "Sep 2022-Aug 2023; 2023 review: 'four of them were among the most severe incidents the NCSC has had to manage'"
+   },
+   {
+    "period": "2024",
+    "value": 12,
+    "note": "Sep 2023-Aug 2024; 'a three-fold increase on last year'"
+   },
+   {
+    "period": "2025",
+    "value": 18,
+    "note": "Sep 2024-Aug 2025; 'an increase for the third consecutive year'"
+   }
+  ],
+  "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk/incident-management",
+  "notes": "Bracketed figures in the 2025 review's table. The 2026 review (Sep 2025-Aug 2026) does not give this figure on its incident-management page."
+ },
+ {
+  "id": "ncsc-incident-reports",
+  "publisher": "UK National Cyber Security Centre (NCSC)",
+  "title": "Reports ('tips') of cyber incidents received by the NCSC Incident Management team, per review year",
+  "unit": "reports",
+  "values": [
+   {
+    "period": "2022",
+    "value": 1226,
+    "note": "Sep 2021-Aug 2022"
+   },
+   {
+    "period": "2023",
+    "value": 2005,
+    "note": "Sep 2022-Aug 2023; NCSC: 'Increase in reports attributed to change in data collection and cannot be compared directly to previous year'"
+   },
+   {
+    "period": "2024",
+    "value": 1957,
+    "note": "Sep 2023-Aug 2024"
+   },
+   {
+    "period": "2025",
+    "value": 1727,
+    "note": "Sep 2024-Aug 2025 ('incident tips')"
+   },
+   {
+    "period": "2026",
+    "value": 1831,
+    "note": "Sep 2025-Aug 2026 ('reports of cyber attacks')",
+    "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/understanding-threat/incident-management"
+   }
+  ],
+  "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk/incident-management",
+  "notes": "Tips come from victims, partners and the NCSC's own information flows. The 2022-23 rise is partly a data-collection change. Separately, the Early Warning service notified 8,500 organisations of suspected compromises in 2025-26 (2026 review)."
+ },
+ {
+  "id": "asd-cyber-incidents-responded",
+  "publisher": "Australian Signals Directorate, Australian Cyber Security Centre (ASD's ACSC)",
+  "title": "Cyber security incidents ASD's ACSC responded to, per Australian financial year (July-June)",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2019-07/2020-06",
+    "value": 2266,
+    "note": "FY2019-20, first ASD ACSC annual report",
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-07/2021-06",
+    "value": 1630,
+    "note": "'approximately 1,630' (31 a week); 'decreased by 28 per cent' on FY2019-20",
+    "url": "https://web.archive.org/web/20261116103505id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC%20Annual%20Cyber%20Threat%20Report%20-%202020-2021.pdf"
+   },
+   {
+    "period": "2021-07/2022-06",
+    "value": 1100,
+    "note": "'over 1,100' (no exact total published)",
+    "url": "https://web.archive.org/web/20251206014125id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2022_0.pdf"
+   },
+   {
+    "period": "2022-07/2023-06",
+    "value": 1134,
+    "note": "Figure 1 total; text 'over 1,100'",
+    "url": "https://web.archive.org/web/20251206021435id_/https://www.cyber.gov.au/sites/default/files/2023-11/asd-cyber-threat-report-2023.pdf"
+   },
+   {
+    "period": "2023-07/2024-06",
+    "value": 1129,
+    "note": "Figure 1 total; text 'over 1,100 ... around the same as in the last financial year'",
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-07/2025-06",
+    "value": 1253,
+    "note": "Figure 1 total; 'an 11% increase'",
+    "url": "https://web.archive.org/web/20261024120506id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2024-2025"
+   },
+   {
+    "period": "2025-07/2026-06",
+    "value": 1524,
+    "note": "Figure 1 total; 'up 20% from last year' and 'a 36% rise over the past five years' (executive summary, https://web.archive.org/web/20261117001703id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/executive-summary). ASD changed its categorisation in FY2025-26; 362 incidents were found after ASD's own proactive notifications (4,400+ notifications, up almost 80%)"
+   }
+  ],
+  "url": "https://web.archive.org/web/20261115051847id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/year-in-review",
+  "notes": "Annual Cyber Threat Reports FY2019-20 to FY2025-26. Incidents reported to or found by ASD (government sectors and regulated critical infrastructure 'have additional reporting obligations'), categorised C1 (most severe) to C6. The 2019-20 to 2020-21 drop (-28%) and later counts reflect changes in reporting as well as threat; FY2022-23 included a spike of coordinated low-level hacktivist attacks, and FY2024-25 more than 200 DoS/DDoS incidents (more than 80 in FY2025-26, 'down more than 60%'). Earlier ACSC/CERT Australia threat reports (2015-2017) used different definitions and are not included. cyber.gov.au and asd.gov.au refused every connection from this session (HTTP/2 resets, also with a headless browser), so all pages and PDFs were read from Internet Archive captures of the publisher's own URLs (the capture timestamp is in each URL)."
+ },
+ {
+  "id": "asd-cybercrime-reports",
+  "publisher": "Australian Signals Directorate, Australian Cyber Security Centre (ASD's ACSC)",
+  "title": "Cybercrime reports made to ReportCyber (Australia), per financial year",
+  "unit": "reports",
+  "values": [
+   {
+    "period": "2019-07/2020-06",
+    "value": 59806,
+    "note": "164 a day, one every 10 minutes",
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-07/2021-06",
+    "value": 67500,
+    "note": "'over 67,500', 'an increase of nearly 13 per cent'",
+    "url": "https://web.archive.org/web/20261116103505id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC%20Annual%20Cyber%20Threat%20Report%20-%202020-2021.pdf"
+   },
+   {
+    "period": "2021-07/2022-06",
+    "value": 76000,
+    "note": "'over 76,000', 'an increase of nearly 13 per cent'; one every 7 minutes",
+    "url": "https://web.archive.org/web/20251206014125id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2022_0.pdf"
+   },
+   {
+    "period": "2022-07/2023-06",
+    "value": 94000,
+    "note": "'nearly 94,000', 'up 23 per cent'; one every 6 minutes",
+    "url": "https://web.archive.org/web/20260517173948id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/asd-cyber-threat-report-july-2022-june-2023"
+   },
+   {
+    "period": "2023-07/2024-06",
+    "value": 87400,
+    "note": "'over 87,400', 'down 7%'",
+    "url": "https://web.archive.org/web/20260419173403id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/annual-cyber-threat-report-2023-2024"
+   },
+   {
+    "period": "2024-07/2025-06",
+    "value": 84700,
+    "note": "'over 84,700', 'down 3%'",
+    "url": "https://web.archive.org/web/20261024120506id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2024-2025"
+   },
+   {
+    "period": "2025-07/2026-06",
+    "value": 82000,
+    "note": "'over 82,000' (no change stated)"
+   }
+  ],
+  "url": "https://web.archive.org/web/20261115051847id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/year-in-review",
+  "notes": "Reports by individuals and businesses to law enforcement through ReportCyber; most are fraud, identity crime and online shopping/banking fraud rather than attacks on systems. Headline figures are rounded ('over', 'nearly'), except FY2019-20. The FY2022-23 peak followed high-profile data breaches (FY2023-24 report: 'previous financial year's influx of reporting - which arose from high-profile incidents'). cyber.gov.au and asd.gov.au refused every connection from this session (HTTP/2 resets, also with a headless browser), so all pages and PDFs were read from Internet Archive captures of the publisher's own URLs (the capture timestamp is in each URL)."
+ },
+ {
+  "id": "asd-ransomware-incidents",
+  "publisher": "Australian Signals Directorate, Australian Cyber Security Centre (ASD's ACSC)",
+  "title": "Ransomware incidents ASD's ACSC responded to, per financial year",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2021-07/2022-06",
+    "value": 135,
+    "note": "'Responded to 135 ransomware incidents'",
+    "url": "https://web.archive.org/web/20251206014125id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2022_0.pdf"
+   },
+   {
+    "period": "2022-07/2023-06",
+    "value": 118,
+    "note": "127 extortion-related incidents, 118 of which 'involved ransomware or other forms of restriction to systems, files or accounts'",
+    "url": "https://web.archive.org/web/20260517173948id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/asd-cyber-threat-report-july-2022-june-2023"
+   },
+   {
+    "period": "2023-07/2024-06",
+    "value": 121,
+    "note": "'around 11% of all reported incidents'",
+    "url": "https://web.archive.org/web/20260419173403id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/annual-cyber-threat-report-2023-2024"
+   },
+   {
+    "period": "2024-07/2025-06",
+    "value": 138,
+    "note": "39% found through ASD's own warnings to the victim",
+    "url": "https://web.archive.org/web/20261024120506id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2024-2025"
+   },
+   {
+    "period": "2025-07/2026-06",
+    "value": 139,
+    "note": "'consistent with last year'"
+   }
+  ],
+  "url": "https://web.archive.org/web/20261115051847id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/year-in-review",
+  "notes": "Incidents responded to, not attacks in Australia overall. FY2020-21 gave only 'nearly 500 ransomware cybercrime reports' (ReportCyber reports, a different measure), so it is not included. cyber.gov.au and asd.gov.au refused every connection from this session (HTTP/2 resets, also with a headless browser), so all pages and PDFs were read from Internet Archive captures of the publisher's own URLs (the capture timestamp is in each URL)."
+ },
+ {
+  "id": "asd-c2-incidents",
+  "publisher": "Australian Signals Directorate, Australian Cyber Security Centre (ASD's ACSC)",
+  "title": "Category 2 (second most severe) cyber security incidents ASD's ACSC responded to, per financial year",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2020-07/2021-06",
+    "value": 0,
+    "note": "'there were no Category 1 or Category 2 incidents in the 2020-21 financial year'",
+    "url": "https://web.archive.org/web/20261116103505id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC%20Annual%20Cyber%20Threat%20Report%20-%202020-2021.pdf"
+   },
+   {
+    "period": "2021-07/2022-06",
+    "value": 2,
+    "note": "FY2022-23 report: 'The number of C2 incidents rose from 2 in FY 2021-22 to 5 in FY 2022-23'",
+    "url": "https://web.archive.org/web/20260517173948id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/asd-cyber-threat-report-july-2022-june-2023"
+   },
+   {
+    "period": "2022-07/2023-06",
+    "value": 5,
+    "note": "includes 'significant data breaches involving cybercriminals exfiltrating data from critical infrastructure'",
+    "url": "https://web.archive.org/web/20260517173948id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/asd-cyber-threat-report-july-2022-june-2023"
+   },
+   {
+    "period": "2023-07/2024-06",
+    "value": 1,
+    "note": "'ASD only responded to one C2 incident, down from 5 in FY2022-23'",
+    "url": "https://web.archive.org/web/20260419173403id_/https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/annual-cyber-threat-report-2023-2024"
+   },
+   {
+    "period": "2024-07/2025-06",
+    "value": 2,
+    "note": "'2 C2 incidents in FY2024-25, up from one in FY2023-24'",
+    "url": "https://web.archive.org/web/20261024120506id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2024-2025"
+   },
+   {
+    "period": "2025-07/2026-06",
+    "value": 1,
+    "note": "'only one C2 incident recorded'; extensive compromises rose from 26 to 40"
+   }
+  ],
+  "url": "https://web.archive.org/web/20261115051847id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/year-in-review",
+  "notes": "C2 is the second-highest category in ASD's matrix of effect (from unsuccessful low-level attack to sustained disruption of essential systems) by significance of the victim (from members of the public to national security and systems of national significance). Small counts: read as 'were there any severe national incidents this year', not as a trend. The FY2023-24 C2 came 'through the exploitation of a known vulnerability targeting a legacy, unpatched test server'. cyber.gov.au and asd.gov.au refused every connection from this session (HTTP/2 resets, also with a headless browser), so all pages and PDFs were read from Internet Archive captures of the publisher's own URLs (the capture timestamp is in each URL)."
+ },
+ {
+  "id": "asd-cyber-incidents-monthly",
+  "publisher": "Australian Signals Directorate, Australian Cyber Security Centre (ASD's ACSC)",
+  "title": "Cyber security incidents ASD's ACSC responded to, by month (FY2019-20, FY2023-24, FY2024-25)",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2019-07",
+    "value": 160,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2019-08",
+    "value": 112,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2019-09",
+    "value": 172,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2019-10",
+    "value": 249,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2019-11",
+    "value": 168,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2019-12",
+    "value": 113,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-01",
+    "value": 143,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-02",
+    "value": 163,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-03",
+    "value": 180,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-04",
+    "value": 318,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-05",
+    "value": 233,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2020-06",
+    "value": 255,
+    "url": "https://web.archive.org/web/20250327191703id_/https://www.cyber.gov.au/sites/default/files/2023-03/ACSC-Annual-Cyber-Threat-Report-2019-20.pdf"
+   },
+   {
+    "period": "2023-07",
+    "value": 100,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2023-08",
+    "value": 76,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2023-09",
+    "value": 90,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2023-10",
+    "value": 111,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2023-11",
+    "value": 106,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2023-12",
+    "value": 70,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-01",
+    "value": 109,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-02",
+    "value": 105,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-03",
+    "value": 104,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-04",
+    "value": 88,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-05",
+    "value": 85,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-06",
+    "value": 85,
+    "url": "https://web.archive.org/web/20261105155205id_/https://www.cyber.gov.au/sites/default/files/2024-11/asd-cyber-threat-report-2024.pdf"
+   },
+   {
+    "period": "2024-07",
+    "value": 143
+   },
+   {
+    "period": "2024-08",
+    "value": 120
+   },
+   {
+    "period": "2024-09",
+    "value": 93
+   },
+   {
+    "period": "2024-10",
+    "value": 125
+   },
+   {
+    "period": "2024-11",
+    "value": 105
+   },
+   {
+    "period": "2024-12",
+    "value": 69
+   },
+   {
+    "period": "2025-01",
+    "value": 115
+   },
+   {
+    "period": "2025-02",
+    "value": 105
+   },
+   {
+    "period": "2025-03",
+    "value": 93
+   },
+   {
+    "period": "2025-04",
+    "value": 80
+   },
+   {
+    "period": "2025-05",
+    "value": 112
+   },
+   {
+    "period": "2025-06",
+    "value": 93
+   }
+  ],
+  "url": "https://web.archive.org/web/20261024120506id_/https://www.cyber.gov.au/publication/annual-cyber-threat-report-2024-2025",
+  "notes": "Labelled monthly bar charts: FY2019-20 report Figure 1 (sums to 2,266; ASD notes spikes in October 2019, an Emotet campaign, and April 2020, COVID-19-themed activity), FY2023-24 report Figure 2 (sums to 1,129), FY2024-25 report Figure 2 text equivalent (sums to 1,253). The FY2020-21, FY2021-22, FY2022-23 and FY2025-26 reports give no monthly incident counts. cyber.gov.au and asd.gov.au refused every connection from this session (HTTP/2 resets, also with a headless browser), so all pages and PDFs were read from Internet Archive captures of the publisher's own URLs (the capture timestamp is in each URL)."
+ },
+ {
+  "id": "chainalysis-ransomware-payments",
+  "publisher": "Chainalysis",
+  "title": "Ransomware payments received on-chain (cryptocurrency) per year, latest Chainalysis estimate",
+  "unit": "US$ million",
+  "values": [
+   {
+    "period": "2019",
+    "value": 220,
+    "url": "https://www.chainalysis.com/wp-content/uploads/2024/02/chart-1-ransomware-totals-800x454.png",
+    "note": "Feb 2024 edition chart ('Total value received by ransomware attackers, 2019 - 2023'); not shown in later editions"
+   },
+   {
+    "period": "2020",
+    "value": 997,
+    "note": "Feb 2025 edition: $999.05M; Feb 2024 edition: $905M"
+   },
+   {
+    "period": "2021",
+    "value": 1086,
+    "note": "Feb 2025 edition: $1.07B; Feb 2024 edition: $983M"
+   },
+   {
+    "period": "2022",
+    "value": 637,
+    "note": "Feb 2025 edition: $655.44M; Feb 2024 edition: $567M; first reported (Feb 2023) as $457M, per the 2024 post"
+   },
+   {
+    "period": "2023",
+    "value": 1230,
+    "note": "record year; Feb 2025 edition: $1.25B; first reported as 'more than $1 billion' ($1.1B on the Feb 2024 chart)"
+   },
+   {
+    "period": "2024",
+    "value": 892,
+    "note": "'our updated 2024 estimate'; first reported in Feb 2025 as $813.55M, 'a 35% decrease'"
+   },
+   {
+    "period": "2025",
+    "value": 820,
+    "note": "'more than $820 million', down about 8%; Chainalysis expects it to 'approach or exceed $900 million' as attribution improves. Median payment rose 368% from $12,738 (2024) to $59,556"
+   }
+  ],
+  "url": "https://www.chainalysis.com/blog/crypto-ransomware-2026/",
+  "notes": "Values 2020-2025 are the labels on the 'Annual ransomware losses 2020 - 2025' chart in the Crypto Crime Report 2026 ransomware chapter (blog post above; chart image https://www.chainalysis.com/wp-content/uploads/2026/02/r-charts-ccr-2026-3-2-1500x1248.png). Chainalysis revises every year as it attributes more addresses, usually upwards (2022: $457M -> $567M -> $655M -> $637M), so the latest year is an undercount and compare editions with care. Counts only payments it can trace on blockchains; it excludes downtime, recovery costs and payments it cannot attribute. 2025: leak-site claimed victims rose 50% (eCrime.ch data) while payments fell, and Chainalysis puts the share of victims paying at a possible all-time low of 28%."
+ },
+ {
+  "id": "coveware-average-ransom-payment",
+  "publisher": "Coveware (Veeam)",
+  "title": "Average ransom payment in ransomware cases Coveware handled, per quarter",
+  "unit": "US$",
+  "values": [
+   {
+    "period": "2018-Q3",
+    "value": 5973,
+    "note": "Q4 2018 report: 'The average ransom increased by 13% as compared to Q3 of 2018 ($5,973)'",
+    "url": "https://coveware.com/2019/01/covewares-2018-q4-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2018-Q4",
+    "value": 6733,
+    "note": "as restated in the Q1 2019 report",
+    "url": "https://coveware.com/2019/04/ransom-amounts-rise-90-in-q1-as-ryuk-ransomware-increases/"
+   },
+   {
+    "period": "2019-Q1",
+    "value": 12762,
+    "url": "https://coveware.com/2019/04/ransom-amounts-rise-90-in-q1-as-ryuk-ransomware-increases/"
+   },
+   {
+    "period": "2019-Q2",
+    "value": 36295,
+    "url": "https://coveware.com/2019/07/ransomware-amounts-rise-3x-in-q2-as-ryuk-amp-sodinokibi-spread/"
+   },
+   {
+    "period": "2019-Q3",
+    "value": 41198,
+    "url": "https://coveware.com/2019/11/q3-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2019-Q4",
+    "value": 84116,
+    "url": "https://coveware.com/2020/01/ransomware-costs-double-in-q4-as-ryuk-sodinokibi-proliferate/"
+   },
+   {
+    "period": "2020-Q1",
+    "value": 111605,
+    "note": "'average enterprise ransom payment'",
+    "url": "https://coveware.com/2020/04/q1-2020-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2020-Q2",
+    "value": 178254,
+    "url": "https://coveware.com/2020/08/q2-2020-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2020-Q3",
+    "value": 233817,
+    "url": "https://coveware.com/2020/11/q3-2020-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2020-Q4",
+    "value": 154108,
+    "url": "https://coveware.com/2021/02/ransomware-marketplace-report-q4-2020/"
+   },
+   {
+    "period": "2021-Q1",
+    "value": 220298,
+    "url": "https://coveware.com/2021/04/ransomware-attack-vectors-shift-as-new-software-vulnerability-exploits-abound/"
+   },
+   {
+    "period": "2021-Q2",
+    "value": 136576,
+    "url": "https://coveware.com/2021/07/q2-ransom-payment-amounts-decline-as-ransomware-becomes-a-national-security-priority/"
+   },
+   {
+    "period": "2021-Q3",
+    "value": 139739,
+    "url": "https://coveware.com/2021/10/ransomware-attacks-continue-as-pressure-mounts/"
+   },
+   {
+    "period": "2021-Q4",
+    "value": 322168,
+    "url": "https://coveware.com/2022/02/law-enforcement-pressure-forces-ransomware-groups-to-refine-tactics-in-q4-2021/"
+   },
+   {
+    "period": "2022-Q1",
+    "value": 211529,
+    "url": "https://coveware.com/2022/05/ransomware-threat-actors-pivot-from-big-game-to-big-shame-hunting/"
+   },
+   {
+    "period": "2022-Q2",
+    "value": 228125,
+    "url": "https://coveware.com/2022/07/fewer-ransomware-victims-pay-as-medium-ransom-falls-in-q2-2022/"
+   },
+   {
+    "period": "2022-Q3",
+    "value": 258143,
+    "url": "https://coveware.com/2022/10/q3-2022-quarterly-report/"
+   },
+   {
+    "period": "2022-Q4",
+    "value": 408644,
+    "note": "headline box; the text says $408,643",
+    "url": "https://coveware.com/2023/01/improved-security-and-backups-result-in-record-low-number-of-ransomware-payments/"
+   },
+   {
+    "period": "2023-Q1",
+    "value": 327883,
+    "note": "'Average Ransom Payment'",
+    "url": "https://coveware.com/2023/04/big-game-hunting-is-back-despite-decreasing-ransom-payment-amounts/"
+   },
+   {
+    "period": "2023-Q2",
+    "value": 740144,
+    "note": "'global Average Ransom Amount of $740,144 (+126% from Q1 2023)'",
+    "url": "https://coveware.com/2023/07/ransom-monetization-rates-fall-to-record-low-despite-jump-in-average-ransom-payments/"
+   },
+   {
+    "period": "2023-Q3",
+    "value": 850700,
+    "note": "the Q3 2023 report's sentence reads 'In Q2 2023 the average ransom payment increased to $850,700 (+15% from Q2 2023)', evidently meaning Q3",
+    "url": "https://coveware.com/2023/10/scattered-ransomware-attribution-blurs-focus-on-ir-fundamentals/"
+   },
+   {
+    "period": "2023-Q4",
+    "value": 568705,
+    "url": "https://coveware.com/2024/01/new-ransomware-reporting-requirements-kick-in-as-victims-increasingly-avoid-paying/"
+   },
+   {
+    "period": "2024-Q1",
+    "value": 381980,
+    "url": "https://coveware.com/2024/04/raas-devs-hurt-their-credibility-by-cheating-affiliates-in-q1-2024/"
+   },
+   {
+    "period": "2024-Q2",
+    "value": 391015,
+    "url": "https://coveware.com/2024/07/ransomware-actors-pivot-away-from-major-brands-in-q2-2024/"
+   },
+   {
+    "period": "2024-Q3",
+    "value": 479237,
+    "url": "https://coveware.com/2024/11/law-enforcement-doxxing-raises-risk-profile-for-threat-actors/"
+   },
+   {
+    "period": "2024-Q4",
+    "value": 553959,
+    "url": "https://coveware.com/2025/02/q4-report/"
+   },
+   {
+    "period": "2025-Q1",
+    "value": 552777,
+    "url": "https://coveware.com/2025/05/the-organizational-structure-of-ransomware-threat-actor-groups-is-evolving-before-our-eyes/"
+   },
+   {
+    "period": "2025-Q2",
+    "value": 1130070,
+    "url": "https://coveware.com/2025/07/targeted-social-engineering-is-en-vogue-as-ransom-payment-sizes-increase/"
+   },
+   {
+    "period": "2025-Q3",
+    "value": 376941,
+    "url": "https://coveware.com/2025/10/insider-threats-loom-while-ransom-payment-rates-plummet/"
+   },
+   {
+    "period": "2025-Q4",
+    "value": 591988,
+    "url": "https://coveware.com/2026/02/why-zero-day-downstream-mass-data-extortion-campaigns-are-losing-their-bite/"
+   },
+   {
+    "period": "2026-Q1",
+    "value": 680081,
+    "url": "https://coveware.com/2026/04/patch-management-goes-from-hard-to-ludicrous-in-the-agentic-ai-era/"
+   },
+   {
+    "period": "2026-Q2",
+    "value": 1880612,
+    "url": "https://coveware.com/2026/07/adverse-cyber-extortions-are-more-common-than-commonly-advised/"
+   },
+   {
+    "period": "2026-Q3",
+    "value": 1025278
+   }
+  ],
+  "url": "https://coveware.com/2026/10/the-silent-ransom-group-leak-shows-why-paying-for-silence-fails/",
+  "notes": "Coveware quarterly reports (incident-response negotiator; cases it handled, among victims that paid). Averages swing with a few very large payments; Coveware itself calls the median the better indicator. 2018-Q3 to 2019-Q1 are worded 'average ransom' in those early reports."
+ },
+ {
+  "id": "coveware-median-ransom-payment",
+  "publisher": "Coveware (Veeam)",
+  "title": "Median ransom payment in ransomware cases Coveware handled, per quarter",
+  "unit": "US$",
+  "values": [
+   {
+    "period": "2019-Q4",
+    "value": 41179,
+    "url": "https://coveware.com/2020/01/ransomware-costs-double-in-q4-as-ryuk-sodinokibi-proliferate/"
+   },
+   {
+    "period": "2020-Q1",
+    "value": 44021,
+    "url": "https://coveware.com/2020/04/q1-2020-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2020-Q2",
+    "value": 108597,
+    "note": "as restated in the Q3 2020 report",
+    "url": "https://coveware.com/2020/11/q3-2020-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2020-Q3",
+    "value": 110532,
+    "url": "https://coveware.com/2020/11/q3-2020-ransomware-marketplace-report/"
+   },
+   {
+    "period": "2020-Q4",
+    "value": 49450,
+    "url": "https://coveware.com/2021/02/ransomware-marketplace-report-q4-2020/"
+   },
+   {
+    "period": "2021-Q1",
+    "value": 78398,
+    "url": "https://coveware.com/2021/04/ransomware-attack-vectors-shift-as-new-software-vulnerability-exploits-abound/"
+   },
+   {
+    "period": "2021-Q2",
+    "value": 47008,
+    "url": "https://coveware.com/2021/07/q2-ransom-payment-amounts-decline-as-ransomware-becomes-a-national-security-priority/"
+   },
+   {
+    "period": "2021-Q3",
+    "value": 71674,
+    "url": "https://coveware.com/2021/10/ransomware-attacks-continue-as-pressure-mounts/"
+   },
+   {
+    "period": "2021-Q4",
+    "value": 117116,
+    "url": "https://coveware.com/2022/02/law-enforcement-pressure-forces-ransomware-groups-to-refine-tactics-in-q4-2021/"
+   },
+   {
+    "period": "2022-Q1",
+    "value": 73906,
+    "url": "https://coveware.com/2022/05/ransomware-threat-actors-pivot-from-big-game-to-big-shame-hunting/"
+   },
+   {
+    "period": "2022-Q2",
+    "value": 36360,
+    "url": "https://coveware.com/2022/07/fewer-ransomware-victims-pay-as-medium-ransom-falls-in-q2-2022/"
+   },
+   {
+    "period": "2022-Q3",
+    "value": 41987,
+    "url": "https://coveware.com/2022/10/q3-2022-quarterly-report/"
+   },
+   {
+    "period": "2022-Q4",
+    "value": 185972,
+    "url": "https://coveware.com/2023/01/improved-security-and-backups-result-in-record-low-number-of-ransomware-payments/"
+   },
+   {
+    "period": "2023-Q1",
+    "value": 158076,
+    "url": "https://coveware.com/2023/04/big-game-hunting-is-back-despite-decreasing-ransom-payment-amounts/"
+   },
+   {
+    "period": "2023-Q2",
+    "value": 190424,
+    "url": "https://coveware.com/2023/07/ransom-monetization-rates-fall-to-record-low-despite-jump-in-average-ransom-payments/"
+   },
+   {
+    "period": "2023-Q3",
+    "value": 200000,
+    "url": "https://coveware.com/2023/10/scattered-ransomware-attribution-blurs-focus-on-ir-fundamentals/"
+   },
+   {
+    "period": "2023-Q4",
+    "value": 200000,
+    "url": "https://coveware.com/2024/01/new-ransomware-reporting-requirements-kick-in-as-victims-increasingly-avoid-paying/"
+   },
+   {
+    "period": "2024-Q1",
+    "value": 250000,
+    "url": "https://coveware.com/2024/04/raas-devs-hurt-their-credibility-by-cheating-affiliates-in-q1-2024/"
+   },
+   {
+    "period": "2024-Q2",
+    "value": 170000,
+    "url": "https://coveware.com/2024/07/ransomware-actors-pivot-away-from-major-brands-in-q2-2024/"
+   },
+   {
+    "period": "2024-Q3",
+    "value": 200000,
+    "url": "https://coveware.com/2024/11/law-enforcement-doxxing-raises-risk-profile-for-threat-actors/"
+   },
+   {
+    "period": "2024-Q4",
+    "value": 110890,
+    "url": "https://coveware.com/2025/02/q4-report/"
+   },
+   {
+    "period": "2025-Q1",
+    "value": 200000,
+    "url": "https://coveware.com/2025/05/the-organizational-structure-of-ransomware-threat-actor-groups-is-evolving-before-our-eyes/"
+   },
+   {
+    "period": "2025-Q2",
+    "value": 400000,
+    "url": "https://coveware.com/2025/07/targeted-social-engineering-is-en-vogue-as-ransom-payment-sizes-increase/"
+   },
+   {
+    "period": "2025-Q3",
+    "value": 140000,
+    "url": "https://coveware.com/2025/10/insider-threats-loom-while-ransom-payment-rates-plummet/"
+   },
+   {
+    "period": "2025-Q4",
+    "value": 325000,
+    "url": "https://coveware.com/2026/02/why-zero-day-downstream-mass-data-extortion-campaigns-are-losing-their-bite/"
+   },
+   {
+    "period": "2026-Q1",
+    "value": 300750,
+    "url": "https://coveware.com/2026/04/patch-management-goes-from-hard-to-ludicrous-in-the-agentic-ai-era/"
+   },
+   {
+    "period": "2026-Q2",
+    "value": 150000,
+    "url": "https://coveware.com/2026/07/adverse-cyber-extortions-are-more-common-than-commonly-advised/"
+   },
+   {
+    "period": "2026-Q3",
+    "value": 400000
+   }
+  ],
+  "url": "https://coveware.com/2026/10/the-silent-ransom-group-leak-shows-why-paying-for-silence-fails/",
+  "notes": "First published in the Q4 2019 report. Same caveats as the average: Coveware's own client base, not all ransomware victims."
+ },
+ {
+  "id": "coveware-ransom-payment-rate",
+  "publisher": "Coveware (Veeam)",
+  "title": "Share of Coveware ransomware/extortion cases in which the victim paid, per quarter",
+  "unit": "%",
+  "values": [
+   {
+    "period": "2019-Q1",
+    "value": 85,
+    "note": "stated in the Q4 2022 report; annual rates in the same report: 76% (2019), 41% (2022)",
+    "url": "https://coveware.com/2023/01/improved-security-and-backups-result-in-record-low-number-of-ransomware-payments/"
+   },
+   {
+    "period": "2022-Q4",
+    "value": 37,
+    "url": "https://coveware.com/2023/01/improved-security-and-backups-result-in-record-low-number-of-ransomware-payments/"
+   },
+   {
+    "period": "2023-Q1",
+    "value": 45,
+    "note": "'crept up to 45%, reversing a downward trend that had spanned 4 consecutive' quarters",
+    "url": "https://coveware.com/2023/04/big-game-hunting-is-back-despite-decreasing-ransom-payment-amounts/"
+   },
+   {
+    "period": "2023-Q2",
+    "value": 34,
+    "note": "'record low'",
+    "url": "https://coveware.com/2023/07/ransom-monetization-rates-fall-to-record-low-despite-jump-in-average-ransom-payments/"
+   },
+   {
+    "period": "2023-Q3",
+    "value": 41,
+    "url": "https://coveware.com/2023/10/scattered-ransomware-attribution-blurs-focus-on-ir-fundamentals/"
+   },
+   {
+    "period": "2023-Q4",
+    "value": 29,
+    "note": "'record low'",
+    "url": "https://coveware.com/2024/01/new-ransomware-reporting-requirements-kick-in-as-victims-increasingly-avoid-paying/"
+   },
+   {
+    "period": "2024-Q1",
+    "value": 28,
+    "note": "'new record low'",
+    "url": "https://coveware.com/2024/04/raas-devs-hurt-their-credibility-by-cheating-affiliates-in-q1-2024/"
+   },
+   {
+    "period": "2024-Q2",
+    "value": 36,
+    "url": "https://coveware.com/2024/07/ransomware-actors-pivot-away-from-major-brands-in-q2-2024/"
+   },
+   {
+    "period": "2024-Q3",
+    "value": 32,
+    "url": "https://coveware.com/2024/11/law-enforcement-doxxing-raises-risk-profile-for-threat-actors/"
+   },
+   {
+    "period": "2024-Q4",
+    "value": 25,
+    "note": "'all-time low'",
+    "url": "https://coveware.com/2025/02/q4-report/"
+   },
+   {
+    "period": "2025-Q2",
+    "value": 26,
+    "url": "https://coveware.com/2025/07/targeted-social-engineering-is-en-vogue-as-ransom-payment-sizes-increase/"
+   },
+   {
+    "period": "2025-Q3",
+    "value": 23,
+    "note": "'historical low'",
+    "url": "https://coveware.com/2025/10/insider-threats-loom-while-ransom-payment-rates-plummet/"
+   },
+   {
+    "period": "2025-Q4",
+    "value": 20,
+    "note": "'approximately 20%', 'new historical low'",
+    "url": "https://coveware.com/2026/02/why-zero-day-downstream-mass-data-extortion-campaigns-are-losing-their-bite/"
+   },
+   {
+    "period": "2026-Q1",
+    "value": 23,
+    "note": "'ticked up slightly to 23%'",
+    "url": "https://coveware.com/2026/04/patch-management-goes-from-hard-to-ludicrous-in-the-agentic-ai-era/"
+   }
+  ],
+  "url": "https://coveware.com/2026/10/the-silent-ransom-group-leak-shows-why-paying-for-silence-fails/",
+  "notes": "Quarterly rates as stated in the text of each report (charts with every quarter exist only as images). The 2025-26 reports say the rate covers all impact scenarios (encryption, data exfiltration and other extortion); earlier reports do not always say. Q1 2025 ('rose slightly') and Q2 2026 ('sunk to a new record low') give no number and are omitted. Coveware: rates fell from 'over 80% in 2019' to 20-26% in 2025-26; data-exfiltration-only cases paid 19% (Q3 2025) and 15% (Q2 2026)."
+ },
+ {
+  "id": "cloudflare-ddos-attacks-quarterly",
+  "publisher": "Cloudflare (quarterly DDoS threat reports)",
+  "title": "DDoS attacks mitigated by Cloudflare per quarter (network-layer + HTTP)",
+  "unit": "million attacks",
+  "values": [
+   {
+    "period": "2024-Q1",
+    "value": 4.5,
+    "note": "'a 50% year-over-year (YoY) increase'",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q1/"
+   },
+   {
+    "period": "2024-Q2",
+    "value": 4.0,
+    "note": "2.2 million network-layer + 1.8 million HTTP (HTTP 'normalized')",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q2/"
+   },
+   {
+    "period": "2024-Q3",
+    "value": 6.0,
+    "note": "'nearly 6 million', +49% QoQ, +55% YoY; half HTTP, half network-layer",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q3/"
+   },
+   {
+    "period": "2024-Q4",
+    "value": 6.9,
+    "note": "3.4 million L3/4 + 3.5 million HTTP; +16% QoQ, +83% YoY",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q4/"
+   },
+   {
+    "period": "2025-Q1",
+    "value": 20.5,
+    "note": "16.8 million network-layer, of which about 13.5 million in an 18-day campaign against Magic Transit customers and Cloudflare itself (Q4 2025 report); +358% YoY",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2025-q1/"
+   },
+   {
+    "period": "2025-Q2",
+    "value": 7.3,
+    "note": "3.2 million L3/4 + 4.1 million HTTP",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2025-q2/"
+   },
+   {
+    "period": "2025-Q3",
+    "value": 8.3,
+    "note": "5.9 million network-layer + 2.4 million HTTP; +15% QoQ, +40% YoY; 36.2 million year to date",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-2025-q3/"
+   },
+   {
+    "period": "2025-Q4",
+    "value": 10.9,
+    "note": "derived, not printed: 2025 total of 47.1 million minus the 36.2 million year-to-date figure in the Q3 report; consistent with the Q4 report's '+31% over the previous quarter'; network-layer attacks were 78% of the quarter's attacks"
+   }
+  ],
+  "url": "https://blog.cloudflare.com/ddos-threat-report-2025-q4/",
+  "notes": "Counts of attacks against Cloudflare's own customers and network, so they grow with Cloudflare's customer base and change with its detection and counting rules (the Q2 2024 HTTP figure is 'normalized'). One campaign can dominate a quarter (Q1 2025). Reports before 2024 give only percentage changes, not counts; from 2026 Cloudflare reports network-layer attacks and HTTP DDoS requests (not HTTP attacks) separately, so no combined 2026 counts exist (see cloudflare-network-layer-ddos-quarterly)."
+ },
+ {
+  "id": "cloudflare-ddos-attacks-annual",
+  "publisher": "Cloudflare (quarterly DDoS threat reports)",
+  "title": "DDoS attacks mitigated by Cloudflare per year",
+  "unit": "million attacks",
+  "values": [
+   {
+    "period": "2023",
+    "value": 14.0,
+    "note": "'in the entire year of 2023, we mitigated 14 million DDoS attacks' (Q2 2024 report); the Q4 2023 report gives 5.2 million HTTP + 8.7 million network-layer",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q2/"
+   },
+   {
+    "period": "2024",
+    "value": 21.3,
+    "note": "'around 21.3 million', +53% on 2023",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q4/"
+   },
+   {
+    "period": "2025",
+    "value": 47.1,
+    "note": "'more than doubled to an incredible 47.1 million'; 'spiked 236% between 2023 and 2025'"
+   }
+  ],
+  "url": "https://blog.cloudflare.com/ddos-threat-report-2025-q4/",
+  "notes": "Same caveats as the quarterly series. 2023 is the first year with a published total."
+ },
+ {
+  "id": "cloudflare-network-layer-ddos-annual",
+  "publisher": "Cloudflare (quarterly DDoS threat reports)",
+  "title": "Network-layer (L3/4) DDoS attacks mitigated by Cloudflare per year",
+  "unit": "million attacks",
+  "values": [
+   {
+    "period": "2023",
+    "value": 8.7,
+    "note": "+85% on 2022",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-2023-q4/"
+   },
+   {
+    "period": "2024",
+    "value": 11.4
+   },
+   {
+    "period": "2025",
+    "value": 34.4,
+    "note": "'more than tripled'; about 13.5 million were one 18-day campaign in Q1"
+   }
+  ],
+  "url": "https://blog.cloudflare.com/ddos-threat-report-2025-q4/",
+  "notes": "The one attack measure Cloudflare has kept since 2023; 2026 H1 (Jan-Jun): 23.2 million network-layer attacks plus 29.64 trillion HTTP DDoS requests (https://blog.cloudflare.com/ddos-threat-report-2026-h1/)."
+ },
+ {
+  "id": "cloudflare-network-layer-ddos-quarterly",
+  "publisher": "Cloudflare (quarterly DDoS threat reports)",
+  "title": "Network-layer (L3/4) DDoS attacks mitigated by Cloudflare per quarter, where published",
+  "unit": "million attacks",
+  "values": [
+   {
+    "period": "2024-Q2",
+    "value": 2.2,
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q2/"
+   },
+   {
+    "period": "2024-Q4",
+    "value": 3.4,
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2024-q4/"
+   },
+   {
+    "period": "2025-Q1",
+    "value": 16.8,
+    "note": "18-day campaign; +397% QoQ, +509% YoY",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2025-q1/"
+   },
+   {
+    "period": "2025-Q2",
+    "value": 3.2,
+    "note": "-81% QoQ",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-for-2025-q2/"
+   },
+   {
+    "period": "2025-Q3",
+    "value": 5.9,
+    "note": "+87% QoQ, +95% YoY",
+    "url": "https://blog.cloudflare.com/ddos-threat-report-2025-q3/"
+   },
+   {
+    "period": "2026-Q3",
+    "value": 18.2,
+    "note": "'+208% increase from the same quarter in 2025'; about 8,226 an hour"
+   }
+  ],
+  "url": "https://blog.cloudflare.com/ddos-threat-report-2026-q3/",
+  "notes": "Quarters missing where the report gives no network-layer count (2024 Q1; 2024 Q3 said only 'half' of nearly 6 million; 2025 Q4 only a 78% share; 2026 Q1-Q2 were reported as a half-year: 23.2 million in H1 2026, https://blog.cloudflare.com/ddos-threat-report-2026-h1/). Q3 2026 HTTP DDoS traffic: 14.4 trillion requests."
+ },
+ {
+  "id": "netscout-ddos-attacks-annual",
+  "publisher": "NETSCOUT (ATLAS / ASERT DDoS Threat Intelligence Report)",
+  "title": "DDoS attacks observed by NETSCOUT ATLAS per year",
+  "unit": "million attacks",
+  "values": [
+   {
+    "period": "2019",
+    "value": 8.5,
+    "url": "https://www.netscout.com/blog/asert/crossing-10-million-mark-ddos-attacks-2020",
+    "note": "'2019's count of 8.5 million' (2020 post)"
+   },
+   {
+    "period": "2020",
+    "value": 10.09,
+    "url": "https://www.netscout.com/blog/asert/crossing-10-million-mark-ddos-attacks-2020",
+    "note": "10,089,687 attacks, 'for the first time in history ... more than 10 million DDoS attacks in a single year'"
+   },
+   {
+    "period": "2021",
+    "value": 9.75,
+    "note": "'a 3 percent decrease from the record' of 2020; 2H 2021 report (old counting method)"
+   }
+  ],
+  "url": "https://www.netscout.com/blog/bad-actors-innovate-extort-and-launch-97-million-ddos-attacks",
+  "notes": "NETSCOUT's ATLAS gathers attack data from service-provider networks worldwide (attacks recorded in 203-209 countries and territories in recent reports). From September 2022 NETSCOUT changed its detection algorithm ('the number of DDoS attacks has increased significantly' as a side effect: https://www.netscout.com/blog/revamped-threat-report-reflects-data-analysis-formatting), so counts from 2022 on are not comparable with these."
+ },
+ {
+  "id": "netscout-ddos-attacks-half-year",
+  "publisher": "NETSCOUT (ATLAS / ASERT DDoS Threat Intelligence Report)",
+  "title": "DDoS attacks observed by NETSCOUT ATLAS per half-year (where a count was readable)",
+  "unit": "million attacks",
+  "values": [
+   {
+    "period": "2021-H1",
+    "value": 5.4,
+    "url": "https://www.netscout.com/blog/asert/what-happened-second-half-2021",
+    "note": "old counting method"
+   },
+   {
+    "period": "2021-H2",
+    "value": 4.4,
+    "url": "https://www.netscout.com/blog/bad-actors-innovate-extort-and-launch-97-million-ddos-attacks",
+    "note": "'approximately 4.4 million'; NETSCOUT later wrote that the 2H 2021 report gave 4.7 million and that its new algorithm counts 'closer to 6 million' for that half-year (https://www.netscout.com/blog/revamped-threat-report-reflects-data-analysis-formatting)"
+   },
+   {
+    "period": "2023-H1",
+    "value": 7.9,
+    "url": "https://www.netscout.com/blog/top-6-ddos-lessons-1h-2023",
+    "note": "'nearly 7.9 million' (Issue 11)"
+   },
+   {
+    "period": "2025-H2",
+    "value": 8.0,
+    "url": "https://www.netscout.com/blog/how-botnet-driven-ddos-attacks-evolved-2h-2025",
+    "note": "'more than 8 million' in 203 countries and territories; EMEA 3.3M, APAC 1.9M, North America 1.27M, Latin America 1.01M"
+   },
+   {
+    "period": "2026-H1",
+    "value": 9.1,
+    "note": "'more than 9.1 million DDoS attacks across 209 countries and territories' (Issue 17); attacks over 1 Tbps or 1 Gpps up 1,286% YoY"
+   }
+  ],
+  "url": "https://www.netscout.com/threatreport",
+  "notes": "Half-years 2022-H1 to 2023-H2 (except 2023-H1) and 2024-H1 to 2025-H1 were not found on netscout.com pages readable in this session (the full reports are gated PDFs). Counting method changed in 2022 (see netscout-ddos-attacks-annual), so 2021 is not comparable with 2023 onwards."
+ },
+ {
+  "id": "verizon-dbir-ransomware-share",
+  "publisher": "Verizon Data Breach Investigations Report (DBIR)",
+  "title": "Share of confirmed data breaches involving ransomware, by DBIR edition",
+  "unit": "%",
+  "values": [
+   {
+    "period": "2021",
+    "value": 10,
+    "note": "'appearing in 10% of them, more than doubling its frequency from last year' [29,207 incidents / 5,258 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2021-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2022",
+    "value": 25,
+    "note": "'an almost 13% increase - a rise as big as the last five years combined (for a total of 25% this year)' [23,896 incidents / 5,212 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2022-dbir-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2023",
+    "value": 24,
+    "note": "'held steady (statistically, at least) at 24%'; ransomware in 15.5% of incidents [16,312 incidents / 5,199 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2023-data-breach-investigations-report-dbir.pdf"
+   },
+   {
+    "period": "2024",
+    "value": 32,
+    "note": "Ransomware 23% plus pure Extortion 9% ('when combined ... a strong growth to 32% of breaches'); the 2025 edition measures its growth from this combined figure [30,458 incidents / 10,626 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2024-dbir-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 44,
+    "note": "'The presence of Ransomware, with or without encryption ... a 37% increase from last year's report. It was present in 44%'; 39% of breaches at large organisations, 88% at SMBs [22,052 incidents / 12,195 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2026",
+    "value": 48,
+    "note": "'Ransomware grew again to 48% of all breaches, up from 44%'; 69% of ransomware victims did not pay (executive summary) [more than 31,000 incidents / more than 22,000 breaches]"
+   }
+  ],
+  "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+  "notes": "Definition widened in 2024-2025: from 2024 'Extortion' without encryption is counted alongside ransomware, and the 2025 edition counts 'Ransomware, with or without encryption'. Earlier editions (2020 and before) gave ransomware as a share of malware incidents (2020 edition: 27% of malware incidents), not of breaches. Period = DBIR edition (published around May; each edition covers incidents from roughly November two years before to October of the previous year). Shares are of confirmed data breaches in Verizon's contributed dataset, whose size and contributor mix change every year (incidents/breaches analysed are given in each note), so shifts can reflect dataset changes as well as the threat."
+ },
+ {
+  "id": "verizon-dbir-vuln-exploitation-share",
+  "publisher": "Verizon Data Breach Investigations Report (DBIR)",
+  "title": "Share of breaches whose initial access was exploitation of a vulnerability, by DBIR edition",
+  "unit": "%",
+  "values": [
+   {
+    "period": "2025",
+    "value": 20,
+    "note": "exploitation of vulnerabilities as initial access 'reaching 20%' ('a 34% increase from last year'); use of stolen credentials 22%, down from 31% [22,052 incidents / 12,195 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2026",
+    "value": 31,
+    "note": "'now the most common initial access vector for breaches ... risen to 31%', credential abuse down to 13% (executive summary; n=19,905 breaches with a known vector) [more than 31,000 incidents / more than 22,000 breaches]"
+   }
+  ],
+  "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+  "notes": "The 2024 edition reported that vulnerability exploitation as the critical path to a breach 'almost tripled (180% increase)', citing 'the effect of MOVEit and similar zero-day vulnerabilities', but its share was not found in the text read (20% being 'a 34% increase' would put it near 15%, agent's arithmetic). Period = DBIR edition (published around May; each edition covers incidents from roughly November two years before to October of the previous year). Shares are of confirmed data breaches in Verizon's contributed dataset, whose size and contributor mix change every year (incidents/breaches analysed are given in each note), so shifts can reflect dataset changes as well as the threat."
+ },
+ {
+  "id": "verizon-dbir-third-party-share",
+  "publisher": "Verizon Data Breach Investigations Report (DBIR)",
+  "title": "Share of breaches with third-party (supplier/partner) involvement, by DBIR edition",
+  "unit": "%",
+  "values": [
+   {
+    "period": "2024",
+    "value": 15,
+    "note": "as restated in the 2025 edition ('doubled, going from 15% to 30%') [30,458 incidents / 10,626 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2025",
+    "value": 30,
+    "note": "third party involved in 30% of breaches [22,052 incidents / 12,195 breaches]",
+    "url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+   },
+   {
+    "period": "2026",
+    "value": 48,
+    "note": "'increased by 60% from last year's dataset, reaching 48% of total breaches' [more than 31,000 incidents / more than 22,000 breaches]"
+   }
+  ],
+  "url": "https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf",
+  "notes": "Breaches in which a supplier, partner or other third party was involved. Period = DBIR edition (published around May; each edition covers incidents from roughly November two years before to October of the previous year). Shares are of confirmed data breaches in Verizon's contributed dataset, whose size and contributor mix change every year (incidents/breaches analysed are given in each note), so shifts can reflect dataset changes as well as the threat."
+ },
+ {
+  "id": "hhs-ocr-hacking-breaches",
+  "publisher": "US HHS Office for Civil Rights (HIPAA breach portal)",
+  "title": "Health-data breaches (500+ people) reported to HHS OCR as 'Hacking/IT Incident', per year",
+  "unit": "breaches",
+  "values": [
+   {
+    "period": "2010",
+    "value": 8
+   },
+   {
+    "period": "2011",
+    "value": 17
+   },
+   {
+    "period": "2012",
+    "value": 17
+   },
+   {
+    "period": "2013",
+    "value": 29
+   },
+   {
+    "period": "2014",
+    "value": 39
+   },
+   {
+    "period": "2015",
+    "value": 56
+   },
+   {
+    "period": "2016",
+    "value": 114
+   },
+   {
+    "period": "2017",
+    "value": 149
+   },
+   {
+    "period": "2018",
+    "value": 165
+   },
+   {
+    "period": "2019",
+    "value": 314
+   },
+   {
+    "period": "2020",
+    "value": 457
+   },
+   {
+    "period": "2021",
+    "value": 546
+   },
+   {
+    "period": "2022",
+    "value": 568
+   },
+   {
+    "period": "2023",
+    "value": 607
+   },
+   {
+    "period": "2024",
+    "value": 612
+   },
+   {
+    "period": "2025",
+    "value": 656
+   },
+   {
+    "period": "2026",
+    "value": 546,
+    "note": "part year: submissions to 16 Oct 2026 (latest in the list on 17 Nov 2026)"
+   }
+  ],
+  "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report_hip.jsf",
+  "notes": "Counted when 'Type of Breach' includes 'Hacking/IT Incident' (ransomware, intrusions, compromised e-mail and servers). The share of all breaches rose from 4% (2010) to over 80% (2023-2026). Agent's tally of the portal's two lists ('Under Investigation', last 24 months, and 'Archive', 2009 onwards), both exported as CSV from the portal on 2026-11-17 (8,092 rows; no breach appears in both lists). Year = 'Breach Submission Date' (when the entity reported to OCR), not when the breach happened. Only breaches affecting 500 or more people are listed; the reporting rule began in September 2009 (2009 has 18 rows, omitted)."
+ },
+ {
+  "id": "hhs-ocr-breaches-total",
+  "publisher": "US HHS Office for Civil Rights (HIPAA breach portal)",
+  "title": "All health-data breaches (500+ people) reported to HHS OCR, per year",
+  "unit": "breaches",
+  "values": [
+   {
+    "period": "2010",
+    "value": 199
+   },
+   {
+    "period": "2011",
+    "value": 200
+   },
+   {
+    "period": "2012",
+    "value": 218
+   },
+   {
+    "period": "2013",
+    "value": 277
+   },
+   {
+    "period": "2014",
+    "value": 314
+   },
+   {
+    "period": "2015",
+    "value": 270
+   },
+   {
+    "period": "2016",
+    "value": 328
+   },
+   {
+    "period": "2017",
+    "value": 358
+   },
+   {
+    "period": "2018",
+    "value": 369
+   },
+   {
+    "period": "2019",
+    "value": 511
+   },
+   {
+    "period": "2020",
+    "value": 663
+   },
+   {
+    "period": "2021",
+    "value": 715
+   },
+   {
+    "period": "2022",
+    "value": 718
+   },
+   {
+    "period": "2023",
+    "value": 745
+   },
+   {
+    "period": "2024",
+    "value": 741
+   },
+   {
+    "period": "2025",
+    "value": 811
+   },
+   {
+    "period": "2026",
+    "value": 637,
+    "note": "part year: submissions to 16 Oct 2026 (latest in the list on 17 Nov 2026)"
+   }
+  ],
+  "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report_hip.jsf",
+  "notes": "All breach types (hacking/IT, unauthorised access/disclosure, theft, loss, improper disposal). Agent's tally of the portal's two lists ('Under Investigation', last 24 months, and 'Archive', 2009 onwards), both exported as CSV from the portal on 2026-11-17 (8,092 rows; no breach appears in both lists). Year = 'Breach Submission Date' (when the entity reported to OCR), not when the breach happened. Only breaches affecting 500 or more people are listed; the reporting rule began in September 2009 (2009 has 18 rows, omitted)."
+ },
+ {
+  "id": "hhs-ocr-hacking-individuals",
+  "publisher": "US HHS Office for Civil Rights (HIPAA breach portal)",
+  "title": "People affected by 'Hacking/IT Incident' health-data breaches reported to HHS OCR, per year",
+  "unit": "million people",
+  "values": [
+   {
+    "period": "2010",
+    "value": 0.09
+   },
+   {
+    "period": "2011",
+    "value": 0.3
+   },
+   {
+    "period": "2012",
+    "value": 0.91
+   },
+   {
+    "period": "2013",
+    "value": 0.3
+   },
+   {
+    "period": "2014",
+    "value": 7.99
+   },
+   {
+    "period": "2015",
+    "value": 110.97,
+    "note": "Anthem (78.8 million) dominates"
+   },
+   {
+    "period": "2016",
+    "value": 13.48
+   },
+   {
+    "period": "2017",
+    "value": 3.7
+   },
+   {
+    "period": "2018",
+    "value": 11.29
+   },
+   {
+    "period": "2019",
+    "value": 40.99
+   },
+   {
+    "period": "2020",
+    "value": 32.64
+   },
+   {
+    "period": "2021",
+    "value": 58.99
+   },
+   {
+    "period": "2022",
+    "value": 56.13
+   },
+   {
+    "period": "2023",
+    "value": 177.98
+   },
+   {
+    "period": "2024",
+    "value": 274.72,
+    "note": "Change Healthcare (192.7 million) dominates"
+   },
+   {
+    "period": "2025",
+    "value": 135.61,
+    "note": "largest: Conduent Business Services (62.2 million as listed)"
+   },
+   {
+    "period": "2026",
+    "value": 87.94,
+    "note": "part year: submissions to 16 Oct 2026 (latest in the list on 17 Nov 2026)"
+   }
+  ],
+  "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report_hip.jsf",
+  "notes": "Sum of 'Individuals Affected' as listed (entities update estimates; one record can dominate a year). Not de-duplicated across breaches: one person can be counted many times. Agent's tally of the portal's two lists ('Under Investigation', last 24 months, and 'Archive', 2009 onwards), both exported as CSV from the portal on 2026-11-17 (8,092 rows; no breach appears in both lists). Year = 'Breach Submission Date' (when the entity reported to OCR), not when the breach happened. Only breaches affecting 500 or more people are listed; the reporting rule began in September 2009 (2009 has 18 rows, omitted)."
+ },
+ {
+  "id": "enisa-threat-landscape-incidents",
+  "publisher": "ENISA (EU Agency for Cybersecurity)",
+  "title": "Cyber incidents collected and analysed for the ENISA Threat Landscape report (EU focus), per reporting year (July-June)",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2022-07/2023-06",
+    "value": 2580,
+    "url": "https://www.enisa.europa.eu/sites/default/files/publications/ENISA%20Threat%20Landscape%202023.pdf",
+    "note": "ETL 2023: 'approximately 2 580 incidents, with an additional 220 incidents specifically targeting two or more EU Member States'"
+   },
+   {
+    "period": "2023-07/2024-06",
+    "value": 11079,
+    "url": "https://www.enisa.europa.eu/sites/default/files/2024-11/ENISA%20Threat%20Landscape%202024_0.pdf",
+    "note": "ETL 2024: 'ENISA observed 11,079 incidents, including 322 incidents specifically targeting two or more EU Member States'"
+   },
+   {
+    "period": "2024-07/2025-06",
+    "value": 4875,
+    "note": "ETL 2025 (v1.3, Sep 2026): 'collected and analysed 4 875 incidents, mainly based on information from open sources' using an updated methodology (August 2025); hacktivist DDoS dominated by count"
+   }
+  ],
+  "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202025_v1.3_September2026_0.pdf",
+  "notes": "Counts of incidents ENISA curated, mostly from open sources plus some shared by Member States; they reflect ENISA's collection effort and changing methodology (ENISA notes that most DDoS incidents reported through OSINT had 'little to no impact'), not the number of attacks in the EU. The three editions are not comparable with each other; ETL 2022 and earlier gave no total. Use only as context, never as a trend."
+ },
+ {
+  "id": "ransomware-live-victims-monthly",
+  "publisher": "Ransomware.live (Julien Mousqueton)",
+  "title": "Victims posted on ransomware groups' leak sites per month (Ransomware.live tracker)",
+  "unit": "victims posted",
+  "values": [
+   {
+    "period": "2023-01",
+    "value": 147
+   },
+   {
+    "period": "2023-02",
+    "value": 221
+   },
+   {
+    "period": "2023-03",
+    "value": 437
+   },
+   {
+    "period": "2023-04",
+    "value": 479
+   },
+   {
+    "period": "2023-05",
+    "value": 394
+   },
+   {
+    "period": "2023-06",
+    "value": 399
+   },
+   {
+    "period": "2023-07",
+    "value": 906
+   },
+   {
+    "period": "2023-08",
+    "value": 418
+   },
+   {
+    "period": "2023-09",
+    "value": 498
+   },
+   {
+    "period": "2023-10",
+    "value": 393
+   },
+   {
+    "period": "2023-11",
+    "value": 503
+   },
+   {
+    "period": "2023-12",
+    "value": 533
+   },
+   {
+    "period": "2024-01",
+    "value": 292
+   },
+   {
+    "period": "2024-02",
+    "value": 406
+   },
+   {
+    "period": "2024-03",
+    "value": 410
+   },
+   {
+    "period": "2024-04",
+    "value": 738
+   },
+   {
+    "period": "2024-05",
+    "value": 594
+   },
+   {
+    "period": "2024-06",
+    "value": 417
+   },
+   {
+    "period": "2024-07",
+    "value": 431
+   },
+   {
+    "period": "2024-08",
+    "value": 486
+   },
+   {
+    "period": "2024-09",
+    "value": 404
+   },
+   {
+    "period": "2024-10",
+    "value": 547
+   },
+   {
+    "period": "2024-11",
+    "value": 697
+   },
+   {
+    "period": "2024-12",
+    "value": 683
+   },
+   {
+    "period": "2025-01",
+    "value": 617
+   },
+   {
+    "period": "2025-02",
+    "value": 1013
+   },
+   {
+    "period": "2025-03",
+    "value": 756
+   },
+   {
+    "period": "2025-04",
+    "value": 534
+   },
+   {
+    "period": "2025-05",
+    "value": 615
+   },
+   {
+    "period": "2025-06",
+    "value": 510
+   },
+   {
+    "period": "2025-07",
+    "value": 550
+   },
+   {
+    "period": "2025-08",
+    "value": 540
+   },
+   {
+    "period": "2025-09",
+    "value": 614
+   },
+   {
+    "period": "2025-10",
+    "value": 843
+   },
+   {
+    "period": "2025-11",
+    "value": 740
+   },
+   {
+    "period": "2025-12",
+    "value": 895
+   },
+   {
+    "period": "2026-01",
+    "value": 705
+   },
+   {
+    "period": "2026-02",
+    "value": 799
+   },
+   {
+    "period": "2026-03",
+    "value": 850
+   },
+   {
+    "period": "2026-04",
+    "value": 869
+   },
+   {
+    "period": "2026-05",
+    "value": 791
+   },
+   {
+    "period": "2026-06",
+    "value": 712
+   },
+   {
+    "period": "2026-07",
+    "value": 954
+   },
+   {
+    "period": "2026-08",
+    "value": 1162
+   },
+   {
+    "period": "2026-09",
+    "value": 829
+   },
+   {
+    "period": "2026-10",
+    "value": 992
+   },
+   {
+    "period": "2026-11",
+    "value": 633,
+    "note": "part month, to 17 Nov 2026 (page updated 19:50 UTC)"
+   }
+  ],
+  "url": "https://www.ransomware.live/stats",
+  "notes": "Read from the monthlyData array embedded in the Ransomware.live statistics page on 2026-11-17. Leak-site posts are claims by criminals: some are reposts or fakes, victims that paid are usually not posted, and coverage depends on which leak sites the tracker follows, so this measures extortion activity made public, not all ransomware attacks. Figures are revised as the tracker backfills. The page shows 2023 onwards; its all-time total is 33,957 victims and 423 groups."
+ },
+ {
+  "id": "ransomware-live-victims-annual",
+  "publisher": "Ransomware.live (Julien Mousqueton)",
+  "title": "Victims posted on ransomware leak sites per year (Ransomware.live tracker)",
+  "unit": "victims posted",
+  "values": [
+   {
+    "period": "2023",
+    "value": 5328
+   },
+   {
+    "period": "2024",
+    "value": 6105
+   },
+   {
+    "period": "2025",
+    "value": 8227
+   },
+   {
+    "period": "2026",
+    "value": 9296,
+    "note": "to 17 Nov 2026"
+   }
+  ],
+  "url": "https://www.ransomware.live/stats",
+  "notes": "Sums of the monthly figures (they equal the page's December cumulative values: 5,328 for 2023, 6,105 for 2024, 8,227 for 2025). Chainalysis cites eCrime.ch data showing a 50% rise in claimed victims in 2025; Ransomware.live shows +35% (agent's arithmetic). Same caveats as the monthly series."
+ },
+ {
+  "id": "cisa-kev-additions",
+  "publisher": "US CISA (Known Exploited Vulnerabilities catalog)",
+  "title": "Vulnerabilities added to CISA's Known Exploited Vulnerabilities catalog per year",
+  "unit": "CVEs added",
+  "values": [
+   {
+    "period": "2021",
+    "value": 311,
+    "note": "catalogue launched 3 Nov 2021 with a backlog of older exploited CVEs"
+   },
+   {
+    "period": "2022",
+    "value": 555
+   },
+   {
+    "period": "2023",
+    "value": 187
+   },
+   {
+    "period": "2024",
+    "value": 186
+   },
+   {
+    "period": "2025",
+    "value": 245
+   },
+   {
+    "period": "2026",
+    "value": 298,
+    "note": "to 17 Nov 2026 (catalog version 2026.11.17)"
+   }
+  ],
+  "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "notes": "Agent's tally of dateAdded in the catalog JSON (1,782 entries, version 2026.11.17). Additions reflect CISA's confirmation of in-the-wild exploitation and its own workload; the earliest dateAdded is 3 Nov 2021 and 2021-2022 include a backlog of older CVEs."
+ },
+ {
+  "id": "cisa-kev-ransomware-known",
+  "publisher": "US CISA (Known Exploited Vulnerabilities catalog)",
+  "title": "KEV entries flagged 'Known' ransomware campaign use, by year added",
+  "unit": "CVEs",
+  "values": [
+   {
+    "period": "2021",
+    "value": 84
+   },
+   {
+    "period": "2022",
+    "value": 132
+   },
+   {
+    "period": "2023",
+    "value": 43
+   },
+   {
+    "period": "2024",
+    "value": 44
+   },
+   {
+    "period": "2025",
+    "value": 31
+   },
+   {
+    "period": "2026",
+    "value": 27,
+    "note": "to 17 Nov 2026"
+   }
+  ],
+  "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "notes": "Agent's tally of knownRansomwareCampaignUse = 'Known' by dateAdded. CISA sets or changes the flag after an entry is added, so recent years are undercounted."
+ },
+ {
+  "id": "cfr-state-sponsored-cyber-operations",
+  "publisher": "Council on Foreign Relations (Cyber Operations Tracker)",
+  "title": "Publicly known state-sponsored cyber operations per year (CFR Cyber Operations Tracker)",
+  "unit": "operations",
+  "values": [
+   {
+    "period": "2005",
+    "value": 1
+   },
+   {
+    "period": "2006",
+    "value": 3
+   },
+   {
+    "period": "2007",
+    "value": 10
+   },
+   {
+    "period": "2008",
+    "value": 7
+   },
+   {
+    "period": "2009",
+    "value": 4
+   },
+   {
+    "period": "2010",
+    "value": 9
+   },
+   {
+    "period": "2011",
+    "value": 15
+   },
+   {
+    "period": "2012",
+    "value": 12
+   },
+   {
+    "period": "2013",
+    "value": 18
+   },
+   {
+    "period": "2014",
+    "value": 32
+   },
+   {
+    "period": "2015",
+    "value": 34
+   },
+   {
+    "period": "2016",
+    "value": 33
+   },
+   {
+    "period": "2017",
+    "value": 46
+   },
+   {
+    "period": "2018",
+    "value": 79
+   },
+   {
+    "period": "2019",
+    "value": 74
+   },
+   {
+    "period": "2020",
+    "value": 119
+   },
+   {
+    "period": "2021",
+    "value": 109
+   },
+   {
+    "period": "2022",
+    "value": 149
+   },
+   {
+    "period": "2023",
+    "value": 124
+   }
+  ],
+  "url": "https://static.cfr.org/cyber-operations/data/cyber-operations-incidents.csv",
+  "notes": "Agent's tally of the tracker's CSV download (897 rows, 2005-08-25 to 2023-12-19; 19 rows without a date omitted). The CSV has no entries after December 2023. About 80% of operations are espionage; disruptive types (sabotage, data destruction, denial of service) are in cfr-state-sponsored-disruptive-operations. Counts reflect what becomes public and what CFR catalogued, so the rise since 2014 likely reflects more public disclosure and attribution as well as more operations."
+ },
+ {
+  "id": "cfr-state-sponsored-disruptive-operations",
+  "publisher": "Council on Foreign Relations (Cyber Operations Tracker)",
+  "title": "Publicly known state-sponsored sabotage, data-destruction and denial-of-service operations per year (CFR tracker)",
+  "unit": "operations",
+  "values": [
+   {
+    "period": "2005",
+    "value": 0
+   },
+   {
+    "period": "2006",
+    "value": 0
+   },
+   {
+    "period": "2007",
+    "value": 3
+   },
+   {
+    "period": "2008",
+    "value": 1
+   },
+   {
+    "period": "2009",
+    "value": 1
+   },
+   {
+    "period": "2010",
+    "value": 2
+   },
+   {
+    "period": "2011",
+    "value": 2
+   },
+   {
+    "period": "2012",
+    "value": 5
+   },
+   {
+    "period": "2013",
+    "value": 1
+   },
+   {
+    "period": "2014",
+    "value": 2
+   },
+   {
+    "period": "2015",
+    "value": 2
+   },
+   {
+    "period": "2016",
+    "value": 6
+   },
+   {
+    "period": "2017",
+    "value": 6
+   },
+   {
+    "period": "2018",
+    "value": 5
+   },
+   {
+    "period": "2019",
+    "value": 10
+   },
+   {
+    "period": "2020",
+    "value": 9
+   },
+   {
+    "period": "2021",
+    "value": 6
+   },
+   {
+    "period": "2022",
+    "value": 21
+   },
+   {
+    "period": "2023",
+    "value": 10
+   }
+  ],
+  "url": "https://static.cfr.org/cyber-operations/data/cyber-operations-incidents.csv",
+  "notes": "Agent's tally of rows whose Type is Sabotage, Data destruction or Denial of service (94 rows, 92 of them dated). Small numbers; same coverage caveats as the full series."
+ },
+ {
+  "id": "itrc-us-data-compromises",
+  "publisher": "Identity Theft Resource Center (ITRC)",
+  "title": "Publicly reported US data compromises (breaches, exposures, leaks) tracked by the ITRC per year",
+  "unit": "compromises",
+  "values": [
+   {
+    "period": "2016",
+    "value": 1091,
+    "url": "https://www.idtheftcenter.org/post/data-breaches-up-nearly-45-percent-according-to-annual-review-by-identity-theft-resource-center-and-cyberscout/",
+    "note": "'last year's record totals of 1,091 breaches' (2017 review)"
+   },
+   {
+    "period": "2017",
+    "value": 1579,
+    "url": "https://www.idtheftcenter.org/post/data-breaches-up-nearly-45-percent-according-to-annual-review-by-identity-theft-resource-center-and-cyberscout/",
+    "note": "'a new all-time high of 1,579, up 44.7 percent'"
+   },
+   {
+    "period": "2018",
+    "value": 1257,
+    "url": "https://www.idtheftcenter.org/post/identity-theft-resource-centers-annual-end-of-year-data-breach-report-reveals-17-percent-increase-in-breaches-over-2018/",
+    "note": "as given in the 2019 report"
+   },
+   {
+    "period": "2019",
+    "value": 1473,
+    "url": "https://www.idtheftcenter.org/post/identity-theft-resource-centers-annual-end-of-year-data-breach-report-reveals-17-percent-increase-in-breaches-over-2018/"
+   },
+   {
+    "period": "2020",
+    "value": 1108,
+    "url": "https://www.idtheftcenter.org/post/identity-theft-resource-centers-2020-annual-data-breach-report-reveals-19-percent-decrease-in-breaches/",
+    "note": "'decreased 19 percent'"
+   },
+   {
+    "period": "2021",
+    "value": 1862,
+    "url": "https://www.idtheftcenter.org/post/2022-annual-data-breach-report-reveals-near-record-number-compromises/",
+    "note": "'previous all-time high set in 2021 (1,862 compromises)'"
+   },
+   {
+    "period": "2022",
+    "value": 1802,
+    "url": "https://www.idtheftcenter.org/post/2022-annual-data-breach-report-reveals-near-record-number-compromises/",
+    "note": "the 2023 report gives 1,801"
+   },
+   {
+    "period": "2023",
+    "value": 3205,
+    "url": "https://www.idtheftcenter.org/post/2023-annual-data-breach-report-reveals-record-number-of-compromises-72-percent-increase-over-previous-high/",
+    "note": "record; the 2024 report restates 2023 as 3,202"
+   },
+   {
+    "period": "2024",
+    "value": 3158,
+    "note": "'decreased one (1) percent compared to 2023'"
+   }
+  ],
+  "url": "https://www.idtheftcenter.org/post/2024-annual-data-breach-report-near-record-compromises/",
+  "notes": "From ITRC press releases for each annual Data Breach Report (the reports themselves are behind a form). ITRC has tracked US compromises since 2005 ('more than 25.2K tracked data compromises' by the 2025 report, https://www.idtheftcenter.org/publication/2025-data-breach-report/), but counts for 2005-2015 and 2025 were not in any page readable in this session. Data compromises include cyberattacks, system and human errors, and physical attacks (46 of 1,802 in 2022); counts depend on notification laws and on ITRC's collection effort. Not a measure of service disruption."
+ },
+ {
+  "id": "csis-significant-cyber-incidents",
+  "publisher": "Center for Strategic and International Studies (CSIS), Strategic Technologies Program",
+  "title": "Entries per year in CSIS's 'Significant Cyber Incidents Since 2006' list",
+  "unit": "incidents listed",
+  "values": [
+   {
+    "period": "2006",
+    "value": 4
+   },
+   {
+    "period": "2007",
+    "value": 12
+   },
+   {
+    "period": "2008",
+    "value": 20,
+    "note": "includes two entries dated 'Summer 2008'"
+   },
+   {
+    "period": "2009",
+    "value": 22
+   },
+   {
+    "period": "2010",
+    "value": 22
+   },
+   {
+    "period": "2011",
+    "value": 26
+   },
+   {
+    "period": "2012",
+    "value": 27
+   },
+   {
+    "period": "2013",
+    "value": 34
+   },
+   {
+    "period": "2014",
+    "value": 27
+   },
+   {
+    "period": "2015",
+    "value": 34
+   },
+   {
+    "period": "2016",
+    "value": 40,
+    "note": "includes one entry misspelt 'Mach 2016'"
+   },
+   {
+    "period": "2017",
+    "value": 65
+   },
+   {
+    "period": "2018",
+    "value": 104
+   },
+   {
+    "period": "2019",
+    "value": 107
+   },
+   {
+    "period": "2020",
+    "value": 132
+   },
+   {
+    "period": "2021",
+    "value": 120
+   },
+   {
+    "period": "2022",
+    "value": 119
+   },
+   {
+    "period": "2023",
+    "value": 114
+   },
+   {
+    "period": "2024",
+    "value": 63
+   },
+   {
+    "period": "2025",
+    "value": 59
+   },
+   {
+    "period": "2026",
+    "value": 68,
+    "note": "January to October 2026 (list dated 5 November 2026)"
+   }
+  ],
+  "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-11/261105_STP_Cyber_Events.pdf?VersionId=kRD.zf3EstXMblRtBc83ivdclwVHF07o",
+  "notes": "Agent's tally of the dated entries ('Month YYYY.' or 'Month YYYY:' paragraph starts) in the PDF linked from https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents (115 pages, 1,222 entries including three dated 2003-2005; four mid-sentence date matches were excluded). CSIS's inclusion rule: 'state actions, espionage, and cyberattacks where losses are more than a million dollars'. Counts reflect CSIS's curation as much as the threat: the jump after 2017 may partly reflect fuller curation, the 2024-2026 counts are lower, and many recent entries are data breaches without disruption. Use for the 20-year shape only with that caveat; the events themselves are useful for the CURSD cyber catalog."
+ },
+ {
+  "id": "uk-csbs-businesses-breached",
+  "publisher": "UK Department for Science, Innovation and Technology (Cyber Security Breaches Survey, official statistics)",
+  "title": "Share of UK businesses identifying any cyber security breach or attack in the previous 12 months",
+  "unit": "%",
+  "values": [
+   {
+    "period": "2017",
+    "value": 46,
+    "url": "https://assets.publishing.service.gov.uk/media/5a7598a540f0b67b3d5c7bae/Cyber_Security_Breaches_Survey_2017_main_report_PUBLIC.pdf",
+    "note": "'the 46 per cent of businesses that detected breaches in the last 12 months'"
+   },
+   {
+    "period": "2018",
+    "value": 43,
+    "url": "https://assets.publishing.service.gov.uk/media/5adf222ce5274a0d8209473e/Cyber_Security_Breaches_Survey_2018_-_Main_Report.pdf",
+    "note": "charities 19%"
+   },
+   {
+    "period": "2019",
+    "value": 32,
+    "url": "https://assets.publishing.service.gov.uk/media/5ff5bb478fa8f53b772750cf/Cyber_Security_Breaches_Survey_2019_-_Main_Report_-_revised_V2.pdf",
+    "note": "'lower than in 2018 (when it was 43%) and 2017 (46%)'; charities 22%"
+   },
+   {
+    "period": "2020",
+    "value": 46,
+    "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2020/cyber-security-breaches-survey-2020",
+    "note": "'Almost half of businesses (46%) and a quarter of charities (26%)'"
+   },
+   {
+    "period": "2021",
+    "value": 39,
+    "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2021/cyber-security-breaches-survey-2021",
+    "note": "'Four in ten businesses (39%) and a quarter of charities (26%)'"
+   },
+   {
+    "period": "2022",
+    "value": 39,
+    "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2022/cyber-security-breaches-survey-2022"
+   },
+   {
+    "period": "2023",
+    "value": 32,
+    "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2023/cyber-security-breaches-survey-2023"
+   },
+   {
+    "period": "2024",
+    "value": 50,
+    "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2024/cyber-security-breaches-survey-2024",
+    "note": "2023/2024 survey year (as named in the 2025/2026 report)"
+   },
+   {
+    "period": "2025",
+    "value": 43,
+    "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025",
+    "note": "2024/2025 survey year; charities 30%"
+   },
+   {
+    "period": "2026",
+    "value": 43,
+    "note": "2025/2026 edition (published 30 April 2026): 'in line with last year'; charities 28%"
+   }
+  ],
+  "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026/cyber-security-breaches-survey-20252026",
+  "notes": "Annual random-sample survey of UK businesses (and charities), published each spring; period = edition. The 2016 survey is not comparable (the report says the types of breaches recorded changed from 2017). Most breaches are phishing (38% of all businesses in 2025/2026). Movements of a few points are often within sampling error; the 2024 edition's 50% fell to 43% in 2025, which the report calls a significant decline, driven by micro and small businesses."
+ },
+ {
+  "id": "ico-cyber-breach-reports",
+  "publisher": "UK Information Commissioner's Office (ICO)",
+  "title": "Personal-data breach reports to the UK ICO categorised as cyber incidents, per quarter",
+  "unit": "reports",
+  "values": [
+   {
+    "period": "2019-Q1",
+    "value": 697
+   },
+   {
+    "period": "2019-Q2",
+    "value": 628
+   },
+   {
+    "period": "2019-Q3",
+    "value": 545
+   },
+   {
+    "period": "2019-Q4",
+    "value": 476
+   },
+   {
+    "period": "2020-Q1",
+    "value": 516
+   },
+   {
+    "period": "2020-Q2",
+    "value": 534
+   },
+   {
+    "period": "2020-Q3",
+    "value": 614
+   },
+   {
+    "period": "2020-Q4",
+    "value": 526
+   },
+   {
+    "period": "2021-Q1",
+    "value": 622
+   },
+   {
+    "period": "2021-Q2",
+    "value": 724
+   },
+   {
+    "period": "2021-Q3",
+    "value": 671
+   },
+   {
+    "period": "2021-Q4",
+    "value": 572
+   },
+   {
+    "period": "2022-Q1",
+    "value": 480
+   },
+   {
+    "period": "2022-Q2",
+    "value": 417
+   },
+   {
+    "period": "2022-Q3",
+    "value": 682
+   },
+   {
+    "period": "2022-Q4",
+    "value": 577
+   },
+   {
+    "period": "2023-Q1",
+    "value": 607
+   },
+   {
+    "period": "2023-Q2",
+    "value": 1127
+   },
+   {
+    "period": "2023-Q3",
+    "value": 689
+   },
+   {
+    "period": "2023-Q4",
+    "value": 896
+   },
+   {
+    "period": "2024-Q1",
+    "value": 807
+   },
+   {
+    "period": "2024-Q2",
+    "value": 904
+   },
+   {
+    "period": "2024-Q3",
+    "value": 715
+   },
+   {
+    "period": "2024-Q4",
+    "value": 690
+   },
+   {
+    "period": "2025-Q1",
+    "value": 771
+   },
+   {
+    "period": "2025-Q2",
+    "value": 772
+   },
+   {
+    "period": "2025-Q3",
+    "value": 755
+   },
+   {
+    "period": "2025-Q4",
+    "value": 883
+   },
+   {
+    "period": "2026-Q1",
+    "value": 821
+   },
+   {
+    "period": "2026-Q2",
+    "value": 1078
+   },
+   {
+    "period": "2026-Q3",
+    "value": 1371
+   }
+  ],
+  "url": "https://ico.org.uk/action-weve-taken/complaints-and-concerns-data-sets/data-security-incident-trends/",
+  "notes": "Cyber types: phishing (43%), ransomware (23%), other cyber incident, unauthorised access, malware, brute force, denial of service (43 in all). Agent's count of distinct 'BI Reference' values in the ICO's CSV download (Q1 2019 to Q3 2026, https://ico.org.uk/media2/iivgw0b0/data-security-incidents-trends-download-q1-2019-to-q3-2026.csv; one row per breach and data type, 89,591 distinct reports, 22,167 of them 'Cyber'). These are reports of personal-data breaches made to the ICO, so the series tracks UK cyber incidents that put personal data at risk, not outages. The ICO warns that 'the way the ICO inputs data changes over time' and the data start in Q1 2019 because incidents were recorded differently before."
+ },
+ {
+  "id": "ico-ransomware-breach-reports",
+  "publisher": "UK Information Commissioner's Office (ICO)",
+  "title": "Personal-data breach reports to the UK ICO with incident type 'Ransomware', per quarter",
+  "unit": "reports",
+  "values": [
+   {
+    "period": "2019-Q1",
+    "value": 44
+   },
+   {
+    "period": "2019-Q2",
+    "value": 43
+   },
+   {
+    "period": "2019-Q3",
+    "value": 41
+   },
+   {
+    "period": "2019-Q4",
+    "value": 30
+   },
+   {
+    "period": "2020-Q1",
+    "value": 61
+   },
+   {
+    "period": "2020-Q2",
+    "value": 87
+   },
+   {
+    "period": "2020-Q3",
+    "value": 157
+   },
+   {
+    "period": "2020-Q4",
+    "value": 142
+   },
+   {
+    "period": "2021-Q1",
+    "value": 157
+   },
+   {
+    "period": "2021-Q2",
+    "value": 147
+   },
+   {
+    "period": "2021-Q3",
+    "value": 230
+   },
+   {
+    "period": "2021-Q4",
+    "value": 189
+   },
+   {
+    "period": "2022-Q1",
+    "value": 144
+   },
+   {
+    "period": "2022-Q2",
+    "value": 145
+   },
+   {
+    "period": "2022-Q3",
+    "value": 318
+   },
+   {
+    "period": "2022-Q4",
+    "value": 132
+   },
+   {
+    "period": "2023-Q1",
+    "value": 173
+   },
+   {
+    "period": "2023-Q2",
+    "value": 511
+   },
+   {
+    "period": "2023-Q3",
+    "value": 211
+   },
+   {
+    "period": "2023-Q4",
+    "value": 358
+   },
+   {
+    "period": "2024-Q1",
+    "value": 223
+   },
+   {
+    "period": "2024-Q2",
+    "value": 219
+   },
+   {
+    "period": "2024-Q3",
+    "value": 161
+   },
+   {
+    "period": "2024-Q4",
+    "value": 149
+   },
+   {
+    "period": "2025-Q1",
+    "value": 165
+   },
+   {
+    "period": "2025-Q2",
+    "value": 165
+   },
+   {
+    "period": "2025-Q3",
+    "value": 138
+   },
+   {
+    "period": "2025-Q4",
+    "value": 152
+   },
+   {
+    "period": "2026-Q1",
+    "value": 108
+   },
+   {
+    "period": "2026-Q2",
+    "value": 111
+   },
+   {
+    "period": "2026-Q3",
+    "value": 102
+   }
+  ],
+  "url": "https://ico.org.uk/action-weve-taken/complaints-and-concerns-data-sets/data-security-incident-trends/",
+  "notes": "Peaks in 2022-Q3 (318) and 2023-Q2 (511); 2026 quarters (102-111) are the lowest since mid-2020 even as total cyber reports reached a record 1,371 in 2026-Q3. Agent's count of distinct 'BI Reference' values in the ICO's CSV download (Q1 2019 to Q3 2026, https://ico.org.uk/media2/iivgw0b0/data-security-incidents-trends-download-q1-2019-to-q3-2026.csv; one row per breach and data type, 89,591 distinct reports, 22,167 of them 'Cyber'). These are reports of personal-data breaches made to the ICO, so the series tracks UK cyber incidents that put personal data at risk, not outages. The ICO warns that 'the way the ICO inputs data changes over time' and the data start in Q1 2019 because incidents were recorded differently before."
+ },
+ {
+  "id": "us-federal-incidents-fisma",
+  "publisher": "US Office of Management and Budget (FISMA annual report to Congress)",
+  "title": "Cybersecurity incidents reported by US federal agencies to CISA per fiscal year (Oct-Sep)",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2020-10/2021-09",
+    "value": 32543,
+    "url": "https://web.archive.org/web/20230504233609id_/https://www.whitehouse.gov/wp-content/uploads/2023/05/FY22-FISMA-Report.pdf",
+    "note": "FY2021 as stated in the FY2022 report ('a 5.7 percent decrease from the 32,543 incidents reported in FY 2021')"
+   },
+   {
+    "period": "2021-10/2022-09",
+    "value": 29319,
+    "note": "corrected figure in the FY2023 report ('FY 2022 figures reflect a correction to the incident counts and categories'); the FY2022 report itself gave 30,659"
+   },
+   {
+    "period": "2022-10/2023-09",
+    "value": 32211,
+    "note": "'a 9.9 percent increase'; the rise was mostly 'Minor' events, which agencies attributed to better detection and reporting"
+   }
+  ],
+  "url": "https://web.archive.org/web/20240610165122id_/https://www.whitehouse.gov/wp-content/uploads/2024/06/FY23-FISMA-Report.pdf",
+  "notes": "Counts are dominated by low-priority incidents ('Improper Usage' was the largest attack vector in FY2023, and the FY2023 rise was 5,396 more 'Minor' incidents); changes in reporting guidance move the totals (the FY2022 report warns against 'drawing conclusions ... as agencies have adjusted to several new sets of reporting guidelines'). whitehouse.gov no longer serves these PDFs at their original paths, so they were read from Internet Archive captures (timestamps in the URLs). FISMA reports for other years were not found in this session (Wayback CDX searches timed out)."
+ },
+ {
+  "id": "us-federal-major-incidents-fisma",
+  "publisher": "US Office of Management and Budget (FISMA annual report to Congress)",
+  "title": "Major cybersecurity incidents declared by US federal agencies per fiscal year",
+  "unit": "incidents",
+  "values": [
+   {
+    "period": "2021-10/2022-09",
+    "value": 3,
+    "url": "https://web.archive.org/web/20230504233609id_/https://www.whitehouse.gov/wp-content/uploads/2023/05/FY22-FISMA-Report.pdf",
+    "note": "'Three were reported as major incidents' (definition in OMB M-22-05)"
+   },
+   {
+    "period": "2022-10/2023-09",
+    "value": 11,
+    "note": "'11 were determined by agencies to meet the threshold for major incidents' (M-23-03); HHS, Justice and Treasury reported more than one"
+   }
+  ],
+  "url": "https://web.archive.org/web/20240610165122id_/https://www.whitehouse.gov/wp-content/uploads/2024/06/FY23-FISMA-Report.pdf",
+  "notes": "'Major incident' follows OMB's definition for the year (M-22-05, M-23-03); small counts swing with single campaigns. whitehouse.gov no longer serves these PDFs at their original paths, so they were read from Internet Archive captures (timestamps in the URLs). FISMA reports for other years were not found in this session (Wayback CDX searches timed out)."
+ },
+ {
+  "id": "emsisoft-us-public-sector-ransomware",
+  "publisher": "Emsisoft (The State of Ransomware in the U.S.)",
+  "title": "US hospital systems, school districts, colleges and governments hit by ransomware per year (Emsisoft count)",
+  "unit": "organisations",
+  "values": [
+   {
+    "period": "2019",
+    "value": 113,
+    "category": "governments",
+    "url": "https://www.emsisoft.com/en/blog/34822/the-state-of-ransomware-in-the-us-report-and-statistics-2019/",
+    "note": "'At least 113 government entities' (2019 report; that report counts 764 healthcare providers and 89 universities, colleges and school districts, not comparable with the later table)"
+   },
+   {
+    "period": "2020",
+    "value": 113,
+    "category": "governments",
+    "url": "https://www.emsisoft.com/en/blog/37314/the-state-of-ransomware-in-the-us-report-and-statistics-2020/",
+    "note": "'113 federal, state and municipal governments and agencies' (2020 report; also 560 healthcare facilities and 1,681 schools, colleges and universities in 84 education incidents)"
+   },
+   {
+    "period": "2021",
+    "value": 27,
+    "category": "hospital systems"
+   },
+   {
+    "period": "2022",
+    "value": 25,
+    "category": "hospital systems",
+    "note": "'25 healthcare providers operating 290 hospitals' (2022 report)"
+   },
+   {
+    "period": "2023",
+    "value": 46,
+    "category": "hospital systems",
+    "note": "46 systems with 141 hospitals (2023 report)"
+   },
+   {
+    "period": "2024",
+    "value": 85,
+    "category": "hospital systems"
+   },
+   {
+    "period": "2021",
+    "value": 62,
+    "category": "K-12 school districts"
+   },
+   {
+    "period": "2022",
+    "value": 45,
+    "category": "K-12 school districts"
+   },
+   {
+    "period": "2023",
+    "value": 108,
+    "category": "K-12 school districts"
+   },
+   {
+    "period": "2024",
+    "value": 116,
+    "category": "K-12 school districts"
+   },
+   {
+    "period": "2021",
+    "value": 26,
+    "category": "post-secondary schools"
+   },
+   {
+    "period": "2022",
+    "value": 44,
+    "category": "post-secondary schools"
+   },
+   {
+    "period": "2023",
+    "value": 72,
+    "category": "post-secondary schools"
+   },
+   {
+    "period": "2024",
+    "value": 55,
+    "category": "post-secondary schools"
+   },
+   {
+    "period": "2021",
+    "value": 77,
+    "category": "governments"
+   },
+   {
+    "period": "2022",
+    "value": 106,
+    "category": "governments",
+    "note": "includes 55 Arkansas governments hit through one shared solutions provider (2023 report, https://www.emsisoft.com/en/blog/44987/the-state-of-ransomware-in-the-u-s-report-and-statistics-2023/)"
+   },
+   {
+    "period": "2023",
+    "value": 95,
+    "category": "governments"
+   },
+   {
+    "period": "2024",
+    "value": 117,
+    "category": "governments"
+   },
+   {
+    "period": "2021",
+    "value": 192,
+    "category": "total"
+   },
+   {
+    "period": "2022",
+    "value": 220,
+    "category": "total"
+   },
+   {
+    "period": "2023",
+    "value": 321,
+    "category": "total"
+   },
+   {
+    "period": "2024",
+    "value": 373,
+    "category": "total"
+   }
+  ],
+  "url": "https://www.emsisoft.com/en/blog/46288/the-state-of-ransomware-in-the-u-s-report-and-statistics-2024/",
+  "notes": "2021-2024 by category from the table in the 2024 report; 2019-2020 government counts from those years' reports. Emsisoft tracks 'reports to state Attorneys General in the U.S., the U.S. Department of Health and Human Services, mainstream media, listings on dark web forums, and postings by the criminal groups' and says the counts likely understate the true number. Healthcare was counted as providers or facilities before 2022; from 2022 Emsisoft tracked only hospitals ('due to the volume of incidents and unclear disclosures'), so only the hospital-system figures in the 2024 table (2021-2024) are comparable. No 2025 annual edition was found on Emsisoft's blog (a Q1 2025 post exists)."
+ },
+ {
+  "id": "sec-8k-item-105-filings",
+  "publisher": "US Securities and Exchange Commission (EDGAR full-text search)",
+  "title": "Form 8-K filings disclosing a material cybersecurity incident (Item 1.05) per month",
+  "unit": "filings",
+  "values": [
+   {
+    "period": "2023-12",
+    "value": 2,
+    "note": "1 amendment(s) (8-K/A) not counted; first month with filings under the item (a 2023 SEC rule)"
+   },
+   {
+    "period": "2024-01",
+    "value": 2,
+    "note": "2 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-02",
+    "value": 4,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-03",
+    "value": 3,
+    "note": "3 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-04",
+    "value": 3,
+    "note": "2 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-05",
+    "value": 3,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-06",
+    "value": 0,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-07",
+    "value": 4,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-08",
+    "value": 1,
+    "note": "3 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2024-09",
+    "value": 1
+   },
+   {
+    "period": "2024-10",
+    "value": 0
+   },
+   {
+    "period": "2024-11",
+    "value": 1
+   },
+   {
+    "period": "2024-12",
+    "value": 2
+   },
+   {
+    "period": "2025-01",
+    "value": 0,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2025-02",
+    "value": 1
+   },
+   {
+    "period": "2025-03",
+    "value": 1,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2025-04",
+    "value": 2
+   },
+   {
+    "period": "2025-05",
+    "value": 2
+   },
+   {
+    "period": "2025-06",
+    "value": 2,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2025-07",
+    "value": 0
+   },
+   {
+    "period": "2025-08",
+    "value": 2
+   },
+   {
+    "period": "2025-09",
+    "value": 1
+   },
+   {
+    "period": "2025-10",
+    "value": 3
+   },
+   {
+    "period": "2025-11",
+    "value": 0
+   },
+   {
+    "period": "2025-12",
+    "value": 1,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2026-01",
+    "value": 0
+   },
+   {
+    "period": "2026-02",
+    "value": 1,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2026-03",
+    "value": 2
+   },
+   {
+    "period": "2026-04",
+    "value": 1,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2026-05",
+    "value": 3,
+    "note": "1 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2026-06",
+    "value": 3
+   },
+   {
+    "period": "2026-07",
+    "value": 3,
+    "note": "4 amendment(s) (8-K/A) not counted"
+   },
+   {
+    "period": "2026-08",
+    "value": 1
+   },
+   {
+    "period": "2026-09",
+    "value": 3
+   },
+   {
+    "period": "2026-10",
+    "value": 1
+   },
+   {
+    "period": "2026-11",
+    "value": 0,
+    "note": "to 16-17 Nov 2026"
+   }
+  ],
+  "url": "https://efts.sec.gov/LATEST/search-index?q=%22Item%201.05%22&forms=8-K&dateRange=custom&startdt=2026-10-01&enddt=2026-11-16",
+  "notes": "Agent's count via EDGAR full-text search (efts.sec.gov): for each month, 8-K filings matching \"Item 1.05\" or \"Material Cybersecurity Incidents\", kept only when EDGAR's item list for the filing includes 1.05, original 8-Ks only (amendments noted per month). Filers found include VF Corp and First American (Dec 2023), Microsoft and HPE (Jan 2024), UnitedHealth (Feb 2024) and AT&T (Jul 2024); Live Nation's May 2024 disclosure is tagged Item 8.01 and so is not counted. Item 1.05 is for incidents the company has judged material, so counts are small and exclude the many incidents disclosed in other ways. Ransomware.live's /8k page tracks 988 filings, apparently with a wider definition."
+ }
+]

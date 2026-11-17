@@ -25,6 +25,7 @@ const desc =
 const nav = [
   ['/', 'Dashboard'],
   ['/outages/', 'Outages'],
+  ['/cyber/', 'Cyber'],
   ['/sectors/', 'Sectors'],
   ['/status-pages/', 'Status pages'],
   ['/method/', 'Method'],
@@ -51,7 +52,12 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path === href
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={new URL('/og.png', site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CURSD: are recent outages business as usual? Normal, Elevated, High, Abnormal." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={new URL('/og.png', site).href} />
     <script is:inline>
       // Before first paint: the reader's theme (Latte unless they chose Mocha, like karazajac.io).
       (function () {

@@ -19,7 +19,7 @@ export const GET = () => {
       as_of: statusAsOf,
       services: Object.fromEntries(services.map((svc) => {
         const a = assessStatus(svc, { asOf: statusAsOf, W: 90 });
-        return [svc.id, a.tooShort ? { too_short: true } : slim(a)];
+        return [svc.id, a.tooShort ? { too_short: true } : a.stale ? { not_posting_since: a.lastPost } : slim(a)];
       })),
     },
   };

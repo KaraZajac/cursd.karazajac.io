@@ -8,7 +8,23 @@ const feedFiles = import.meta.glob('../../data/feeds/*.json', { eager: true, imp
 const contextFiles = import.meta.glob('../../data/context.json', { eager: true, import: 'default' });
 
 export const reviewed = catalog.reviewed;
-export const events = [...catalog.events].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.severity - a.severity));
+// `keys` is merge bookkeeping (which research records an outage came from); not published.
+export const events = catalog.events
+  .map(({ keys, ...e }) => e)
+  .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.severity - a.severity));
+const cyberFiles = import.meta.glob('../../data/cyber.json', { eager: true, import: 'default' });
+const cyberCatalog = Object.values(cyberFiles)[0] ?? { reviewed: null, events: [] };
+/** Cyber events, shaped like outages for the shared scoring: first sector leads, the rest are `also`. */
+export const cyber = cyberCatalog.events
+  .map(({ keys, ...e }) => ({ ...e, sector: e.sectors[0], also: e.sectors.slice(1) }))
+  .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.severity - a.severity));
+export const cyberReviewed = cyberCatalog.reviewed ?? catalog.reviewed;
+
+const seriesFiles = import.meta.glob('../../data/series/*.json', { eager: true, import: 'default' });
+export const series = Object.fromEntries(Object.values(seriesFiles).map((s) => [s.id, s]));
+const contextCyberFiles = import.meta.glob('../../data/context-cyber.json', { eager: true, import: 'default' });
+export const contextCyber = Object.values(contextCyberFiles)[0] ?? [];
+
 export const sectors = sectorList;
 export const sectorById = Object.fromEntries(sectorList.map((s) => [s.id, s]));
 

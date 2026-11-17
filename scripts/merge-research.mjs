@@ -144,7 +144,8 @@ for (const [s, a, b] of pairs) {
 
 const byId = new Map();
 const old = existsSync(OUT) ? JSON.parse(await readFile(OUT, 'utf8')) : { events: [] };
-const oldByKey = new Map(old.events.map((e) => [`${e.date}|${e.title}`, e]));
+const oldByKey = new Map();
+for (const e of old.events) for (const k of [`${e.date}|${e.title}`, ...(e.keys ?? [])]) oldByKey.set(k, e);
 
 const merged = [];
 for (const g of groups) {
@@ -169,16 +170,49 @@ for (const g of groups) {
   e.region = [...new Set(e.region)];
   if (e.region.includes('global')) e.region = ['global'];
   e.sources = e.sources.slice(0, 5);
-  const prev = oldByKey.get(`${e.date}|${e.title}`);
+  // Keep a published id even if another member of the group now leads it.
+  const prev = g.map((r) => oldByKey.get(`${r.date}|${r.title}`)).find(Boolean);
   let id = prev?.id ?? `${e.date}-${slug(e.title).split('-').slice(0, 7).join('-')}`;
   while (byId.has(id)) id += '-b';
   byId.set(id, true);
   const { _file, _orgs, _tok, _day, ...rest } = e;
-  merged.push({ id, ...rest, found_by: [...new Set(g.map((r) => r._file.replace('.jsonl', '')))] });
+  merged.push({ id, ...rest, found_by: [...new Set(g.map((r) => r._file.replace('.jsonl', '')))], _keys: g.map((r) => `${r.date}|${r.title}`) });
+}
+
+// ---- corrections from the verification pass (research/fixes.json):
+//   { "fix": { "<id>": { "date": "...", "severity": 3, ... , "why": "..." } },
+//     "drop": { "<id>": "why" },
+//     "drop_sources": { "<url>": "why" } }
+const FIXES = join(ROOT, 'research', 'fixes.json');
+if (existsSync(FIXES)) {
+  const fx = JSON.parse(await readFile(FIXES, 'utf8'));
+  log('\nCORRECTIONS (research/fixes.json)');
+  for (const [id, why] of Object.entries(fx.drop ?? {})) {
+    const i = merged.findIndex((e) => e.id === id);
+    if (i < 0) { log(`  drop ${id}: NOT FOUND`); continue; }
+    merged.splice(i, 1);
+    log(`  dropped ${id}: ${why}`);
+  }
+  for (const [id, change] of Object.entries(fx.fix ?? {})) {
+    const e = merged.find((x) => x.id === id);
+    if (!e) { log(`  fix ${id}: NOT FOUND`); continue; }
+    const { why, ...fields } = change;
+    for (const [k, v] of Object.entries(fields)) e[k] = v;
+    log(`  fixed ${id}: ${JSON.stringify(fields)} (${why ?? ''})`);
+  }
+  for (const [url, why] of Object.entries(fx.drop_sources ?? {})) {
+    for (const e of merged) {
+      if (e.sources.length > 1 && e.sources.some((s) => s.url === url)) {
+        e.sources = e.sources.filter((s) => s.url !== url);
+        log(`  removed source from ${e.id}: ${url} (${why})`);
+      }
+    }
+  }
 }
 // keep hand-added records that are not in the research files
 for (const e of old.events) if (!e.found_by?.length && !byId.has(e.id)) { merged.push(e); log(`KEPT hand-added ${e.id}`); }
 
+for (const e of merged) { if (e._keys) { e.keys = e._keys; delete e._keys; } }
 merged.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.severity - a.severity));
 const out = {
   reviewed: reviewedArg ?? old.reviewed ?? new Date().toISOString().slice(0, 10),

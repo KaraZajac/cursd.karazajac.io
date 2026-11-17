@@ -1,0 +1,342 @@
+{
+ "id": "ransomware",
+ "name": "Ransomware leak-site victim posts",
+ "unit": "victims posted per month",
+ "source": "https://www.ransomware.live/",
+ "note": "Victims published on ransomware groups' leak sites each month, as tracked by ransomware.live (counts only; names are not stored). Leak-site posts undercount attacks (paid victims are not posted) and include some false claims; ransomware.live removes groups it judges unreliable.",
+ "partial_month": "2026-11",
+ "values": [
+  {
+   "period": "2020-01",
+   "value": 11
+  },
+  {
+   "period": "2020-02",
+   "value": 10
+  },
+  {
+   "period": "2020-03",
+   "value": 17
+  },
+  {
+   "period": "2020-04",
+   "value": 14
+  },
+  {
+   "period": "2020-05",
+   "value": 24
+  },
+  {
+   "period": "2020-06",
+   "value": 52
+  },
+  {
+   "period": "2020-07",
+   "value": 24
+  },
+  {
+   "period": "2020-08",
+   "value": 20
+  },
+  {
+   "period": "2020-09",
+   "value": 19
+  },
+  {
+   "period": "2020-10",
+   "value": 29
+  },
+  {
+   "period": "2020-11",
+   "value": 21
+  },
+  {
+   "period": "2020-12",
+   "value": 29
+  },
+  {
+   "period": "2021-01",
+   "value": 9
+  },
+  {
+   "period": "2021-02",
+   "value": 26
+  },
+  {
+   "period": "2021-03",
+   "value": 8
+  },
+  {
+   "period": "2021-04",
+   "value": 19
+  },
+  {
+   "period": "2021-05",
+   "value": 33
+  },
+  {
+   "period": "2021-06",
+   "value": 22
+  },
+  {
+   "period": "2021-07",
+   "value": 13
+  },
+  {
+   "period": "2021-08",
+   "value": 19
+  },
+  {
+   "period": "2021-09",
+   "value": 817
+  },
+  {
+   "period": "2021-10",
+   "value": 260
+  },
+  {
+   "period": "2021-11",
+   "value": 300
+  },
+  {
+   "period": "2021-12",
+   "value": 290
+  },
+  {
+   "period": "2022-01",
+   "value": 203
+  },
+  {
+   "period": "2022-02",
+   "value": 231
+  },
+  {
+   "period": "2022-03",
+   "value": 316
+  },
+  {
+   "period": "2022-04",
+   "value": 328
+  },
+  {
+   "period": "2022-05",
+   "value": 252
+  },
+  {
+   "period": "2022-06",
+   "value": 158
+  },
+  {
+   "period": "2022-07",
+   "value": 217
+  },
+  {
+   "period": "2022-08",
+   "value": 193
+  },
+  {
+   "period": "2022-09",
+   "value": 225
+  },
+  {
+   "period": "2022-10",
+   "value": 200
+  },
+  {
+   "period": "2022-11",
+   "value": 309
+  },
+  {
+   "period": "2022-12",
+   "value": 536
+  },
+  {
+   "period": "2023-01",
+   "value": 181
+  },
+  {
+   "period": "2023-02",
+   "value": 290
+  },
+  {
+   "period": "2023-03",
+   "value": 517
+  },
+  {
+   "period": "2023-04",
+   "value": 549
+  },
+  {
+   "period": "2023-05",
+   "value": 365
+  },
+  {
+   "period": "2023-06",
+   "value": 449
+  },
+  {
+   "period": "2023-07",
+   "value": 545
+  },
+  {
+   "period": "2023-08",
+   "value": 466
+  },
+  {
+   "period": "2023-09",
+   "value": 517
+  },
+  {
+   "period": "2023-10",
+   "value": 471
+  },
+  {
+   "period": "2023-11",
+   "value": 514
+  },
+  {
+   "period": "2023-12",
+   "value": 547
+  },
+  {
+   "period": "2024-01",
+   "value": 337
+  },
+  {
+   "period": "2024-02",
+   "value": 459
+  },
+  {
+   "period": "2024-03",
+   "value": 506
+  },
+  {
+   "period": "2024-04",
+   "value": 521
+  },
+  {
+   "period": "2024-05",
+   "value": 533
+  },
+  {
+   "period": "2024-06",
+   "value": 378
+  },
+  {
+   "period": "2024-07",
+   "value": 434
+  },
+  {
+   "period": "2024-08",
+   "value": 494
+  },
+  {
+   "period": "2024-09",
+   "value": 415
+  },
+  {
+   "period": "2024-10",
+   "value": 645
+  },
+  {
+   "period": "2024-11",
+   "value": 628
+  },
+  {
+   "period": "2024-12",
+   "value": 708
+  },
+  {
+   "period": "2025-01",
+   "value": 668
+  },
+  {
+   "period": "2025-02",
+   "value": 1057
+  },
+  {
+   "period": "2025-03",
+   "value": 736
+  },
+  {
+   "period": "2025-04",
+   "value": 610
+  },
+  {
+   "period": "2025-05",
+   "value": 531
+  },
+  {
+   "period": "2025-06",
+   "value": 559
+  },
+  {
+   "period": "2025-07",
+   "value": 503
+  },
+  {
+   "period": "2025-08",
+   "value": 535
+  },
+  {
+   "period": "2025-09",
+   "value": 569
+  },
+  {
+   "period": "2025-10",
+   "value": 803
+  },
+  {
+   "period": "2025-11",
+   "value": 730
+  },
+  {
+   "period": "2025-12",
+   "value": 775
+  },
+  {
+   "period": "2026-01",
+   "value": 736
+  },
+  {
+   "period": "2026-02",
+   "value": 797
+  },
+  {
+   "period": "2026-03",
+   "value": 819
+  },
+  {
+   "period": "2026-04",
+   "value": 791
+  },
+  {
+   "period": "2026-05",
+   "value": 766
+  },
+  {
+   "period": "2026-06",
+   "value": 707
+  },
+  {
+   "period": "2026-07",
+   "value": 962
+  },
+  {
+   "period": "2026-08",
+   "value": 1056
+  },
+  {
+   "period": "2026-09",
+   "value": 833
+  },
+  {
+   "period": "2026-10",
+   "value": 993
+  },
+  {
+   "period": "2026-11",
+   "value": 499
+  }
+ ]
+}

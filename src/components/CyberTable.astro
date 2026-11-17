@@ -1,0 +1,81 @@
+---
+// The cyber-event catalog as a filterable, sortable table (shares table.js with the outages).
+import { fmtDate, fmtDuration, fmtRegion, SEVERITY } from '../lib/format.js';
+import { sectorById, sectors } from '../lib/data.js';
+import { KIND, DISRUPTION, ACTOR } from '../lib/cyber.js';
+interface Props { events: any[]; id?: string }
+const { events, id = 'cyber-events' } = Astro.props;
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))].sort().reverse();
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+---
+<form class="filters" data-filters-for={id} onsubmit="return false" role="search" aria-label="Filter cyber events">
+  <label>Search<input type="search" name="q" placeholder="NotPetya, Salt Typhoon, MOVEit…" autocomplete="off" /></label>
+  <label>Kind
+    <select name="kind"><option value="">All kinds</option>{Object.entries(KIND).map(([k, v]) => <option value={k}>{v.label}</option>)}</select>
+  </label>
+  <label>Disruption
+    <select name="disruption"><option value="">Any</option>{Object.entries(DISRUPTION).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+  </label>
+  <label>Sector
+    <select name="sector"><option value="">All sectors</option>{sectors.map((s) => <option value={s.id}>{s.name}</option>)}</select>
+  </label>
+  <label>Severity
+    <select name="sev"><option value="2">All (2–5)</option><option value="3">3 and up</option><option value="4">4 and up</option><option value="5">5 only</option></select>
+  </label>
+  <label>Year
+    <select name="year"><option value="">All years</option>{years.map((y) => <option value={y}>{y}</option>)}</select>
+  </label>
+  <output aria-live="polite">{events.length} cyber events</output>
+</form>
+<div class="card table-card">
+  <div class="scroll-x">
+    <table class="data ev" id={id} data-filterable data-noun="cyber events">
+      <thead>
+        <tr>
+          <th aria-sort="descending" data-key="date"><button type="button">Date</button></th>
+          <th>Event</th>
+          <th>Kind</th>
+          <th class="n" data-key="sev"><button type="button">Severity</button></th>
+          <th>Disruption</th>
+          <th>Attributed to</th>
+        </tr>
+      </thead>
+      <tbody>
+        {events.map((e) => (
+          <tr class="ev-row" id={e.id}
+            data-date={e.date} data-sev={e.severity} data-kind={e.kind} data-disruption={e.disruption}
+            data-sector={e.sectors.join(' ')} data-year={e.date.slice(0, 4)}
+            data-text={`${e.title} ${e.orgs.join(' ')} ${e.actor ?? ''}`.toLowerCase()}>
+            <td class="num c-date">{fmtDate(e.date)}</td>
+            <td class="c-title">
+              <details>
+                <summary><span class="t-title">{e.title}</span></summary>
+                <div class="ev-more">
+                  {e.summary && <p>{e.summary}</p>}
+                  {e.impact && <p><strong>Impact:</strong> {e.impact}</p>}
+                  <p>
+                    <strong>Victims:</strong> {e.orgs.join(', ') || '–'} · <strong>Where:</strong> {fmtRegion(e.region)}
+                    · <strong>Sectors:</strong> {e.sectors.map((s) => sectorById[s]?.name).join(', ')}
+                    {e.duration_h != null && <> · <strong>Down for:</strong> {fmtDuration(e.duration_h)}</>}
+                  </p>
+                  {e.actor && <p><strong>Attribution:</strong> {e.actor}</p>}
+                  {e.outage_id && <p><strong>Outage:</strong> <a href={`/outages/#${e.outage_id}`}>in the outage catalog</a></p>}
+                  <p><strong>Sources:</strong></p>
+                  <ul>{e.sources.map((s) => <li><a href={s.url} rel="noopener noreferrer">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>)}</ul>
+                  <p class="muted small">Catalog id <code>{e.id}</code> · <a href={`#${e.id}`}>link to this event</a></p>
+                </div>
+              </details>
+            </td>
+            <td class="c-sector"><span class="tag">{KIND[e.kind]?.short}</span></td>
+            <td class="n c-sev"><span class={`sev sev-${e.severity}`} title={SEVERITY[e.severity].label}>{e.severity}<span class="c-sev-word"> {SEVERITY[e.severity].label}</span></span></td>
+            <td class="small c-cause">{DISRUPTION[e.disruption]}</td>
+            <td class="small c-dur">{ACTOR[e.actor_type]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</div>
+<script>
+  import '../scripts/table.js';
+</script>

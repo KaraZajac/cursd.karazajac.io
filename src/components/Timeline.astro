@@ -4,26 +4,28 @@
 import { toDay, START } from '../lib/analysis.js';
 import { fmtDate, fmtDuration, SEVERITY } from '../lib/format.js';
 
-interface Props { events: any[]; sectors: any[]; asOf: string; W: number; label: string }
-const { events, sectors, asOf, W, label } = Astro.props;
+interface Props { events: any[]; sectors: any[]; asOf: string; W: number; label: string; field?: string; start?: string; link?: string }
+// `sectors` are the lanes ({id, short}); `field` is the record field that picks the lane.
+const { events, sectors, asOf, W, label, field = 'sector', start = START, link = '/outages/' } = Astro.props;
 const lane = 36;
 const w = 1000;
 const m = { l: 150, r: 14, t: 8, b: 26 };
 const h = m.t + m.b + lane * sectors.length;
-const d0 = toDay(START), d1 = toDay(asOf);
+const d0 = toDay(start), d1 = toDay(asOf);
 const x = (iso: string) => m.l + ((toDay(iso) - d0) / (d1 - d0)) * (w - m.l - m.r);
 const R = { 2: 2.6, 3: 3.6, 4: 5, 5: 7 };
 const years: number[] = [];
-for (let yr = 2017; yr <= Number(asOf.slice(0, 4)); yr++) years.push(yr);
+for (let yr = Number(start.slice(0, 4)) + 1; yr <= Number(asOf.slice(0, 4)); yr++) years.push(yr);
+const yearStep = years.length > 12 ? 2 : 1;
 const laneOf = Object.fromEntries(sectors.map((s, i) => [s.id, i]));
 // Draw small first so big dots sit on top.
 const dots = events
-  .filter((e) => e.date >= START && e.date <= asOf && laneOf[e.sector] != null)
+  .filter((e) => e.date >= start && e.date <= asOf && laneOf[e[field]] != null)
   .sort((a, b) => a.severity - b.severity || (a.date < b.date ? -1 : 1))
   .map((e) => ({
     e,
     cx: +x(e.date).toFixed(1),
-    cy: m.t + lane * laneOf[e.sector] + lane / 2,
+    cy: m.t + lane * laneOf[e[field]] + lane / 2,
     r: R[e.severity] ?? 3,
     tip: JSON.stringify({
       v: e.title,
@@ -43,7 +45,7 @@ const nowX = m.l + ((d1 - W + 1 - d0) / (d1 - d0)) * (w - m.l - m.r);
       </g>
       <g aria-hidden="true">
         {sectors.map((s, i) => <text class="lane-label" x={m.l - 10} y={m.t + lane * i + lane / 2 + 4} text-anchor="end">{s.short}</text>)}
-        {years.map((yr) => <text x={x(`${yr}-01-01`)} y={h - 8} text-anchor="middle">{yr}</text>)}
+        {years.map((yr, i) => (years.length - 1 - i) % yearStep === 0 && <text x={x(`${yr}-01-01`)} y={h - 8} text-anchor="middle">{yr}</text>)}
       </g>
       <line class="baseline" x1={m.l} x2={w - m.r} y1={h - m.b + 0.5} y2={h - m.b + 0.5} />
       {dots.map((d) => (
@@ -61,6 +63,6 @@ const nowX = m.l + ((d1 - W + 1 - d0) / (d1 - d0)) * (w - m.l - m.r);
       ))}
       <span class="key"><span class="sw" style="background:var(--window)"></span>The last {W} days</span>
     </span>
-    <a href="/outages/">Every outage as a table</a>
+    <a href={link}>Every one as a table</a>
   </figcaption>
 </figure>

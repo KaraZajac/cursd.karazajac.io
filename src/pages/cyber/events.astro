@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import CyberTable from '../../components/CyberTable.astro';
+import { cyber, cyberReviewed } from '../../lib/data.js';
+import { fmtDate } from '../../lib/format.js';
+const counts = [5, 4, 3, 2].map((s) => [s, cyber.filter((e) => e.severity === s).length]);
+---
+<Base title="Every cyber event in the catalog" description={`The CURSD cyber-event catalog: ${cyber.length} major cyberattacks, compromises and mass exploitation since 2006, each rated and sourced.`}>
+  <p class="crumbs"><a href="/cyber/">Cyber</a> › Every event</p>
+  <p class="eyebrow">The cyber catalog · reviewed {fmtDate(cyberReviewed, { long: true })}</p>
+  <h1>Every cyber event in the catalog</h1>
+  <p class="lede" style="margin-top:0.6rem">
+    {cyber.length} major cyber events since January 2006: {counts.map(([s, n], i) => <>{i > 0 && ', '}{n} rated {s}</>)}.
+    Open a row for the summary, the attribution and the sources. What counts and how severity is rated is on the
+    {' '}<a href="/method/">method page</a>.
+  </p>
+  <CyberTable events={cyber} />
+</Base>

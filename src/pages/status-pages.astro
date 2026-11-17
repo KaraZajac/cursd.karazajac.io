@@ -9,7 +9,8 @@ const W = 90;
 const rows = services.map((svc) => ({ svc, a: assessStatus(svc, { asOf: statusAsOf, W }), q: quarterly(svc, { asOf: statusAsOf }) }));
 const order = Object.fromEntries(sectors.map((s, i) => [s.id, i]));
 rows.sort((x, y) => order[x.svc.sector] - order[y.svc.sector] || (y.a.level?.rank ?? -1) - (x.a.level?.rank ?? -1) || x.svc.name.localeCompare(y.svc.name));
-const judged = rows.filter((r) => !r.a.tooShort);
+const judged = rows.filter((r) => !r.a.tooShort && !r.a.stale);
+const stale = rows.filter((r) => r.a.stale);
 const up = judged.filter((r) => r.a.level.rank >= 1);
 const total = rows.reduce((n, r) => n + r.svc.incidents.length, 0);
 const feedRows = feeds.map((f) => ({ f, n: f.records.length, first: f.records.map((r) => r.start).filter(Boolean).sort()[0] }));
@@ -19,8 +20,8 @@ const feedRows = feeds.map((f) => ({ f, n: f.records.length, first: f.records.ma
   <h1>What the status pages say</h1>
   <p class="lede" style="margin-top:0.6rem">
     The outage catalog comes from the news. This is a second, independent signal: {rows.length} companies that publish their
-    whole incident history on a public status page, {fmtInt(total)} incidents since 2016. {up.length} of {judged.length} are above their usual
-    rate of major or critical incidents in the last {W} days.
+    whole incident history on a public status page, {fmtInt(total)} incidents since 2016. {up.length} of the {judged.length} still posting are above
+    their usual rate of major or critical incidents in the last {W} days; each page's bar is set so that about one in four would be by chance.
   </p>
   <div class="callout">
     These are the companies' own words. Each one decides what to post and how to rate it, and some post far more than others, so
@@ -34,11 +35,13 @@ const feedRows = feeds.map((f) => ({ f, n: f.records.length, first: f.records.ma
       <div class="svc-grid">
         {rows.filter((r) => r.svc.sector === s.id).map(({ svc, a, q }) => (
           <div class="card svc-card">
-            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : <Level level={a.level} />}</div>
+            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : a.stale ? <span class="level level-none">Not posting</span> : <Level level={a.level} />}</div>
             <p class="figs">
               {a.tooShort
                 ? `History starts ${fmtDate(svc.first_incident ?? svc.since)}; 18 months are needed.`
-                : <>{a.score} major or critical in {W} days · typical {fmtNum(a.baseline.median)} · {fmtInt(svc.incidents.length)} incidents since {svc.first_incident?.slice(0, 4)}</>}
+                : a.stale
+                  ? `Nothing posted since ${fmtDate(a.lastPost)}, so it is left out of the count. ${fmtInt(svc.incidents.length)} incidents before that.`
+                  : <>{a.score} major or critical in {W} days · typical {fmtNum(a.baseline.median)} · {fmtInt(svc.incidents.length)} incidents since {svc.first_incident?.slice(0, 4)}</>}
             </p>
             <StatusBars rows={q} label={`${svc.name}: incidents per quarter since ${svc.first_incident?.slice(0, 4)}`} />
           </div>

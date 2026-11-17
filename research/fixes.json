@@ -1,0 +1,58 @@
+{
+ "about": "Corrections applied by scripts/merge-research.mjs after the research files are merged. Each says why.",
+ "fix": {
+  "2020-06-15-t-mobile-nationwide-voice-and-text-outage": {
+   "start_utc": "2020-06-15T16:33Z",
+   "duration_h": 12.2,
+   "severity": 5,
+   "impact": "At least 41% of calls failed for about 12 hours; at least 23,621 failed 911 calls; over 250 million failed calls from other carriers to T-Mobile users (FCC staff report)",
+   "sources": [
+    {
+     "url": "https://www.fcc.gov/document/fcc-issues-staff-report-t-mobile-outage",
+     "publisher": "FCC",
+     "date": "2020-10-22"
+    },
+    {
+     "url": "https://www.t-mobile.com/news/update-for-customers-on-network-issues",
+     "publisher": "T-Mobile",
+     "date": "2020-06-15"
+    },
+    {
+     "url": "https://www.foxbusiness.com/business-leaders/t-mobile-says-voice-and-data-issue-is-cause-of-data-service-problem",
+     "publisher": "Fox Business",
+     "date": "2020-06-15"
+    }
+   ],
+   "why": "The FCC staff report (read by the fill-in pass) gives 16:33 UTC 15 June to 04:46 UTC 16 June and the 911 impact; a nationwide 12-hour failure with 911 calls lost meets severity 5 like AT&T 2024.",
+   "cause": "network",
+   "cause_note": "a fibre link failure plus a routing misconfiguration, worsened by an IMS registration storm (FCC staff report)"
+  },
+  "2016-06-20-telia-carrier-backbone-error-disrupts-whatsapp-slack": {
+   "also": [
+    "cloud",
+    "consumer"
+   ],
+   "why": "Merged with the cloud sector's record of the same event."
+  },
+  "2017-06-27-notpetya-wiper-cripples-maersk-fedexs-tnt-merck": {
+   "also": [
+    "public",
+    "finance",
+    "aviation"
+   ],
+   "why": "Merged with the public sector's record of the same event."
+  },
+  "2023-05-12-internet-provider-power-disruption-halts-hawaiian-airlines": {
+   "severity": 3,
+   "why": "About four hours with no flight dispatch (Simple Flying), which the scale rates 3; flagged by the fill-in pass."
+  }
+ },
+ "drop": {
+  "2016-06-20-telia-carrier-backbone-error-disrupts-whatsapp-facebook": "Duplicate of the telecom record of the same Telia Carrier backbone error (found by two sectors under different titles).",
+  "2024-05-07-uk-border-force-e-gates-fail-nationwide": "Duplicate of 2024-05-07-border-force-e-gates-fail-at-uk (public, also aviation).",
+  "2023-05-26-nationwide-uk-border-force-e-gate-failure": "Duplicate of 2023-05-26-uk-passport-e-gates-fail-nationwide-over (public, also aviation).",
+  "2017-06-27-notpetya-wiper-paralyses-ukrainian-government-banks-and": "Duplicate of the commerce NotPetya record; one outage, counted once (its sectors are kept as 'also').",
+  "2024-07-19-deltas-crew-tracking-system-collapses-after-crowdstrike": "Knock-on of the CrowdStrike outage of the same day, which is already counted in aviation; kept out so one failure is not scored twice."
+ },
+ "drop_sources": {}
+}

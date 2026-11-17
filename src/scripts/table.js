@@ -9,19 +9,19 @@ for (const table of document.querySelectorAll('table[data-filterable]')) {
     if (!form) return;
     const f = new FormData(form);
     const q = String(f.get('q') ?? '').trim().toLowerCase().split(/\s+/).filter(Boolean);
-    const sector = f.get('sector') ?? '';
     const sev = Number(f.get('sev') ?? 2);
-    const year = f.get('year') ?? '';
-    const cause = f.get('cause') ?? '';
+    // every other control filters on the row's data attribute of the same name
+    const picks = [...f.entries()].filter(([k, v]) => k !== 'q' && k !== 'sev' && v !== '');
     let shown = 0;
     for (const r of rows) {
       const d = r.dataset;
-      const ok = (!sector || d.sector.split(' ').includes(sector)) && Number(d.sev) >= sev && (!year || d.year === year)
-        && (!cause || d.cause === cause) && q.every((w) => d.text.includes(w));
+      const ok = Number(d.sev) >= sev && q.every((w) => d.text.includes(w))
+        && picks.every(([k, v]) => String(d[k] ?? '').split(' ').includes(v));
       r.hidden = !ok;
       if (ok) shown++;
     }
-    if (out) out.textContent = shown === rows.length ? `${rows.length} outages` : `${shown} of ${rows.length} outages`;
+    const noun = table.dataset.noun || 'outages';
+    if (out) out.textContent = shown === rows.length ? `${rows.length} ${noun}` : `${shown} of ${rows.length} ${noun}`;
   };
   form?.addEventListener('input', apply);
   form?.addEventListener('change', apply);

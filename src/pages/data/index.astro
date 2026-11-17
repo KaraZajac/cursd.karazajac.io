@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ContextCards from '../../components/ContextCards.astro';
-import { events, reviewed, services, feeds } from '../../lib/data.js';
+import { events, reviewed, services, feeds, cyber, series } from '../../lib/data.js';
 import { fmtDate, fmtInt } from '../../lib/format.js';
 const pubs = new Map();
 for (const e of events) for (const s of e.sources) pubs.set(s.publisher, (pubs.get(s.publisher) ?? 0) + 1);
@@ -38,6 +38,16 @@ const FIELDS = [
         <h3>Outage catalog</h3>
         <p class="card-note">{fmtInt(events.length)} outages since 2016, each rated and sourced.</p>
         <p><a href="/data/events.json">events.json</a> · <a href="/data/events.csv">events.csv</a></p>
+      </div>
+      <div class="card">
+        <h3>Cyber-event catalog</h3>
+        <p class="card-note">{fmtInt(cyber.length)} major cyber events since 2006, each rated and sourced.</p>
+        <p><a href="/data/cyber.json">cyber.json</a> · <a href="/data/cyber.csv">cyber.csv</a> · <a href="/data/cyber-brief.md">brief</a></p>
+      </div>
+      <div class="card">
+        <h3>Monthly series</h3>
+        <p class="card-note">Ransomware leak-site posts, CISA KEV additions, NVD CVEs and Hacker News attention, by month.</p>
+        <p>{Object.values(series).map((s, i) => <>{i > 0 && ' · '}<a href={`/data/series/${s.id}.json`}>{s.id}</a></>)}</p>
       </div>
       <div class="card">
         <h3>Levels</h3>

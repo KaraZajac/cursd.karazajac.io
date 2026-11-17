@@ -14,10 +14,13 @@ interface Props {
   label: string;
   height?: number;
   unit?: string;
+  start?: string;
+  /** What the score is of, for the legend ("Outage", "Cyber-event"). */
+  what?: string;
 }
-const { asOf, W, assessment: a, events = [], sector = null, service = null, label, height = 250, unit = 'score' } = Astro.props;
+const { asOf, W, assessment: a, events = [], sector = null, service = null, label, height = 250, unit = 'score', start = START, what = 'Outage' } = Astro.props;
 
-const series = service ? statusSeries(service, { asOf, W }) : eventSeries(events, { asOf, W, sector });
+const series = service ? statusSeries(service, { asOf, W }) : eventSeries(events, { asOf, W, sector, start });
 const w = 1000, h = height;
 const m = { l: 34, r: 104, t: 14, b: 26 };
 const d0 = series.length ? series[0].day : toDay(START) + W, d1 = toDay(asOf);
@@ -103,7 +106,7 @@ const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, points });
   </div>
   <figcaption class="chart-foot">
     <span class="legend">
-      <span class="key"><span class="ln" style="border-color:var(--line)"></span>{unit === 'incidents' ? `Major or critical incidents in the ${W} days to each date` : `Outage score of the ${W} days to each date`}</span>
+      <span class="key"><span class="ln" style="border-color:var(--line)"></span>{unit === 'incidents' ? `Major or critical incidents in the ${W} days to each date` : `${what} score of the ${W} days to each date`}</span>
       <span class="key"><span class="sw" style="background:var(--window)"></span>The last {W} days</span>
       <span class="key"><span class="ln" style="border-color:var(--critical)"></span>Bars for this window, from the 5 years before it</span>
     </span>

@@ -96,7 +96,27 @@ const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
       {' '}{fmtDate('2026-11-17', { long: true })}, so that history grows over time.
     </p>
 
-    <h2>5. What this can and cannot tell you</h2>
+    <h2>5. Cyber events</h2>
+    <p>
+      A second catalog covers major cyber events from 2006: ransomware, wipers, DDoS, supply-chain compromises, intrusions into
+      critical services, industrial sabotage and the mass exploitation of critical flaws. An event gets in when it took systems
+      down, partly disrupted them, or created access or exposure that could have disrupted important services, and a reputable
+      outlet, a government or the victim reported it. Non-malicious failures stay in the outage catalog. Each event is rated on
+      the same 2 to 5 scale (with cyber-specific examples in <a href="/data/cyber-brief.md">the cyber research brief</a>), scored the same
+      way, and judged against the five years before it; the charts go back to 2006. When a cyber event caused an outage in the
+      outage catalog, the two records are linked.
+    </p>
+
+    <h2>6. Measured activity</h2>
+    <p>
+      Four open sources are read every six hours and counted by month: ransomware leak-site posts (ransomware.live, counts only),
+      vulnerabilities CISA adds to its Known Exploited Vulnerabilities catalog, CVEs published in NIST's National Vulnerability
+      Database, and Hacker News stories with 100 or more points about outages and about attacks. Each card compares the last
+      complete month with the 60 months before it, using the same thresholds. These measure activity and attention, not harm:
+      a month with many new CVEs is not a month of many attacks.
+    </p>
+
+    <h2>7. What this can and cannot tell you</h2>
     <ul>
       <li><strong>It measures outages that were reported.</strong> A quiet outage at a big company and a loud one at a small company
         can look alike. Coverage is strongest for the United States, the United Kingdom and English-language news.</li>
@@ -108,7 +128,7 @@ const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
         refreshed every day; the catalog is updated by review, and the date is on every page.</li>
     </ul>
 
-    <h2>6. Updates and corrections</h2>
+    <h2>8. Updates and corrections</h2>
     <p>
       Everything is in the <a href="/data/">data files</a>, and each outage has its own id and sources. To correct an entry or
       suggest one, contact <a href="https://karazajac.io/about/">Kara Zajac</a>.

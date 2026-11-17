@@ -1,16 +1,772 @@
 PROBLEMS (fatal ones are dropped)
+  cyber-2006-2011.jsonl:1 2006-02-02 Malware traffic halts all trading on Russia's RTS stock exch — bad sector undefined
+  cyber-2006-2011.jsonl:2 2006-02-03 Kama Sutra (Nyxem/Blackworm) email worm triggers file-destro — bad sector undefined
+  cyber-2006-2011.jsonl:3 2006-05-02 Spammer DDoS on Blue Security spills onto Six Apart, knockin — bad sector undefined
+  cyber-2006-2011.jsonl:4 2006-07-11 Break-ins at US State Department force internet cut-offs at  — bad sector undefined
+  cyber-2006-2011.jsonl:5 2006-10-06 Rootkit attack forces US Commerce export bureau to replace P — bad sector undefined
+  cyber-2006-2011.jsonl:6 2006-11-16 Intrusion takes US Naval War College network, email and webs — bad sector undefined
+  cyber-2006-2011.jsonl:7 2006-12-18 Intrusion forces National Defense University to shut its ent — bad sector undefined
+  cyber-2006-2011.jsonl:8 2007-02-06 Botnet DDoS on DNS root servers badly degrades G-root and L- — bad sector undefined
+  cyber-2006-2011.jsonl:9 2007-04-27 Weeks of DDoS attacks disable Estonian government, bank and  — bad sector undefined
+  cyber-2006-2011.jsonl:10 2007-06-21 Hack of Defense Secretary's office email system forces Penta — bad sector undefined
+  cyber-2006-2011.jsonl:11 2008-01-18 Anonymous 'Project Chanology' DDoS knocks Church of Scientol — bad sector undefined
+  cyber-2006-2011.jsonl:12 2008-05-29 Hackers hijack comcast.net domain, cutting off webmail and p — bad sector undefined
+  cyber-2006-2011.jsonl:13 2008-07-08 Kaminsky DNS cache-poisoning flaw forces first coordinated m — bad sector undefined
+  cyber-2006-2011.jsonl:14 2008-08-08 DDoS and defacements knock Georgian government websites offl — bad sector undefined
+  cyber-2006-2011.jsonl:15 2008-11-19 Agent.btz worm breaches US military classified networks; Pen — bad sector undefined
+  cyber-2006-2011.jsonl:16 2008-11-21 Conficker worm infects millions of PCs, disrupting militarie — bad sector undefined
+  cyber-2006-2011.jsonl:17 2009-01-18 DDoS on two of Kyrgyzstan's four ISPs cuts much of the count — bad sector undefined
+  cyber-2006-2011.jsonl:18 2009-04-08 Officials say foreign spies planted software in US power gri — bad sector undefined
+  cyber-2006-2011.jsonl:19 2009-04-30 Hacker holds Virginia prescription database for $10M ransom; — bad sector undefined
+  cyber-2006-2011.jsonl:20 2009-05-06 DOT watchdog discloses attacks that forced FAA to shut part  — bad sector undefined
+  cyber-2006-2011.jsonl:21 2009-07-04 Botnet DDoS jams US and South Korean government, bank and me — bad sector undefined
+  cyber-2006-2011.jsonl:22 2009-08-06 DDoS aimed at one Georgian blogger knocks Twitter offline an — bad sector undefined
+  cyber-2006-2011.jsonl:23 2009-12-18 'Iranian Cyber Army' hijacks Twitter's DNS, taking the site  — bad sector undefined
+  cyber-2006-2011.jsonl:24 2010-01-12 'Iranian Cyber Army' DNS hijack makes China's Baidu search e — bad sector undefined
+  cyber-2006-2011.jsonl:25 2010-01-12 Operation Aurora: China-based hackers breach Google, Adobe a — bad sector undefined
+  cyber-2006-2011.jsonl:26 2010-02-10 Anonymous 'Operation Titstorm' DDoS takes down Australian Pa — bad sector undefined
+  cyber-2006-2011.jsonl:27 2010-06-17 Stuxnet worm sabotages Iran's Natanz uranium-enrichment cent — bad sector undefined
+  cyber-2006-2011.jsonl:28 2010-09-09 'Here you have' email worm overwhelms corporate mail systems — bad sector undefined
+  cyber-2006-2011.jsonl:29 2010-09-17 Anonymous 'Operation Payback' DDoS knocks MPAA, RIAA and ant — bad sector undefined
+  cyber-2006-2011.jsonl:30 2010-10-25 Massive DDoS knocks Burma off the internet ahead of its 2010 — bad sector undefined
+  cyber-2006-2011.jsonl:31 2010-12-06 Anonymous 'Operation Payback' DDoS knocks Mastercard and Vis — bad sector undefined
+  cyber-2006-2011.jsonl:32 2011-01-03 Anonymous DDoS takes Tunisian government and stock exchange  — bad sector undefined
+  cyber-2006-2011.jsonl:33 2011-01-19 Registry hacks and carbon-credit thefts force EU to suspend  — bad sector undefined
+  cyber-2006-2011.jsonl:34 2011-02-05 Nasdaq admits hackers planted malware on its Directors Desk  — bad sector undefined
+  cyber-2006-2011.jsonl:35 2011-02-16 Intrusion forces Canada's Finance Department and Treasury Bo — bad sector undefined
+  cyber-2006-2011.jsonl:36 2011-03-04 'Ten Days of Rain' DDoS hits 29 South Korean government, mil — bad sector undefined
+  cyber-2006-2011.jsonl:37 2011-03-15 Hacked Comodo affiliate issues fake SSL certificates for Goo — bad sector undefined
+  cyber-2006-2011.jsonl:38 2011-03-17 RSA SecurID breach; stolen token data used against Lockheed  — bad sector undefined
+  cyber-2006-2011.jsonl:39 2011-03-24 Waves of DDoS paralyse Russia's LiveJournal and Novaya Gazet — bad sector undefined
+  cyber-2006-2011.jsonl:40 2011-04-12 Wiper attack crashes Nonghyup bank's servers, cutting South  — bad sector undefined
+  cyber-2006-2011.jsonl:41 2011-04-15 Spear-phishing intrusion forces Oak Ridge National Laborator — bad sector undefined
+  cyber-2006-2011.jsonl:42 2011-04-20 Intrusion forces Sony to shut PlayStation Network and Qrioci — bad sector undefined
+  cyber-2006-2011.jsonl:43 2011-06-14 LulzSec DDoS spree takes down CIA.gov, UK SOCA site and game — bad sector undefined
+  cyber-2006-2011.jsonl:44 2011-06-15 Anonymous DDoS hits 91 Malaysian government websites over ce — bad sector undefined
+  cyber-2006-2011.jsonl:45 2011-06-17 DigiNotar CA hack yields 531 fake certificates and breaks tr — bad sector undefined
+  cyber-2006-2011.jsonl:46 2011-06-19 Compromised account crashes bitcoin price on Mt. Gox; exchan — bad sector undefined
+  cyber-2006-2011.jsonl:47 2011-08-10 Attack on Hong Kong exchange's news website forces trading h — bad sector undefined
+  cyber-2006-2011.jsonl:48 2011-10-26 Election-day DDoS on South Korea's National Election Commiss — bad sector undefined
+  cyber-2006-2011.jsonl:49 2011-11-01 DDoS cripples phone and internet networks across the West Ba — bad sector undefined
+  cyber-2006-2011.jsonl:50 2011-11-16 US commission reveals intruders reached command of NASA Terr — bad sector undefined
+  cyber-2006-2011.jsonl:51 2011-12-01 DDoS attacks take down Russian independent media and Golos m — bad sector undefined
+  cyber-2006-2011.jsonl:52 2011-12-24 Anonymous hack crashes Stratfor's website and steals client  — bad sector undefined
+  cyber-2012-2016.jsonl:1 2012-08-15 Shamoon wiper destroys data on 30,000+ Saudi Aramco computer — bad sector undefined
+  cyber-2012-2016.jsonl:2 2012-09-18 Operation Ababil DDoS waves knock major US bank websites off — bad sector undefined
+  cyber-2012-2016.jsonl:3 2012-04-22 'Wiper' malware erases Iranian Oil Ministry computers; oil t — bad sector undefined
+  cyber-2012-2016.jsonl:4 2012-05-28 Flame spy toolkit found across the Middle East; Microsoft re — bad sector undefined
+  cyber-2012-2016.jsonl:5 2012-01-19 Anonymous DDoS after Megaupload takedown hits DOJ, FBI, Univ — bad sector undefined
+  cyber-2012-2016.jsonl:6 2012-09-10 Hackers breach Telvent, SCADA supplier to most North America — bad sector undefined
+  cyber-2012-2016.jsonl:7 2013-03-20 'Dark Seoul' wiper paralyses South Korean banks and broadcas — bad sector undefined
+  cyber-2012-2016.jsonl:8 2013-06-25 Korean War anniversary attacks deface and shut South Korean  — bad sector undefined
+  cyber-2012-2016.jsonl:9 2013-03-18 300 Gbps DDoS on Spamhaus, the largest on record, slows traf — bad sector undefined
+  cyber-2012-2016.jsonl:10 2013-04-23 Hijacked AP Twitter account's fake White House bomb tweet br — bad sector undefined
+  cyber-2012-2016.jsonl:11 2013-08-27 Syrian Electronic Army hijacks New York Times DNS records, k — bad sector undefined
+  cyber-2012-2016.jsonl:12 2013-09-05 CryptoLocker ransomware campaign encrypts files on about 250 — bad sector undefined
+  cyber-2012-2016.jsonl:13 2013-09-16 Belgacom discloses years-long state intrusion, later tied to — bad sector undefined
+  cyber-2012-2016.jsonl:14 2013-02-11 Hackers hijack TV stations' Emergency Alert System gear to b — bad sector undefined
+  cyber-2012-2016.jsonl:15 2013-12-30 DerpTrolling DDoS knocks League of Legends, EA, Battle.net a — bad sector undefined
+  cyber-2012-2016.jsonl:16 2013-01-10 Java zero-day mass-exploited via Blackhole kit; US-CERT urge — bad sector undefined
+  cyber-2012-2016.jsonl:17 2014-11-24 Sony Pictures hit by destructive wiper and data leak; worldw — bad sector undefined
+  cyber-2012-2016.jsonl:18 2014-02-10 Iranian wiper attack cripples Las Vegas Sands computers, ema — bad sector undefined
+  cyber-2012-2016.jsonl:19 2014-04-07 Heartbleed OpenSSL flaw exposes most HTTPS servers; mass pat — bad sector undefined
+  cyber-2012-2016.jsonl:20 2014-09-24 Shellshock Bash flaw exploited within hours to build botnets — bad sector undefined
+  cyber-2012-2016.jsonl:21 2014-02-07 Mt. Gox, then the largest bitcoin exchange, halts withdrawal — bad sector undefined
+  cyber-2012-2016.jsonl:22 2014-05-22 Hackers breach Ukraine's Central Election Commission days be — bad sector undefined
+  cyber-2012-2016.jsonl:23 2014-06-24 Dragonfly/Energetic Bear trojanizes ICS vendor software to b — bad sector undefined
+  cyber-2012-2016.jsonl:24 2014-10-08 ICS-CERT warns BlackEnergy campaign has compromised internet — bad sector undefined
+  cyber-2012-2016.jsonl:25 2014-10-20 Chinese hack of NOAA weather network forces two-day cutoff o — bad sector undefined
+  cyber-2012-2016.jsonl:26 2014-11-14 State Department shuts unclassified email after intrusion ti — bad sector undefined
+  cyber-2012-2016.jsonl:27 2014-11-08 USPS cuts remote access and outside email for two days to pu — bad sector undefined
+  cyber-2012-2016.jsonl:28 2014-12-17 BSI reports hackers caused 'massive damage' to a German stee — bad sector undefined
+  cyber-2012-2016.jsonl:29 2014-12-25 Lizard Squad Christmas DDoS takes PlayStation Network and Xb — bad sector undefined
+  cyber-2012-2016.jsonl:30 2014-08-24 Lizard Squad DDoS briefly knocks PlayStation Network offline — bad sector undefined
+  cyber-2012-2016.jsonl:31 2014-12-22 North Korea's internet goes dark for about nine hours amid D — bad sector undefined
+  cyber-2012-2016.jsonl:32 2014-10-15 'Drupalgeddon': Drupal 7 SQL injection mass-exploited within — bad sector undefined
+  cyber-2012-2016.jsonl:33 2014-03-15 CyberBerkut DDoS takes NATO websites down for hours during C — bad sector undefined
+  cyber-2012-2016.jsonl:34 2015-04-08 TV5Monde's 12 channels knocked off air by destructive attack — bad sector undefined
+  cyber-2012-2016.jsonl:35 2015-06-04 OPM breach exposes 21.5 million security-clearance files; e- — bad sector undefined
+  cyber-2012-2016.jsonl:36 2015-12-23 Hackers cut power to about 225,000 people in western Ukraine — bad sector undefined
+  cyber-2012-2016.jsonl:37 2015-03-26 China's 'Great Cannon' DDoS cripples GitHub for days, its la — bad sector undefined
+  cyber-2012-2016.jsonl:38 2015-09-17 XcodeGhost: tainted Apple developer tool plants malware in W — bad sector undefined
+  cyber-2012-2016.jsonl:39 2015-07-25 Pentagon shuts Joint Staff unclassified email for two weeks  — bad sector undefined
+  cyber-2012-2016.jsonl:40 2015-04-30 Russian hackers take over German Bundestag network; parts sh — bad sector undefined
+  cyber-2012-2016.jsonl:41 2015-07-05 Hacking Team leak releases Flash zero-days that crimeware ki — bad sector undefined
+  cyber-2012-2016.jsonl:42 2015-02-14 Carbanak gang revealed inside 100 banks in 30 countries, ste — bad sector undefined
+  cyber-2012-2016.jsonl:43 2015-10-21 TalkTalk website taken down after DDoS and data theft; 157,0 — bad sector undefined
+  cyber-2012-2016.jsonl:44 2015-12-17 Juniper finds 'unauthorized code' backdooring ScreenOS firew — bad sector undefined
+  cyber-2012-2016.jsonl:45 2015-06-21 Hack of LOT's flight-plan systems grounds flights at Warsaw  — bad sector undefined
+  cyber-2012-2016.jsonl:46 2015-12-25 Two weeks of DDoS attacks knock cloud host Linode's DNS, web — bad sector undefined
+  cyber-2012-2016.jsonl:47 2015-06-17 Anonymous DDoS takes down Canada.ca, department websites and — bad sector undefined
+  cyber-2012-2016.jsonl:48 2015-05-26 Fraudsters abuse IRS 'Get Transcript' to pull 700,000+ tax r — bad sector undefined
+  cyber-2012-2016.jsonl:49 2016-01-26 Ransomware forces Lincolnshire County Council to shut its IT — bad sector undefined
+  cyber-2012-2016.jsonl:50 2016-01-29 DDoS knocks out HSBC UK internet and mobile banking on payda — bad sector undefined
+  cyber-2012-2016.jsonl:51 2016-02-05 Ransomware shuts Hollywood Presbyterian hospital systems for — bad sector undefined
+  cyber-2012-2016.jsonl:52 2016-02-04 Hackers abuse Bangladesh Bank's SWIFT access to steal $81 mi — bad sector undefined
+  cyber-2012-2016.jsonl:53 2016-03-28 Ransomware forces MedStar Health to shut network at 10 hospi — bad sector undefined
+  cyber-2012-2016.jsonl:54 2016-03-21 Locky ransomware puts Kentucky's Methodist Hospital in 'inte — bad sector undefined
+  cyber-2012-2016.jsonl:55 2016-08-02 Bitfinex hack: 119,756 bitcoins stolen; exchange halts tradi — bad sector undefined
+  cyber-2012-2016.jsonl:56 2016-06-17 Attacker drains more than $50 million from The DAO, forcing  — bad sector undefined
+  cyber-2012-2016.jsonl:57 2016-08-09 DDoS attacks and failed defences knock Australia's online ce — bad sector undefined
+  cyber-2012-2016.jsonl:58 2016-09-20 Record Mirai IoT-botnet DDoS knocks KrebsOnSecurity offline; — bad sector undefined
+  cyber-2012-2016.jsonl:59 2016-10-21 Mirai botnet DDoS on Dyn DNS makes Twitter, Netflix, Reddit, — bad sector undefined
+  cyber-2012-2016.jsonl:60 2016-10-31 Mirai DDoS floods Liberia's internet links and a mobile oper — bad sector undefined
+  cyber-2012-2016.jsonl:61 2016-11-27 Botched Mirai router worm knocks 900,000 Deutsche Telekom cu — bad sector undefined
+  cyber-2012-2016.jsonl:62 2016-10-30 Ransomware shuts Lincolnshire NHS trust's hospital systems;  — bad sector undefined
+  cyber-2012-2016.jsonl:63 2016-11-25 Ransomware hits San Francisco Muni's ticketing and office co — bad sector undefined
+  cyber-2012-2016.jsonl:64 2016-11-05 Tesco Bank halts online transactions for 140,000 accounts af — bad sector undefined
+  cyber-2012-2016.jsonl:65 2016-11-17 Shamoon 2 wiper erases computers at Saudi civil aviation aut — bad sector undefined
+  cyber-2012-2016.jsonl:66 2016-12-17 Industroyer/CrashOverride attack on Ukrenergo substation bla — bad sector undefined
+  cyber-2012-2016.jsonl:67 2016-12-13 TeleBots/KillDisk sabotage hits Ukrainian banks, ministries, — bad sector undefined
+  cyber-2012-2016.jsonl:68 2016-07-12 Russian hackers breach Illinois and Arizona voter-registrati — bad sector undefined
+  cyber-2012-2016.jsonl:69 2014-07-01 North Korea suspected of hacking Seoul Metro servers that ru — bad sector undefined
+  cyber-2012-2016.jsonl:70 2016-03-19 DDoS attacks knock Sweden's main newspaper websites offline  — bad sector undefined
+  cyber-2012-2016.jsonl:71 2015-12-02 China blamed for 'massive' intrusion into Australia's Bureau — bad sector undefined
+  cyber-2012-2016.jsonl:72 2015-01-04 Bitstamp hack: 19,000 bitcoins stolen; exchange shut for fiv — bad sector undefined
+  cyber-2012-2016.jsonl:73 2016-08-13 Shadow Brokers dump NSA-linked exploits for Cisco, Juniper a — bad sector undefined
+  cyber-2012-2016.jsonl:74 2016-08-08 Hackers breach Oracle's MICROS point-of-sale support portal  — bad sector undefined
+  cyber-2012-2016.jsonl:75 2014-12-15 Hackers leak South Korean reactor designs and threaten nucle — bad sector undefined
+  cyber-2012-2016.jsonl:76 2014-06-17 Extortionist deletes Code Spaces' AWS servers and backups, f — bad sector undefined
+  cyber-2012-2016.jsonl:77 2012-03-02 Cyberattack on BBC disrupts email for hours amid Iranian jam — bad sector undefined
+  cyber-2012-2016.jsonl:78 2012-04-04 Flashback Trojan infects over 550,000 Macs through an unpatc — bad sector undefined
+  cyber-2012-2016.jsonl:79 2016-07-29 Hackers seize screens and PA at Vietnam's two main airports; — bad sector undefined
+  cyber-2012-2016.jsonl:80 2016-07-12 DDoS knocks 68 Philippine government websites offline after  — bad sector undefined
+  cyber-2017-2021.jsonl:1 2017-01-11 DDoS attack disrupts Lloyds, Halifax and Bank of Scotland on — bad sector undefined
+  cyber-2017-2021.jsonl:2 2017-04-03 Operation Cloud Hopper: APT10 uses managed IT service provid — bad sector undefined
+  cyber-2017-2021.jsonl:3 2017-04-09 Ransomware forces Erie County Medical Center onto paper reco — bad sector undefined
+  cyber-2017-2021.jsonl:4 2017-05-12 WannaCry ransomware worm cripples NHS hospitals and hits 300 — bad sector undefined
+  cyber-2017-2021.jsonl:5 2017-06-19 WannaCry infection halts Honda's Sayama car plant for a day — bad sector undefined
+  cyber-2017-2021.jsonl:6 2017-06-27 NotPetya wiper spreads from Ukrainian tax software worldwide — bad sector undefined
+  cyber-2017-2021.jsonl:7 2017-08-15 CCleaner supply-chain attack: backdoored update reaches 2.27 — bad sector undefined
+  cyber-2017-2021.jsonl:8 2017-08-25 Bitpaymer ransomware disrupts NHS Lanarkshire hospitals and  — bad sector undefined
+  cyber-2017-2021.jsonl:9 2017-09-07 Equifax discloses breach of 143 million Americans' records v — bad sector undefined
+  cyber-2017-2021.jsonl:10 2017-10-24 Bad Rabbit ransomware hits Kyiv metro, Odesa airport and Rus — bad sector undefined
+  cyber-2017-2021.jsonl:11 2017-12-05 LockCrypt ransomware shuts down Mecklenburg County governmen — bad sector undefined
+  cyber-2017-2021.jsonl:12 2017-12-14 Triton malware attacks safety systems at a Saudi petrochemic — bad sector undefined
+  cyber-2017-2021.jsonl:13 2018-01-18 SamSam ransomware takes Allscripts' cloud EHR and e-prescrib — bad sector undefined
+  cyber-2017-2021.jsonl:14 2018-02-09 Olympic Destroyer wiper disrupts the PyeongChang Winter Olym — bad sector undefined
+  cyber-2017-2021.jsonl:15 2018-02-28 Record 1.35 Tbps memcached DDoS knocks GitHub offline for mi — bad sector undefined
+  cyber-2017-2021.jsonl:16 2018-03-15 US says Russian government hackers penetrated energy-sector  — bad sector undefined
+  cyber-2017-2021.jsonl:17 2018-03-22 SamSam ransomware cripples City of Atlanta systems, courts a — bad sector undefined
+  cyber-2017-2021.jsonl:18 2018-03-29 Attack on data provider Latitude cuts US gas pipelines' cust — bad sector undefined
+  cyber-2017-2021.jsonl:19 2018-04-16 US and UK warn Russian state hackers are compromising router — bad sector undefined
+  cyber-2017-2021.jsonl:20 2018-05-23 VPNFilter malware infects 500,000 routers; FBI seizes its co — bad sector undefined
+  cyber-2017-2021.jsonl:21 2018-06-27 SingHealth breach: hackers take records of 1.5 million Singa — bad sector undefined
+  cyber-2017-2021.jsonl:22 2018-07-14 SamSam ransomware hits 7,000 LabCorp systems, disrupting tes — bad sector undefined
+  cyber-2017-2021.jsonl:23 2018-07-24 Ransomware knocks out COSCO Shipping's Americas email and ph — bad sector undefined
+  cyber-2017-2021.jsonl:24 2018-08-03 WannaCry variant shuts several TSMC chip fabs in Taiwan — bad sector undefined
+  cyber-2017-2021.jsonl:25 2018-12-10 Shamoon variant wipes hundreds of Saipem servers in the Midd — bad sector undefined
+  cyber-2017-2021.jsonl:26 2018-12-28 Malware attack on Tribune Publishing delays printing of majo — bad sector undefined
+  cyber-2017-2021.jsonl:27 2019-01-09 Global DNS hijacking campaign hits governments and telecoms; — bad sector undefined
+  cyber-2017-2021.jsonl:28 2019-03-19 LockerGoga ransomware knocks out Norsk Hydro's global networ — bad sector undefined
+  cyber-2017-2021.jsonl:29 2019-05-07 RobbinHood ransomware shuts down Baltimore city government s — bad sector undefined
+  cyber-2017-2021.jsonl:30 2019-06-12 DDoS attack disrupts Telegram during Hong Kong protests — bad sector undefined
+  cyber-2017-2021.jsonl:31 2019-08-16 Coordinated ransomware attack hits 23 Texas local government — bad sector undefined
+  cyber-2017-2021.jsonl:32 2019-10-24 Ransomware shuts down City of Johannesburg's website, e-serv — bad sector undefined
+  cyber-2017-2021.jsonl:33 2019-10-28 GRU cyberattack defaces thousands of Georgian websites and i — bad sector undefined
+  cyber-2017-2021.jsonl:34 2019-10-30 Malware found on administrative network of India's Kudankula — bad sector undefined
+  cyber-2017-2021.jsonl:35 2019-11-04 Ransomware hits Spain's Cadena SER radio network and IT firm — bad sector undefined
+  cyber-2017-2021.jsonl:36 2019-11-10 DoppelPaymer ransomware hits Mexico's state oil company Peme — bad sector undefined
+  cyber-2017-2021.jsonl:37 2019-11-18 Ransomware forces Louisiana to shut state servers; motor veh — bad sector undefined
+  cyber-2017-2021.jsonl:38 2019-12-23 Ransomware encrypts almost all Maastricht University Windows — bad sector undefined
+  cyber-2017-2021.jsonl:39 2019-12-29 Dustman wiper hits Bahrain's national oil company Bapco — bad sector undefined
+  cyber-2017-2021.jsonl:40 2019-12-31 Sodinokibi ransomware takes Travelex and partner banks' trav — bad sector undefined
+  cyber-2017-2021.jsonl:41 2017-06-10 Erebus ransomware encrypts South Korean host Nayana's server — bad sector undefined
+  cyber-2017-2021.jsonl:42 2018-02-21 SamSam ransomware hits Colorado DOT; agency shuts down 2,000 — bad sector undefined
+  cyber-2017-2021.jsonl:43 2018-07-24 BitPaymer ransomware forces Alaska's Matanuska-Susitna Borou — bad sector undefined
+  cyber-2017-2021.jsonl:44 2018-09-25 Ransomware disrupts the Port of San Diego's IT systems — bad sector undefined
+  cyber-2017-2021.jsonl:45 2020-02-02 Mailto (NetWalker) ransomware forces Toll Group to shut syst — bad sector undefined
+  cyber-2017-2021.jsonl:46 2020-03-13 Cyberattack shuts down systems at Brno University Hospital,  — bad sector undefined
+  cyber-2017-2021.jsonl:47 2020-04-18 Maze ransomware attack disrupts IT services giant Cognizant  — bad sector undefined
+  cyber-2017-2021.jsonl:48 2020-05-04 Ransomware hits Taiwan's state oil company CPC, disrupting i — bad sector undefined
+  cyber-2017-2021.jsonl:49 2020-05-07 Attempted cyberattack on Israeli water systems aimed to rais — bad sector undefined
+  cyber-2017-2021.jsonl:50 2020-05-09 Cyberattack disrupts Iran's Shahid Rajaee port for days — bad sector undefined
+  cyber-2017-2021.jsonl:51 2020-06-08 Suspected EKANS (Snake) ransomware disrupts Honda's networks — bad sector undefined
+  cyber-2017-2021.jsonl:52 2020-07-15 Hackers hijack high-profile Twitter accounts; Twitter freeze — bad sector undefined
+  cyber-2017-2021.jsonl:53 2020-07-23 WastedLocker ransomware takes Garmin Connect, flyGarmin and  — bad sector undefined
+  cyber-2017-2021.jsonl:54 2020-08-25 DDoS extortion attacks halt New Zealand stock exchange tradi — bad sector undefined
+  cyber-2017-2021.jsonl:55 2020-09-10 Ransomware at University Hospital Düsseldorf shuts its emerg — bad sector undefined
+  cyber-2017-2021.jsonl:56 2020-09-18 Zerologon: CISA orders emergency patching of domain controll — bad sector undefined
+  cyber-2017-2021.jsonl:57 2020-09-27 Ryuk ransomware shuts down Universal Health Services network — bad sector undefined
+  cyber-2017-2021.jsonl:58 2020-09-28 Malware attack forces CMA CGM to cut external access to its  — bad sector undefined
+  cyber-2017-2021.jsonl:59 2020-10-20 Ryuk ransomware hits French IT services group Sopra Steria — bad sector undefined
+  cyber-2017-2021.jsonl:60 2020-10-28 Ryuk ransomware wave hits US hospitals; UVM Health Network d — bad sector undefined
+  cyber-2017-2021.jsonl:61 2020-11-22 Ransomware forces E-Land to close 23 department and outlet s — bad sector undefined
+  cyber-2017-2021.jsonl:62 2020-11-24 Ransomware closes Baltimore County Public Schools for 115,00 — bad sector undefined
+  cyber-2017-2021.jsonl:63 2020-12-13 SolarWinds Orion supply-chain compromise exposes US agencies — bad sector undefined
+  cyber-2017-2021.jsonl:64 2021-02-13 DoppelPaymer ransomware causes nationwide IT outage at Kia M — bad sector undefined
+  cyber-2017-2021.jsonl:65 2021-02-28 Researchers find Chinese state-linked intrusions in India's  — bad sector undefined
+  cyber-2017-2021.jsonl:66 2021-03-09 Ryuk ransomware takes down Spain's public employment service — bad sector undefined
+  cyber-2017-2021.jsonl:67 2021-03-11 Cyberattack disrupts Molson Coors brewing, production and sh — bad sector undefined
+  cyber-2017-2021.jsonl:68 2021-03-21 Phoenix CryptoLocker ransomware encrypts 15,000 devices at i — bad sector undefined
+  cyber-2017-2021.jsonl:69 2021-03-30 Malware attack on Applus halts vehicle emissions inspections — bad sector undefined
+  cyber-2017-2021.jsonl:70 2021-04-15 Codecov supply-chain attack: altered Bash Uploader leaks sec — bad sector undefined
+  cyber-2017-2021.jsonl:71 2021-05-01 Ransomware takes Scripps Health systems offline, diverting S — bad sector undefined
+  cyber-2017-2021.jsonl:72 2021-05-07 DarkSide ransomware shuts Colonial Pipeline, causing US East — bad sector undefined
+  cyber-2017-2021.jsonl:73 2021-05-14 Conti ransomware forces Ireland's HSE to shut down all natio — bad sector undefined
+  cyber-2017-2021.jsonl:74 2021-05-18 Ransomware shuts down Waikato DHB IT and phones across five  — bad sector undefined
+  cyber-2017-2021.jsonl:75 2021-05-30 REvil ransomware shuts JBS meat plants in the US, Canada and — bad sector undefined
+  cyber-2017-2021.jsonl:76 2021-05-31 Cyberattack puts two UF Health Central Florida hospitals bac — bad sector undefined
+  cyber-2017-2021.jsonl:77 2021-06-01 Ransomware forces Fujifilm to shut down parts of its global  — bad sector undefined
+  cyber-2017-2021.jsonl:78 2021-06-02 Ransomware disrupts ticketing at Massachusetts' Steamship Au — bad sector undefined
+  cyber-2017-2021.jsonl:79 2021-06-22 REvil ransomware takes systems of Brazil's largest diagnosti — bad sector undefined
+  cyber-2017-2021.jsonl:80 2021-07-02 Kaseya VSA supply-chain ransomware attack hits MSPs and up t — bad sector undefined
+  cyber-2017-2021.jsonl:81 2021-07-13 PrintNightmare: CISA orders emergency mitigation of the expl — bad sector undefined
+  cyber-2017-2021.jsonl:82 2021-07-22 Ransomware attack forces Transnet to declare force majeure a — bad sector undefined
+  cyber-2017-2021.jsonl:83 2021-08-01 Ransomware shuts Lazio region's data centre and COVID-19 vac — bad sector undefined
+  cyber-2017-2021.jsonl:84 2021-09-16 DDoS extortion campaign knocks out VoIP providers VoIP.ms an — bad sector undefined
+  cyber-2017-2021.jsonl:85 2021-10-09 Cyberattack shuts down ATMs and online banking at Ecuador's  — bad sector undefined
+  cyber-2017-2021.jsonl:86 2021-10-16 Ransomware attack disrupts broadcasts at Sinclair's local TV — bad sector undefined
+  cyber-2017-2021.jsonl:87 2021-10-26 Cyberattack cripples fuel card payments at Iran's petrol sta — bad sector undefined
+  cyber-2017-2021.jsonl:88 2021-10-30 Cyberattack cripples Newfoundland and Labrador's provincial  — bad sector undefined
+  cyber-2017-2021.jsonl:89 2021-11-07 Hive ransomware disrupts MediaMarkt store tills in the Nethe — bad sector undefined
+  cyber-2017-2021.jsonl:90 2021-12-05 Cyberattack on distributor shuts or forces cash-only at abou — bad sector undefined
+  cyber-2017-2021.jsonl:91 2021-12-10 Log4Shell: critical Log4j flaw exploited at internet scale;  — bad sector undefined
+  cyber-2017-2021.jsonl:92 2021-12-11 Ransomware knocks out Kronos Private Cloud payroll and timek — bad sector undefined
+  cyber-2017-2021.jsonl:93 2021-03-02 ProxyLogon: Exchange zero-days mass-exploited, compromising  — bad sector undefined
+  cyber-2017-2021.jsonl:94 2021-04-20 Pulse Connect Secure zero-day exploited against US agencies  — bad sector undefined
+  cyber-2017-2021.jsonl:95 2017-10-11 DDoS attacks on Swedish transport agencies delay trains and  — bad sector undefined
+  cyber-2017-2021.jsonl:96 2019-03-26 ShadowHammer: ASUS Live Update servers push backdoored updat — bad sector undefined
+  cyber-2017-2021.jsonl:97 2019-09-06 DDoS attacks take Wikipedia offline for hours in Europe and  — bad sector undefined
+  cyber-2017-2021.jsonl:98 2021-07-16 RansomEXX ransomware disrupts Ecuador's state telecom CNT pa — bad sector undefined
+  cyber-2017-2021.jsonl:99 2021-10-25 Microsoft: SVR's Nobelium breached up to 14 cloud resellers  — bad sector undefined
+  cyber-2017-2021.jsonl:100 2020-01-10 Citrix ADC flaw CVE-2019-19781 mass-exploited; Dutch NCSC te — bad sector undefined
+  cyber-2017-2021.jsonl:101 2017-03-10 Apache Struts flaw exploited in the wild; Canada takes tax-f — bad sector undefined
+  cyber-2017-2021.jsonl:102 2020-01-10 Pulse Secure VPN flaw CVE-2019-11510 widely exploited; CISA  — bad sector undefined
+  cyber-2017-2021.jsonl:103 2020-02-18 Ransomware forces two-day shutdown of a US natural gas pipel — bad sector undefined
+  cyber-2017-2021.jsonl:104 2020-06-22 Australia warns of sustained state-based cyber campaign agai — bad sector undefined
+  cyber-2017-2021.jsonl:105 2020-07-05 F5 BIG-IP flaw CVE-2020-5902 exploited within days of patch; — bad sector undefined
+  cyber-2017-2021.jsonl:106 2020-11-03 RansomExx ransomware shuts down Brazil's Superior Court of J — bad sector undefined
+  cyber-2017-2021.jsonl:107 2020-12-23 Accellion FTA zero-days exploited to steal data from up to 1 — bad sector undefined
+  cyber-2017-2021.jsonl:108 2021-02-05 Intruder tries to raise lye levels at Oldsmar, Florida water — bad sector undefined
+  cyber-2017-2021.jsonl:109 2021-05-04 DDoS on Belnet knocks Belgian government, parliament and res — bad sector undefined
+  cyber-2017-2021.jsonl:110 2021-07-09 Wiper attack on Iran's railways posts fake delay messages an — bad sector undefined
+  cyber-2017-2021.jsonl:111 2021-08-21 ProxyShell Exchange flaws actively exploited; CISA issues ur — bad sector undefined
+  cyber-2022-2023.jsonl:1 2023-01-10 LockBit ransomware halts Royal Mail's international exports  — bad sector undefined
+  cyber-2022-2023.jsonl:2 2023-01-17 Sandworm wipers hit Ukraine's national news agency Ukrinform — bad sector undefined
+  cyber-2022-2023.jsonl:3 2023-01-17 Ransomware encrypts servers at Costa Rica's Ministry of Publ — bad sector undefined
+  cyber-2022-2023.jsonl:4 2023-01-18 Ransomware attack on Yum! Brands closes about 300 KFC, Pizza — bad sector undefined
+  cyber-2022-2023.jsonl:5 2023-01-31 Ransomware at ION Cleared Derivatives forces dozens of broke — bad sector undefined
+  cyber-2022-2023.jsonl:6 2022-07-15 Iranian ransomware and wiper attack shuts down Albania's onl — bad sector undefined
+  cyber-2022-2023.jsonl:7 2022-08-04 Ransomware at supplier Advanced knocks out NHS 111 and care  — bad sector undefined
+  cyber-2022-2023.jsonl:8 2022-08-21 LockBit ransomware cripples Sud Francilien hospital near Par — bad sector undefined
+  cyber-2022-2023.jsonl:9 2022-08-26 Ransomware cripples Montenegro's government IT for weeks; of — bad sector undefined
+  cyber-2022-2023.jsonl:10 2022-09-08 BlackCat ransomware forces New York's Suffolk County governm — bad sector undefined
+  cyber-2022-2023.jsonl:11 2022-09-09 Second Iranian cyberattack forces Albania to shut border-con — bad sector undefined
+  cyber-2022-2023.jsonl:12 2022-09-22 Optus breach exposes personal data of 9.8 million Australian — bad sector undefined
+  cyber-2022-2023.jsonl:13 2022-10-03 Ransomware knocks out health records at CommonSpirit hospita — bad sector undefined
+  cyber-2022-2023.jsonl:14 2022-10-12 Russia-based criminals steal data on 9.7 million Medibank cu — bad sector undefined
+  cyber-2022-2023.jsonl:15 2022-12-03 Ransomware forces Versailles hospital centre to suspend oper — bad sector undefined
+  cyber-2022-2023.jsonl:16 2022-09-03 Vice Society ransomware disrupts Los Angeles Unified, second — bad sector undefined
+  cyber-2022-2023.jsonl:17 2023-01-30 Clop mass-exploits GoAnywhere MFT zero-day, stealing data fr — bad sector undefined
+  cyber-2022-2023.jsonl:18 2023-02-02 Cyberattack forces Tallahassee Memorial to shut IT, divert E — bad sector undefined
+  cyber-2022-2023.jsonl:19 2023-02-03 ESXiArgs ransomware campaign encrypts thousands of unpatched — bad sector undefined
+  cyber-2022-2023.jsonl:20 2023-02-03 Ransomware at MKS Instruments disrupts production; Applied M — bad sector undefined
+  cyber-2022-2023.jsonl:21 2023-02-08 Play ransomware cripples Oakland city systems for weeks; sta — bad sector undefined
+  cyber-2022-2023.jsonl:22 2023-02-08 LockBit attack takes Indigo's website down for weeks and for — bad sector undefined
+  cyber-2022-2023.jsonl:23 2023-02-12 Killnet DDoS disrupts NATO sites and links to Turkey earthqu — bad sector undefined
+  cyber-2022-2023.jsonl:24 2023-02-14 Anonymous Sudan DDoS knocks SAS website offline; app shows w — bad sector undefined
+  cyber-2022-2023.jsonl:25 2023-02-22 Ransomware shuts Dole's North American salad plants and halt — bad sector undefined
+  cyber-2022-2023.jsonl:26 2023-02-23 Ransomware takes down Dish Network call centres, websites an — bad sector undefined
+  cyber-2022-2023.jsonl:27 2023-02-12 Iran-linked 'DarkBit' ransomware shuts Technion's systems an — bad sector undefined
+  cyber-2022-2023.jsonl:28 2023-12-12 Sandworm attack wipes Kyivstar's network, cutting mobile and — bad sector undefined
+  cyber-2022-2023.jsonl:29 2023-11-10 Cyberattack halts DP World terminals handling 40% of Austral — bad sector undefined
+  cyber-2022-2023.jsonl:30 2023-10-28 Rhysida ransomware cripples the British Library's systems an — bad sector undefined
+  cyber-2022-2023.jsonl:31 2023-10-12 Ransomware knocks out Kansas courts' statewide e-filing and  — bad sector undefined
+  cyber-2022-2023.jsonl:32 2023-10-14 BlackCat ransomware disrupts Henry Schein's distribution and — bad sector undefined
+  cyber-2022-2023.jsonl:33 2023-10-20 Hackers breach Okta's customer support system, reaching all  — bad sector undefined
+  cyber-2022-2023.jsonl:34 2023-11-01 LockBit attack disrupts Boeing's parts and distribution busi — bad sector undefined
+  cyber-2022-2023.jsonl:35 2023-10-31 Cyberattack shuts Mr. Cooper's mortgage payment systems for  — bad sector undefined
+  cyber-2022-2023.jsonl:36 2023-12-13 Cyberattack disrupts VF Corp order fulfilment during the hol — bad sector undefined
+  cyber-2022-2023.jsonl:37 2023-12-24 Cyberattack forces Ohio Lottery to disconnect key systems — bad sector undefined
+  cyber-2022-2023.jsonl:38 2023-11-08 LockBit ransomware at ICBC's US arm disrupts clearing of Tre — bad sector undefined
+  cyber-2022-2023.jsonl:39 2023-09-12 Ransomware at IFX Networks disrupts Colombian ministries, co — bad sector undefined
+  cyber-2022-2023.jsonl:40 2023-08-26 Ransomware wipes months of data from Sri Lanka's government  — bad sector undefined
+  cyber-2022-2023.jsonl:41 2023-09-21 Cyberattack knocks out Bermuda government internet, phone an — bad sector undefined
+  cyber-2022-2023.jsonl:42 2023-09-11 Scattered Spider attack shuts MGM Resorts' casinos and hotel — bad sector undefined
+  cyber-2022-2023.jsonl:43 2023-10-28 Ransomware takes Toronto Public Library's online services of — bad sector undefined
+  cyber-2022-2023.jsonl:44 2022-01-02 Lapsus$ attack takes Portugal's Impresa media group, SIC and — bad sector undefined
+  cyber-2022-2023.jsonl:45 2022-01-05 Ransomware closes Bernalillo County government offices in Ne — bad sector undefined
+  cyber-2022-2023.jsonl:46 2022-01-13 WhisperGate wiper and mass defacement hit Ukrainian governme — bad sector undefined
+  cyber-2022-2023.jsonl:47 2022-01-18 Cyberattack on Red Cross contractor forces shutdown of Resto — bad sector undefined
+  cyber-2022-2023.jsonl:48 2022-01-21 DDoS attacks cut internet across Andorra during Minecraft to — bad sector undefined
+  cyber-2022-2023.jsonl:49 2022-01-24 Cyber Partisans encrypt Belarusian Railways servers, disrupt — bad sector undefined
+  cyber-2022-2023.jsonl:50 2022-01-28 Ransomware disrupts KP Snacks manufacturing and supermarket  — bad sector undefined
+  cyber-2022-2023.jsonl:51 2022-02-03 Ransomware attack on Swissport causes flight delays in Zuric — bad sector undefined
+  cyber-2022-2023.jsonl:52 2022-02-07 Cyberattack knocks out Vodafone Portugal's 4G/5G, fixed voic — bad sector undefined
+  cyber-2022-2023.jsonl:53 2023-10-10 Citrix Bleed flaw in NetScaler mass-exploited by ransomware  — bad sector undefined
+  cyber-2022-2023.jsonl:54 2023-10-16 Cisco IOS XE zero-day used to implant tens of thousands of r — bad sector undefined
+  cyber-2022-2023.jsonl:55 2023-11-25 IRGC-linked CyberAv3ngers hijack Unitronics controllers at U — bad sector undefined
+  cyber-2022-2023.jsonl:56 2023-07-24 Ivanti EPMM zero-day used to breach 12 Norwegian government  — bad sector undefined
+  cyber-2022-2023.jsonl:57 2023-08-25 Radio-stop signals sent by intruders halt about 20 trains ac — bad sector undefined
+  cyber-2022-2023.jsonl:58 2023-07-28 Anonymous Sudan DDoS knocks out Kenya's eCitizen government  — bad sector undefined
+  cyber-2022-2023.jsonl:59 2023-09-22 Medusa ransomware takes PhilHealth's systems offline in the  — bad sector undefined
+  cyber-2022-2023.jsonl:60 2023-07-04 LockBit ransomware halts container operations at Japan's Por — bad sector undefined
+  cyber-2022-2023.jsonl:61 2023-08-14 Cyberattack disrupts Clorox production and ordering, causing — bad sector undefined
+  cyber-2022-2023.jsonl:62 2023-11-23 Ransomware at Ardent Health forces hospitals in several stat — bad sector undefined
+  cyber-2022-2023.jsonl:63 2023-12-18 Predatory Sparrow cyberattack knocks out about 70% of Iran's — bad sector undefined
+  cyber-2022-2023.jsonl:64 2023-12-25 Homeland Justice attacks hit Albania's parliament and teleco — bad sector undefined
+  cyber-2022-2023.jsonl:65 2023-09-23 Dark Angels ransomware disrupts Johnson Controls' IT and sub — bad sector undefined
+  cyber-2022-2023.jsonl:66 2023-07-18 Citrix NetScaler zero-day CVE-2023-3519 exploited against cr — bad sector undefined
+  cyber-2022-2023.jsonl:67 2023-10-10 HTTP/2 Rapid Reset flaw used for the largest DDoS attacks on — bad sector undefined
+  cyber-2022-2023.jsonl:68 2023-01-30 Killnet DDoS wave hits dozens of US hospital websites — bad sector undefined
+  cyber-2022-2023.jsonl:69 2023-02-28 Pro-Russian DDoS knocks Poland's online tax filing site offl — bad sector undefined
+  cyber-2022-2023.jsonl:70 2023-03-05 RansomHouse attack on Barcelona's Hospital Clinic cancels th — bad sector undefined
+  cyber-2022-2023.jsonl:71 2023-03-27 NoName057(16) DDoS takes French National Assembly website do — bad sector undefined
+  cyber-2022-2023.jsonl:72 2023-03-29 North Korean supply-chain attack trojanizes 3CX desktop phon — bad sector undefined
+  cyber-2022-2023.jsonl:73 2023-03-31 Black Basta ransomware disrupts outsourcer Capita's systems  — bad sector undefined
+  cyber-2022-2023.jsonl:74 2023-04-02 Western Digital takes My Cloud and other services offline af — bad sector undefined
+  cyber-2022-2023.jsonl:75 2023-04-12 Ransomware at NCR data centre knocks out Aloha POS services  — bad sector undefined
+  cyber-2022-2023.jsonl:76 2023-04-30 Cyberattack forces Bitmarck to shut systems used by German s — bad sector undefined
+  cyber-2022-2023.jsonl:77 2023-03-16 Latitude Financial breach exposes 14 million records; lendin — bad sector undefined
+  cyber-2022-2023.jsonl:78 2023-04-13 PaperCut flaw exploited by Clop, LockBit, Iranian groups and — bad sector undefined
+  cyber-2022-2023.jsonl:79 2023-04-17 Ransomware forces Point32Health to take Harvard Pilgrim memb — bad sector undefined
+  cyber-2022-2023.jsonl:80 2022-01-20 Lapsus$ uses Sitel support engineer's access to reach Okta's — bad sector undefined
+  cyber-2022-2023.jsonl:81 2022-02-15 DDoS knocks Ukraine's defence ministry and two largest state — bad sector undefined
+  cyber-2022-2023.jsonl:82 2022-02-20 Cyberattack forces Expeditors to shut its global freight sys — bad sector undefined
+  cyber-2022-2023.jsonl:83 2022-02-23 Lapsus$ attack on Nvidia takes internal systems offline and  — bad sector undefined
+  cyber-2022-2023.jsonl:84 2022-02-24 AcidRain attack on Viasat KA-SAT knocks out satellite intern — bad sector undefined
+  cyber-2022-2023.jsonl:85 2022-02-24 DDoS wave by Ukraine's IT Army and Anonymous downs Russian g — bad sector undefined
+  cyber-2022-2023.jsonl:86 2022-02-27 LockBit ransomware forces Bridgestone Americas to disconnect — bad sector undefined
+  cyber-2022-2023.jsonl:87 2022-03-01 Cyberattack on supplier Kojima halts all 14 Toyota plants in — bad sector undefined
+  cyber-2022-2023.jsonl:88 2022-03-06 Hive ransomware takes down Rompetrol websites and Fill&Go fu — bad sector undefined
+  cyber-2022-2023.jsonl:89 2022-03-14 DDoS on an Israeli communications provider briefly takes dow — bad sector undefined
+  cyber-2022-2023.jsonl:90 2022-03-14 CaddyWiper destroys data at a limited number of Ukrainian or — bad sector undefined
+  cyber-2022-2023.jsonl:91 2022-03-20 Ransomware takes Greece's postal service ELTA offline for da — bad sector undefined
+  cyber-2022-2023.jsonl:92 2022-03-23 Lazarus drains $625 million from Axie Infinity's Ronin bridg — bad sector undefined
+  cyber-2022-2023.jsonl:93 2022-03-23 Ransomware forces Italy's state railway to shut ticket offic — bad sector undefined
+  cyber-2022-2023.jsonl:94 2022-03-28 Powerful cyberattack forces Ukrtelecom to cut most fixed int — bad sector undefined
+  cyber-2022-2023.jsonl:95 2022-03-31 Conti attack forces wind-turbine maker Nordex to shut IT acr — bad sector undefined
+  cyber-2022-2023.jsonl:96 2022-02-23 HermeticWiper and DDoS hit Ukrainian government and firms on — bad sector undefined
+  cyber-2022-2023.jsonl:97 2023-05-15 China-based Storm-0558 forges Microsoft keys to read US gove — bad sector undefined
+  cyber-2022-2023.jsonl:98 2023-11-15 Coordinated Zyxel firewall attacks breach 22 Danish energy c — bad sector undefined
+  cyber-2022-2023.jsonl:99 2023-10-17 Sandworm attacks on 11 Ukrainian telecom and internet provid — bad sector undefined
+  cyber-2022-2023.jsonl:100 2023-09-28 DDoS on Russia's Leonardo booking system delays Aeroflot, Ro — bad sector undefined
+  cyber-2022-2023.jsonl:101 2023-09-18 Ransomware attack forces Kuwait to isolate Finance Ministry  — bad sector undefined
+  cyber-2022-2023.jsonl:102 2023-08-03 Rhysida ransomware cripples Prospect Medical's 16 hospitals  — bad sector undefined
+  cyber-2022-2023.jsonl:103 2023-11-27 Cyberattack disrupts Staples online orders and customer serv — bad sector undefined
+  cyber-2022-2023.jsonl:104 2023-10-29 Cyberattack cripples Ace Hardware's warehouse and ordering s — bad sector undefined
+  cyber-2022-2023.jsonl:105 2023-10-09 Network incident disrupts Kwik Trip's app, rewards and phone — bad sector undefined
+  cyber-2022-2023.jsonl:106 2023-12-27 Cyberattack disrupts Eagers Automotive dealerships and halts — bad sector undefined
+  cyber-2022-2023.jsonl:107 2023-11-19 BlackCat attack disrupts Fidelity National Financial title,  — bad sector undefined
+  cyber-2022-2023.jsonl:108 2023-11-08 Anonymous Sudan DDoS attacks take ChatGPT and the OpenAI API — bad sector undefined
+  cyber-2022-2023.jsonl:109 2023-05-03 Royal ransomware cripples Dallas police, fire, courts and ci — bad sector undefined
+  cyber-2022-2023.jsonl:110 2023-06-30 Cyberattack disrupts Trinidad and Tobago's Attorney General  — bad sector undefined
+  cyber-2022-2023.jsonl:111 2023-05-08 LockBit attack disrupts Bank Syariah Indonesia's ATMs and mo — bad sector undefined
+  cyber-2022-2023.jsonl:112 2023-05-14 Cuba ransomware stops Philadelphia Inquirer's Sunday print e — bad sector undefined
+  cyber-2022-2023.jsonl:113 2023-05-23 China-linked hackers exploit Barracuda email gateways; custo — bad sector undefined
+  cyber-2022-2023.jsonl:114 2023-05-24 Volt Typhoon: Chinese state hackers found inside US and Guam — bad sector undefined
+  cyber-2022-2023.jsonl:115 2023-05-27 Clop mass-exploits MOVEit Transfer zero-day, stealing data f — bad sector undefined
+  cyber-2022-2023.jsonl:116 2023-06-05 Anonymous Sudan layer-7 DDoS disrupts Outlook, OneDrive and  — bad sector undefined
+  cyber-2022-2023.jsonl:117 2023-06-12 NoName057(16) DDoS knocks Swiss federal websites and SBB onl — bad sector undefined
+  cyber-2022-2023.jsonl:118 2023-06-13 Cyberattack halts Brunswick boat and engine production for n — bad sector undefined
+  cyber-2022-2023.jsonl:119 2023-06-19 Pro-Russian 'Darknet Parliament' DDoS takes European Investm — bad sector undefined
+  cyber-2022-2023.jsonl:120 2023-06-23 Cyberattack on Suncor knocks out card payments and app at Pe — bad sector undefined
+  cyber-2022-2023.jsonl:121 2023-06-29 Hackers knock Russian satellite internet provider Dozor-Tele — bad sector undefined
+  cyber-2022-2023.jsonl:122 2022-10-10 Sandworm attack on a Ukrainian substation's control systems  — bad sector undefined
+  cyber-2022-2023.jsonl:123 2022-11-06 Ransomware paralyses Vanuatu's entire government network for — bad sector undefined
+  cyber-2022-2023.jsonl:124 2022-10-29 Cyberattack on supplier Supeo halts all DSB trains in Denmar — bad sector undefined
+  cyber-2022-2023.jsonl:125 2022-11-23 Ransomware cripples India's premier hospital AIIMS Delhi for — bad sector undefined
+  cyber-2022-2023.jsonl:126 2022-12-06 Play ransomware disrupts Antwerp city services, schools and  — bad sector undefined
+  cyber-2022-2023.jsonl:127 2022-12-20 Ransomware attack closes The Guardian's offices for weeks — bad sector undefined
+  cyber-2022-2023.jsonl:128 2022-12-02 Play ransomware takes down Rackspace Hosted Exchange email f — bad sector undefined
+  cyber-2022-2023.jsonl:129 2022-10-11 Prestige ransomware hits transport and logistics firms in Uk — bad sector undefined
+  cyber-2022-2023.jsonl:130 2022-11-21 Sandworm-linked RansomBoggs ransomware hits Ukrainian organi — bad sector undefined
+  cyber-2022-2023.jsonl:131 2022-10-06 BNB Chain halted after a hacker mints about $560 million thr — bad sector undefined
+  cyber-2022-2023.jsonl:132 2023-02-22 Hackers make Russian radio stations broadcast fake air-raid  — bad sector undefined
+  cyber-2022-2023.jsonl:133 2023-04-05 Cyberattack forces Israel Post to suspend parcel delivery an — bad sector undefined
+  cyber-2022-2023.jsonl:134 2023-04-07 Hacked Unitronics controllers halt irrigation systems at far — bad sector undefined
+  cyber-2022-2023.jsonl:135 2023-05-07 Black Basta ransomware disrupts operations at Swiss engineer — bad sector undefined
+  cyber-2022-2023.jsonl:136 2023-06-08 Ukrainian hackers take down Infotel, which links Russian ban — bad sector undefined
+  cyber-2022-2023.jsonl:137 2023-10-23 Cyberattack on shared IT provider TransForm disrupts five On — bad sector undefined
+  cyber-2022-2023.jsonl:138 2023-11-22 Cyberattack on legal IT provider CTS halts house sales at do — bad sector undefined
+  cyber-2022-2023.jsonl:139 2023-12-24 LockBit ransomware shuts emergency departments at three Germ — bad sector undefined
+  cyber-2022-2023.jsonl:140 2023-08-20 Cyberattacks disrupt online absentee voting in Ecuador's nat — bad sector undefined
+  cyber-2022-2023.jsonl:141 2023-07-31 NoName057(16) DDoS attacks disrupt websites of Italian banks — bad sector undefined
+  cyber-2022-2023.jsonl:142 2023-07-18 Attack on supplier Ortivus knocks out patient records at two — bad sector undefined
+  cyber-2022-2023.jsonl:143 2023-02-20 Medusa ransomware knocks out Minneapolis Public Schools' int — bad sector undefined
+  cyber-2022-2023.jsonl:144 2023-03-02 Ransomware forces Sun Pharma to isolate its network, cutting — bad sector undefined
+  cyber-2022-2023.jsonl:145 2022-10-31 Ransomware forces Osaka General Medical Center to suspend ro — bad sector undefined
+  cyber-2022-2023.jsonl:146 2022-09-08 Ransomware cripples the Parliament of Bosnia and Herzegovina — bad sector undefined
+  cyber-2022-2023.jsonl:147 2022-11-21 Cyberattack forces Guadeloupe's regional government onto a c — bad sector undefined
+  cyber-2022-2023.jsonl:148 2022-11-23 Killnet DDoS knocks the European Parliament website offline  — bad sector undefined
+  cyber-2022-2023.jsonl:149 2022-10-10 Killnet DDoS attacks knock major US airport websites offline — bad sector undefined
+  cyber-2022-2023.jsonl:150 2022-10-05 Pro-Russian DDoS attacks take Colorado and other US state go — bad sector undefined
+  cyber-2022-2023.jsonl:151 2022-09-06 Killnet DDoS disrupts Japanese government portals including  — bad sector undefined
+  cyber-2022-2023.jsonl:152 2022-08-17 Estonia faces its most extensive DDoS attacks since 2007 aft — bad sector undefined
+  cyber-2022-2023.jsonl:153 2022-07-09 DDoS attack disrupts websites and e-services of Lithuanian e — bad sector undefined
+  cyber-2022-2023.jsonl:154 2022-08-02 DDoS attacks hit Taiwan's presidential office and ministries — bad sector undefined
+  cyber-2022-2023.jsonl:155 2022-08-09 DDoS attack takes the Finnish Parliament website down — bad sector undefined
+  cyber-2022-2023.jsonl:156 2022-10-15 DDoS attack on Bulgarian presidency and ministry websites tr — bad sector undefined
+  cyber-2022-2023.jsonl:157 2023-09-04 LockBit attack shuts down Seville city council networks, hit — bad sector undefined
+  cyber-2022-2023.jsonl:158 2023-11-14 Cyber incident forces Long Beach, California to take city sy — bad sector undefined
+  cyber-2022-2023.jsonl:159 2023-09-14 Medusa ransomware knocks out Auckland Transport's HOP card t — bad sector undefined
+  cyber-2022-2023.jsonl:160 2023-10-07 Hacktivist DDoS wave after the 7 October attack takes Israel — bad sector undefined
+  cyber-2022-2023.jsonl:161 2023-10-01 LockBit ransomware disrupts IT at US freight carrier Estes E — bad sector undefined
+  cyber-2022-2023.jsonl:162 2023-12-13 Russia's SVR exploits JetBrains TeamCity flaw on hundreds of — bad sector undefined
+  cyber-2022-2023.jsonl:163 2023-07-19 DDoS attack takes New Zealand Parliament and legislation web — bad sector undefined
+  cyber-2022-2023.jsonl:164 2022-08-20 Ragnar Locker attack disrupts IT at Greek gas grid operator  — bad sector undefined
+  cyber-2022-2023.jsonl:165 2022-08-15 Criminal cyberattack disrupts corporate IT at South Stafford — bad sector undefined
+  cyber-2022-2023.jsonl:166 2022-08-28 BlackCat ransomware hits Italy's energy market operator GSE — bad sector undefined
+  cyber-2022-2023.jsonl:167 2022-11-02 Cyber incident at Boeing's Jeppesen disrupts NOTAM data and  — bad sector undefined
+  cyber-2022-2023.jsonl:168 2022-12-25 LockBit attack on the Port of Lisbon takes its website down  — bad sector undefined
+  cyber-2022-2023.jsonl:169 2022-12-18 LockBit ransomware delays care at Toronto's SickKids hospita — bad sector undefined
+  cyber-2022-2023.jsonl:170 2022-08-08 Ransomware shuts all 175 7-Eleven stores in Denmark — bad sector undefined
+  cyber-2022-2023.jsonl:171 2022-09-05 Cyberattack significantly disrupts IHG hotel booking channel — bad sector undefined
+  cyber-2022-2023.jsonl:172 2022-10-17 Cyberattack causes IT outage at METRO wholesale stores in Eu — bad sector undefined
+  cyber-2022-2023.jsonl:173 2022-11-06 Cyberattack causes system outage at Maple Leaf Foods — bad sector undefined
+  cyber-2022-2023.jsonl:174 2022-11-27 RansomHouse attack on Keralty disrupts Colombia's Sanitas he — bad sector undefined
+  cyber-2022-2023.jsonl:175 2022-12-14 Cyberattack locks FuboTV viewers out during World Cup semifi — bad sector undefined
+  cyber-2022-2023.jsonl:176 2022-09-04 Cyberattack hits Go-Ahead's bus scheduling and back-office s — bad sector undefined
+  cyber-2022-2023.jsonl:177 2022-11-05 Black Basta ransomware disrupts in-store systems and pharmac — bad sector undefined
+  cyber-2022-2023.jsonl:178 2022-12-12 BlackCat ransomware disrupts Colombian utility EPM's offices — bad sector undefined
+  cyber-2022-2023.jsonl:179 2022-10-27 Suspected cyberattack forces Slovakia's parliament to suspen — bad sector undefined
+  cyber-2022-2023.jsonl:180 2022-08-03 Cyberattack forces all 79 German chambers of commerce (IHK)  — bad sector undefined
+  cyber-2022-2023.jsonl:181 2022-01-30 Cyberattack halts oil terminals at Oiltanking, SEA-Invest an — bad sector undefined
+  cyber-2022-2023.jsonl:182 2022-03-28 Ten-day DDoS disrupts internet and mobile service in the Mar — bad sector undefined
+  cyber-2022-2023.jsonl:183 2022-04-06 Chinese state-linked hackers target Indian power-grid load d — bad sector undefined
+  cyber-2022-2023.jsonl:184 2022-04-08 Industroyer2 attack on Ukrainian high-voltage substations st — bad sector undefined
+  cyber-2022-2023.jsonl:185 2022-04-29 Killnet DDoS takes Romanian government, defence and rail web — bad sector undefined
+  cyber-2022-2023.jsonl:186 2022-05-05 Ransomware hits AGCO production facilities, halting producti — bad sector undefined
+  cyber-2022-2023.jsonl:187 2022-05-12 Killnet DDoS briefly downs Italian Senate, defence and healt — bad sector undefined
+  cyber-2022-2023.jsonl:188 2022-05-18 Health service in Greenland severely limited after cyberatta — bad sector undefined
+  cyber-2022-2023.jsonl:189 2022-05-18 Exploited VMware flaws prompt CISA emergency directive 22-03 — bad sector undefined
+  cyber-2022-2023.jsonl:190 2022-05-24 Ransomware shuts Austrian state of Carinthia's IT, halting s — bad sector undefined
+  cyber-2022-2023.jsonl:191 2022-05-24 Ransomware attack on SpiceJet strands passengers and delays  — bad sector undefined
+  cyber-2022-2023.jsonl:192 2022-05-31 Hive ransomware forces Costa Rica's public health service of — bad sector undefined
+  cyber-2022-2023.jsonl:193 2022-06-02 Confluence zero-day exploited by multiple groups; servers ta — bad sector undefined
+  cyber-2022-2023.jsonl:194 2022-06-02 Vice Society ransomware shuts down Palermo's city systems, p — bad sector undefined
+  cyber-2022-2023.jsonl:195 2022-06-07 US agencies say Chinese state hackers compromised major tele — bad sector undefined
+  cyber-2022-2023.jsonl:196 2022-06-17 IT Army DDoS on forum systems delays Putin's St. Petersburg  — bad sector undefined
+  cyber-2022-2023.jsonl:197 2022-06-21 Cyberattack disrupts Yodel parcel tracking and deliveries in — bad sector undefined
+  cyber-2022-2023.jsonl:198 2022-06-27 Killnet DDoS forces Lithuanian tax, migration and secure gov — bad sector undefined
+  cyber-2022-2023.jsonl:199 2022-06-27 Predatory Sparrow attack halts production at Iranian steel m — bad sector undefined
+  cyber-2022-2023.jsonl:200 2022-06-29 Pro-Russian DDoS attacks knock large Norwegian organisations — bad sector undefined
+  cyber-2022-2023.jsonl:201 2022-04-17 Conti ransomware cripples Costa Rica's tax and customs syste — bad sector undefined
+  cyber-2022-2023.jsonl:202 2022-03-09 Cyberattack resets Triolan network gear, cutting internet ac — bad sector undefined
+  cyber-2022-2023.jsonl:203 2022-04-05 Cyberattack on The Works causes till failures and store clos — bad sector undefined
+  cyber-2022-2023.jsonl:204 2023-10-30 Akira ransomware at Südwestfalen-IT cripples services of 72  — bad sector undefined
+  cyber-2024-2026.jsonl:1 2024-01-03 Hijacked RIPE account used to break Orange España's internet — bad sector undefined
+  cyber-2024-2026.jsonl:2 2024-01-04 Ransomware knocks loanDepot payment portals and systems offl — bad sector undefined
+  cyber-2024-2026.jsonl:3 2024-01-07 Hackers hijack Beirut airport displays and disrupt baggage s — bad sector undefined
+  cyber-2024-2026.jsonl:4 2024-01-10 Ivanti VPN zero-days mass-exploited; CISA emergency directiv — bad sector undefined
+  cyber-2024-2026.jsonl:5 2024-01-18 Russia-linked 'Cyber Army of Russia' tampers with small US w — bad sector undefined
+  cyber-2024-2026.jsonl:6 2024-01-19 Akira ransomware at Tietoevry data centre knocks out Swedish — bad sector undefined
+  cyber-2024-2026.jsonl:7 2024-01-19 Russia's Midnight Blizzard breaches Microsoft email; CISA em — bad sector undefined
+  cyber-2024-2026.jsonl:8 2024-01-22 FrostyGoop malware cuts heating to 600 Lviv apartment buildi — bad sector undefined
+  cyber-2024-2026.jsonl:9 2024-01-22 Intrusion forces securities-lending platform EquiLend offlin — bad sector undefined
+  cyber-2024-2026.jsonl:10 2024-01-25 Attack on Kyiv's Parkovy data centre disrupts Ukrainian stat — bad sector undefined
+  cyber-2024-2026.jsonl:11 2024-01-26 Ukrainian intelligence claims wiping 2 PB of data at Russian — bad sector undefined
+  cyber-2024-2026.jsonl:12 2024-01-27 LockBit ransomware disrupts Fulton County, Georgia, governme — bad sector undefined
+  cyber-2024-2026.jsonl:13 2024-01-31 Rhysida ransomware forces Lurie Children's Hospital to take  — bad sector undefined
+  cyber-2024-2026.jsonl:14 2024-02-11 Ransomware on Hipocrate health IT platform forces 100 Romani — bad sector undefined
+  cyber-2024-2026.jsonl:15 2024-02-12 Cyberattack halts production at five Varta battery plants — bad sector undefined
+  cyber-2024-2026.jsonl:16 2024-02-19 ConnectWise ScreenConnect flaw mass-exploited to deploy rans — bad sector undefined
+  cyber-2024-2026.jsonl:17 2024-02-21 Change Healthcare ransomware halts US pharmacy claims and pr — bad sector undefined
+  cyber-2024-2026.jsonl:18 2024-02-25 Ransomware cripples nearly every function of Hamilton, Ontar — bad sector undefined
+  cyber-2024-2026.jsonl:19 2024-03-01 Sandworm plotted disruption of about 20 Ukrainian energy, wa — bad sector undefined
+  cyber-2024-2026.jsonl:20 2024-03-02 Cyber incident forces Canada's financial intelligence agency — bad sector undefined
+  cyber-2024-2026.jsonl:21 2024-03-07 Cyberattack shuts Leicester City Council IT, hitting critica — bad sector undefined
+  cyber-2024-2026.jsonl:22 2024-03-10 DDoS attacks of 'unprecedented intensity' hit French governm — bad sector undefined
+  cyber-2024-2026.jsonl:23 2024-03-13 Sandworm-linked Solntsepek knocks out four Ukrainian interne — bad sector undefined
+  cyber-2024-2026.jsonl:24 2024-03-22 Ransomware causes week-long IT outage at Panera Bread; cafes — bad sector undefined
+  cyber-2024-2026.jsonl:25 2024-03-24 Cyberattack on broker VNDirect disrupts Vietnam's stock trad — bad sector undefined
+  cyber-2024-2026.jsonl:26 2024-03-29 Cyberattack knocks out Omni Hotels reservations, door locks  — bad sector undefined
+  cyber-2024-2026.jsonl:27 2024-03-29 XZ Utils backdoor discovered in Linux compression library da — bad sector undefined
+  cyber-2024-2026.jsonl:28 2024-03-30 Cyberattack disrupts Hoya optics production and ordering — bad sector undefined
+  cyber-2024-2026.jsonl:29 2024-04-12 Palo Alto PAN-OS zero-day exploited to backdoor firewalls — bad sector undefined
+  cyber-2024-2026.jsonl:30 2024-04-14 Frontier Communications shuts down systems after cyberattack — bad sector undefined
+  cyber-2024-2026.jsonl:31 2024-04-18 Ransomware halts Synlab Italia's lab testing and sample coll — bad sector undefined
+  cyber-2024-2026.jsonl:32 2024-04-21 Ransomware at logistics firm Skanlog empties Swedish liquor  — bad sector undefined
+  cyber-2024-2026.jsonl:33 2024-04-24 ArcaneDoor state hackers exploit Cisco firewall zero-days to — bad sector undefined
+  cyber-2024-2026.jsonl:34 2024-04-28 London Drugs closes all stores in Western Canada after LockB — bad sector undefined
+  cyber-2024-2026.jsonl:35 2024-05-05 LockBit ransomware forces City of Wichita to shut down its I — bad sector undefined
+  cyber-2024-2026.jsonl:36 2024-05-08 Black Basta ransomware forces Ascension's 140 hospitals onto — bad sector undefined
+  cyber-2024-2026.jsonl:37 2024-05-09 RansomHub attack takes Christie's website down during spring — bad sector undefined
+  cyber-2024-2026.jsonl:38 2024-05-25 Head Mare attack takes Russian delivery giant CDEK down for  — bad sector undefined
+  cyber-2024-2026.jsonl:39 2024-05-30 Snowflake accounts raided in mass data theft hitting AT&T, T — bad sector undefined
+  cyber-2024-2026.jsonl:40 2024-06-01 Cyberattack disrupts Christian Democratic Union IT before Eu — bad sector undefined
+  cyber-2024-2026.jsonl:41 2024-06-01 Cyberattack disrupts Russian discount supermarket chain Vern — bad sector undefined
+  cyber-2024-2026.jsonl:42 2024-06-03 Qilin ransomware at Synnovis cripples pathology for major Lo — bad sector undefined
+  cyber-2024-2026.jsonl:43 2024-06-08 BlackSuit ransomware takes Niconico offline for two months a — bad sector undefined
+  cyber-2024-2026.jsonl:44 2024-06-08 Cyberattack disrupts Crown Equipment forklift manufacturing — bad sector undefined
+  cyber-2024-2026.jsonl:45 2024-06-09 Cyberattack forces City of Cleveland to shut down IT systems — bad sector undefined
+  cyber-2024-2026.jsonl:46 2024-06-19 BlackSuit ransomware outage at CDK Global cripples ~15,000 N — bad sector undefined
+  cyber-2024-2026.jsonl:47 2024-06-20 Ransomware cripples Indonesia's national data centre, disrup — bad sector undefined
+  cyber-2024-2026.jsonl:48 2024-06-22 Ransomware at South Africa's National Health Laboratory Serv — bad sector undefined
+  cyber-2024-2026.jsonl:49 2024-06-25 Polyfill.io supply-chain attack injects malware into 100,000 — bad sector undefined
+  cyber-2024-2026.jsonl:50 2024-06-29 Ransomware locks Patelco Credit Union members out of account — bad sector undefined
+  cyber-2024-2026.jsonl:51 2024-07-18 Ransomware attack disrupts City of Columbus, Ohio, systems f — bad sector undefined
+  cyber-2024-2026.jsonl:52 2024-07-19 Ransomware shuts down Los Angeles Superior Court, the larges — bad sector undefined
+  cyber-2024-2026.jsonl:53 2024-07-24 DDoS attacks claimed by Ukraine disrupt apps of major Russia — bad sector undefined
+  cyber-2024-2026.jsonl:54 2024-07-28 Ransomware forces OneBlood to manual operations, straining U — bad sector undefined
+  cyber-2024-2026.jsonl:55 2024-07-30 DDoS attack, amplified by Microsoft's own defences, disrupts — bad sector undefined
+  cyber-2024-2026.jsonl:56 2024-07-31 Ransomware at C-Edge Technologies cuts payment access for In — bad sector undefined
+  cyber-2024-2026.jsonl:57 2024-08-04 Hacker wipes 13,000 student devices after breaching Mobile G — bad sector undefined
+  cyber-2024-2026.jsonl:58 2024-08-06 INC ransomware disrupts IT and phones at McLaren's 13 Michig — bad sector undefined
+  cyber-2024-2026.jsonl:59 2024-08-17 Cyberattack forces Microchip Technology plants to run at red — bad sector undefined
+  cyber-2024-2026.jsonl:60 2024-08-21 RansomHub attack forces Halliburton to shut down systems — bad sector undefined
+  cyber-2024-2026.jsonl:61 2024-08-24 Rhysida ransomware at Port of Seattle disables Sea-Tac check — bad sector undefined
+  cyber-2024-2026.jsonl:62 2024-09-01 Cyberattack disrupts Transport for London systems for weeks — bad sector undefined
+  cyber-2024-2026.jsonl:63 2024-09-20 Cyberattack causes days-long MoneyGram outage for money tran — bad sector undefined
+  cyber-2024-2026.jsonl:64 2024-09-22 Cyberattack forces Arkansas City water plant to switch to ma — bad sector undefined
+  cyber-2024-2026.jsonl:65 2024-09-26 Ransomware forces Lubbock's UMC Health System to divert some — bad sector undefined
+  cyber-2024-2026.jsonl:66 2024-09-27 Cyberattack disrupts part of AFP's news delivery service — bad sector undefined
+  cyber-2024-2026.jsonl:67 2024-10-03 American Water shuts customer portal and pauses billing afte — bad sector undefined
+  cyber-2024-2026.jsonl:68 2024-10-07 Chinese Salt Typhoon breaches US and global telecoms, includ — bad sector undefined
+  cyber-2024-2026.jsonl:69 2024-10-07 Pro-Ukrainian hackers disrupt Russian state broadcaster VGTR — bad sector undefined
+  cyber-2024-2026.jsonl:70 2024-10-08 Breached ESET partner used to send data wipers to Israeli or — bad sector undefined
+  cyber-2024-2026.jsonl:71 2024-10-09 DDoS and breach knock the Internet Archive offline for days — bad sector undefined
+  cyber-2024-2026.jsonl:72 2024-10-24 Ransomware at German pharma wholesaler AEP threatens medicin — bad sector undefined
+  cyber-2024-2026.jsonl:73 2024-11-03 'Unauthorized activity' knocks out Washington state court sy — bad sector undefined
+  cyber-2024-2026.jsonl:74 2024-11-06 Cyber incident at Ahold Delhaize USA disrupts Stop & Shop ph — bad sector undefined
+  cyber-2024-2026.jsonl:75 2024-11-10 DDoS on payment communications knocks out credit card reader — bad sector undefined
+  cyber-2024-2026.jsonl:76 2024-11-18 Palo Alto firewall zero-days exploited to hack about 2,000 d — bad sector undefined
+  cyber-2024-2026.jsonl:77 2024-11-21 Ransomware at Blue Yonder disrupts Starbucks scheduling and  — bad sector undefined
+  cyber-2024-2026.jsonl:78 2024-11-25 Cyberattack forces Wirral NHS hospitals onto paper, postponi — bad sector undefined
+  cyber-2024-2026.jsonl:79 2024-11-27 Ransomware forces Costa Rica's state fuel company RECOPE ont — bad sector undefined
+  cyber-2024-2026.jsonl:80 2024-11-29 Cyberattack disrupts Krispy Kreme online ordering in parts o — bad sector undefined
+  cyber-2024-2026.jsonl:81 2024-12-03 Solana web3.js library backdoored to steal private keys — bad sector undefined
+  cyber-2024-2026.jsonl:82 2024-12-08 Chinese hackers breach US Treasury via compromised BeyondTru — bad sector undefined
+  cyber-2024-2026.jsonl:83 2024-12-09 Clop mass-exploits Cleo file-transfer zero-days in data-thef — bad sector undefined
+  cyber-2024-2026.jsonl:84 2024-12-09 Lynx ransomware attack hits Romanian energy supplier Electri — bad sector undefined
+  cyber-2024-2026.jsonl:85 2024-12-13 Brain Cipher ransomware forces Rhode Island to shut down its — bad sector undefined
+  cyber-2024-2026.jsonl:86 2024-12-19 Russian attack knocks Ukraine's state registers offline for  — bad sector undefined
+  cyber-2024-2026.jsonl:87 2024-12-24 Hijacked Chrome extensions, including Cyberhaven's, push dat — bad sector undefined
+  cyber-2024-2026.jsonl:88 2024-12-25 DDoS attack delays Japan Airlines flights and halts ticket s — bad sector undefined
+  cyber-2024-2026.jsonl:89 2025-01-02 DDoS attack disrupts NTT Docomo services for most of a day — bad sector undefined
+  cyber-2024-2026.jsonl:90 2025-01-07 Attack claimed by Ukrainian hackers destroys network of St.  — bad sector undefined
+  cyber-2024-2026.jsonl:91 2025-01-07 Ransomware shuts down Slovakia's land registry in the countr — bad sector undefined
+  cyber-2024-2026.jsonl:92 2025-01-13 Pro-Ukraine hackers knock Russia's main state procurement pl — bad sector undefined
+  cyber-2024-2026.jsonl:93 2025-01-21 Cyberattack outage at Conduent delays state benefit and chil — bad sector undefined
+  cyber-2024-2026.jsonl:94 2025-01-26 Ransomware disrupts New York Blood Center, forcing cancelled — bad sector undefined
+  cyber-2024-2026.jsonl:95 2025-01-27 'Large-scale' attack forces DeepSeek to halt new sign-ups — bad sector undefined
+  cyber-2024-2026.jsonl:96 2025-01-31 Ransomware forces Tata Technologies to suspend some IT servi — bad sector undefined
+  cyber-2024-2026.jsonl:97 2025-02-03 Ransomware disrupts printing and delivery of Lee Enterprises — bad sector undefined
+  cyber-2024-2026.jsonl:98 2025-02-21 North Korean hackers steal $1.5 billion from Bybit via compr — bad sector undefined
+  cyber-2024-2026.jsonl:99 2025-03-02 Cyberattack forces Poland's space agency POLSA to disconnect — bad sector undefined
+  cyber-2024-2026.jsonl:100 2025-03-03 DDoS attack disrupts internet for customers of Russian carri — bad sector undefined
+  cyber-2024-2026.jsonl:101 2025-03-10 DDoS attacks knock X offline worldwide in several waves — bad sector undefined
+  cyber-2024-2026.jsonl:102 2025-03-14 tj-actions/changed-files GitHub Action compromised, leaking  — bad sector undefined
+  cyber-2024-2026.jsonl:103 2025-03-23 Cyberattack causes system outages at Kuala Lumpur Internatio — bad sector undefined
+  cyber-2024-2026.jsonl:104 2025-03-23 Cyberattack takes down Ukrainian Railways' online ticketing  — bad sector undefined
+  cyber-2024-2026.jsonl:105 2025-03-31 Moscow metro website and app disrupted with message mocking  — bad sector undefined
+  cyber-2024-2026.jsonl:106 2025-04-01 Pro-Russian hackers sabotage Norwegian dam, opening valve fo — bad sector undefined
+  cyber-2024-2026.jsonl:107 2025-04-10 Over 16,000 Fortinet devices found backdoored with symlink p — bad sector undefined
+  cyber-2024-2026.jsonl:108 2025-04-12 Ransomware encrypts parts of DaVita's network, disrupting di — bad sector undefined
+  cyber-2024-2026.jsonl:109 2025-04-18 Malware breach exposes USIM data of SK Telecom's 27 million  — bad sector undefined
+  cyber-2024-2026.jsonl:110 2025-04-19 Marks & Spencer cyberattack halts online orders for seven we — bad sector undefined
+  cyber-2024-2026.jsonl:111 2025-04-23 Breach forces UK Legal Aid Agency to take its digital servic — bad sector undefined
+  cyber-2024-2026.jsonl:112 2025-04-24 SAP NetWeaver zero-day mass-exploited by Chinese groups and  — bad sector undefined
+  cyber-2024-2026.jsonl:113 2025-04-25 Cyberattack forces Nova Scotia Power to take servers offline — bad sector undefined
+  cyber-2024-2026.jsonl:114 2025-04-26 Akira ransomware attack forces Hitachi Vantara to take serve — bad sector undefined
+  cyber-2024-2026.jsonl:115 2025-04-27 Cyberattack disrupts Masimo manufacturing and order fulfilme — bad sector undefined
+  cyber-2024-2026.jsonl:116 2025-04-27 Cyberattack disrupts Ukraine's largest home-improvement reta — bad sector undefined
+  cyber-2024-2026.jsonl:117 2025-04-28 Pro-Russian DDoS campaign disrupts Dutch provincial and publ — bad sector undefined
+  cyber-2024-2026.jsonl:118 2025-04-30 Co-op shuts IT systems after cyberattack, leaving UK stores  — bad sector undefined
+  cyber-2024-2026.jsonl:119 2025-04-30 Suspected cyberattack blocks Poland's PESEL state registry — bad sector undefined
+  cyber-2024-2026.jsonl:120 2025-05-01 Harrods restricts internet access at sites after attempted c — bad sector undefined
+  cyber-2024-2026.jsonl:121 2025-05-03 Cyberattack disrupts South African Airways website, app and  — bad sector undefined
+  cyber-2024-2026.jsonl:122 2025-05-14 Cyberattack halts production at several Nucor steel mills — bad sector undefined
+  cyber-2024-2026.jsonl:123 2025-05-14 Cyberattack knocks out Cellcom voice and texting in Wisconsi — bad sector undefined
+  cyber-2024-2026.jsonl:124 2025-05-16 Cyberattack halts Arla Foods dairy production at Upahl, Germ — bad sector undefined
+  cyber-2024-2026.jsonl:125 2025-05-18 Ransomware attack causes days-long outage of MathWorks' MATL — bad sector undefined
+  cyber-2024-2026.jsonl:126 2025-05-20 DDoS disrupts Russian state services including the tax servi — bad sector undefined
+  cyber-2024-2026.jsonl:127 2025-05-20 Interlock ransomware triggers system-wide outage at Ohio's K — bad sector undefined
+  cyber-2024-2026.jsonl:128 2025-05-24 Security incident takes Victoria's Secret website and some s — bad sector undefined
+  cyber-2024-2026.jsonl:129 2025-06-05 Cyberattack disrupts UNFI grocery distribution, including Wh — bad sector undefined
+  cyber-2024-2026.jsonl:130 2025-06-05 PathWiper destructive malware hits critical infrastructure i — bad sector undefined
+  cyber-2024-2026.jsonl:131 2025-06-07 Cyberattack disrupts Erie Insurance website and services for — bad sector undefined
+  cyber-2024-2026.jsonl:132 2025-06-09 Ransomware attack knocks out South Korea's Yes24 ticketing a — bad sector undefined
+  cyber-2024-2026.jsonl:133 2025-06-13 Cyberattack disrupts WestJet's internal systems, app and web — bad sector undefined
+  cyber-2024-2026.jsonl:134 2025-06-17 CitrixBleed 2 NetScaler flaw exploited; CISA gives agencies  — bad sector undefined
+  cyber-2024-2026.jsonl:135 2025-06-17 Predatory Sparrow cyberattack disrupts Iran's Bank Sepah — bad sector undefined
+  cyber-2024-2026.jsonl:136 2025-06-18 Predatory Sparrow hacks Iran's Nobitex exchange and burns $9 — bad sector undefined
+  cyber-2024-2026.jsonl:137 2025-06-26 Cyberattack disrupts some Hawaiian Airlines IT systems — bad sector undefined
+  cyber-2024-2026.jsonl:138 2025-07-03 SafePay ransomware takes down Ingram Micro ordering systems  — bad sector undefined
+  cyber-2024-2026.jsonl:139 2025-07-14 Ransomware closes WineLab, Russia's largest alcohol retail c — bad sector undefined
+  cyber-2024-2026.jsonl:140 2025-07-18 China-linked UNC3886 attacks Singapore's critical infrastruc — bad sector undefined
+  cyber-2024-2026.jsonl:141 2025-07-18 SharePoint 'ToolShell' zero-days mass-exploited, breaching h — bad sector undefined
+  cyber-2024-2026.jsonl:142 2025-07-23 AMEOS hospital group shuts down all IT after cyberattack acr — bad sector undefined
+  cyber-2024-2026.jsonl:143 2025-07-23 Attack on Huawei equipment knocks out Luxembourg's national  — bad sector undefined
+  cyber-2024-2026.jsonl:144 2025-07-25 Cyberattack on Orange disrupts some services in France — bad sector undefined
+  cyber-2024-2026.jsonl:145 2025-07-25 Interlock ransomware shuts St. Paul city systems; National G — bad sector undefined
+  cyber-2024-2026.jsonl:146 2025-07-28 Cyberattack shuts hundreds of Stolichki pharmacies across Ru — bad sector undefined
+  cyber-2024-2026.jsonl:147 2025-07-28 Hacktivist cyberattack on Aeroflot IT grounds dozens of flig — bad sector undefined
+  cyber-2024-2026.jsonl:148 2025-08-08 Salesloft Drift OAuth tokens abused to steal Salesforce data — bad sector undefined
+  cyber-2024-2026.jsonl:149 2025-08-11 Ransomware takes Pennsylvania Attorney General's email, phon — bad sector undefined
+  cyber-2024-2026.jsonl:150 2025-08-12 WarLock ransomware attack knocks Colt Technology Services cu — bad sector undefined
+  cyber-2024-2026.jsonl:151 2025-08-15 Russian hacktivists disrupt operations at Polish hydropower  — bad sector undefined
+  cyber-2024-2026.jsonl:152 2025-08-23 Attack on supplier Miljödata disrupts HR systems at 200+ Swe — bad sector undefined
+  cyber-2024-2026.jsonl:153 2025-08-24 Ransomware attack takes Nevada state systems offline, closin — bad sector undefined
+  cyber-2024-2026.jsonl:154 2025-08-31 Cyberattack halts Jaguar Land Rover production for more than — bad sector undefined
+  cyber-2024-2026.jsonl:155 2025-09-02 Cyberattack disrupts Bridgestone tyre plants in South Caroli — bad sector undefined
+  cyber-2024-2026.jsonl:156 2025-09-08 npm packages with 2 billion weekly downloads hijacked with c — bad sector undefined
+  cyber-2024-2026.jsonl:157 2025-09-15 Shai-Hulud self-propagating worm compromises hundreds of npm — bad sector undefined
+  cyber-2024-2026.jsonl:158 2025-09-17 SonicWall cloud backup breach exposes firewall configuration — bad sector undefined
+  cyber-2024-2026.jsonl:159 2025-09-19 Ransomware on Collins Aerospace MUSE cripples check-in at He — bad sector undefined
+  cyber-2024-2026.jsonl:160 2025-09-25 CISA emergency directive on Cisco ASA firewalls hacked by Ar — bad sector undefined
+  cyber-2024-2026.jsonl:161 2025-09-29 Clop exploits Oracle E-Business Suite zero-day in mass data- — bad sector undefined
+  cyber-2024-2026.jsonl:162 2025-09-29 Qilin ransomware halts Asahi orders, shipments and most Japa — bad sector undefined
+  cyber-2024-2026.jsonl:163 2025-10-15 Nation-state breach of F5 steals BIG-IP source code and flaw — bad sector undefined
+  cyber-2024-2026.jsonl:164 2025-10-19 Ransomware at Askul halts its deliveries and Muji's Japanese — bad sector undefined
+  cyber-2024-2026.jsonl:165 2025-10-22 DDoS on Russia's food-safety agency disrupts food shipments  — bad sector undefined
+  cyber-2024-2026.jsonl:166 2025-10-29 Hacktivists tamper with Canadian water, oil-and-gas and farm — bad sector undefined
+  cyber-2024-2026.jsonl:167 2025-11-06 Wiper attacks hit Ukraine's grain sector — bad sector undefined
+  cyber-2024-2026.jsonl:168 2025-11-10 INC ransomware attack on OnSolve CodeRED disrupts emergency  — bad sector undefined
+  cyber-2024-2026.jsonl:169 2025-11-11 Cyberattack 'from abroad' disrupts Russian port operator Por — bad sector undefined
+  cyber-2024-2026.jsonl:170 2025-11-12 Cyberattack knocks Russian insurer VSK's website and app off — bad sector undefined
+  cyber-2024-2026.jsonl:171 2025-11-17 Pro-Russian DDoS briefly knocks Danish party and government  — bad sector undefined
+  cyber-2024-2026.jsonl:172 2025-11-19 Gainsight integration abused to steal Salesforce data from 2 — bad sector undefined
+  cyber-2024-2026.jsonl:173 2025-11-24 Cyberattack disrupts phones and online services at three Lon — bad sector undefined
+  cyber-2024-2026.jsonl:174 2025-11-24 Shai-Hulud 2.0 npm worm infects hundreds of packages and exp — bad sector undefined
+  cyber-2024-2026.jsonl:175 2025-12-03 React2Shell flaw in React Server Components mass-exploited w — bad sector undefined
+  cyber-2024-2026.jsonl:176 2025-12-13 Cyberattack disrupts PDVSA oil export operations in Venezuel — bad sector undefined
+  cyber-2024-2026.jsonl:177 2025-12-20 Ransomware locks Romania's national water agency out of abou — bad sector undefined
+  cyber-2024-2026.jsonl:178 2025-12-22 DDoS attack knocks La Poste and La Banque Postale online ser — bad sector undefined
+  cyber-2024-2026.jsonl:179 2025-12-29 Attack on Poland's grid disables equipment at ~30 energy sit — bad sector undefined
+  cyber-2024-2026.jsonl:180 2026-01-10 Suspected ransomware forces South Korea's Kyowon Group to sh — bad sector undefined
+  cyber-2024-2026.jsonl:181 2026-01-13 Cyberattack forces Belgian hospital AZ Monica to shut server — bad sector undefined
+  cyber-2024-2026.jsonl:182 2026-01-18 Iranian state TV satellite feeds hijacked to air anti-regime — bad sector undefined
+  cyber-2024-2026.jsonl:183 2026-01-25 Cyberattack on Vladimir Bread Factory disrupts bread deliver — bad sector undefined
+  cyber-2024-2026.jsonl:184 2026-01-26 Cyberattack disrupts Russian alarm and security-systems prov — bad sector undefined
+  cyber-2024-2026.jsonl:185 2026-01-29 Ivanti EPMM zero-days exploited to breach European Commissio — bad sector undefined
+  cyber-2024-2026.jsonl:186 2026-02-02 Notepad++ update mechanism hijacked by suspected Chinese sta — bad sector undefined
+  cyber-2024-2026.jsonl:187 2026-02-03 Cyberattack disrupts IT at Romania's national oil pipeline o — bad sector undefined
+  cyber-2024-2026.jsonl:188 2026-02-06 Ransomware at BridgePay takes down payment processing for US — bad sector undefined
+  cyber-2024-2026.jsonl:189 2026-02-08 INC ransomware attack disrupts Air Côte d'Ivoire's informati — bad sector undefined
+  cyber-2024-2026.jsonl:190 2026-02-15 Ransomware attack hits Japanese chip-test equipment maker Ad — bad sector undefined
+  cyber-2024-2026.jsonl:191 2026-02-19 Ransomware knocks out UMMC records and phones; Mississippi c — bad sector undefined
+  cyber-2024-2026.jsonl:192 2026-02-25 CISA emergency directive as advanced actor exploits Cisco SD — bad sector undefined
+  cyber-2024-2026.jsonl:193 2026-02-28 US Cyber Command disrupts Iranian communications at the star — bad sector undefined
+  cyber-2024-2026.jsonl:194 2026-03-05 Self-propagating JavaScript worm forces Wikimedia to restric — bad sector undefined
+  cyber-2024-2026.jsonl:195 2026-03-10 AppsFlyer Web SDK hijacked to inject crypto-stealing code in — bad sector undefined
+  cyber-2024-2026.jsonl:196 2026-03-10 Cyberattack claimed by Iran-linked group suspends Albanian p — bad sector undefined
+  cyber-2024-2026.jsonl:197 2026-03-11 Iran's Handala wipes Stryker devices worldwide, halting orde — bad sector undefined
+  cyber-2024-2026.jsonl:198 2026-03-19 Breach forces Dutch Finance Ministry to take systems and tre — bad sector undefined
+  cyber-2024-2026.jsonl:199 2026-03-19 Ransomware forces Foster City, California, to pause all non- — bad sector undefined
+  cyber-2024-2026.jsonl:200 2026-03-19 TeamPCP supply-chain campaign backdoors Trivy and LiteLLM, t — bad sector undefined
+  cyber-2024-2026.jsonl:201 2026-03-20 Intrusion at LA Metro disrupts arrival displays and TAP card — bad sector undefined
+  cyber-2024-2026.jsonl:202 2026-03-24 Cyberattack forces Puerto Rico to cancel all driver's licenc — bad sector undefined
+  cyber-2024-2026.jsonl:203 2026-03-24 Ransomware forces Spain's Port of Vigo to run cargo operatio — bad sector undefined
+  cyber-2024-2026.jsonl:204 2026-03-27 Qilin ransomware attack forces Germany's Die Linke party to  — bad sector undefined
+  cyber-2024-2026.jsonl:205 2026-03-28 Cyberattack disrupts Hasbro's order-taking and product shipp — bad sector undefined
+  cyber-2024-2026.jsonl:206 2026-03-31 axios npm package, downloaded 100 million times a week, hija — bad sector undefined
+  cyber-2024-2026.jsonl:207 2026-04-01 Cyberattack on Northern Ireland's C2k school network disrupt — bad sector undefined
+  cyber-2024-2026.jsonl:208 2026-04-01 Trojanized DAEMON Tools installers on official site deliver  — bad sector undefined
+  cyber-2024-2026.jsonl:209 2026-04-05 Student's radio spoofing triggers emergency braking on Taiwa — bad sector undefined
+  cyber-2024-2026.jsonl:210 2026-04-06 Cyberattack forces Signature Healthcare's Brockton Hospital  — bad sector undefined
+  cyber-2024-2026.jsonl:211 2026-04-06 DDoS on Rostelecom disrupts banking, government and other on — bad sector undefined
+  cyber-2024-2026.jsonl:212 2026-04-06 Ransomware hits Winona County, Minnesota; National Guard dep — bad sector undefined
+  cyber-2024-2026.jsonl:213 2026-04-07 US agencies warn Iranian-affiliated hackers are disrupting U — bad sector undefined
+  cyber-2024-2026.jsonl:214 2026-04-08 Ransomware at Dutch EHR vendor ChipSoft cuts hospital patien — bad sector undefined
+  cyber-2024-2026.jsonl:215 2026-04-15 Compromised AOMEI servers push malware through Backupper's u — bad sector undefined
+  cyber-2024-2026.jsonl:216 2026-04-15 DDoS attack causes widespread Bluesky outage — bad sector undefined
+  cyber-2024-2026.jsonl:217 2026-04-28 cPanel/WHM zero-day mass-exploited; tens of thousands of ser — bad sector undefined
+  cyber-2024-2026.jsonl:218 2026-04-30 ShinyHunters breach of Instructure's Canvas forces outage an — bad sector undefined
+  cyber-2024-2026.jsonl:219 2026-05-04 Ransomware disrupts West Pharmaceutical's manufacturing and  — bad sector undefined
+  cyber-2024-2026.jsonl:220 2026-05-12 Nitrogen ransomware attack disrupts Foxconn's North American — bad sector undefined
+  cyber-2024-2026.jsonl:221 2026-06-01 Compromised GitHub account pushes credential stealer into 32 — bad sector undefined
+  cyber-2024-2026.jsonl:222 2026-06-01 Attack on Russian software firm Astral disrupts tax and e-do — bad sector undefined
+  cyber-2024-2026.jsonl:223 2026-06-03 US warns of attacks manipulating fuel-tank gauge systems; Ir — bad sector undefined
+  cyber-2024-2026.jsonl:224 2026-06-07 Check Point VPN zero-day exploited by Qilin affiliates; CISA — bad sector undefined
+  cyber-2024-2026.jsonl:225 2026-06-09 Cyberattack shuts two Mackay Sugar mills, halting cane harve — bad sector undefined
+  cyber-2024-2026.jsonl:226 2026-06-11 ShinyHunters breach of NAIC halts insurer investment designa — bad sector undefined
+  cyber-2024-2026.jsonl:227 2026-06-13 OptinMonster CDN supply-chain attack serves malicious script — bad sector undefined
+  cyber-2024-2026.jsonl:228 2026-06-15 Cyberattacks disrupt card services at Iran's Bank Melli, Ban — bad sector undefined
+  cyber-2024-2026.jsonl:229 2026-06-20 Hijacked alert system sends false civil-defence warnings to  — bad sector undefined
+  cyber-2024-2026.jsonl:230 2026-06-23 Ransomware attack hits Indian automaker Bajaj Auto — bad sector undefined
+  cyber-2024-2026.jsonl:231 2026-06-25 Russian cyberattack disrupts Ukrposhta's mobile app — bad sector undefined
+  cyber-2024-2026.jsonl:232 2026-06-26 Compromised third-party code drains $3 million from Polymark — bad sector undefined
+  cyber-2024-2026.jsonl:233 2026-07-11 Ransomware shuts taxi booking and dispatch at Japan's Nihon  — bad sector undefined
+  cyber-2024-2026.jsonl:234 2026-07-13 Cyberattack on Japan's largest cold-chain logistics firm Nic — bad sector undefined
+  cyber-2024-2026.jsonl:235 2026-07-14 Attack wipes Romania's land registry systems, freezing prope — bad sector undefined
+  cyber-2024-2026.jsonl:236 2026-07-16 Ransomware attack halts Fairlife dairy production in the US — bad sector undefined
+  cyber-2024-2026.jsonl:237 2026-07-20 AI-assisted intrusions hit Taiwan government accounts and pr — bad sector undefined
+  cyber-2024-2026.jsonl:238 2026-07-23 Clop mass-exploits PTC Windchill and FlexPLM flaw in data-th — bad sector undefined
+  cyber-2024-2026.jsonl:239 2026-07-24 CAF Bank suspends online banking for 14,000 charities after  — bad sector undefined
+  cyber-2024-2026.jsonl:240 2026-07-26 Attacks on exposed PLCs disrupt US water utilities, starting — bad sector undefined
+  cyber-2024-2026.jsonl:241 2026-07-26 Malware attack closes dozens of AnMed facilities in South Ca — bad sector undefined
+  cyber-2024-2026.jsonl:242 2026-07-28 Cyberattack knocks out Unitel, Angola's largest telco, leavi — bad sector undefined
+  cyber-2024-2026.jsonl:243 2026-08-01 Suspected cyberattacks on refrigeration spoil food at US mil — bad sector undefined
+  cyber-2024-2026.jsonl:244 2026-08-04 ChainDrop worm compromises 1,300+ npm packages with 2 billio — bad sector undefined
+  cyber-2024-2026.jsonl:245 2026-08-04 Cyberattack slows North Carolina Ports terminals and truck g — bad sector undefined
+  cyber-2024-2026.jsonl:246 2026-08-05 Ceva Logistics intrusion disrupts eight European warehouses, — bad sector undefined
+  cyber-2024-2026.jsonl:247 2026-08-06 Suspicious activity at a hosting vendor forces LexisNexis to — bad sector undefined
+  cyber-2024-2026.jsonl:248 2026-08-10 Attack traced to Russian servers encrypts files at Hungary's — bad sector undefined
+  cyber-2024-2026.jsonl:249 2026-08-11 DDoS attacks severely disrupt Threema secure messaging servi — bad sector undefined
+  cyber-2024-2026.jsonl:250 2026-08-14 Rhysida ransomware forces two Berlin Senate departments off  — bad sector undefined
+  cyber-2024-2026.jsonl:251 2026-08-15 Cyberattacks on US-bound tankers, one losing communications  — bad sector undefined
+  cyber-2024-2026.jsonl:252 2026-08-16 Ukrainian intelligence claims cyberattack disrupting Russian — bad sector undefined
+  cyber-2024-2026.jsonl:253 2026-08-17 Cyberattack forces UT San Antonio offline as fall semester b — bad sector undefined
+  cyber-2024-2026.jsonl:254 2026-08-20 Cyber intrusion shuts down a small UK power plant for four d — bad sector undefined
+  cyber-2024-2026.jsonl:255 2026-08-24 DDoS attack knocks Norwegian government digital services off — bad sector undefined
+  cyber-2024-2026.jsonl:256 2026-08-25 Cyberattack disrupts Boston Scientific manufacturing, order  — bad sector undefined
+  cyber-2024-2026.jsonl:257 2026-08-28 BGP hijack used to push malicious Virtualizor updates to hos — bad sector undefined
+  cyber-2024-2026.jsonl:258 2026-08-28 McKesson warns of service degradation after hackers exfiltra — bad sector undefined
+  cyber-2024-2026.jsonl:259 2026-08-31 AI-agent-driven campaign exploits PaperCut flaws to breach 3 — bad sector undefined
+  cyber-2024-2026.jsonl:260 2026-08-31 Cyberattack disrupts Luminis Health systems, rerouting patie — bad sector undefined
+  cyber-2024-2026.jsonl:261 2026-09-02 DDoS on payout systems delays Wildberries payments to Russia — bad sector undefined
+  cyber-2024-2026.jsonl:262 2026-09-08 Cyber incident takes Wyoming's Hilltop National Bank offline — bad sector undefined
+  cyber-2024-2026.jsonl:263 2026-09-11 Gyazo breach exposes 23.6 million user records; service susp — bad sector undefined
+  cyber-2024-2026.jsonl:264 2026-09-13 DDoS attack congests MEO's international network in Portugal — bad sector undefined
+  cyber-2024-2026.jsonl:265 2026-09-14 Brevo supply-chain attack injects ClickFix malware scripts i — bad sector undefined
+  cyber-2024-2026.jsonl:266 2026-09-15 Ransomware-linked malware found in South African air-traffic — bad sector undefined
+  cyber-2024-2026.jsonl:267 2026-09-26 Citrix NetScaler zero-days exploited, prompting urgent US, U — bad sector undefined
+  cyber-2024-2026.jsonl:268 2026-10-05 Hackers deface and extort Ukraine's largest grocery chain AT — bad sector undefined
+  cyber-2024-2026.jsonl:269 2026-10-06 Attack on contractor Senture knocks out FMCSA contact centre — bad sector undefined
+  cyber-2024-2026.jsonl:270 2026-10-06 DDoS claimed by Ukrainian hackers disrupts St. Petersburg IS — bad sector undefined
+  cyber-2024-2026.jsonl:271 2026-10-07 Attackers hijack ccTLD registries to redirect domains and ob — bad sector undefined
+  cyber-2024-2026.jsonl:272 2026-10-07 Ransomware knocks out Japan's IDCF Cloud region used by 495  — bad sector undefined
+  cyber-2024-2026.jsonl:273 2026-10-09 Cyber incident at BAE Systems halts US bankruptcy courts' na — bad sector undefined
+  cyber-2024-2026.jsonl:274 2026-10-11 Ahold Delhaize cyberattack halts Albert Heijn deliveries and — bad sector undefined
+  cyber-2024-2026.jsonl:275 2026-10-11 Cyberattack disrupts systems at TFG London's Phase Eight, Ho — bad sector undefined
+  cyber-2024-2026.jsonl:276 2026-10-11 Iran-linked hackers sabotage refrigeration at ~700 French su — bad sector undefined
+  cyber-2024-2026.jsonl:277 2026-10-15 ConnectWise Cloud Backup supply-chain attack breaches Micros — bad sector undefined
+  cyber-2024-2026.jsonl:278 2026-10-15 Rank Math PRO WordPress plugin downloads trojanized in 11-ho — bad sector undefined
+  cyber-2024-2026.jsonl:279 2026-10-16 Bullhorn takes staffing software platform offline after cybe — bad sector undefined
+  cyber-2024-2026.jsonl:280 2026-10-20 Intrusion at GMO's Onamae Desktop Cloud forces shutdown of u — bad sector undefined
+  cyber-2024-2026.jsonl:281 2026-10-21 PHP2Shell: critical PHP flaws trigger emergency patching and — bad sector undefined
+  cyber-2024-2026.jsonl:282 2026-10-22 Cyberattack takes University Hospitals Cleveland's digital s — bad sector undefined
+  cyber-2024-2026.jsonl:283 2026-10-22 LiteLLM release pipeline hijacked to push credential-stealin — bad sector undefined
+  cyber-2024-2026.jsonl:284 2026-10-24 Card skimmers hijack Convertr analytics script used by Brazi — bad sector undefined
+  cyber-2024-2026.jsonl:285 2026-10-25 Cyberattack disrupts Russian home-goods chain Poryadok's sto — bad sector undefined
+  cyber-2024-2026.jsonl:286 2026-10-26 BYOD ransomware shuts UNM Health clinics and diverts ambulan — bad sector undefined
+  cyber-2024-2026.jsonl:287 2026-10-27 FEC e-filing system offline 41 hours before the midterms aft — bad sector undefined
+  cyber-2024-2026.jsonl:288 2026-10-28 Cyberattack disrupts drone operations of German military sup — bad sector undefined
+  cyber-2024-2026.jsonl:289 2026-10-28 Cyberattack forces Belgium to take MyMinfin tax portal offli — bad sector undefined
+  cyber-2024-2026.jsonl:290 2026-10-28 DDoS floods overwhelm Tor relays, degrading the network and  — bad sector undefined
+  cyber-2024-2026.jsonl:291 2026-10-29 Compromised third-party script drains Polymarket accounts; t — bad sector undefined
+  cyber-2024-2026.jsonl:292 2026-10-29 Cursor marketplace breach distributes malicious Claude Code  — bad sector undefined
+  cyber-2024-2026.jsonl:293 2026-10-29 North Korean hackers steal $6.3 billion from Binance; deposi — bad sector undefined
+  cyber-2024-2026.jsonl:294 2026-10-30 Suspicious activity takes Abrigo's Sageworks lending platfor — bad sector undefined
+  cyber-2024-2026.jsonl:295 2026-11-01 Hackers hijack Ukrainian and Russian alert apps to push fake — bad sector undefined
+  cyber-2024-2026.jsonl:296 2026-11-01 Wiper attack destroys cloud data at Russian hosting provider — bad sector undefined
+  cyber-2024-2026.jsonl:297 2026-11-02 Second refrigeration-sabotage wave hits stores in six countr — bad sector undefined
+  cyber-2024-2026.jsonl:298 2026-11-02 cPGuard update infrastructure hijacked to push backdoor to w — bad sector undefined
+  cyber-2024-2026.jsonl:299 2026-11-04 Ransomware takes down Queens Public Library computers, Wi-Fi — bad sector undefined
+  cyber-2024-2026.jsonl:300 2026-11-06 Cyberattack disrupts systems at Brazil's Port of Santos, for — bad sector undefined
+  cyber-2024-2026.jsonl:301 2026-11-08 N-able takes hosted N-central offline after zero-days publis — bad sector undefined
+  cyber-2024-2026.jsonl:302 2026-11-09 BYOD ransomware attack forces Vanderbilt University to shut  — bad sector undefined
+  cyber-2024-2026.jsonl:303 2026-11-10 Cyberattack forces Lithuanian Customs to shut its portal, di — bad sector undefined
+  cyber-2024-2026.jsonl:304 2026-11-10 Poland takes national e-government platform ePUAP offline af — bad sector undefined
+  cyber-2024-2026.jsonl:305 2026-11-10 Ransomware attack on Belarusian cloud provider ActiveCloud d — bad sector undefined
+  cyber-2024-2026.jsonl:306 2026-11-11 ScreenConnect attacks via the RMM+ extension breach MSPs and — bad sector undefined
+  cyber-2024-2026.jsonl:307 2026-11-16 Optimizely supply-chain attack injects malicious JavaScript  — bad sector undefined
 
 MERGES (similarity, then the two records)
   1.00  cloud 2017-11-06 "Level 3 route leak disrupts Comcast, Spectrum and other US internet providers"
         telecom 2017-11-06 "Level 3 route leak disrupts Comcast, Spectrum and other US internet providers"
   0.98  cloud 2023-01-25 "Microsoft WAN router change knocks out Azure, Teams and Outlook worldwide"
         workplace 2023-01-25 "Microsoft WAN change knocks Teams, Outlook and Microsoft 365 offline worldwide"
-  0.78  commerce 2020-07-23 "WastedLocker ransomware takes Garmin Connect, flyGarmin and call centres offline"
-        consumer 2020-07-23 "Garmin Connect, flyGarmin and call centres down for days after WastedLocker ransomware"
-  0.78  commerce 2023-04-02 "Western Digital takes My Cloud offline for 10 days after network breach"
-        consumer 2023-04-02 "Western Digital My Cloud services down for days after network breach"
+  0.75  fill-a 2020-10-07 "Azure network update disrupts connectivity and Microsoft 365 services in North America"
+        workplace 2020-10-07 "Azure WAN routing bug knocks out Teams, Outlook and Microsoft 365 across the US"
   0.74  cloud 2020-12-14 "Google authentication failure takes Gmail, YouTube and Google Cloud offline worldwide"
         workplace 2020-12-14 "Google authentication outage takes down Gmail, YouTube, Drive and Docs worldwide"
+  0.67  aviation 2017-01-02 "Buggy software update crashes US CBP entry-processing systems at airports"
+        public 2017-01-02 "US customs processing systems fail nationwide, stranding arriving travellers"
+  0.65  aviation 2019-08-16 "US CBP processing systems outage causes huge immigration queues at airports"
+        public 2019-08-16 "CBP processing systems fail at US airports, leaving thousands in customs halls"
   0.65  cloud 2026-07-23 "Azure maintenance bug cuts West US region off from Microsoft's WAN for hours"
         workplace 2026-07-23 "Microsoft network maintenance bug disrupts SharePoint, OneDrive and Teams in North America"
   0.63  consumer 2017-06-19 "Skype connectivity outage lasts about three days, mainly in Europe"
@@ -21,5 +777,17 @@ MERGES (similarity, then the two records)
         finance 2026-10-20 "Google Cloud London power event disrupts Revolut, Lloyds, HSBC and UK court video"
   0.56  cloud 2026-05-08 "Overheating in AWS us-east-1 zone knocks Coinbase trading offline and hits CME, FanDuel"
         finance 2026-05-07 "AWS us-east-1 cooling failure halts Coinbase trading for about eight hours"
-  0.52  commerce 2024-06-07 "BlackSuit ransomware takes Niconico offline for two months and stalls Kadokawa publishing"
-        consumer 2024-06-08 "Cyberattack takes Japan's Niconico video service offline for a rebuild"
+  skipped 0.48 (same-file clash): 2020-12-14 "Google authentication failure takes Gmail, YouTube and Google Cloud offline worldwide" | 2020-12-15 "Gmail bounces messages to gmail.com addresses a day after Google's global outage"
+  0.47  cloud 2025-10-09 "Kubernetes crash takes down 30% of Azure Front Door, blocking Azure Portal and Entra"
+        workplace 2025-10-08 "Directory infrastructure imbalance blocks Teams, Exchange Online and MFA sign-ins"
+
+CORRECTIONS (research/fixes.json)
+  dropped 2016-06-20-telia-carrier-backbone-error-disrupts-whatsapp-facebook: Duplicate of the telecom record of the same Telia Carrier backbone error (found by two sectors under different titles).
+  dropped 2024-05-07-uk-border-force-e-gates-fail-nationwide: Duplicate of 2024-05-07-border-force-e-gates-fail-at-uk (public, also aviation).
+  dropped 2023-05-26-nationwide-uk-border-force-e-gate-failure: Duplicate of 2023-05-26-uk-passport-e-gates-fail-nationwide-over (public, also aviation).
+  dropped 2017-06-27-notpetya-wiper-paralyses-ukrainian-government-banks-and: Duplicate of the commerce NotPetya record; one outage, counted once (its sectors are kept as 'also').
+  dropped 2024-07-19-deltas-crew-tracking-system-collapses-after-crowdstrike: Knock-on of the CrowdStrike outage of the same day, which is already counted in aviation; kept out so one failure is not scored twice.
+  fixed 2020-06-15-t-mobile-nationwide-voice-and-text-outage: {"start_utc":"2020-06-15T16:33Z","duration_h":12.2,"severity":5,"impact":"At least 41% of calls failed for about 12 hours; at least 23,621 failed 911 calls; over 250 million failed calls from other carriers to T-Mobile users (FCC staff report)","sources":[{"url":"https://www.fcc.gov/document/fcc-issues-staff-report-t-mobile-outage","publisher":"FCC","date":"2020-10-22"},{"url":"https://www.t-mobile.com/news/update-for-customers-on-network-issues","publisher":"T-Mobile","date":"2020-06-15"},{"url":"https://www.foxbusiness.com/business-leaders/t-mobile-says-voice-and-data-issue-is-cause-of-data-service-problem","publisher":"Fox Business","date":"2020-06-15"}],"cause":"network","cause_note":"a fibre link failure plus a routing misconfiguration, worsened by an IMS registration storm (FCC staff report)"} (The FCC staff report (read by the fill-in pass) gives 16:33 UTC 15 June to 04:46 UTC 16 June and the 911 impact; a nationwide 12-hour failure with 911 calls lost meets severity 5 like AT&T 2024.)
+  fixed 2016-06-20-telia-carrier-backbone-error-disrupts-whatsapp-slack: {"also":["cloud","consumer"]} (Merged with the cloud sector's record of the same event.)
+  fixed 2017-06-27-notpetya-wiper-cripples-maersk-fedexs-tnt-merck: {"also":["public","finance","aviation"]} (Merged with the public sector's record of the same event.)
+  fixed 2023-05-12-internet-provider-power-disruption-halts-hawaiian-airlines: {"severity":3} (About four hours with no flight dispatch (Simple Flying), which the scale rates 3; flagged by the fill-in pass.)
