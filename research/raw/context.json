@@ -309,7 +309,7 @@
    }
   ],
   "url": "https://www.velir.com/-/media/files/pdfs/uptime-annualoutageanalysis2021.pdf",
-  "notes": "2016-2020 from Annual outage analysis 2021, Figure 4 ('Proportion of publicly reported outages that were serious or severe, 2016-2020', n=407; copy hosted on velir.com). 2024-2025 from Annual outage analysis 2026 Figure 3 (https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf). 2021-2023 values are not legibly labelled in the 2026 area chart and were not found elsewhere. Severity is Uptime's own judgement from public information."
+  "notes": "2016-2020 from Annual outage analysis 2021, Figure 4 ('Proportion of publicly reported outages that were serious or severe, 2016-2020', n=437; copy hosted on velir.com). 2024-2025 from Annual outage analysis 2026 Figure 3 (https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf). 2021-2023 values are not legibly labelled in the 2026 area chart and were not found elsewhere. Severity is Uptime's own judgement from public information."
  },
  {
   "id": "uptime-public-serious-share",
@@ -5401,5 +5401,97 @@
   ],
   "url": "https://www.digit.fyi/banking-it-failures/",
   "notes": "Data the Treasury Committee obtained from Barclays, HSBC, Lloyds, Nationwide, Santander, NatWest, Danske Bank, Bank of Ireland and Allied Irish Bank after the Barclays mainframe outage of 31 Jan-2 Feb 2025 (56% of online payments failed; Barclays expected to pay £5m-£7.5m compensation; total payouts across firms could reach £12.5m; Bank of Ireland's £350,000 was the second-highest). Read via Digit (2025-03-06). The committee's own news release (https://committees.parliament.uk/committee/158/treasury-committee/news/205611/more-than-one-months-worth-of-it-failures-at-major-banks-and-building-societies-in-the-last-two-years/, titled 'More than one month's worth of IT failures at major banks and building societies in the last two years') returned HTTP 403 to automated fetches, so the per-bank incident counts and the exact total hours were not read and are not recorded here. Digit: the findings 'exclude recent high-profile outages affecting Barclays and other major banks' and the Lloyds outage of 28 Feb 2025 is not in the aggregate; common causes named were third-party suppliers, system changes and internal software faults. Firm-reported incidents with no common severity threshold; one aggregate figure, not a time series."
+ },
+ {
+  "id": "gao-fcc-wireless-outages",
+  "publisher": "US Government Accountability Office (GAO), from FCC NORS data",
+  "title": "Wireless network outages reported to the FCC per year (Network Outage Reporting System), 2009-2016",
+  "unit": "outage reports",
+  "values": [
+   {
+    "period": "2009",
+    "value": 808,
+    "note": "accident 131, natural disaster 57, manmade 1, other 619"
+   },
+   {
+    "period": "2010",
+    "value": 1613,
+    "note": "287 / 171 / 7 / 1,148"
+   },
+   {
+    "period": "2011",
+    "value": 2536,
+    "note": "650 / 257 / 10 / 1,619"
+   },
+   {
+    "period": "2012",
+    "value": 2801,
+    "note": "756 / 308 / 9 / 1,728"
+   },
+   {
+    "period": "2013",
+    "value": 2695,
+    "note": "677 / 83 / 8 / 1,927"
+   },
+   {
+    "period": "2014",
+    "value": 2431,
+    "note": "534 / 182 / 9 / 1,706"
+   },
+   {
+    "period": "2015",
+    "value": 2464,
+    "note": "592 / 178 / 16 / 1,678"
+   },
+   {
+    "period": "2016",
+    "value": 2977,
+    "note": "813 / 263 / 3 / 1,898; physical-incident outages 1,079"
+   }
+  ],
+  "url": "https://www.gao.gov/assets/690/689276.pdf",
+  "notes": "GAO-18-198 (accessible version, January 2018) 'Telecommunications: FCC Should Improve Monitoring of Industry Efforts to Strengthen Wireless Network Resiliency', Data Table for Figure 2 (wireless outages by root-cause group: accident, natural disaster, manmade, other). Annual totals are the agent's sums of the four printed columns; they add up to the 18,325 outages GAO states for 2009-2016 ('about one-third ... (6,002 of 18,325) were attributed to physical incidents'). 'Other' includes planned maintenance and equipment failures. Carriers must report outages above NORS thresholds (e.g. 900,000 user-minutes). FCC officials attributed the 2009-2011 rise to more subscribers and infrastructure and to FCC outreach on reporting thresholds. NORS filings are confidential, and no later public annual counts were found in this session."
+ },
+ {
+  "id": "gao-fcc-wireless-outage-rate",
+  "publisher": "US Government Accountability Office (GAO), from FCC NORS data",
+  "title": "Reported wireless outages per million subscribers, 2009-2016",
+  "unit": "outages per million subscribers",
+  "values": [
+   {
+    "period": "2009",
+    "value": 2.83
+   },
+   {
+    "period": "2010",
+    "value": 5.44
+   },
+   {
+    "period": "2011",
+    "value": 8.03
+   },
+   {
+    "period": "2012",
+    "value": 8.58
+   },
+   {
+    "period": "2013",
+    "value": 8.03
+   },
+   {
+    "period": "2014",
+    "value": 6.84
+   },
+   {
+    "period": "2015",
+    "value": 6.52
+   },
+   {
+    "period": "2016",
+    "value": 7.52
+   }
+  ],
+  "url": "https://www.gao.gov/assets/690/689276.pdf",
+  "notes": "GAO-18-198, Data Table for Figure 7 'Annual Reported Wireless Outage Rates, 2009-2016'. Same table gives outages per thousand cell sites: 3.27, 6.37, 8.95, 9.28, 8.85, 8.16, 8.01, 9.66 for 2009-2016."
  }
 ]

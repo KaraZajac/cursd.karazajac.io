@@ -23,9 +23,15 @@ const stamp = Object.values(stampFiles)[0] ?? {};
 /** The day the status pages were last read; their 90-day windows end here. */
 export const statusAsOf = stamp.status_pages ?? reviewed;
 
+import { execSync } from 'node:child_process';
+let commit = process.env.CURSD_COMMIT || '';
+if (!commit) {
+  try { commit = execSync('git rev-parse HEAD', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch { commit = 'local'; }
+}
+
 export function buildInfo() {
   return {
-    commit: process.env.CURSD_COMMIT || 'local',
+    commit,
     built: new Date().toISOString(),
     reviewed,
     events: events.length,
