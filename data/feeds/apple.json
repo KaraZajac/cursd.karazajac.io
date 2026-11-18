@@ -8,19 +8,34 @@
   {
    "key": "2000005804-1794940800000",
    "start": "2026-11-17T18:40Z",
-   "end": null,
-   "severity": "Outage",
-   "impact": "Some users are affected",
+   "end": "2026-11-17T22:00Z",
+   "severity": "Issue",
+   "impact": "Some users were affected",
    "service": "Apple Business, Apple School Manager, Schoolwork",
    "services": [
     "Apple Business",
     "Apple School Manager",
     "Schoolwork"
    ],
-   "title": "This service may be slow or unavailable.",
+   "title": "This service may have been slow or unavailable.",
    "url": "https://www.apple.com/support/systemstatus/",
-   "status": "ongoing",
+   "status": "resolved",
    "first_seen": "2026-11-17T18:58:16Z"
+  },
+  {
+   "key": "2000005810-1794935460000",
+   "start": "2026-11-17T17:11Z",
+   "end": "2026-11-17T22:00Z",
+   "severity": "Issue",
+   "impact": "Some users were affected",
+   "service": "Volume Purchase Program",
+   "services": [
+    "Volume Purchase Program"
+   ],
+   "title": "Users may have experienced intermittent issues with this service.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-18T07:42:57Z"
   },
   {
    "key": "1000005986-1794933900000",
@@ -36,6 +51,53 @@
    "url": "https://www.apple.com/support/systemstatus/",
    "status": "ongoing",
    "first_seen": "2026-11-17T18:42:24Z"
+  },
+  {
+   "key": "1000005988-1794933900000",
+   "start": "2026-11-17T16:45Z",
+   "end": "2026-11-17T20:00Z",
+   "severity": "Outage",
+   "impact": "Some users were affected",
+   "service": "App Store, Volume Purchase Program",
+   "services": [
+    "App Store",
+    "Volume Purchase Program"
+   ],
+   "title": "Some users may have experienced an issue with this service.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-18T07:42:57Z"
+  },
+  {
+   "key": "2000005805-1794933900000",
+   "start": "2026-11-17T16:45Z",
+   "end": "2026-11-17T21:15Z",
+   "severity": "Performance",
+   "impact": "Some users were affected",
+   "service": "iCloud Mail, iCloud Web Apps (iCloud.com)",
+   "services": [
+    "iCloud Mail",
+    "iCloud Web Apps (iCloud.com)"
+   ],
+   "title": "This service may have been slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-18T07:42:57Z"
+  },
+  {
+   "key": "2000005811-1794933900000",
+   "start": "2026-11-17T16:45Z",
+   "end": "2026-11-17T21:15Z",
+   "severity": "Issue",
+   "impact": "Some users were affected",
+   "service": "iCloud Account & Sign In",
+   "services": [
+    "iCloud Account & Sign In"
+   ],
+   "title": "This service may have been slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-18T07:42:57Z"
   },
   {
    "key": "3274-1794933900000",
@@ -56,16 +118,16 @@
   {
    "key": "2000005801-1794932100000",
    "start": "2026-11-17T16:15Z",
-   "end": null,
+   "end": "2026-11-17T20:39Z",
    "severity": "Outage",
-   "impact": "All users are affected",
+   "impact": "All users were affected",
    "service": "AppleCare on Device",
    "services": [
     "AppleCare on Device"
    ],
-   "title": "AppleCare purchase is temporarily unavailable.",
+   "title": "AppleCare purchase was temporarily unavailable.",
    "url": "https://www.apple.com/support/systemstatus/",
-   "status": "ongoing",
+   "status": "resolved",
    "first_seen": "2026-11-17T18:42:24Z"
   },
   {

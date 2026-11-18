@@ -7,12 +7,39 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-17T19:02:28Z",
+ "collected": "2026-11-18T07:42:19Z",
  "pages_read": 2,
  "incidents": [
   {
+   "code": "269ytwp2jgqq",
+   "title": "Programmable Messaging API Errors",
+   "impact": "minor",
+   "start": "2026-11-17T23:52Z",
+   "end": "2026-11-18T00:44Z",
+   "minutes": 52,
+   "approx": false
+  },
+  {
+   "code": "gnqdpdbs9v4y",
+   "title": "Voice Call Signing Issues",
+   "impact": "minor",
+   "start": "2026-11-17T22:03Z",
+   "end": "2026-11-17T22:17Z",
+   "minutes": 14,
+   "approx": false
+  },
+  {
+   "code": "dcqfdc3rnpmp",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to AT&T Mexico",
+   "impact": "minor",
+   "start": "2026-11-17T19:47Z",
+   "end": "2026-11-17T22:48Z",
+   "minutes": 181,
+   "approx": false
+  },
+  {
    "code": "0my8fgf507q8",
-   "title": "Voice Call Post Dial Delay, Audio Quality Degradation, and Silent and One-Way Audio Between Twilio Phone Numbers and Brazil",
+   "title": "Voice Call Audio Quality Degradation and Post Dial Delay and Silent and One-Way Audio Between Twilio and Brazil",
    "impact": "minor",
    "start": "2026-11-17T16:06Z",
    "end": null,
@@ -21,11 +48,11 @@
   },
   {
    "code": "x8vqwln59jhc",
-   "title": "SMS Delivery Failures between a Subset of Twilio Short Codes and Claro in Brazil",
+   "title": "SMS Delivery Failures Between a Subset of Twilio Short Codes and Claro in Brazil",
    "impact": "minor",
    "start": "2026-11-17T15:55Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-17T21:28Z",
+   "minutes": 333,
    "approx": false
   },
   {
@@ -39,7 +66,7 @@
   },
   {
    "code": "ykggc4c79v40",
-   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in United Kingdom",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in United Kingdom",
    "impact": "minor",
    "start": "2026-11-17T11:41Z",
    "end": null,
@@ -69,8 +96,8 @@
    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Liberty Mobile Puerto Rico",
    "impact": "minor",
    "start": "2026-11-17T01:12Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-17T21:00Z",
+   "minutes": 1188,
    "approx": false
   },
   {
@@ -222,8 +249,8 @@
    "title": "SMS Delivery Delays from Twilio to Brisanet Servicos De Telecomunicacoes SA Brazil",
    "impact": "minor",
    "start": "2026-11-13T22:36Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-17T19:48Z",
+   "minutes": 5592,
    "approx": false
   },
   {
@@ -327,11 +354,11 @@
   },
   {
    "code": "gd0nmpb378d3",
-   "title": "Voice Call Silent and One-Way Audio from Colombia to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Silent and One-Way Audio from Colombia to a Subset of Twilio Mobile Numbers",
    "impact": "minor",
    "start": "2026-11-12T16:53Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-17T22:22Z",
+   "minutes": 7529,
    "approx": false
   },
   {

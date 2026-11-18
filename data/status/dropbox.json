@@ -7,9 +7,18 @@
  "page_created": "2015-09-14",
  "since": "2016-01-01",
  "first_incident": "2016-04-15",
- "collected": "2026-11-17T18:43:25Z",
- "pages_read": 44,
+ "collected": "2026-11-18T07:42:11Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "nxj9fhc24j92",
+   "title": "Sign in with Apple is not working as expected for some users",
+   "impact": "major",
+   "start": "2026-11-17T19:36Z",
+   "end": "2026-11-17T22:16Z",
+   "minutes": 160,
+   "approx": false
+  },
   {
    "code": "n7nms5rwjl3x",
    "title": "Elevated Latency on help.dropbox.com",

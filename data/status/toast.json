@@ -7,7 +7,7 @@
  "page_created": "2016-03-24",
  "since": "2016-03-24",
  "first_incident": "2018-07-12",
- "collected": "2026-11-17T19:01:30Z",
+ "collected": "2026-11-18T07:42:48Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "11/17/2026 - Deposit Delay",
    "impact": "minor",
    "start": "2026-11-17T10:14Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-17T19:43Z",
+   "minutes": 569,
    "approx": false
   },
   {
