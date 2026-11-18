@@ -7,9 +7,72 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-18T07:42:19Z",
+ "collected": "2026-11-18T20:41:48Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "jb19ltd7fmz9",
+   "title": "SMS Delivery Failures from Twilio to Zong Pakistan",
+   "impact": "minor",
+   "start": "2026-11-18T16:18Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "y8nr8pclt7p5",
+   "title": "Text to Speech Timeouts",
+   "impact": "minor",
+   "start": "2026-11-18T16:17Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "5zr9yh0c6f8g",
+   "title": "Voice Call Silent and One-Way Audio from Colombia to a Subset of Twilio Phone Numbers",
+   "impact": "minor",
+   "start": "2026-11-18T15:56Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "9dxlwgdlxlww",
+   "title": "Transactional Email Delays in AP",
+   "impact": "minor",
+   "start": "2026-11-18T14:05Z",
+   "end": "2026-11-18T15:02Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "4xw666kwsl32",
+   "title": "Voice Call Failures from a Subset of Twilio phone numbers in Brasil",
+   "impact": "minor",
+   "start": "2026-11-18T11:44Z",
+   "end": "2026-11-18T12:31Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "1vzhngqd51qb",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Bell and Bell Aliant Canada",
+   "impact": "minor",
+   "start": "2026-11-18T10:35Z",
+   "end": "2026-11-18T14:51Z",
+   "minutes": 256,
+   "approx": false
+  },
+  {
+   "code": "br82nbf55nll",
+   "title": "Speech Recognition and Real-Time Transcription Failures in US1",
+   "impact": "minor",
+   "start": "2026-11-18T08:07Z",
+   "end": "2026-11-18T10:55Z",
+   "minutes": 168,
+   "approx": false
+  },
   {
    "code": "269ytwp2jgqq",
    "title": "Programmable Messaging API Errors",
@@ -66,11 +129,11 @@
   },
   {
    "code": "ykggc4c79v40",
-   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in United Kingdom",
+   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in United Kingdom",
    "impact": "minor",
    "start": "2026-11-17T11:41Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-18T15:46Z",
+   "minutes": 1685,
    "approx": false
   },
   {

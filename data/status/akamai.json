@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-17T18:46:29Z",
- "pages_read": 26,
+ "collected": "2026-11-18T20:41:50Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "jhgty2v0v2z8",
+   "title": "Configuration Deployment delays",
+   "impact": "minor",
+   "start": "2026-11-18T13:08Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "fpl81fs7k2j9",
    "title": "Edge Delivery Issues in Singapore and Japan Regions",

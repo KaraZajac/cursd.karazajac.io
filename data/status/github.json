@@ -7,9 +7,18 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-11-17T19:00:57Z",
+ "collected": "2026-11-18T20:41:45Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "891rm8181xdf",
+   "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
+   "impact": "minor",
+   "start": "2026-11-18T09:00Z",
+   "end": "2026-11-18T09:34Z",
+   "minutes": 34,
+   "approx": false
+  },
   {
    "code": "2zfqmghmg3s3",
    "title": "Incident with Pull Requests",
