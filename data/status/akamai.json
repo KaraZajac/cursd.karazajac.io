@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-18T20:41:50Z",
+ "collected": "2026-11-19T07:39:51Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Configuration Deployment delays",
    "impact": "minor",
    "start": "2026-11-18T13:08Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-18T22:37Z",
+   "minutes": 569,
    "approx": false
   },
   {

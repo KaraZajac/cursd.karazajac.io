@@ -6,6 +6,21 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "2000005812-1795017120000",
+   "start": "2026-11-18T15:52Z",
+   "end": "2026-11-18T22:55Z",
+   "severity": "Outage",
+   "impact": "Some users were affected",
+   "service": "Stocks",
+   "services": [
+    "Stocks"
+   ],
+   "title": "Users would have experienced issues with Stocks.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-19T07:40:28Z"
+  },
+  {
    "key": "2000005804-1794940800000",
    "start": "2026-11-17T18:40Z",
    "end": "2026-11-17T22:00Z",

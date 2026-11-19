@@ -7,9 +7,18 @@
  "page_created": "2020-04-21",
  "since": "2020-04-21",
  "first_incident": "2020-05-22",
- "collected": "2026-11-17T18:49:03Z",
- "pages_read": 28,
+ "collected": "2026-11-19T07:40:01Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "c83fx5n8008f",
+   "title": "Delays in observability data",
+   "impact": "major",
+   "start": "2026-11-18T20:44Z",
+   "end": "2026-11-18T23:53Z",
+   "minutes": 189,
+   "approx": false
+  },
   {
    "code": "5m8qxy05bly7",
    "title": "Elevated Sandbox and Blob request latency and errors",
