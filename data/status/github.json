@@ -7,9 +7,27 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-11-18T20:41:45Z",
+ "collected": "2026-11-19T20:48:29Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "m310qbkfm3ww",
+   "title": "Disruption with some GitHub services",
+   "impact": "minor",
+   "start": "2026-11-19T17:06Z",
+   "end": "2026-11-19T18:17Z",
+   "minutes": 71,
+   "approx": false
+  },
+  {
+   "code": "gp7nhc88bwv9",
+   "title": "Degraded availability for GPT-6 Luna in Copilot",
+   "impact": "minor",
+   "start": "2026-11-19T15:56Z",
+   "end": "2026-11-19T16:37Z",
+   "minutes": 41,
+   "approx": false
+  },
   {
    "code": "891rm8181xdf",
    "title": "Degraded Availability for MAI Code 2 Flash in Copilot",

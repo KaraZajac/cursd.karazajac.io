@@ -7,16 +7,25 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-19T07:39:50Z",
+ "collected": "2026-11-19T20:48:33Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "q8sh3cw55b17",
+   "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Argentina",
+   "impact": "minor",
+   "start": "2026-11-19T15:15Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "6whmdws61rgb",
    "title": "SMS Delivery Delays from Twilio to ISP Telecom United States",
    "impact": "minor",
    "start": "2026-11-19T03:46Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-19T13:23Z",
+   "minutes": 577,
    "approx": false
   },
   {
@@ -111,11 +120,11 @@
   },
   {
    "code": "0my8fgf507q8",
-   "title": "Voice Call Audio Quality Degradation and Post Dial Delay and Silent and One-Way Audio Between Twilio and Brazil",
+   "title": "Voice Call Audio Quality Degradation and Silent and One-Way Audio between Twilio and Multiple Networks in Brazil",
    "impact": "minor",
    "start": "2026-11-17T16:06Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-19T16:54Z",
+   "minutes": 2928,
    "approx": false
   },
   {

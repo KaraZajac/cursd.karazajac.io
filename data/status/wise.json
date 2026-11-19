@@ -7,9 +7,18 @@
  "page_created": "2019-01-02",
  "since": "2019-01-02",
  "first_incident": "2021-01-07",
- "collected": "2026-11-17T18:49:50Z",
- "pages_read": 33,
+ "collected": "2026-11-19T20:48:47Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "66557h3p9g8z",
+   "title": "Delayed transfers to COP",
+   "impact": "major",
+   "start": "2026-11-19T18:07Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "h26lwjqjzjwq",
    "title": "Service disruption",
