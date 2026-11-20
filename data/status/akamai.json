@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-19T07:39:51Z",
+ "collected": "2026-11-20T07:30:33Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "bjf3f254x3rd",
+   "title": "Reporting Issues",
+   "impact": "minor",
+   "start": "2026-11-20T03:20Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "jhgty2v0v2z8",
    "title": "Configuration Deployment delays",

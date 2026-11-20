@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-19T20:48:33Z",
+ "collected": "2026-11-20T07:30:30Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Argentina",
    "impact": "minor",
    "start": "2026-11-19T15:15Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-19T22:53Z",
+   "minutes": 458,
    "approx": false
   },
   {
@@ -717,8 +717,8 @@
    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Multiple Networks in Chile",
    "impact": "minor",
    "start": "2026-11-06T21:21Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-19T22:27Z",
+   "minutes": 18786,
    "approx": false
   },
   {
