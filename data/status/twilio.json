@@ -7,9 +7,36 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-20T07:30:30Z",
+ "collected": "2026-11-20T20:32:16Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "fdjn1ghpx43y",
+   "title": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to CTBC Brazil",
+   "impact": "minor",
+   "start": "2026-11-20T19:53Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "gvcb0dssh6mg",
+   "title": "Subset of API Requests Blocked with 403 Response",
+   "impact": "minor",
+   "start": "2026-11-20T17:06Z",
+   "end": "2026-11-20T17:56Z",
+   "minutes": 50,
+   "approx": false
+  },
+  {
+   "code": "sjjy31999wh3",
+   "title": "SMS Delivery Delays from Twilio to Proximus Belgium",
+   "impact": "minor",
+   "start": "2026-11-20T12:51Z",
+   "end": "2026-11-20T19:50Z",
+   "minutes": 419,
+   "approx": false
+  },
   {
    "code": "q8sh3cw55b17",
    "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Argentina",

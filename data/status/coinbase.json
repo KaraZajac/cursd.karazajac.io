@@ -7,9 +7,18 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-11-17T19:02:42Z",
+ "collected": "2026-11-20T20:32:32Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "gt9nygt10ks5",
+   "title": "Degraded Performance - Derivatives Trading",
+   "impact": "minor",
+   "start": "2026-11-20T16:30Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "f11qs65jgf7q",
    "title": "Delayed Transactions - Stacks Network",

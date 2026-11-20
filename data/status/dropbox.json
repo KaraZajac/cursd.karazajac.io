@@ -7,9 +7,18 @@
  "page_created": "2015-09-14",
  "since": "2016-01-01",
  "first_incident": "2016-04-15",
- "collected": "2026-11-18T07:42:11Z",
+ "collected": "2026-11-20T20:32:05Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "h0w7s25x3j7z",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "critical",
+   "start": "2026-11-20T19:28Z",
+   "end": "2026-11-20T20:13Z",
+   "minutes": 45,
+   "approx": false
+  },
   {
    "code": "nxj9fhc24j92",
    "title": "Sign in with Apple is not working as expected for some users",
