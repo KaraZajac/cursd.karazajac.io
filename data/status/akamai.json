@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-20T07:30:33Z",
+ "collected": "2026-11-21T07:25:41Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -33,8 +33,8 @@
    "title": "Edge Delivery Issues in Singapore and Japan Regions",
    "impact": "minor",
    "start": "2026-11-17T17:40Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-21T00:04Z",
+   "minutes": 4704,
    "approx": false
   },
   {

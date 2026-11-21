@@ -7,16 +7,25 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-20T20:32:16Z",
+ "collected": "2026-11-21T07:25:39Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "dmqm37tmnv87",
+   "title": "Twilio Help Center Chat Creation and Retrieval Failures",
+   "impact": "minor",
+   "start": "2026-11-20T22:23Z",
+   "end": "2026-11-20T23:56Z",
+   "minutes": 93,
+   "approx": false
+  },
   {
    "code": "fdjn1ghpx43y",
    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to CTBC Brazil",
    "impact": "minor",
    "start": "2026-11-20T19:53Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-21T01:07Z",
+   "minutes": 314,
    "approx": false
   },
   {

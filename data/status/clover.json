@@ -7,9 +7,18 @@
  "page_created": "2019-08-22",
  "since": "2019-08-22",
  "first_incident": "2019-11-26",
- "collected": "2026-11-17T18:52:26Z",
- "pages_read": 31,
+ "collected": "2026-11-21T07:26:04Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "zt6pth94hl7p",
+   "title": "Clover in NA is experiencing issue with Cloud Pay Display",
+   "impact": "minor",
+   "start": "2026-11-20T23:19Z",
+   "end": "2026-11-21T00:39Z",
+   "minutes": 80,
+   "approx": false
+  },
   {
    "code": "lwcdk2nwyyhn",
    "title": "Clover EU is experiencing an issue with card payments to fail at checkout",
