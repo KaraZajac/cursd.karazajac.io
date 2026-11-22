@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-21T07:25:39Z",
+ "collected": "2026-11-22T07:06:02Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "ytyy9mbkhchr",
+   "title": "Gateway API (Lookup API) Failure Increase in Canada",
+   "impact": "minor",
+   "start": "2026-11-22T03:50Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "dmqm37tmnv87",
    "title": "Twilio Help Center Chat Creation and Retrieval Failures",
