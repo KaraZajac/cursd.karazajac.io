@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-11-17T18:57:34Z",
- "pages_read": 44,
+ "collected": "2026-11-23T07:52:39Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "h4wq81g6whn4",
+   "title": "Service Degradation Affecting Zoom Phone tab on desktop clients",
+   "impact": "minor",
+   "start": "2026-11-23T00:22Z",
+   "end": "2026-11-23T02:56Z",
+   "minutes": 154,
+   "approx": false
+  },
   {
    "code": "t0wkzg9j0b08",
    "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",

@@ -7,16 +7,34 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-22T19:50:35Z",
+ "collected": "2026-11-23T07:52:53Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "bmn4zx64y60q",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Cell C South Africa",
+   "impact": "minor",
+   "start": "2026-11-23T07:04Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "wp5h8ggpfh2k",
+   "title": "SMS Delivery Delays from Twilio to Telekom Srbija Serbia",
+   "impact": "minor",
+   "start": "2026-11-22T22:10Z",
+   "end": "2026-11-23T02:30Z",
+   "minutes": 260,
+   "approx": false
+  },
   {
    "code": "w9sbvqq9sdw0",
    "title": "SMS Delivery Delays and Failures from Twilio to Telekom Germany",
    "impact": "minor",
    "start": "2026-11-22T15:55Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-22T22:16Z",
+   "minutes": 381,
    "approx": false
   },
   {
