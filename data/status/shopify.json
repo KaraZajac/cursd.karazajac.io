@@ -7,9 +7,18 @@
  "page_created": "2013-03-25",
  "since": "2016-01-01",
  "first_incident": "2016-01-14",
- "collected": "2026-11-17T19:01:28Z",
+ "collected": "2026-11-24T00:03:49Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "m1grsygpsdbb",
+   "title": "Errors at Online Store Checkout and Point Of Sale Checkout",
+   "impact": "major",
+   "start": "2026-11-23T17:54Z",
+   "end": "2026-11-23T18:47Z",
+   "minutes": 53,
+   "approx": false
+  },
   {
    "code": "mf41s0b5mhc4",
    "title": "Shop Pay unavailable",

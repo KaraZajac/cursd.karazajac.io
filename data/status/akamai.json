@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-21T07:25:41Z",
+ "collected": "2026-11-24T00:03:25Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Reporting Issues",
    "impact": "minor",
    "start": "2026-11-20T03:20Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-23T10:01Z",
+   "minutes": 4721,
    "approx": false
   },
   {

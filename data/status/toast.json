@@ -7,9 +7,18 @@
  "page_created": "2016-03-24",
  "since": "2016-03-24",
  "first_incident": "2018-07-12",
- "collected": "2026-11-18T07:42:48Z",
+ "collected": "2026-11-24T00:03:51Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "1ss11c4tth9f",
+   "title": "Deposit Delay",
+   "impact": "minor",
+   "start": "2026-11-23T13:56Z",
+   "end": "2026-11-23T21:25Z",
+   "minutes": 449,
+   "approx": false
+  },
   {
    "code": "mtl95p1vm96n",
    "title": "11/17/2026 - Deposit Delay",

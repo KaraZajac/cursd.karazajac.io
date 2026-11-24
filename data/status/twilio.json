@@ -7,16 +7,61 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-23T07:52:53Z",
+ "collected": "2026-11-24T00:03:23Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "zv1172k6tkkq",
+   "title": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to Telstra Australia",
+   "impact": "minor",
+   "start": "2026-11-23T23:12Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "13bsyxhr1v1l",
+   "title": "Intermittent 403 Errors at the Email and Programmable Messaging APIs",
+   "impact": "minor",
+   "start": "2026-11-23T22:17Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ss96fj960ls6",
+   "title": "Email Authentication Errors Affecting Mail Send",
+   "impact": "minor",
+   "start": "2026-11-23T18:16Z",
+   "end": "2026-11-23T20:47Z",
+   "minutes": 151,
+   "approx": false
+  },
+  {
+   "code": "40yqdkh8kxj6",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Vodacom South Africa",
+   "impact": "minor",
+   "start": "2026-11-23T17:37Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "llqf69fxcqvm",
+   "title": "SIP Domain Emergency Caller ID Configuration Issues",
+   "impact": "minor",
+   "start": "2026-11-23T16:28Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "bmn4zx64y60q",
    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Cell C South Africa",
    "impact": "minor",
    "start": "2026-11-23T07:04Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-23T14:29Z",
+   "minutes": 445,
    "approx": false
   },
   {
@@ -1074,7 +1119,7 @@
   },
   {
    "code": "q0wmp98qd05h",
-   "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+   "title": "Voice Call Failures From a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
    "impact": "minor",
    "start": "2026-11-02T05:41Z",
    "end": null,

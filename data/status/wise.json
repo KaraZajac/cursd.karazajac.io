@@ -7,9 +7,18 @@
  "page_created": "2019-01-02",
  "since": "2019-01-02",
  "first_incident": "2021-01-07",
- "collected": "2026-11-19T20:48:47Z",
+ "collected": "2026-11-24T00:03:37Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "h0gkscxtk9sj",
+   "title": "Delays to some EUR payments",
+   "impact": "minor",
+   "start": "2026-11-23T12:16Z",
+   "end": "2026-11-23T12:36Z",
+   "minutes": 20,
+   "approx": false
+  },
   {
    "code": "66557h3p9g8z",
    "title": "Delayed transfers to COP",
