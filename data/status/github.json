@@ -7,9 +7,18 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-11-19T20:48:29Z",
+ "collected": "2026-11-24T22:36:31Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "d56dzxzzlw0b",
+   "title": "Degraded Availability for MAI Code 2 in Copilot",
+   "impact": "minor",
+   "start": "2026-11-24T13:44Z",
+   "end": "2026-11-24T14:14Z",
+   "minutes": 30,
+   "approx": false
+  },
   {
    "code": "m310qbkfm3ww",
    "title": "Disruption with some GitHub services",

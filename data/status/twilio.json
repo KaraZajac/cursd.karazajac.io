@@ -7,9 +7,36 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-24T10:06:06Z",
+ "collected": "2026-11-24T22:36:35Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "bt3k6hkjlh01",
+   "title": "Some calls not branded or receive spam likely label",
+   "impact": "minor",
+   "start": "2026-11-24T21:03Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "cblwj02x20d6",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Ireland",
+   "impact": "minor",
+   "start": "2026-11-24T18:41Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "drcczltslqdc",
+   "title": "SMS Delivery Delays and Failures from Twilio to Telekom Germany",
+   "impact": "minor",
+   "start": "2026-11-24T10:24Z",
+   "end": "2026-11-24T15:13Z",
+   "minutes": 289,
+   "approx": false
+  },
   {
    "code": "zv1172k6tkkq",
    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to Telstra Australia",
@@ -39,11 +66,11 @@
   },
   {
    "code": "40yqdkh8kxj6",
-   "title": "SMS Delivery Delays From a Subset of Twilio Long Codes to Vodacom South Africa",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Vodacom South Africa",
    "impact": "minor",
    "start": "2026-11-23T17:37Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-24T14:35Z",
+   "minutes": 1258,
    "approx": false
   },
   {
@@ -165,7 +192,7 @@
   },
   {
    "code": "5zr9yh0c6f8g",
-   "title": "Voice Call Silent and One-Way Audio from Colombia to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Silent and One-Way Audio From Colombia to a Subset of Twilio Phone Numbers",
    "impact": "minor",
    "start": "2026-11-18T15:56Z",
    "end": null,
@@ -1119,7 +1146,7 @@
   },
   {
    "code": "q0wmp98qd05h",
-   "title": "Voice Call Failures From a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+   "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
    "impact": "minor",
    "start": "2026-11-02T05:41Z",
    "end": null,

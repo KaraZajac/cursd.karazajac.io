@@ -7,9 +7,18 @@
  "page_created": "2020-04-21",
  "since": "2020-04-21",
  "first_incident": "2020-05-22",
- "collected": "2026-11-19T07:40:01Z",
+ "collected": "2026-11-24T22:36:47Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "l0msz49j1f81",
+   "title": "Errors when starting Sandboxes from private Container Registry images",
+   "impact": "major",
+   "start": "2026-11-24T13:00Z",
+   "end": "2026-11-24T13:00Z",
+   "minutes": 0,
+   "approx": false
+  },
   {
    "code": "c83fx5n8008f",
    "title": "Delays in observability data",
