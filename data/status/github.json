@@ -7,9 +7,27 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-11-25T08:51:46Z",
+ "collected": "2026-11-25T21:50:30Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "qn8mfv6q5hlx",
+   "title": "Investigating degraded experiences across GitHub products",
+   "impact": "critical",
+   "start": "2026-11-25T15:55Z",
+   "end": "2026-11-25T16:52Z",
+   "minutes": 57,
+   "approx": false
+  },
+  {
+   "code": "189rrqcfhc75",
+   "title": "MAI Code 2 Degredation",
+   "impact": "minor",
+   "start": "2026-11-25T11:58Z",
+   "end": "2026-11-25T12:03Z",
+   "minutes": 5,
+   "approx": false
+  },
   {
    "code": "m0wx9qml7yjh",
    "title": "Disruption with Code Completions and Next Edit Suggestions",

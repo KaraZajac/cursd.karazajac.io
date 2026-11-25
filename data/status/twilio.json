@@ -7,9 +7,27 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-25T08:51:49Z",
+ "collected": "2026-11-25T21:50:31Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "4vs0xrtv0qs4",
+   "title": "SMS Delivery Delays from Twilio to Multiple Networks in Italy",
+   "impact": "minor",
+   "start": "2026-11-25T14:49Z",
+   "end": "2026-11-25T21:34Z",
+   "minutes": 405,
+   "approx": false
+  },
+  {
+   "code": "kmqsql9zjkm3",
+   "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
+   "impact": "minor",
+   "start": "2026-11-25T10:13Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "gjc25j51yq37",
    "title": "SMS Delivery Failures from Twilio to Econet Telecom Lesotho",
@@ -201,7 +219,7 @@
   },
   {
    "code": "5zr9yh0c6f8g",
-   "title": "Voice Call Silent and One-Way Audio From Colombia to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Silent and One-Way Audio from Colombia to a Subset of Twilio Phone Numbers",
    "impact": "minor",
    "start": "2026-11-18T15:56Z",
    "end": null,
