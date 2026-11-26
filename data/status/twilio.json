@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-26T08:37:03Z",
+ "collected": "2026-11-26T21:43:42Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "jlx1q8b88c0c",
+   "title": "SMS Delivery Delays from Twilio to Multiple Networks in Bahrain",
+   "impact": "minor",
+   "start": "2026-11-26T15:46Z",
+   "end": "2026-11-26T19:31Z",
+   "minutes": 225,
+   "approx": false
+  },
   {
    "code": "sv0gq9wsgmvl",
    "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
@@ -21,11 +30,11 @@
   },
   {
    "code": "l7553gm3lz12",
-   "title": "Voice Call Post Dial Delay and Failures Between a Subset of Twilio South Africa Phone Numbers and Network Subscribers in South Africa",
+   "title": "Voice Call Post Dial Delay and Failures Between a Subset of Twilio South Africa Phone Numbers and Network Subscribers",
    "impact": "minor",
    "start": "2026-11-26T07:41Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-26T18:38Z",
+   "minutes": 657,
    "approx": false
   },
   {
@@ -138,11 +147,11 @@
   },
   {
    "code": "llqf69fxcqvm",
-   "title": "SIP Domain Emergency Caller ID Configuration Issues",
+   "title": "Emergency Calling Configuration Issues for SIP Domains",
    "impact": "minor",
    "start": "2026-11-23T16:28Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-26T20:35Z",
+   "minutes": 4567,
    "approx": false
   },
   {
@@ -255,7 +264,7 @@
   },
   {
    "code": "5zr9yh0c6f8g",
-   "title": "Voice Call Silent and One-Way Audio from Colombia to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Silent and One-Way Audio Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-11-18T15:56Z",
    "end": null,
