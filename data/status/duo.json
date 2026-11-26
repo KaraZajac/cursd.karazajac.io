@@ -7,9 +7,18 @@
  "page_created": "2013-10-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-14",
- "collected": "2026-11-17T18:47:26Z",
- "pages_read": 44,
+ "collected": "2026-11-26T08:37:08Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "51l3194mxlz4",
+   "title": "**Duo - Support Portal Unavailable - Global**",
+   "impact": "minor",
+   "start": "2026-11-26T02:35Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "lf1wpctdvt9t",
    "title": "Duo - Partial Hardware Token Authentication Issues - United States",

@@ -7,9 +7,45 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-25T21:50:31Z",
+ "collected": "2026-11-26T08:37:03Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "sv0gq9wsgmvl",
+   "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
+   "impact": "minor",
+   "start": "2026-11-26T07:58Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "l7553gm3lz12",
+   "title": "Voice Call Post Dial Delay and Failures Between a Subset of Twilio South Africa Phone Numbers and Network Subscribers in South Africa",
+   "impact": "minor",
+   "start": "2026-11-26T07:41Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "5rbrrc126nq7",
+   "title": "Delay in Outbound SMS Send",
+   "impact": "minor",
+   "start": "2026-11-26T04:01Z",
+   "end": "2026-11-26T06:17Z",
+   "minutes": 136,
+   "approx": false
+  },
+  {
+   "code": "j5pydzd50fhm",
+   "title": "SMS Delivery Delays from Twilio to Spusu United Kingdom",
+   "impact": "minor",
+   "start": "2026-11-26T00:49Z",
+   "end": "2026-11-26T04:15Z",
+   "minutes": 206,
+   "approx": false
+  },
   {
    "code": "4vs0xrtv0qs4",
    "title": "SMS Delivery Delays from Twilio to Multiple Networks in Italy",
@@ -24,8 +60,8 @@
    "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
    "impact": "minor",
    "start": "2026-11-25T10:13Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-25T23:00Z",
+   "minutes": 767,
    "approx": false
   },
   {
