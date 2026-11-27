@@ -7,9 +7,36 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-26T21:43:42Z",
+ "collected": "2026-11-27T08:47:44Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "kv5wqlt4n24z",
+   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
+   "impact": "minor",
+   "start": "2026-11-27T02:20Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "9f6xy0pvfy9r",
+   "title": "SMS Delivery Delays from Twilio to OneNZ / Vodafone New Zealand",
+   "impact": "minor",
+   "start": "2026-11-27T01:15Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ksgz9lqsdqmp",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+   "impact": "minor",
+   "start": "2026-11-26T22:16Z",
+   "end": "2026-11-27T03:23Z",
+   "minutes": 307,
+   "approx": false
+  },
   {
    "code": "jlx1q8b88c0c",
    "title": "SMS Delivery Delays from Twilio to Multiple Networks in Bahrain",
@@ -186,8 +213,8 @@
    "title": "Gateway API (Lookup API) Failure Increase on Bell Mobility in Canada",
    "impact": "minor",
    "start": "2026-11-22T03:50Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-27T03:40Z",
+   "minutes": 7190,
    "approx": false
   },
   {
@@ -264,7 +291,7 @@
   },
   {
    "code": "5zr9yh0c6f8g",
-   "title": "Voice Call Silent and One-Way Audio Between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Silent and One-Way Audio between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-11-18T15:56Z",
    "end": null,

@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-24T00:03:25Z",
+ "collected": "2026-11-27T08:47:45Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "b0yvz1f8lw49",
+   "title": "Edge Delivery Issues",
+   "impact": "minor",
+   "start": "2026-11-27T04:26Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "bjf3f254x3rd",
    "title": "Reporting Issues",
