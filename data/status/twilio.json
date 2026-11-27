@@ -7,25 +7,115 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-27T08:47:44Z",
+ "collected": "2026-11-27T21:28:03Z",
  "pages_read": 2,
  "incidents": [
   {
-   "code": "kv5wqlt4n24z",
-   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
+   "code": "hh13jhqgnmzh",
+   "title": "MMS Delivery Status From Twilio Long Code to US/CA Carriers",
    "impact": "minor",
-   "start": "2026-11-27T02:20Z",
+   "start": "2026-11-27T21:11Z",
    "end": null,
    "minutes": null,
    "approx": false
   },
   {
-   "code": "9f6xy0pvfy9r",
-   "title": "SMS Delivery Delays from Twilio to OneNZ / Vodafone New Zealand",
+   "code": "8s075bl36dqp",
+   "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
    "impact": "minor",
-   "start": "2026-11-27T01:15Z",
+   "start": "2026-11-27T18:30Z",
    "end": null,
    "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "17kswrnt7km6",
+   "title": "Issue Affecting Bulk Messaging and Twilio Email",
+   "impact": "minor",
+   "start": "2026-11-27T18:23Z",
+   "end": "2026-11-27T21:14Z",
+   "minutes": 171,
+   "approx": false
+  },
+  {
+   "code": "2yzm68jqtl5q",
+   "title": "SMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-27T18:05Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "wr55v3qb6hjp",
+   "title": "RCS Message Delivery Failures",
+   "impact": "minor",
+   "start": "2026-11-27T17:18Z",
+   "end": "2026-11-27T17:53Z",
+   "minutes": 35,
+   "approx": false
+  },
+  {
+   "code": "540h10h47l48",
+   "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-27T17:07Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "22slxfqncqr7",
+   "title": "MMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-27T16:57Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "93c38rcb25dz",
+   "title": "MMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-27T16:53Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "5px4q9my59kq",
+   "title": "SMS Delivery Delays from Twilio to Izzi Mexico",
+   "impact": "minor",
+   "start": "2026-11-27T12:10Z",
+   "end": "2026-11-27T19:29Z",
+   "minutes": 439,
+   "approx": false
+  },
+  {
+   "code": "whgtzwvx619t",
+   "title": "SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom",
+   "impact": "minor",
+   "start": "2026-11-27T11:23Z",
+   "end": "2026-11-27T18:45Z",
+   "minutes": 442,
+   "approx": false
+  },
+  {
+   "code": "kv5wqlt4n24z",
+   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
+   "impact": "minor",
+   "start": "2026-11-27T02:20Z",
+   "end": "2026-11-27T14:49Z",
+   "minutes": 749,
+   "approx": false
+  },
+  {
+   "code": "9f6xy0pvfy9r",
+   "title": "SMS Delivery Delays from Twilio to OneNZ New Zealand",
+   "impact": "minor",
+   "start": "2026-11-27T01:15Z",
+   "end": "2026-11-27T11:23Z",
+   "minutes": 608,
    "approx": false
   },
   {
@@ -51,8 +141,8 @@
    "title": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
    "impact": "minor",
    "start": "2026-11-26T07:58Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-27T15:16Z",
+   "minutes": 1878,
    "approx": false
   },
   {
@@ -105,8 +195,8 @@
    "title": "SMS Delivery Failures from Twilio to Econet Telecom Lesotho",
    "impact": "minor",
    "start": "2026-11-25T06:31Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-27T15:26Z",
+   "minutes": 3415,
    "approx": false
   },
   {
@@ -291,7 +381,7 @@
   },
   {
    "code": "5zr9yh0c6f8g",
-   "title": "Voice Call Silent and One-Way Audio between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-11-18T15:56Z",
    "end": null,
