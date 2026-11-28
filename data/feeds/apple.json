@@ -6,6 +6,21 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "1000006004-1795791600000",
+   "start": "2026-11-27T15:00Z",
+   "end": "2026-11-27T21:00Z",
+   "severity": "Issue",
+   "impact": "Some users were affected",
+   "service": "iCloud Mail",
+   "services": [
+    "iCloud Mail"
+   ],
+   "title": "Users experienced delays with incoming mail.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-11-28T08:04:42Z"
+  },
+  {
    "key": "2000005812-1795017120000",
    "start": "2026-11-18T15:52Z",
    "end": "2026-11-18T22:55Z",
