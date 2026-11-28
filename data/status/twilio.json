@@ -7,16 +7,52 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-28T08:04:04Z",
+ "collected": "2026-11-28T20:19:45Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "g6dk8jxfs0y0",
+   "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-28T17:15Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "028bbnwt1p52",
+   "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+   "impact": "minor",
+   "start": "2026-11-28T15:30Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "r6rwrspv15yg",
+   "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
+   "impact": "minor",
+   "start": "2026-11-28T15:08Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "6gdf6jpstjp8",
+   "title": "SMS Delivery Delays from Twilio to MTN Ethiopia",
+   "impact": "minor",
+   "start": "2026-11-28T14:40Z",
+   "end": "2026-11-28T19:49Z",
+   "minutes": 309,
+   "approx": false
+  },
   {
    "code": "lj4tfg6b7lrx",
    "title": "Email Delivery Delays to Apple Private Relay Addresses",
    "impact": "minor",
    "start": "2026-11-28T04:11Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-28T17:08Z",
+   "minutes": 777,
    "approx": false
   },
   {
@@ -1353,7 +1389,7 @@
   },
   {
    "code": "q0wmp98qd05h",
-   "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+   "title": "Voice Call Failures From a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
    "impact": "minor",
    "start": "2026-11-02T05:41Z",
    "end": null,
