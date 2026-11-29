@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-29T07:41:59Z",
+ "collected": "2026-11-29T20:42:36Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "n1yh8bj6k78l",
+   "title": "SMS Delivery Delays from Twilio to Lycamobile France",
+   "impact": "minor",
+   "start": "2026-11-29T08:15Z",
+   "end": "2026-11-29T10:17Z",
+   "minutes": 122,
+   "approx": false
+  },
   {
    "code": "g6dk8jxfs0y0",
    "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
@@ -1389,7 +1398,7 @@
   },
   {
    "code": "q0wmp98qd05h",
-   "title": "Voice Call Failures From a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+   "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
    "impact": "minor",
    "start": "2026-11-02T05:41Z",
    "end": null,
