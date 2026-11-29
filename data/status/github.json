@@ -7,9 +7,18 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-11-26T08:37:01Z",
+ "collected": "2026-11-29T07:41:55Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "0fj57jwq889s",
+   "title": "Incident with Actions",
+   "impact": "minor",
+   "start": "2026-11-29T03:22Z",
+   "end": "2026-11-29T03:48Z",
+   "minutes": 26,
+   "approx": false
+  },
   {
    "code": "m0wvf9pt3l0l",
    "title": "LFS degradation for some customers",
