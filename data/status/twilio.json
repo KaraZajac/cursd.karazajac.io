@@ -7,9 +7,27 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-29T20:42:36Z",
+ "collected": "2026-11-30T08:42:52Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "hpft508gmmq7",
+   "title": "Intermittent Delays Loading Messaging Insights in US1",
+   "impact": "minor",
+   "start": "2026-11-30T08:24Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "dqrbcq7tfy3j",
+   "title": "SMS Delivery Delays from Twilio to Orange Israel",
+   "impact": "minor",
+   "start": "2026-11-30T07:58Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "n1yh8bj6k78l",
    "title": "SMS Delivery Delays from Twilio to Lycamobile France",
