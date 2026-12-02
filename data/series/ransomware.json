@@ -4,7 +4,7 @@
  "unit": "victims posted per month",
  "source": "https://www.ransomware.live/",
  "note": "Victims published on ransomware groups' leak sites each month, as tracked by ransomware.live (counts only; names are not stored). Leak-site posts undercount attacks (paid victims are not posted) and include some false claims; ransomware.live removes groups it judges unreliable.",
- "partial_month": "2026-11",
+ "partial_month": "2026-12",
  "values": [
   {
    "period": "2020-01",
@@ -336,7 +336,11 @@
   },
   {
    "period": "2026-11",
-   "value": 1102
+   "value": 1173
+  },
+  {
+   "period": "2026-12",
+   "value": 34
   }
  ]
 }

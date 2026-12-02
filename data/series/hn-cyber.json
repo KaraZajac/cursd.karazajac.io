@@ -4,7 +4,7 @@
  "unit": "stories with 100+ points per month",
  "source": "https://hn.algolia.com/",
  "note": "Stories on Hacker News with at least 100 points matching \"ransomware\", \"cyberattack\", \"hacked\" or \"DDoS\" (counted separately and summed, so a story matching two terms counts twice). A measure of attention, not of attacks.",
- "partial_month": "2026-11",
+ "partial_month": "2026-12",
  "values": [
   {
    "period": "2007-03",
@@ -953,6 +953,10 @@
   {
    "period": "2026-11",
    "value": 27
+  },
+  {
+   "period": "2026-12",
+   "value": 0
   }
  ]
 }

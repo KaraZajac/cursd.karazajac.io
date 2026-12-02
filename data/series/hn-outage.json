@@ -4,7 +4,7 @@
  "unit": "stories with 100+ points per month",
  "source": "https://hn.algolia.com/",
  "note": "Stories on Hacker News with at least 100 points whose text matches \"outage\", by submission month (Algolia HN Search API, nbHits). A measure of what reached tech news, not of outages themselves; Hacker News itself grew over the period.",
- "partial_month": "2026-11",
+ "partial_month": "2026-12",
  "values": [
   {
    "period": "2007-03",
@@ -953,6 +953,10 @@
   {
    "period": "2026-11",
    "value": 11
+  },
+  {
+   "period": "2026-12",
+   "value": 0
   }
  ]
 }

@@ -6,6 +6,21 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "2000005819-1796083200000",
+   "start": "2026-12-01T00:00Z",
+   "end": "2026-12-01T03:12Z",
+   "severity": "Issue",
+   "impact": "Some users were affected",
+   "service": "Apple Cash",
+   "services": [
+    "Apple Cash"
+   ],
+   "title": "Some users may have been experiencing issues with Apple Cash.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-12-02T03:04:12Z"
+  },
+  {
    "key": "1000006004-1795791600000",
    "start": "2026-11-27T15:00Z",
    "end": "2026-11-27T21:00Z",

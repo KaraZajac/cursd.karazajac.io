@@ -7,16 +7,25 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-11-30T08:43:06Z",
+ "collected": "2026-12-02T03:03:51Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "jmq31z9j8tnq",
+   "title": "Paused Sends/Receives - Cosmos (ATOM)",
+   "impact": "major",
+   "start": "2026-12-01T00:39Z",
+   "end": "2026-12-01T19:51Z",
+   "minutes": 1152,
+   "approx": false
+  },
   {
    "code": "q7sjgtdt3b0t",
    "title": "CDP Degraded Performance",
    "impact": "minor",
    "start": "2026-11-30T08:09Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-30T13:16Z",
+   "minutes": 307,
    "approx": false
   },
   {

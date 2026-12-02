@@ -7,16 +7,97 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-11-30T08:42:52Z",
+ "collected": "2026-12-02T03:03:36Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "k3ntf546yxkt",
+   "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+   "impact": "minor",
+   "start": "2026-12-01T23:36Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "vkgw4hm3gsvl",
+   "title": "SMS Delivery Delays from Twilio to Claro Chile",
+   "impact": "minor",
+   "start": "2026-12-01T05:55Z",
+   "end": "2026-12-01T08:52Z",
+   "minutes": 177,
+   "approx": false
+  },
+  {
+   "code": "9t2168jn6ndf",
+   "title": "Verification Inquiry Creation Failures",
+   "impact": "minor",
+   "start": "2026-11-30T21:08Z",
+   "end": "2026-11-30T22:01Z",
+   "minutes": 53,
+   "approx": false
+  },
+  {
+   "code": "q1wq74knn6h9",
+   "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-30T18:35Z",
+   "end": "2026-12-01T09:07Z",
+   "minutes": 872,
+   "approx": false
+  },
+  {
+   "code": "q0nqk53hcvtt",
+   "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-30T18:12Z",
+   "end": "2026-12-01T04:28Z",
+   "minutes": 616,
+   "approx": false
+  },
+  {
+   "code": "fwr5h92x09qt",
+   "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+   "impact": "minor",
+   "start": "2026-11-30T17:59Z",
+   "end": "2026-12-01T09:24Z",
+   "minutes": 925,
+   "approx": false
+  },
+  {
+   "code": "hzqht4l00lvs",
+   "title": "Unable to Add Funds via Console",
+   "impact": "minor",
+   "start": "2026-11-30T16:38Z",
+   "end": "2026-12-01T18:06Z",
+   "minutes": 1528,
+   "approx": false
+  },
+  {
+   "code": "wlkw4zs7yfwy",
+   "title": "SMS Delivery Delays from Twilio to 1&1 Germany",
+   "impact": "minor",
+   "start": "2026-11-30T16:10Z",
+   "end": "2026-11-30T22:31Z",
+   "minutes": 381,
+   "approx": false
+  },
+  {
+   "code": "kr49sgynyhk2",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+   "impact": "minor",
+   "start": "2026-11-30T13:45Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "hpft508gmmq7",
    "title": "Intermittent Delays Loading Messaging Insights in US1",
    "impact": "minor",
    "start": "2026-11-30T08:24Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-30T12:45Z",
+   "minutes": 261,
    "approx": false
   },
   {
@@ -24,8 +105,8 @@
    "title": "SMS Delivery Delays from Twilio to Orange Israel",
    "impact": "minor",
    "start": "2026-11-30T07:58Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-30T17:16Z",
+   "minutes": 558,
    "approx": false
   },
   {
@@ -48,7 +129,7 @@
   },
   {
    "code": "028bbnwt1p52",
-   "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen",
    "impact": "minor",
    "start": "2026-11-28T15:30Z",
    "end": null,
@@ -465,8 +546,8 @@
    "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-11-18T15:56Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-11-30T22:35Z",
+   "minutes": 17679,
    "approx": false
   },
   {

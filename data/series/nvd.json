@@ -4,7 +4,7 @@
  "unit": "CVEs per month",
  "source": "https://nvd.nist.gov/developers/vulnerabilities",
  "note": "CVE records first published in NIST NVD each month (pubStartDate/pubEndDate query, totalResults). Includes later-rejected records. This product uses the NVD API but is not endorsed or certified by the NVD.",
- "partial_month": "2026-11",
+ "partial_month": "2026-12",
  "values": [
   {
    "period": "2006-01",
@@ -1008,7 +1008,11 @@
   },
   {
    "period": "2026-11",
-   "value": 16225
+   "value": 17750
+  },
+  {
+   "period": "2026-12",
+   "value": 663
   }
  ]
 }

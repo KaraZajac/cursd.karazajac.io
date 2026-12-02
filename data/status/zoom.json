@@ -7,9 +7,45 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-11-25T08:51:33Z",
+ "collected": "2026-12-02T03:03:23Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "6jknm5f1npfv",
+   "title": "Service Degradation Affecting Zoom Phone Services in the North America Region",
+   "impact": "minor",
+   "start": "2026-12-01T19:36Z",
+   "end": "2026-12-01T20:09Z",
+   "minutes": 33,
+   "approx": false
+  },
+  {
+   "code": "61klsh4c16ts",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+   "impact": "minor",
+   "start": "2026-12-01T12:45Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "2vw9yymhjrq3",
+   "title": "Service Degradation Affecting Meeting AI Summary in EU Region",
+   "impact": "minor",
+   "start": "2026-12-01T07:24Z",
+   "end": "2026-12-01T08:11Z",
+   "minutes": 47,
+   "approx": false
+  },
+  {
+   "code": "c8fj5n3flk5j",
+   "title": "Service Degradation Affecting Zoom Marketplace App",
+   "impact": "minor",
+   "start": "2026-12-01T03:37Z",
+   "end": "2026-12-01T04:14Z",
+   "minutes": 37,
+   "approx": false
+  },
   {
    "code": "wltt2z6h9m71",
    "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",

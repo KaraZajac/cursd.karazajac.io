@@ -7,9 +7,18 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-11-17T18:52:04Z",
- "pages_read": 22,
+ "collected": "2026-12-02T03:03:58Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "hkhgnk6njl7l",
+   "title": "Visa Clearing File Processing Delay",
+   "impact": "minor",
+   "start": "2026-12-01T22:07Z",
+   "end": "2026-12-02T02:29Z",
+   "minutes": 262,
+   "approx": false
+  },
   {
    "code": "cfk6nb8vmdty",
    "title": "Stand in authorization increase",

@@ -7,9 +7,36 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-11-29T07:41:55Z",
+ "collected": "2026-12-02T03:03:35Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "r2ffm5ty5sfc",
+   "title": "Increased latency for GitHub notifications",
+   "impact": "major",
+   "start": "2026-12-01T21:27Z",
+   "end": "2026-12-01T23:12Z",
+   "minutes": 105,
+   "approx": false
+  },
+  {
+   "code": "6j7gctcffjyj",
+   "title": "Intermittent Issues with Release Downloads",
+   "impact": "minor",
+   "start": "2026-12-01T18:47Z",
+   "end": "2026-12-01T20:27Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "q0dkk20h8d4g",
+   "title": "Temporary degradation of Copilot Connectors (Preview)",
+   "impact": "minor",
+   "start": "2026-12-01T16:18Z",
+   "end": "2026-12-01T16:59Z",
+   "minutes": 41,
+   "approx": false
+  },
   {
    "code": "0fj57jwq889s",
    "title": "Incident with Actions",

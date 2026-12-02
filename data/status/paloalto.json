@@ -7,9 +7,18 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-11-17T19:02:36Z",
+ "collected": "2026-12-02T03:03:45Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "rcpwllf1ptqm",
+   "title": "Enterprise DLP: US East Outage",
+   "impact": "minor",
+   "start": "2026-12-01T16:33Z",
+   "end": "2026-12-01T19:30Z",
+   "minutes": 177,
+   "approx": false
+  },
   {
    "code": "hzz7nc9y8434",
    "title": "Enterprise DLP: Elevated Panorama Commit Failures",

@@ -7,9 +7,18 @@
  "page_created": "2016-03-24",
  "since": "2016-03-24",
  "first_incident": "2018-07-12",
- "collected": "2026-11-24T00:03:51Z",
+ "collected": "2026-12-02T03:04:03Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "mbhrdmrl8r5m",
+   "title": "Sling Service Disruption",
+   "impact": "minor",
+   "start": "2026-12-01T20:38Z",
+   "end": "2026-12-01T21:35Z",
+   "minutes": 57,
+   "approx": false
+  },
   {
    "code": "1ss11c4tth9f",
    "title": "Deposit Delay",
