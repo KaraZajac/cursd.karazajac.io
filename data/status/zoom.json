@@ -7,7 +7,7 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-02T03:03:23Z",
+ "collected": "2026-12-03T07:50:19Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -24,8 +24,8 @@
    "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
    "impact": "minor",
    "start": "2026-12-01T12:45Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-03T00:56Z",
+   "minutes": 2171,
    "approx": false
   },
   {

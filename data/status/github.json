@@ -7,9 +7,36 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-02T03:03:35Z",
+ "collected": "2026-12-03T07:50:31Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "fz3np48rbd0h",
+   "title": "Disruption with some GitHub services",
+   "impact": "minor",
+   "start": "2026-12-02T22:24Z",
+   "end": "2026-12-02T23:06Z",
+   "minutes": 42,
+   "approx": false
+  },
+  {
+   "code": "121bhnw0ptrb",
+   "title": "Incident with Webhooks and Actions",
+   "impact": "critical",
+   "start": "2026-12-02T16:26Z",
+   "end": "2026-12-02T20:51Z",
+   "minutes": 265,
+   "approx": false
+  },
+  {
+   "code": "4vb3myg6142y",
+   "title": "Disruption with some GitHub services",
+   "impact": "minor",
+   "start": "2026-12-02T12:37Z",
+   "end": "2026-12-02T12:53Z",
+   "minutes": 16,
+   "approx": false
+  },
   {
    "code": "r2ffm5ty5sfc",
    "title": "Increased latency for GitHub notifications",

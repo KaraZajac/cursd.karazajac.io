@@ -7,9 +7,18 @@
  "page_created": "2019-01-02",
  "since": "2019-01-02",
  "first_incident": "2021-01-07",
- "collected": "2026-11-24T00:03:37Z",
+ "collected": "2026-12-03T07:50:49Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "gsmzzn480xgv",
+   "title": "Temporary suspension of GHS transfers",
+   "impact": "major",
+   "start": "2026-12-02T11:20Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "h0gkscxtk9sj",
    "title": "Delays to some EUR payments",

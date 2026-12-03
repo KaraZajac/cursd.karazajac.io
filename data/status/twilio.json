@@ -7,16 +7,79 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-02T03:03:36Z",
+ "collected": "2026-12-03T07:50:34Z",
  "pages_read": 2,
  "incidents": [
   {
-   "code": "k3ntf546yxkt",
-   "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+   "code": "2x897fd55bv9",
+   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "impact": "minor",
-   "start": "2026-12-01T23:36Z",
+   "start": "2026-12-03T07:41Z",
    "end": null,
    "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "sblmb84k3hgw",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam",
+   "impact": "minor",
+   "start": "2026-12-02T19:02Z",
+   "end": "2026-12-02T21:55Z",
+   "minutes": 173,
+   "approx": false
+  },
+  {
+   "code": "hl1ycc4dr9p5",
+   "title": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+   "impact": "minor",
+   "start": "2026-12-02T10:18Z",
+   "end": "2026-12-03T00:56Z",
+   "minutes": 878,
+   "approx": false
+  },
+  {
+   "code": "8vkcf8kjgb8y",
+   "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
+   "impact": "minor",
+   "start": "2026-12-02T09:06Z",
+   "end": "2026-12-02T13:35Z",
+   "minutes": 269,
+   "approx": false
+  },
+  {
+   "code": "98gtnlv3ss9f",
+   "title": "SMS Delivery Delays from Twilio to Entel Peru",
+   "impact": "minor",
+   "start": "2026-12-02T07:51Z",
+   "end": "2026-12-02T10:38Z",
+   "minutes": 167,
+   "approx": false
+  },
+  {
+   "code": "5ypjlh182j89",
+   "title": "SMS Delivery Delays from Twilio to Claro Colombia",
+   "impact": "minor",
+   "start": "2026-12-02T06:47Z",
+   "end": "2026-12-02T16:19Z",
+   "minutes": 572,
+   "approx": false
+  },
+  {
+   "code": "gx7qzrz2pyqb",
+   "title": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
+   "impact": "minor",
+   "start": "2026-12-02T03:59Z",
+   "end": "2026-12-02T07:11Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "k3ntf546yxkt",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
+   "impact": "minor",
+   "start": "2026-12-01T23:36Z",
+   "end": "2026-12-02T13:57Z",
+   "minutes": 861,
    "approx": false
   },
   {
@@ -129,11 +192,11 @@
   },
   {
    "code": "028bbnwt1p52",
-   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
    "impact": "minor",
    "start": "2026-11-28T15:30Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-03T00:41Z",
+   "minutes": 6311,
    "approx": false
   },
   {
@@ -1056,7 +1119,7 @@
   },
   {
    "code": "q8chzgrcb848",
-   "title": "Issue resolved",
+   "title": "Email Template Editor Issues",
    "impact": "minor",
    "start": "2026-11-10T21:32Z",
    "end": "2026-11-10T23:15Z",
