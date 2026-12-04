@@ -7,9 +7,18 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-02T03:03:45Z",
+ "collected": "2026-12-04T20:59:55Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "2s4p6665l91d",
+   "title": "DLP SaaS US (North America) Outage",
+   "impact": "critical",
+   "start": "2026-12-04T11:56Z",
+   "end": "2026-12-04T12:36Z",
+   "minutes": 40,
+   "approx": false
+  },
   {
    "code": "rcpwllf1ptqm",
    "title": "Enterprise DLP: US East Outage",

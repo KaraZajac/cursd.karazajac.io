@@ -7,9 +7,72 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-04T08:03:35Z",
+ "collected": "2026-12-04T20:59:47Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "3zvcs99dx6pg",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+   "impact": "minor",
+   "start": "2026-12-04T15:57Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "83bjmhsq2yj4",
+   "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+   "impact": "minor",
+   "start": "2026-12-04T14:30Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "yj5rhgrbppbq",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
+   "impact": "minor",
+   "start": "2026-12-04T13:40Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "y8gwjx9vrtcm",
+   "title": "Programmable Messaging API Errors and Latency",
+   "impact": "minor",
+   "start": "2026-12-04T11:51Z",
+   "end": "2026-12-04T12:09Z",
+   "minutes": 18,
+   "approx": false
+  },
+  {
+   "code": "v01wg42xzlds",
+   "title": "SMS Delivery Delays from Twilio to Lebara France",
+   "impact": "minor",
+   "start": "2026-12-04T10:42Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ls3zq9qjht8s",
+   "title": "Errors Loading Flex Insights",
+   "impact": "minor",
+   "start": "2026-12-04T09:12Z",
+   "end": "2026-12-04T10:13Z",
+   "minutes": 61,
+   "approx": false
+  },
+  {
+   "code": "8mbm0yphhrq3",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+   "impact": "minor",
+   "start": "2026-12-04T08:07Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "ynhhctd2h83b",
    "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
@@ -24,8 +87,8 @@
    "title": "SMS Delivery Delays from Twilio to Lebara Germany",
    "impact": "minor",
    "start": "2026-12-03T18:14Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-04T12:52Z",
+   "minutes": 1118,
    "approx": false
   },
   {
@@ -33,8 +96,8 @@
    "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
    "impact": "minor",
    "start": "2026-12-03T16:55Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-04T13:40Z",
+   "minutes": 1245,
    "approx": false
   },
   {
