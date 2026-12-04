@@ -7,16 +7,88 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-03T07:50:34Z",
+ "collected": "2026-12-04T08:03:35Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "ynhhctd2h83b",
+   "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+   "impact": "minor",
+   "start": "2026-12-03T18:19Z",
+   "end": "2026-12-04T00:10Z",
+   "minutes": 351,
+   "approx": false
+  },
+  {
+   "code": "gxbmpdd7hg6q",
+   "title": "SMS Delivery Delays from Twilio to Lebara Germany",
+   "impact": "minor",
+   "start": "2026-12-03T18:14Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "fgdrpf1bnjh1",
+   "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
+   "impact": "minor",
+   "start": "2026-12-03T16:55Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "4dc3f6gcrsbt",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
+   "impact": "minor",
+   "start": "2026-12-03T16:01Z",
+   "end": "2026-12-04T03:32Z",
+   "minutes": 691,
+   "approx": false
+  },
+  {
+   "code": "2hsyny07kd5g",
+   "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
+   "impact": "minor",
+   "start": "2026-12-03T14:34Z",
+   "end": "2026-12-03T17:42Z",
+   "minutes": 188,
+   "approx": false
+  },
+  {
+   "code": "18j2zrfpxpvm",
+   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+   "impact": "minor",
+   "start": "2026-12-03T13:41Z",
+   "end": "2026-12-04T01:46Z",
+   "minutes": 725,
+   "approx": false
+  },
+  {
+   "code": "lbbq2yyw2mw2",
+   "title": "Routing Issues with Emergency Calls in the US and Canada",
+   "impact": "minor",
+   "start": "2026-12-03T13:26Z",
+   "end": "2026-12-04T04:45Z",
+   "minutes": 919,
+   "approx": false
+  },
+  {
+   "code": "t2fd6zvbtr80",
+   "title": "SMS Delivery Failures from Twilio to A1 Austria",
+   "impact": "minor",
+   "start": "2026-12-03T08:09Z",
+   "end": "2026-12-03T12:00Z",
+   "minutes": 231,
+   "approx": false
+  },
   {
    "code": "2x897fd55bv9",
    "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "impact": "minor",
    "start": "2026-12-03T07:41Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-03T10:04Z",
+   "minutes": 143,
    "approx": false
   },
   {
@@ -1563,8 +1635,8 @@
    "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
    "impact": "minor",
    "start": "2026-11-02T05:41Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-04T06:43Z",
+   "minutes": 46142,
    "approx": false
   },
   {

@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-11-30T08:42:54Z",
+ "collected": "2026-12-04T08:03:37Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "zggvypzht0wm",
+   "title": "Latency issues in Web Security Analytics",
+   "impact": "minor",
+   "start": "2026-12-04T04:19Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "b0yvz1f8lw49",
    "title": "Intermittent edge delivery issues with HTTP/3",

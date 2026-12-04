@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-03T07:50:19Z",
+ "collected": "2026-12-04T08:03:20Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "84spswllgdxr",
+   "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+   "impact": "minor",
+   "start": "2026-12-03T14:06Z",
+   "end": "2026-12-03T15:47Z",
+   "minutes": 101,
+   "approx": false
+  },
   {
    "code": "6jknm5f1npfv",
    "title": "Service Degradation Affecting Zoom Phone Services in the North America Region",

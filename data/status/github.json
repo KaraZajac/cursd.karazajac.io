@@ -7,9 +7,27 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-03T07:50:31Z",
+ "collected": "2026-12-04T08:03:32Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "v78mpshn6902",
+   "title": "Incident with Actions",
+   "impact": "minor",
+   "start": "2026-12-04T01:00Z",
+   "end": "2026-12-04T02:30Z",
+   "minutes": 90,
+   "approx": false
+  },
+  {
+   "code": "1hp0szvgfvx1",
+   "title": "Disruption with some GitHub services",
+   "impact": "critical",
+   "start": "2026-12-03T11:29Z",
+   "end": "2026-12-03T11:57Z",
+   "minutes": 28,
+   "approx": false
+  },
   {
    "code": "fz3np48rbd0h",
    "title": "Disruption with some GitHub services",
