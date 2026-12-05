@@ -7,16 +7,43 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-04T20:59:47Z",
+ "collected": "2026-12-05T08:02:38Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "ycwqz0sbrgzm",
+   "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+   "impact": "minor",
+   "start": "2026-12-05T03:51Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "662d5018vbn2",
+   "title": "Voice API Errors Modifying Calls",
+   "impact": "minor",
+   "start": "2026-12-04T23:10Z",
+   "end": "2026-12-05T00:39Z",
+   "minutes": 89,
+   "approx": false
+  },
+  {
+   "code": "sxlg5n9zm5n4",
+   "title": "Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania",
+   "impact": "minor",
+   "start": "2026-12-04T21:57Z",
+   "end": "2026-12-05T02:09Z",
+   "minutes": 252,
+   "approx": false
+  },
   {
    "code": "3zvcs99dx6pg",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
    "impact": "minor",
    "start": "2026-12-04T15:57Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-04T23:00Z",
+   "minutes": 423,
    "approx": false
   },
   {
@@ -24,8 +51,8 @@
    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
    "impact": "minor",
    "start": "2026-12-04T14:30Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-04T22:03Z",
+   "minutes": 453,
    "approx": false
   },
   {
@@ -51,8 +78,8 @@
    "title": "SMS Delivery Delays from Twilio to Lebara France",
    "impact": "minor",
    "start": "2026-12-04T10:42Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-04T23:50Z",
+   "minutes": 788,
    "approx": false
   },
   {
@@ -69,8 +96,8 @@
    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
    "impact": "minor",
    "start": "2026-12-04T08:07Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-05T06:03Z",
+   "minutes": 1316,
    "approx": false
   },
   {
