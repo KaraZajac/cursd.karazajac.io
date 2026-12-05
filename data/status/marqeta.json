@@ -7,9 +7,18 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-12-04T08:03:58Z",
+ "collected": "2026-12-05T20:42:08Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "vt6bplcmfdsr",
+   "title": "Disputes API service degradation",
+   "impact": "minor",
+   "start": "2026-12-05T20:39Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "txxsstkptgvc",
    "title": "Sandbox API errors affecting multiple programs",

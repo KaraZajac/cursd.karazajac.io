@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-05T08:02:38Z",
+ "collected": "2026-12-05T20:41:47Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "6bh4gmrdvv6c",
+   "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
+   "impact": "minor",
+   "start": "2026-12-05T13:24Z",
+   "end": "2026-12-05T16:52Z",
+   "minutes": 208,
+   "approx": false
+  },
   {
    "code": "ycwqz0sbrgzm",
    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",

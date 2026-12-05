@@ -7,9 +7,18 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-02T03:03:51Z",
+ "collected": "2026-12-05T20:42:01Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "h0k232jxtfhh",
+   "title": "Degraded Performance - EFT Deposits",
+   "impact": "minor",
+   "start": "2026-12-05T17:34Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "jmq31z9j8tnq",
    "title": "Paused Sends/Receives - Cosmos (ATOM)",
