@@ -7,7 +7,7 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-12-05T20:42:08Z",
+ "collected": "2026-12-06T07:49:42Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Disputes API service degradation",
    "impact": "minor",
    "start": "2026-12-05T20:39Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-06T01:52Z",
+   "minutes": 313,
    "approx": false
   },
   {
