@@ -7,16 +7,25 @@
  "page_created": "2013-10-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-14",
- "collected": "2026-11-26T08:37:08Z",
+ "collected": "2026-12-07T08:35:32Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "ykwspb17129b",
+   "title": "Duo – Phone Call Authentication Issues – United States",
+   "impact": "minor",
+   "start": "2026-12-07T07:45Z",
+   "end": "2026-12-07T08:34Z",
+   "minutes": 49,
+   "approx": false
+  },
   {
    "code": "51l3194mxlz4",
    "title": "**Duo - Support Portal Unavailable - Global**",
    "impact": "minor",
    "start": "2026-11-26T02:35Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-06T21:44Z",
+   "minutes": 15549,
    "approx": false
   },
   {

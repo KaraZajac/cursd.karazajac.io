@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-06T20:43:37Z",
+ "collected": "2026-12-07T08:35:27Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "yfds4v5qxn2s",
+   "title": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to United States",
+   "impact": "minor",
+   "start": "2026-12-07T07:22Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "qbqc2fjrr010",
    "title": "Issue Preventing Account-Related Emails",
