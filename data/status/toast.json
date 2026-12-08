@@ -7,9 +7,27 @@
  "page_created": "2016-03-24",
  "since": "2016-03-24",
  "first_incident": "2018-07-12",
- "collected": "2026-12-02T03:04:03Z",
+ "collected": "2026-12-08T18:47:57Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "3wlwn4mld3h2",
+   "title": "Unable to Archive Employees",
+   "impact": "minor",
+   "start": "2026-12-08T16:56Z",
+   "end": "2026-12-08T17:12Z",
+   "minutes": 16,
+   "approx": false
+  },
+  {
+   "code": "zk7wtnqqx9b5",
+   "title": "Toast IQ Request Failures",
+   "impact": "minor",
+   "start": "2026-12-08T14:38Z",
+   "end": "2026-12-08T15:11Z",
+   "minutes": 33,
+   "approx": false
+  },
   {
    "code": "mbhrdmrl8r5m",
    "title": "Sling Service Disruption",

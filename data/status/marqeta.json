@@ -7,9 +7,18 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-12-06T07:49:42Z",
+ "collected": "2026-12-08T18:47:52Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "36p47jr2c12g",
+   "title": "Marqeta Dashboard Intermittent Login Issues",
+   "impact": "minor",
+   "start": "2026-12-08T18:01Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "vt6bplcmfdsr",
    "title": "Disputes API service degradation",

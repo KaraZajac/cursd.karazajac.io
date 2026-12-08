@@ -7,9 +7,18 @@
  "page_created": "2015-09-14",
  "since": "2016-01-01",
  "first_incident": "2016-04-15",
- "collected": "2026-12-08T02:18:17Z",
+ "collected": "2026-12-08T18:47:21Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "9fjv6x2hhk1t",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2026-12-08T18:00Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "m97lds94mkhm",
    "title": "Dropbox is not working as expected for some users",
