@@ -7,9 +7,18 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-04T08:03:32Z",
+ "collected": "2026-12-08T02:18:25Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "53t083fsgv4t",
+   "title": "Disruption with GitHub Actions",
+   "impact": "critical",
+   "start": "2026-12-07T19:29Z",
+   "end": "2026-12-07T20:09Z",
+   "minutes": 40,
+   "approx": false
+  },
   {
    "code": "v78mpshn6902",
    "title": "Incident with Actions",

@@ -7,9 +7,18 @@
  "page_created": "2015-09-14",
  "since": "2016-01-01",
  "first_incident": "2016-04-15",
- "collected": "2026-12-04T08:03:24Z",
+ "collected": "2026-12-08T02:18:17Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "m97lds94mkhm",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "start": "2026-12-07T17:53Z",
+   "end": "2026-12-07T20:36Z",
+   "minutes": 163,
+   "approx": false
+  },
   {
    "code": "kt1s6jh7c03p",
    "title": "Replay is not working as expected for some users",

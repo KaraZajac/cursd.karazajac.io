@@ -6,6 +6,17 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "oZGf98jg394wcUgUyu8G",
+   "start": "2026-12-04T19:16Z",
+   "end": null,
+   "severity": "low",
+   "impact": "SERVICE_INFORMATION",
+   "service": "ChromeOS",
+   "title": "**Title** ChromeOS customers are experiencing issues installing version-pinned apps and extensions. **Description** We are experiencing an issue with ChromeOS beginning Friday, 2026-12-04 11:16 PST. Our engineering team has identified the c",
+   "url": "https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G",
+   "first_seen": "2026-12-08T02:19:05Z"
+  },
+  {
    "key": "BoKRw5LNb3Vb2NadUJRU",
    "start": "2026-09-25T15:47Z",
    "end": "2026-09-25T16:40Z",

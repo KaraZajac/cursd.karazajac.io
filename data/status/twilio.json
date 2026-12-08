@@ -7,16 +7,70 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-07T08:35:27Z",
+ "collected": "2026-12-08T02:18:26Z",
  "pages_read": 2,
  "incidents": [
   {
-   "code": "yfds4v5qxn2s",
-   "title": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to United States",
+   "code": "p0jm5bbqmk93",
+   "title": "Bulk Messaging Event Stream Issues",
    "impact": "minor",
-   "start": "2026-12-07T07:22Z",
+   "start": "2026-12-08T00:05Z",
    "end": null,
    "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "q16s5r5776cp",
+   "title": "SMS Delivery Failures from Twilio to Natcom Haiti",
+   "impact": "minor",
+   "start": "2026-12-07T23:23Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ccv96c1v4h02",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Romania",
+   "impact": "minor",
+   "start": "2026-12-07T14:41Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "z3r4n1dpy4rk",
+   "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+   "impact": "minor",
+   "start": "2026-12-07T13:28Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "s98xd8b3wjx5",
+   "title": "SMS Delivery Delays from Twilio to BSNL India",
+   "impact": "minor",
+   "start": "2026-12-07T12:12Z",
+   "end": "2026-12-07T16:18Z",
+   "minutes": 246,
+   "approx": false
+  },
+  {
+   "code": "h15xwj648p3d",
+   "title": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+   "impact": "minor",
+   "start": "2026-12-07T11:42Z",
+   "end": "2026-12-07T17:41Z",
+   "minutes": 359,
+   "approx": false
+  },
+  {
+   "code": "yfds4v5qxn2s",
+   "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
+   "impact": "minor",
+   "start": "2026-12-07T07:22Z",
+   "end": "2026-12-07T16:15Z",
+   "minutes": 533,
    "approx": false
   },
   {
@@ -87,8 +141,8 @@
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
    "impact": "minor",
    "start": "2026-12-04T13:40Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-07T15:22Z",
+   "minutes": 4422,
    "approx": false
   },
   {
