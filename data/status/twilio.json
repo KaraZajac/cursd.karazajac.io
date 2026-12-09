@@ -7,9 +7,54 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-08T18:47:30Z",
+ "collected": "2026-12-09T11:42:32Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "4b8xxyq2j3p5",
+   "title": "Legacy Marketing Campaigns Issues",
+   "impact": "minor",
+   "start": "2026-12-09T08:27Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ry8wl6dsh02g",
+   "title": "SMPP API Inbound Message Failures",
+   "impact": "minor",
+   "start": "2026-12-09T04:50Z",
+   "end": "2026-12-09T05:44Z",
+   "minutes": 54,
+   "approx": false
+  },
+  {
+   "code": "j6dttmzb6kc5",
+   "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+   "impact": "minor",
+   "start": "2026-12-09T03:26Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "7jm8cdh0n2m2",
+   "title": "Legacy Marketing Campaigns Unavailable",
+   "impact": "minor",
+   "start": "2026-12-09T02:25Z",
+   "end": "2026-12-09T02:54Z",
+   "minutes": 29,
+   "approx": false
+  },
+  {
+   "code": "452cgkbrq4xt",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
+   "impact": "minor",
+   "start": "2026-12-08T19:43Z",
+   "end": "2026-12-08T22:34Z",
+   "minutes": 171,
+   "approx": false
+  },
   {
    "code": "q55gr9tqd0ny",
    "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
@@ -30,11 +75,11 @@
   },
   {
    "code": "p0jm5bbqmk93",
-   "title": "Bulk Messaging Lifecycle Event Issues",
+   "title": "Bulk Messaging Lifecycle Event Delays and Duplicate Events",
    "impact": "minor",
    "start": "2026-12-08T00:05Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-09T01:09Z",
+   "minutes": 1504,
    "approx": false
   },
   {

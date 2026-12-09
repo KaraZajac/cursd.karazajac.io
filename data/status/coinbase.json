@@ -7,7 +7,7 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-06T20:43:53Z",
+ "collected": "2026-12-09T11:42:47Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -24,8 +24,8 @@
    "title": "Degraded Performance - EFT Deposits",
    "impact": "minor",
    "start": "2026-12-05T17:34Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-09T00:05Z",
+   "minutes": 4711,
    "approx": false
   },
   {

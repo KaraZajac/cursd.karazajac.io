@@ -7,7 +7,7 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-12-08T18:47:52Z",
+ "collected": "2026-12-09T11:42:54Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Marqeta Dashboard Intermittent Login Issues",
    "impact": "minor",
    "start": "2026-12-08T18:01Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-08T21:04Z",
+   "minutes": 183,
    "approx": false
   },
   {
