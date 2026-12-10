@@ -7,16 +7,52 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-09T11:42:32Z",
+ "collected": "2026-12-10T03:21:20Z",
  "pages_read": 2,
  "incidents": [
   {
-   "code": "4b8xxyq2j3p5",
-   "title": "Legacy Marketing Campaigns Issues",
+   "code": "8s2j0lgm0vjg",
+   "title": "Portability Check Errors for US Port-in Numbers",
    "impact": "minor",
-   "start": "2026-12-09T08:27Z",
+   "start": "2026-12-09T20:09Z",
    "end": null,
    "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "g92szn67gr29",
+   "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+   "impact": "minor",
+   "start": "2026-12-09T19:05Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "7k7ydzpxt8yc",
+   "title": "SMS Delivery Delays from Twilio to MTN Ghana",
+   "impact": "minor",
+   "start": "2026-12-09T19:03Z",
+   "end": "2026-12-09T23:14Z",
+   "minutes": 251,
+   "approx": false
+  },
+  {
+   "code": "zksp7rxf7cqq",
+   "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+   "impact": "minor",
+   "start": "2026-12-09T15:49Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "4b8xxyq2j3p5",
+   "title": "Legacy Marketing Campaigns Contact Visibility Issues",
+   "impact": "minor",
+   "start": "2026-12-09T08:27Z",
+   "end": "2026-12-10T02:48Z",
+   "minutes": 1101,
    "approx": false
   },
   {
@@ -33,8 +69,8 @@
    "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
    "impact": "minor",
    "start": "2026-12-09T03:26Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-09T15:13Z",
+   "minutes": 707,
    "approx": false
   },
   {

@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-04T08:03:37Z",
+ "collected": "2026-12-10T03:21:22Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Latency issues in Web Security Analytics",
    "impact": "minor",
    "start": "2026-12-04T04:19Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T02:23Z",
+   "minutes": 8524,
    "approx": false
   },
   {

@@ -6,6 +6,36 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "2000005843-1796837280000",
+   "start": "2026-12-09T17:28Z",
+   "end": "2026-12-09T18:20Z",
+   "severity": "Issue",
+   "impact": "Some users were affected",
+   "service": "Maps Search",
+   "services": [
+    "Maps Search"
+   ],
+   "title": "This service may have been slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-12-10T03:21:57Z"
+  },
+  {
+   "key": "1000006025-1796809800000",
+   "start": "2026-12-09T09:50Z",
+   "end": "2026-12-09T11:55Z",
+   "severity": "Performance",
+   "impact": "Some users were affected",
+   "service": "Podcasts",
+   "services": [
+    "Podcasts"
+   ],
+   "title": "Some users may have experienced an issue with this service.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2026-12-10T03:21:57Z"
+  },
+  {
    "key": "1000006025-1796809260000",
    "start": "2026-12-09T09:41Z",
    "end": null,

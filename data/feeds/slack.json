@@ -6,6 +6,17 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "1585",
+   "start": "2026-12-09T16:37Z",
+   "end": "2026-12-09T16:37Z",
+   "severity": null,
+   "impact": "incident",
+   "service": "Workspace/Org Administration",
+   "title": "Audit log events delayed in the Audit Logs UI and API",
+   "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+   "first_seen": "2026-12-10T03:21:57Z"
+  },
+  {
    "key": "1583",
    "start": "2026-11-11T15:24Z",
    "end": "2026-11-11T18:58Z",

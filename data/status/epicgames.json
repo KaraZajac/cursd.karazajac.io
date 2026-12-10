@@ -7,9 +7,18 @@
  "page_created": "2018-02-13",
  "since": "2018-02-13",
  "first_incident": "2018-02-24",
- "collected": "2026-12-05T20:42:19Z",
+ "collected": "2026-12-10T03:21:54Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "9ykxr2j1dtzs",
+   "title": "Sanction appeal portal can return  \"Please enter a valid Reference ID\" for a valid reference id",
+   "impact": "major",
+   "start": "2026-12-09T20:25Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "k7gvnvwhj870",
    "title": "Fortnite Login & Matchmaking Issues",
