@@ -313,8 +313,8 @@
   },
   {
    "period": "2026-12",
-   "value": 11,
-   "ransomware": 0
+   "value": 15,
+   "ransomware": 1
   }
  ]
 }

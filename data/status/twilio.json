@@ -7,16 +7,70 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-10T03:21:20Z",
+ "collected": "2026-12-10T23:07:28Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "xskzbp5dv8qf",
+   "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in United States",
+   "impact": "minor",
+   "start": "2026-12-10T19:28Z",
+   "end": "2026-12-10T22:49Z",
+   "minutes": 201,
+   "approx": false
+  },
+  {
+   "code": "71b9qjs66nfj",
+   "title": "Portability Check Errors for US Port-in Numbers",
+   "impact": "minor",
+   "start": "2026-12-10T15:24Z",
+   "end": "2026-12-10T17:02Z",
+   "minutes": 98,
+   "approx": false
+  },
+  {
+   "code": "nngw5r0k0gd9",
+   "title": "SMS Delivery Delays from Twilio to Shelcomm United States",
+   "impact": "minor",
+   "start": "2026-12-10T08:03Z",
+   "end": "2026-12-10T11:15Z",
+   "minutes": 192,
+   "approx": false
+  },
+  {
+   "code": "8hzgcyx9r0f8",
+   "title": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
+   "impact": "minor",
+   "start": "2026-12-10T07:24Z",
+   "end": "2026-12-10T13:31Z",
+   "minutes": 367,
+   "approx": false
+  },
+  {
+   "code": "t5lsyxj8jgzw",
+   "title": "SMS Delivery Delays from Twilio to Vodafone Ghana",
+   "impact": "minor",
+   "start": "2026-12-10T07:22Z",
+   "end": "2026-12-10T14:36Z",
+   "minutes": 434,
+   "approx": false
+  },
+  {
+   "code": "ts8g482mbn9q",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
+   "impact": "minor",
+   "start": "2026-12-10T06:24Z",
+   "end": "2026-12-10T13:26Z",
+   "minutes": 422,
+   "approx": false
+  },
   {
    "code": "8s2j0lgm0vjg",
    "title": "Portability Check Errors for US Port-in Numbers",
    "impact": "minor",
    "start": "2026-12-09T20:09Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T05:39Z",
+   "minutes": 570,
    "approx": false
   },
   {
@@ -24,8 +78,8 @@
    "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
    "impact": "minor",
    "start": "2026-12-09T19:05Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T22:50Z",
+   "minutes": 1665,
    "approx": false
   },
   {
@@ -96,8 +150,8 @@
    "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
    "impact": "minor",
    "start": "2026-12-08T13:49Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T03:57Z",
+   "minutes": 2288,
    "approx": false
   },
   {

@@ -7,16 +7,25 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-10T03:21:05Z",
+ "collected": "2026-12-10T23:07:13Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "xd6vg7qtykrf",
+   "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+   "impact": "minor",
+   "start": "2026-12-10T10:40Z",
+   "end": "2026-12-10T15:23Z",
+   "minutes": 283,
+   "approx": false
+  },
   {
    "code": "qk87c6g0q94f",
    "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
    "impact": "minor",
    "start": "2026-12-09T21:31Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T07:54Z",
+   "minutes": 623,
    "approx": false
   },
   {

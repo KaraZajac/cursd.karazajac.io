@@ -7,9 +7,27 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-08T02:18:25Z",
+ "collected": "2026-12-10T23:07:26Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "t1q0vzcsl87y",
+   "title": "Incident with Copilot",
+   "impact": "minor",
+   "start": "2026-12-10T18:01Z",
+   "end": "2026-12-10T19:00Z",
+   "minutes": 59,
+   "approx": false
+  },
+  {
+   "code": "07jlls0lbzmr",
+   "title": "Disruption with some GitHub services",
+   "impact": "critical",
+   "start": "2026-12-10T17:16Z",
+   "end": "2026-12-10T17:32Z",
+   "minutes": 16,
+   "approx": false
+  },
   {
    "code": "53t083fsgv4t",
    "title": "Disruption with GitHub Actions",

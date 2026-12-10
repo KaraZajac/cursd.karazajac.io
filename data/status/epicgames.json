@@ -7,7 +7,7 @@
  "page_created": "2018-02-13",
  "since": "2018-02-13",
  "first_incident": "2018-02-24",
- "collected": "2026-12-10T03:21:54Z",
+ "collected": "2026-12-10T23:08:05Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Sanction appeal portal can return  \"Please enter a valid Reference ID\" for a valid reference id",
    "impact": "major",
    "start": "2026-12-09T20:25Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T14:19Z",
+   "minutes": 1074,
    "approx": false
   },
   {

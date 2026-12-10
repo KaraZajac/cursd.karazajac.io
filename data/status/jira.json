@@ -7,16 +7,25 @@
  "page_created": "2018-11-12",
  "since": "2018-11-12",
  "first_incident": "2019-02-04",
- "collected": "2026-12-10T03:21:07Z",
+ "collected": "2026-12-10T23:07:15Z",
  "pages_read": 2,
  "incidents": [
   {
+   "code": "0vhvg1y6xg9v",
+   "title": "Degraded performance in EU region",
+   "impact": "minor",
+   "start": "2026-12-10T08:57Z",
+   "end": "2026-12-10T11:10Z",
+   "minutes": 133,
+   "approx": false
+  },
+  {
    "code": "k24prtd561kw",
-   "title": "Team Field not populating for Bitbucket, Confluence, Jira, and JSM",
+   "title": "Teams and users fields not populating for Bitbucket, Confluence, Jira, and JSM",
    "impact": "minor",
    "start": "2026-12-09T16:44Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-10T17:09Z",
+   "minutes": 1465,
    "approx": false
   },
   {

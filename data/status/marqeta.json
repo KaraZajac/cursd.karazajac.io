@@ -7,9 +7,18 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-12-09T11:42:54Z",
+ "collected": "2026-12-10T23:07:52Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "y00sx37zv44j",
+   "title": "3DS Challenge-Related Transaction Failures for EU Customers",
+   "impact": "minor",
+   "start": "2026-12-10T22:45Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "36p47jr2c12g",
    "title": "Marqeta Dashboard Intermittent Login Issues",
