@@ -7,9 +7,18 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-10T23:07:37Z",
+ "collected": "2026-12-11T15:24:57Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "js9wth2brgs7",
+   "title": "Degraded Performance in Saudi Arabia Region",
+   "impact": "minor",
+   "start": "2026-12-11T08:47Z",
+   "end": "2026-12-11T09:06Z",
+   "minutes": 19,
+   "approx": false
+  },
   {
    "code": "nyyh1j8p9mcn",
    "title": "CSP Service Impact – Temporarily Unavailable Capabilities",

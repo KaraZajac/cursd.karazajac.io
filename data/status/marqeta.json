@@ -7,7 +7,7 @@
  "page_created": "2021-09-29",
  "since": "2021-09-29",
  "first_incident": "2023-04-11",
- "collected": "2026-12-10T23:07:52Z",
+ "collected": "2026-12-11T15:25:31Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "3DS Challenge-Related Transaction Failures for EU Customers",
    "impact": "minor",
    "start": "2026-12-10T22:45Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-11T00:56Z",
+   "minutes": 131,
    "approx": false
   },
   {

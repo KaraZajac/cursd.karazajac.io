@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-10T23:07:28Z",
+ "collected": "2026-12-11T15:24:48Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "2wqtj4gw1tkx",
+   "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
+   "impact": "minor",
+   "start": "2026-12-11T02:20Z",
+   "end": "2026-12-11T06:34Z",
+   "minutes": 254,
+   "approx": false
+  },
   {
    "code": "xskzbp5dv8qf",
    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in United States",
