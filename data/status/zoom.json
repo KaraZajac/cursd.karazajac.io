@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-10T23:07:13Z",
+ "collected": "2026-12-12T09:45:25Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "yrmsrrbg9153",
+   "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
+   "impact": "minor",
+   "start": "2026-12-12T00:01Z",
+   "end": "2026-12-12T01:01Z",
+   "minutes": 60,
+   "approx": false
+  },
   {
    "code": "xd6vg7qtykrf",
    "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",

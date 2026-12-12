@@ -7,9 +7,54 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-11T15:24:48Z",
+ "collected": "2026-12-12T09:45:41Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "2jyqv5jnbqmb",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Multiple Networks in India",
+   "impact": "minor",
+   "start": "2026-12-12T05:40Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "1hfsh5rf9z2j",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "impact": "minor",
+   "start": "2026-12-12T02:05Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "z7l0d6syzdkq",
+   "title": "Yahoo Spam Reports Not Being Received",
+   "impact": "minor",
+   "start": "2026-12-11T23:43Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "5ydxx6s1mjkg",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+   "impact": "minor",
+   "start": "2026-12-11T23:01Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "9l7nrhgl678r",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "impact": "minor",
+   "start": "2026-12-11T20:17Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "2wqtj4gw1tkx",
    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
@@ -102,11 +147,11 @@
   },
   {
    "code": "zksp7rxf7cqq",
-   "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+   "title": "Voice Call Failures From a Subset of Twilio Phone Numbers to Chile",
    "impact": "minor",
    "start": "2026-12-09T15:49Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-11T22:01Z",
+   "minutes": 3252,
    "approx": false
   },
   {

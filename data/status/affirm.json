@@ -7,9 +7,18 @@
  "page_created": "2015-07-15",
  "since": "2016-01-01",
  "first_incident": "2016-04-16",
- "collected": "2026-11-17T18:51:21Z",
- "pages_read": 44,
+ "collected": "2026-12-12T09:46:00Z",
+ "pages_read": 2,
  "incidents": [
+  {
+   "code": "xgrdkt672pts",
+   "title": "Affirm Money Service Disruption",
+   "impact": "major",
+   "start": "2026-12-11T16:21Z",
+   "end": "2026-12-11T22:23Z",
+   "minutes": 362,
+   "approx": false
+  },
   {
    "code": "ncwsztljtd09",
    "title": "Identified Issue Affecting Loan Applications in UK",
