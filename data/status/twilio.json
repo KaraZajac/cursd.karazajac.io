@@ -7,9 +7,36 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-13T04:41:25Z",
+ "collected": "2026-12-13T21:57:07Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "dt2h3s3vnq6r",
+   "title": "Voice Call Failures from Twilio Phone Numbers to A1 Bulgaria",
+   "impact": "minor",
+   "start": "2026-12-13T19:31Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "jtqvdj594lhz",
+   "title": "SMS Delivery Delays from Twilio to Cellcom Israel",
+   "impact": "minor",
+   "start": "2026-12-13T19:10Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "33fp900hg3tv",
+   "title": "Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers",
+   "impact": "minor",
+   "start": "2026-12-13T17:30Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "2jyqv5jnbqmb",
    "title": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
@@ -48,11 +75,11 @@
   },
   {
    "code": "9l7nrhgl678r",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
    "impact": "minor",
    "start": "2026-12-11T20:17Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-13T16:46Z",
+   "minutes": 2669,
    "approx": false
   },
   {
