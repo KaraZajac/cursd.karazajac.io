@@ -7,16 +7,16 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-12T09:45:41Z",
+ "collected": "2026-12-13T04:41:25Z",
  "pages_read": 2,
  "incidents": [
   {
    "code": "2jyqv5jnbqmb",
-   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Short Codes to Multiple Networks in India",
+   "title": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
    "impact": "minor",
    "start": "2026-12-12T05:40Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-12T21:13Z",
+   "minutes": 933,
    "approx": false
   },
   {
@@ -24,13 +24,13 @@
    "title": "SMS Delivery Delays from Twilio to Avea Turkey",
    "impact": "minor",
    "start": "2026-12-12T02:05Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-12T11:00Z",
+   "minutes": 535,
    "approx": false
   },
   {
    "code": "z7l0d6syzdkq",
-   "title": "Yahoo Spam Reports Not Being Received",
+   "title": "Yahoo Spam Report Delays for Email",
    "impact": "minor",
    "start": "2026-12-11T23:43Z",
    "end": null,
@@ -39,11 +39,11 @@
   },
   {
    "code": "5ydxx6s1mjkg",
-   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel",
    "impact": "minor",
    "start": "2026-12-11T23:01Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-12T22:46Z",
+   "minutes": 1425,
    "approx": false
   },
   {

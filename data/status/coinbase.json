@@ -7,9 +7,18 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-09T11:42:47Z",
+ "collected": "2026-12-13T04:41:39Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "b3stsy4l09hj",
+   "title": "Degraded Performance - Global Derivatives Spot Trading",
+   "impact": "minor",
+   "start": "2026-12-12T19:50Z",
+   "end": "2026-12-12T19:58Z",
+   "minutes": 8,
+   "approx": false
+  },
   {
    "code": "5mkcx5vmpgky",
    "title": "Bank Payment Unavailable - Interac (Canada)",

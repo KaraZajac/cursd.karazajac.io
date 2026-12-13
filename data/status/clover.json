@@ -7,9 +7,18 @@
  "page_created": "2019-08-22",
  "since": "2019-08-22",
  "first_incident": "2019-11-26",
- "collected": "2026-11-21T07:26:04Z",
+ "collected": "2026-12-13T04:41:48Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "220ll8vzhvjy",
+   "title": "Clover in NA is experiencing issues with order sync",
+   "impact": "minor",
+   "start": "2026-12-12T18:13Z",
+   "end": "2026-12-12T22:09Z",
+   "minutes": 236,
+   "approx": false
+  },
   {
    "code": "zt6pth94hl7p",
    "title": "Clover in NA is experiencing issue with Cloud Pay Display",
