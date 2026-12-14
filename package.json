@@ -14,7 +14,7 @@
     "check": "node scripts/check-events.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.7",
-    "astro": "7.4.14"
+    "@astrojs/sitemap": "3.7.8",
+    "astro": "7.5.1"
   }
 }
