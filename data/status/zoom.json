@@ -7,9 +7,36 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-12T09:45:25Z",
+ "collected": "2026-12-14T14:31:29Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "98k7b83w28w0",
+   "title": "Service Degradation Affecting Zoom billing & payments pages.",
+   "impact": "minor",
+   "start": "2026-12-14T10:39Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "19x7tlf7cnb8",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
+   "impact": "minor",
+   "start": "2026-12-14T10:14Z",
+   "end": "2026-12-14T12:33Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "vzpb23lvw7c5",
+   "title": "Partial Outage Affecting WhatsApp Integration",
+   "impact": "minor",
+   "start": "2026-12-14T06:10Z",
+   "end": "2026-12-14T07:49Z",
+   "minutes": 99,
+   "approx": false
+  },
   {
    "code": "yrmsrrbg9153",
    "title": "Service Degradation Affecting Zoom Clinical Notes in United States",

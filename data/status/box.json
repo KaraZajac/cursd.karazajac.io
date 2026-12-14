@@ -7,7 +7,7 @@
  "page_created": "2014-06-26",
  "since": "2016-01-01",
  "first_incident": "2016-01-13",
- "collected": "2026-12-13T21:56:58Z",
+ "collected": "2026-12-14T14:31:36Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "[Medium] Issues with Box for Office",
    "impact": "major",
    "start": "2026-12-13T17:49Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-14T04:50Z",
+   "minutes": 661,
    "approx": false
   },
   {

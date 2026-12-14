@@ -7,9 +7,18 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-13T04:41:33Z",
+ "collected": "2026-12-14T14:31:54Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "0744sgt4wzg1",
+   "title": "Incident Notification Microsoft Azure: Azure impacting Multiple Services",
+   "impact": "minor",
+   "start": "2026-12-14T03:10Z",
+   "end": "2026-12-14T07:40Z",
+   "minutes": 270,
+   "approx": false
+  },
   {
    "code": "v5x7759gwy4g",
    "title": "Prisma Cloud [APP2.EU]: Degraded performance",
