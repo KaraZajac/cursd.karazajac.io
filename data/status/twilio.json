@@ -7,9 +7,27 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-14T14:31:45Z",
+ "collected": "2026-12-14T16:31:11Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "f5dl503czxw9",
+   "title": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
+   "impact": "minor",
+   "start": "2026-12-14T15:55Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "g546y8dlg4rl",
+   "title": "Voice Call Audio Quality Degradation from Network Subscribers to Twilio Colombia Phone Numbers",
+   "impact": "minor",
+   "start": "2026-12-14T15:34Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "yl77rmdm24ff",
    "title": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
@@ -96,8 +114,8 @@
    "title": "Yahoo Spam Report Delays for Email",
    "impact": "minor",
    "start": "2026-12-11T23:43Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-14T15:54Z",
+   "minutes": 3851,
    "approx": false
   },
   {
