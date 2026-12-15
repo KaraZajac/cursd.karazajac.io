@@ -7,21 +7,84 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-14T16:31:11Z",
+ "collected": "2026-12-15T14:10:54Z",
  "pages_read": 2,
  "incidents": [
   {
-   "code": "f5dl503czxw9",
-   "title": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
+   "code": "xv9xtnrgk5qv",
+   "title": "SMS Delivery Delays from Twilio to Claro Chile",
    "impact": "minor",
-   "start": "2026-12-14T15:55Z",
+   "start": "2026-12-15T03:55Z",
+   "end": "2026-12-15T10:58Z",
+   "minutes": 423,
+   "approx": false
+  },
+  {
+   "code": "4dn4g36fs4xx",
+   "title": "SMS Delivery Receipt Delays from a Domestic Pre-Registered Subset of Twilio Numbers to SoftBank Japan to SoftBank Mobile Japan",
+   "impact": "minor",
+   "start": "2026-12-15T03:37Z",
+   "end": "2026-12-15T07:06Z",
+   "minutes": 209,
+   "approx": false
+  },
+  {
+   "code": "05716w8b8m3z",
+   "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
+   "impact": "minor",
+   "start": "2026-12-15T03:07Z",
    "end": null,
    "minutes": null,
    "approx": false
   },
   {
+   "code": "vpn0260rkvmv",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "impact": "minor",
+   "start": "2026-12-15T00:52Z",
+   "end": "2026-12-15T06:19Z",
+   "minutes": 327,
+   "approx": false
+  },
+  {
+   "code": "y3wvc1cv27rv",
+   "title": "Event Webhook Delays or Expired",
+   "impact": "minor",
+   "start": "2026-12-14T22:26Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "2v0jzzt5x5w4",
+   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
+   "impact": "minor",
+   "start": "2026-12-14T19:55Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "jw4c3xnpgl3t",
+   "title": "SMS Delivery Delays from Twilio to Orange Burkina Faso",
+   "impact": "minor",
+   "start": "2026-12-14T17:00Z",
+   "end": "2026-12-15T00:36Z",
+   "minutes": 456,
+   "approx": false
+  },
+  {
+   "code": "f5dl503czxw9",
+   "title": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
+   "impact": "minor",
+   "start": "2026-12-14T15:55Z",
+   "end": "2026-12-14T22:18Z",
+   "minutes": 383,
+   "approx": false
+  },
+  {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation from Network Subscribers to Twilio Colombia Phone Numbers",
+   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
@@ -33,8 +96,8 @@
    "title": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
    "impact": "minor",
    "start": "2026-12-14T09:48Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-14T19:48Z",
+   "minutes": 600,
    "approx": false
   },
   {
@@ -87,8 +150,8 @@
    "title": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
    "impact": "minor",
    "start": "2026-12-13T17:30Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-14T23:47Z",
+   "minutes": 1817,
    "approx": false
   },
   {

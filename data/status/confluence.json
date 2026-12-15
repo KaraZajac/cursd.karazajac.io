@@ -7,9 +7,18 @@
  "page_created": "2018-11-12",
  "since": "2018-11-12",
  "first_incident": "2019-02-07",
- "collected": "2026-11-24T22:36:22Z",
+ "collected": "2026-12-15T14:10:44Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "jf8nprb23frx",
+   "title": "Degraded user search and mentions in Jira, JSM and Confluence",
+   "impact": "minor",
+   "start": "2026-12-15T11:52Z",
+   "end": "2026-12-15T12:27Z",
+   "minutes": 35,
+   "approx": false
+  },
   {
    "code": "xwqv7frb29t5",
    "title": "Authentication service degraded.",

@@ -7,9 +7,18 @@
  "page_created": "2018-11-12",
  "since": "2018-11-12",
  "first_incident": "2019-02-04",
- "collected": "2026-12-10T23:07:15Z",
+ "collected": "2026-12-15T14:10:42Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "80myqd3ppj1k",
+   "title": "Degraded user search and mentions in Jira, JSM and Confluence",
+   "impact": "minor",
+   "start": "2026-12-15T11:52Z",
+   "end": "2026-12-15T12:27Z",
+   "minutes": 35,
+   "approx": false
+  },
   {
    "code": "0vhvg1y6xg9v",
    "title": "Degraded performance in EU region",

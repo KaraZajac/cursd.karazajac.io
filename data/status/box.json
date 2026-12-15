@@ -7,9 +7,27 @@
  "page_created": "2014-06-26",
  "since": "2016-01-01",
  "first_incident": "2016-01-13",
- "collected": "2026-12-14T14:31:36Z",
+ "collected": "2026-12-15T14:10:47Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "cj5qqnq1r88w",
+   "title": "[Critical] Issue with Zip Downloads",
+   "impact": "critical",
+   "start": "2026-12-15T07:15Z",
+   "end": "2026-12-15T07:46Z",
+   "minutes": 31,
+   "approx": false
+  },
+  {
+   "code": "0rhdk4zp4x9v",
+   "title": "[Medium] Issue with Uploads, Downloads, and Box API",
+   "impact": "major",
+   "start": "2026-12-15T00:03Z",
+   "end": "2026-12-15T00:03Z",
+   "minutes": 0,
+   "approx": false
+  },
   {
    "code": "z4z29n5t7wkr",
    "title": "[Medium] Issues with Box for Office",

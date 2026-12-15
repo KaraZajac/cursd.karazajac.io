@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-10T03:21:22Z",
+ "collected": "2026-12-15T14:10:56Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "vmj2bszgktcj",
+   "title": "Bot Manager Premier Telemetry Issues",
+   "impact": "minor",
+   "start": "2026-12-14T17:04Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "zggvypzht0wm",
    "title": "Latency issues in Web Security Analytics",

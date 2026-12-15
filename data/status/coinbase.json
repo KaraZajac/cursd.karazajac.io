@@ -7,9 +7,18 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-13T04:41:39Z",
+ "collected": "2026-12-15T14:11:09Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "wzct5td1z5n7",
+   "title": "Degraded Performance - Direct Buys with BLIK",
+   "impact": "minor",
+   "start": "2026-12-15T07:51Z",
+   "end": "2026-12-15T09:04Z",
+   "minutes": 73,
+   "approx": false
+  },
   {
    "code": "b3stsy4l09hj",
    "title": "Degraded Performance - Global Derivatives Spot Trading",
