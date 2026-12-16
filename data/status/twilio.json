@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-16T08:42:37Z",
+ "collected": "2026-12-16T21:14:41Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,13 +15,13 @@
    "title": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
    "impact": "minor",
    "start": "2026-12-15T23:38Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-16T14:15Z",
+   "minutes": 877,
    "approx": false
   },
   {
    "code": "4zqhgc4qwx9q",
-   "title": "Voice Call Post Dial Delay From a Subset of Twilio Phone Numbers to Mexico",
+   "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
    "impact": "minor",
    "start": "2026-12-15T21:58Z",
    "end": null,
@@ -111,7 +111,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
