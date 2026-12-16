@@ -7,9 +7,36 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-15T14:10:54Z",
+ "collected": "2026-12-16T08:42:37Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "9lythkzxljb3",
+   "title": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
+   "impact": "minor",
+   "start": "2026-12-15T23:38Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "4zqhgc4qwx9q",
+   "title": "Voice Call Post Dial Delay From a Subset of Twilio Phone Numbers to Mexico",
+   "impact": "minor",
+   "start": "2026-12-15T21:58Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "7lw1kj3y849x",
+   "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+   "impact": "minor",
+   "start": "2026-12-15T17:03Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "xv9xtnrgk5qv",
    "title": "SMS Delivery Delays from Twilio to Claro Chile",
@@ -33,8 +60,8 @@
    "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
    "impact": "minor",
    "start": "2026-12-15T03:07Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-15T21:36Z",
+   "minutes": 1109,
    "approx": false
   },
   {
@@ -48,11 +75,11 @@
   },
   {
    "code": "y3wvc1cv27rv",
-   "title": "Event Webhook Delays or Expired",
+   "title": "Email Event Webhook Delays and Expirations",
    "impact": "minor",
    "start": "2026-12-14T22:26Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-16T08:07Z",
+   "minutes": 2021,
    "approx": false
   },
   {
@@ -60,8 +87,8 @@
    "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
    "impact": "minor",
    "start": "2026-12-14T19:55Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-15T21:08Z",
+   "minutes": 1513,
    "approx": false
   },
   {
@@ -84,7 +111,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
@@ -744,8 +771,8 @@
    "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
    "impact": "minor",
    "start": "2026-11-30T13:45Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-15T21:39Z",
+   "minutes": 22074,
    "approx": false
   },
   {

@@ -7,7 +7,7 @@
  "page_created": "2014-06-26",
  "since": "2016-01-01",
  "first_incident": "2016-01-13",
- "collected": "2026-12-15T14:10:47Z",
+ "collected": "2026-12-16T08:42:28Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -35,6 +35,15 @@
    "start": "2026-12-13T17:49Z",
    "end": "2026-12-14T04:50Z",
    "minutes": 661,
+   "approx": false
+  },
+  {
+   "code": "39p89slnlhcz",
+   "title": "[Medium] Issue with Events API",
+   "impact": "major",
+   "start": "2026-11-25T18:00Z",
+   "end": "2026-11-25T18:00Z",
+   "minutes": 0,
    "approx": false
   },
   {

@@ -104,7 +104,7 @@
   {
    "period": "2023-06",
    "value": 24,
-   "ransomware": 2
+   "ransomware": 3
   },
   {
    "period": "2023-07",
@@ -229,7 +229,7 @@
   {
    "period": "2025-07",
    "value": 20,
-   "ransomware": 4
+   "ransomware": 5
   },
   {
    "period": "2025-08",
@@ -313,7 +313,7 @@
   },
   {
    "period": "2026-12",
-   "value": 16,
+   "value": 18,
    "ransomware": 1
   }
  ]

@@ -7,9 +7,18 @@
  "page_created": "2020-04-21",
  "since": "2020-04-21",
  "first_incident": "2020-05-22",
- "collected": "2026-11-24T22:36:47Z",
+ "collected": "2026-12-16T08:42:49Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "k7gbhq72cbbr",
+   "title": "Errors sending notifications",
+   "impact": "major",
+   "start": "2026-12-15T17:20Z",
+   "end": "2026-12-15T19:30Z",
+   "minutes": 130,
+   "approx": false
+  },
   {
    "code": "l0msz49j1f81",
    "title": "Errors when starting Sandboxes from private Container Registry images",

@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-15T14:10:41Z",
+ "collected": "2026-12-16T08:42:21Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "4pdgpnr84hfs",
+   "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+   "impact": "minor",
+   "start": "2026-12-15T17:48Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "98k7b83w28w0",
    "title": "Service Degradation Affecting Zoom billing & payments pages.",
