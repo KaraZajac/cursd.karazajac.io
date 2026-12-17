@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-16T21:14:41Z",
+ "collected": "2026-12-17T06:07:53Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "5xhlj51d974k",
+   "title": "Comms API Delivery Event Issues",
+   "impact": "minor",
+   "start": "2026-12-17T02:40Z",
+   "end": "2026-12-17T03:28Z",
+   "minutes": 48,
+   "approx": false
+  },
   {
    "code": "9lythkzxljb3",
    "title": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
@@ -111,7 +120,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,

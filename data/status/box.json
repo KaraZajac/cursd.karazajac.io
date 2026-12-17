@@ -7,7 +7,7 @@
  "page_created": "2014-06-26",
  "since": "2016-01-01",
  "first_incident": "2016-01-13",
- "collected": "2026-12-16T21:14:34Z",
+ "collected": "2026-12-17T06:07:45Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "[Critical] Issue with Microsoft Online Powerpoint",
    "impact": "critical",
    "start": "2026-12-16T18:19Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-17T06:03Z",
+   "minutes": 704,
    "approx": false
   },
   {

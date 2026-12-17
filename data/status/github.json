@@ -7,7 +7,7 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-16T21:14:39Z",
+ "collected": "2026-12-17T06:07:51Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Disruption with some GitHub services due to Docker outage",
    "impact": "minor",
    "start": "2026-12-16T21:05Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-16T21:48Z",
+   "minutes": 43,
    "approx": false
   },
   {
