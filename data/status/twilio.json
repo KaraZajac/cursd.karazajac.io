@@ -7,16 +7,25 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-17T13:29:27Z",
+ "collected": "2026-12-17T22:15:29Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "h27bfrc0pgmr",
+   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+   "impact": "minor",
+   "start": "2026-12-17T21:49Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "31mqh59ts0ml",
    "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
    "impact": "minor",
    "start": "2026-12-17T10:15Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-17T16:01Z",
+   "minutes": 346,
    "approx": false
   },
   {
@@ -57,11 +66,11 @@
   },
   {
    "code": "7lw1kj3y849x",
-   "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Audio Quality Degradation From Portugal to a Subset of Twilio Phone Numbers",
    "impact": "minor",
    "start": "2026-12-15T17:03Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-17T15:16Z",
+   "minutes": 2773,
    "approx": false
   },
   {

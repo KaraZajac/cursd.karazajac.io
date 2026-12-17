@@ -7,9 +7,18 @@
  "page_created": "2015-06-12",
  "since": "2016-01-01",
  "first_incident": "2016-01-21",
- "collected": "2026-11-17T19:02:48Z",
+ "collected": "2026-12-17T22:15:49Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "nhr9hdv5y00z",
+   "title": "Elevated HTTP 500 Errors and Increased Latency in Production",
+   "impact": "major",
+   "start": "2026-12-17T16:25Z",
+   "end": "2026-12-17T18:19Z",
+   "minutes": 114,
+   "approx": false
+  },
   {
    "code": "hkgx21b3yj18",
    "title": "Delay in processing ACH transactions, Instant Payments, and delivery of related webhooks in production",

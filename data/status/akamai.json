@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-16T21:14:43Z",
+ "collected": "2026-12-17T22:15:31Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "CPS Issues for DV certificates",
    "impact": "minor",
    "start": "2026-12-16T21:03Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-17T15:30Z",
+   "minutes": 1107,
    "approx": false
   },
   {
