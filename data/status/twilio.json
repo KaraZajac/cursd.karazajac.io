@@ -7,9 +7,27 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-17T06:07:53Z",
+ "collected": "2026-12-17T13:29:27Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "31mqh59ts0ml",
+   "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+   "impact": "minor",
+   "start": "2026-12-17T10:15Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ph0qbp9vljr2",
+   "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+   "impact": "minor",
+   "start": "2026-12-17T08:13Z",
+   "end": "2026-12-17T12:32Z",
+   "minutes": 259,
+   "approx": false
+  },
   {
    "code": "5xhlj51d974k",
    "title": "Comms API Delivery Event Issues",
@@ -33,8 +51,8 @@
    "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
    "impact": "minor",
    "start": "2026-12-15T21:58Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-17T06:44Z",
+   "minutes": 1966,
    "approx": false
   },
   {
@@ -120,7 +138,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
