@@ -7,9 +7,27 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-15T14:11:09Z",
+ "collected": "2026-12-18T13:01:55Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "wqgxnggqfm38",
+   "title": "Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
+   "impact": "minor",
+   "start": "2026-12-18T12:58Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "tj28vdjjnpky",
+   "title": "Delayed Sends and Receives - Solana",
+   "impact": "minor",
+   "start": "2026-12-18T11:04Z",
+   "end": "2026-12-18T11:15Z",
+   "minutes": 11,
+   "approx": false
+  },
   {
    "code": "wzct5td1z5n7",
    "title": "Degraded Performance - Direct Buys with BLIK",

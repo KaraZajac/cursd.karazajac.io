@@ -7,16 +7,25 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-18T05:37:48Z",
+ "collected": "2026-12-18T13:00:28Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "83qcp5krjj71",
+   "title": "Service Degradation Affecting Zoom Simulive Webinar",
+   "impact": "minor",
+   "start": "2026-12-18T11:50Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "n6t0tqnx4cvd",
    "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
    "impact": "minor",
    "start": "2026-12-18T00:48Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-18T06:24Z",
+   "minutes": 336,
    "approx": false
   },
   {
