@@ -7,16 +7,43 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-17T22:15:29Z",
+ "collected": "2026-12-18T05:38:02Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "c8hybstqzwq3",
+   "title": "SMS Delivery Receipt Delays from Twilio to Digitel Venezuela",
+   "impact": "minor",
+   "start": "2026-12-18T02:52Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "63cnwf7b411l",
+   "title": "Voice Log Archives Page Errors in Console",
+   "impact": "minor",
+   "start": "2026-12-18T01:36Z",
+   "end": "2026-12-18T03:16Z",
+   "minutes": 100,
+   "approx": false
+  },
+  {
+   "code": "8nd48zzlslsb",
+   "title": "SMS Delivery Delays from Twilio to Tigo Bolivia",
+   "impact": "minor",
+   "start": "2026-12-17T22:55Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "h27bfrc0pgmr",
    "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "impact": "minor",
    "start": "2026-12-17T21:49Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-18T02:24Z",
+   "minutes": 275,
    "approx": false
   },
   {
@@ -147,7 +174,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,

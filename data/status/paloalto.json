@@ -7,7 +7,7 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-17T22:15:37Z",
+ "collected": "2026-12-18T05:38:11Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Prisma Cloud Incident [APP2] - Delayed Updates",
    "impact": "minor",
    "start": "2026-12-17T08:12Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-18T02:16Z",
+   "minutes": 1084,
    "approx": false
   },
   {
