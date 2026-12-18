@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-18T13:01:30Z",
+ "collected": "2026-12-18T22:11:52Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Messaging Delivery Status Information Issues",
    "impact": "minor",
    "start": "2026-12-18T11:20Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-18T14:04Z",
+   "minutes": 164,
    "approx": false
   },
   {

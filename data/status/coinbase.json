@@ -7,7 +7,7 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-18T13:01:55Z",
+ "collected": "2026-12-18T22:12:09Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
    "impact": "minor",
    "start": "2026-12-18T12:58Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-18T13:29Z",
+   "minutes": 31,
    "approx": false
   },
   {

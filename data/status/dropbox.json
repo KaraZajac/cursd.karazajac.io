@@ -7,9 +7,18 @@
  "page_created": "2015-09-14",
  "since": "2016-01-01",
  "first_incident": "2016-04-15",
- "collected": "2026-12-09T11:42:24Z",
+ "collected": "2026-12-18T22:11:40Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "7m184t13hrw5",
+   "title": "Dropbox Chat is not working as expected for some users",
+   "impact": "minor",
+   "start": "2026-12-18T15:52Z",
+   "end": "2026-12-18T16:48Z",
+   "minutes": 56,
+   "approx": false
+  },
   {
    "code": "9fjv6x2hhk1t",
    "title": "Dropbox is not working as expected for some users",

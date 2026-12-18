@@ -7,9 +7,18 @@
  "page_created": "2019-01-02",
  "since": "2019-01-02",
  "first_incident": "2021-01-07",
- "collected": "2026-12-04T21:00:01Z",
+ "collected": "2026-12-18T22:12:07Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "wky4mrdj14kg",
+   "title": "Temporary suspension of some MYR transfers",
+   "impact": "minor",
+   "start": "2026-12-18T18:50Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "gsmzzn480xgv",
    "title": "Temporary suspension of GHS transfers",

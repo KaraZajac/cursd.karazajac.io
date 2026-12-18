@@ -7,9 +7,27 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-18T05:38:11Z",
+ "collected": "2026-12-18T22:12:01Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "zpt636xdpbw8",
+   "title": "Enterprise DLP: US West Increased Latency and Error Rates",
+   "impact": "minor",
+   "start": "2026-12-18T18:42Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "cx70qr5xh905",
+   "title": "ADNS Resolver Config Intermittent Failures",
+   "impact": "minor",
+   "start": "2026-12-18T18:22Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "qd7gxlldll6w",
    "title": "Prisma Cloud Incident [APP2] - Delayed Updates",

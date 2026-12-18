@@ -7,9 +7,18 @@
  "page_created": "2016-03-24",
  "since": "2016-03-24",
  "first_incident": "2018-07-12",
- "collected": "2026-12-08T18:47:57Z",
+ "collected": "2026-12-18T22:12:22Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "2vzqzw550qpz",
+   "title": "Payroll Deposit Delay",
+   "impact": "minor",
+   "start": "2026-12-18T15:27Z",
+   "end": "2026-12-18T16:43Z",
+   "minutes": 76,
+   "approx": false
+  },
   {
    "code": "3wlwn4mld3h2",
    "title": "Unable to Archive Employees",
