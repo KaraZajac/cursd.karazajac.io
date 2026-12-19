@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-18T22:11:35Z",
+ "collected": "2026-12-19T05:27:56Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "my0j4p2w7cvb",
+   "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",
+   "impact": "minor",
+   "start": "2026-12-19T03:43Z",
+   "end": "2026-12-19T04:44Z",
+   "minutes": 61,
+   "approx": false
+  },
   {
    "code": "83qcp5krjj71",
    "title": "Service Degradation Affecting Zoom Simulive Webinar",

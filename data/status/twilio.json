@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-18T22:11:52Z",
+ "collected": "2026-12-19T05:28:11Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "x5ycyxnt2byq",
+   "title": "SMS Delivery Delays from Twilio to Freedom Canada",
+   "impact": "minor",
+   "start": "2026-12-19T04:53Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "z7fbx3jvcxhs",
    "title": "Messaging Delivery Status Information Issues",
@@ -183,7 +192,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,

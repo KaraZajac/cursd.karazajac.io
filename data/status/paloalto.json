@@ -7,7 +7,7 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-18T22:12:01Z",
+ "collected": "2026-12-19T05:28:19Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -24,8 +24,8 @@
    "title": "ADNS Resolver Config Intermittent Failures",
    "impact": "minor",
    "start": "2026-12-18T18:22Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-19T04:33Z",
+   "minutes": 611,
    "approx": false
   },
   {

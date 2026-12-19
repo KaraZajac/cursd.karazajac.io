@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-17T22:15:31Z",
+ "collected": "2026-12-19T05:28:13Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -39,7 +39,7 @@
   },
   {
    "code": "b0yvz1f8lw49",
-   "title": "Intermittent edge delivery issues with HTTP/3",
+   "title": "Edge Delivery Issues",
    "impact": "minor",
    "start": "2026-11-27T04:26Z",
    "end": null,
