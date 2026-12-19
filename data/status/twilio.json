@@ -7,16 +7,25 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-19T12:32:10Z",
+ "collected": "2026-12-19T21:29:23Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "0dqqkr2kcdk8",
+   "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+   "impact": "minor",
+   "start": "2026-12-19T15:39Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "6r6y9897tqhd",
    "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
    "impact": "minor",
    "start": "2026-12-19T06:42Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-19T16:39Z",
+   "minutes": 597,
    "approx": false
   },
   {
@@ -24,8 +33,8 @@
    "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
    "impact": "minor",
    "start": "2026-12-19T05:39Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-19T13:50Z",
+   "minutes": 491,
    "approx": false
   },
   {
