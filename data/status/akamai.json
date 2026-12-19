@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-19T05:28:13Z",
+ "collected": "2026-12-19T12:32:12Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "mm700sfvwmhv",
+   "title": "Issues with Application Load Balancer (ALB) configuration activations",
+   "impact": "minor",
+   "start": "2026-12-19T05:57Z",
+   "end": "2026-12-19T07:32Z",
+   "minutes": 95,
+   "approx": false
+  },
   {
    "code": "xnw2thqvw520",
    "title": "CPS Issues for DV certificates",

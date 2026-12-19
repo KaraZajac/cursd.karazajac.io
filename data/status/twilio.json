@@ -7,16 +7,34 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-19T05:28:11Z",
+ "collected": "2026-12-19T12:32:10Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "6r6y9897tqhd",
+   "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+   "impact": "minor",
+   "start": "2026-12-19T06:42Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "ctt3y4fd1702",
+   "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+   "impact": "minor",
+   "start": "2026-12-19T05:39Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "x5ycyxnt2byq",
    "title": "SMS Delivery Delays from Twilio to Freedom Canada",
    "impact": "minor",
    "start": "2026-12-19T04:53Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-19T05:46Z",
+   "minutes": 53,
    "approx": false
   },
   {
