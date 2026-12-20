@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-20T05:18:34Z",
+ "collected": "2026-12-20T21:46:09Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "x23b19jqz34g",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
+   "impact": "minor",
+   "start": "2026-12-20T12:56Z",
+   "end": "2026-12-20T21:06Z",
+   "minutes": 490,
+   "approx": false
+  },
   {
    "code": "0dqqkr2kcdk8",
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",

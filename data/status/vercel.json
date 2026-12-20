@@ -7,9 +7,18 @@
  "page_created": "2020-04-21",
  "since": "2020-04-21",
  "first_incident": "2020-05-22",
- "collected": "2026-12-16T08:42:49Z",
+ "collected": "2026-12-20T21:46:22Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "lvsvjh9pl9wm",
+   "title": "Elevated CDN request and function errors",
+   "impact": "major",
+   "start": "2026-12-20T20:19Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "k7gbhq72cbbr",
    "title": "Errors sending notifications",
