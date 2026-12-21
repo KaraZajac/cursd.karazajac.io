@@ -7,9 +7,18 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-19T05:28:19Z",
+ "collected": "2026-12-21T22:18:34Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "vl966fd880b7",
+   "title": "Cortex XDR, Cortex XSIAM, Cortex XSOAR 8, and Cortex Cloud in the US Government region are currently experiencing degraded availability affecting login access",
+   "impact": "minor",
+   "start": "2026-12-21T16:07Z",
+   "end": "2026-12-21T16:40Z",
+   "minutes": 33,
+   "approx": false
+  },
   {
    "code": "zpt636xdpbw8",
    "title": "Enterprise DLP: US West Increased Latency and Error Rates",

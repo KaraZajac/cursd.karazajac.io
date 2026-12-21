@@ -7,16 +7,25 @@
  "page_created": "2020-04-21",
  "since": "2020-04-21",
  "first_incident": "2020-05-22",
- "collected": "2026-12-20T21:46:22Z",
+ "collected": "2026-12-21T22:18:38Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "zg1kbyd1497s",
+   "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+   "impact": "minor",
+   "start": "2026-12-21T13:38Z",
+   "end": "2026-12-21T13:52Z",
+   "minutes": 14,
+   "approx": false
+  },
   {
    "code": "lvsvjh9pl9wm",
    "title": "Elevated CDN request and function errors",
    "impact": "major",
    "start": "2026-12-20T20:19Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-20T23:29Z",
+   "minutes": 190,
    "approx": false
   },
   {
