@@ -65,7 +65,7 @@ for (const p of series) {
   const r = byYear.get(yr);
   if (!r || p.v > r.v) byYear.set(yr, p);
 }
-const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, days: W, points });
+const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, days: W, points, cyber: what !== 'Outage' || undefined });
 ---
 <figure class="chart" data-rolling={cfg}>
   {of && <Label id="rolling-label" of={of} what={label} />}

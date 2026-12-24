@@ -78,7 +78,7 @@ function date(day) {
 for (const fig of document.querySelectorAll('figure[data-rolling]')) {
   const svg = fig.querySelector('svg');
   const cfg = JSON.parse(fig.getAttribute('data-rolling'));
-  const pts = cfg.points; // [[x, y, last day of the window, score, outages], ...], x and y in viewBox units
+  const pts = cfg.points; // [[x, y, last day of the window, score, outages or cyber events], ...], x and y in viewBox units
   const line = svg.querySelector('.xhair');
   const dot = svg.querySelector('.xdot');
   const move = (clientX, clientY) => {
@@ -95,7 +95,8 @@ for (const fig of document.querySelectorAll('figure[data-rolling]')) {
     fill(
       say("Score {score}", { score: num(p[3]) }),
       say("{n} days to {date}##the stretch of days that ends on this date", { n: cfg.days, date: date(p[2]) }),
-      say(p[4] === 1 ? "{n} significant outage" : "{n} significant outages", { n: p[4] }),
+      cfg.cyber ? say(p[4] === 1 ? "{n} significant cyber event" : "{n} significant cyber events", { n: p[4] })
+        : say(p[4] === 1 ? "{n} significant outage" : "{n} significant outages", { n: p[4] }),
     );
     place(clientX, clientY);
   };

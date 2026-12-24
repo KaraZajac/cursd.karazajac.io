@@ -4,9 +4,9 @@
 import Label from './Label.astro';
 import { fmtPct } from '../lib/format.js';
 
-// `of` is the sector the label is about, read out before it.
-interface Props { rows: any[]; label: string; of?: string; trend?: any }
-const { rows, label, of, trend = null } = Astro.props;
+// `of` is the sector the label is about, read out before it; `cyber` counts cyber events, not outages.
+interface Props { rows: any[]; label: string; of?: string; trend?: any; cyber?: boolean }
+const { rows, label, of, trend = null, cyber = false } = Astro.props;
 const w = 1000, h = 260;
 const m = { l: 34, r: 16, t: 22, b: 28 };
 const last = rows.at(-1);
@@ -55,7 +55,7 @@ const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
         <g>
           {segs.map((s) => (
             <path class={`bar s${s.sev}`} d={s.d} tabindex="0"
-              data-tip={`${s.n} ${sevName[s.sev]}`} data-tip-title={`${r.year}${r.partial ? ' so far' : ''}`} data-tip-sub={`${r.significant} significant outages in all`} />
+              data-tip={`${s.n} ${sevName[s.sev]}`} data-tip-title={`${r.year}${r.partial ? ' so far' : ''}`} data-tip-sub={cyber ? `${r.significant} significant cyber events in all` : `${r.significant} significant outages in all`} />
           ))}
           {!(r.partial && pace != null && pace > r.significant && y(r.significant) - y(pace) < 18) && (
             <text x={cx} y={y(r.significant) - 7} text-anchor="middle" class="label-strong">{r.significant}</text>
@@ -85,7 +85,7 @@ const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
     <p class="small muted" style="margin:0.5rem 0 0">
       Trend {trend.years[0]}–{trend.years[1]}: {trend.change >= 0 ? '+' : ''}{fmtPct(trend.change)} a year
       (95% range {trend.low >= 0 ? '+' : ''}{fmtPct(trend.low)} to {trend.high >= 0 ? '+' : ''}{fmtPct(trend.high)}), counting
-      outages rated 3 to 5. Newer outages are easier to find, so treat a rising trend with care.
+      {cyber ? 'events rated 3 to 5. Newer events' : 'outages rated 3 to 5. Newer outages'} are easier to find, so treat a rising trend with care.
     </p>
   )}
   <details class="table-view">
