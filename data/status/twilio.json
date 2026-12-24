@@ -7,16 +7,52 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-21T22:18:24Z",
+ "collected": "2026-12-24T14:43:24Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "xdm09gdz2xhz",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "impact": "minor",
+   "start": "2026-12-24T12:48Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "xk8v737vqs6m",
+   "title": "SMS Delivery Delays from Twilio to Zain Saudi Arabia",
+   "impact": "minor",
+   "start": "2026-12-24T03:11Z",
+   "end": "2026-12-24T06:18Z",
+   "minutes": 187,
+   "approx": false
+  },
+  {
+   "code": "v6q6kqhvm6rx",
+   "title": "SMS Delivery Failures from Twilio to SoftBank Japan",
+   "impact": "minor",
+   "start": "2026-12-23T14:49Z",
+   "end": "2026-12-23T17:08Z",
+   "minutes": 139,
+   "approx": false
+  },
+  {
+   "code": "x3qntjh7gby4",
+   "title": "SMS Delivery Delays from Twilio to CTBC Brazil",
+   "impact": "minor",
+   "start": "2026-12-23T14:01Z",
+   "end": "2026-12-23T18:33Z",
+   "minutes": 272,
+   "approx": false
+  },
   {
    "code": "8zhxbd4ylj91",
    "title": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
    "impact": "minor",
    "start": "2026-12-21T14:46Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-21T23:06Z",
+   "minutes": 500,
    "approx": false
   },
   {
@@ -69,8 +105,8 @@
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
    "impact": "minor",
    "start": "2026-12-19T15:39Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-22T20:34Z",
+   "minutes": 4615,
    "approx": false
   },
   {
@@ -273,7 +309,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
