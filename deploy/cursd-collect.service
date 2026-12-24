@@ -1,0 +1,12 @@
+# Collects CURSD's status pages, feeds and series and pushes what changed (scripts/update.sh).
+# Installed as a systemd user unit; see README.md. It works in a clone of its own, so that a run
+# never touches the checkout in ~/Projects.
+[Unit]
+Description=CURSD: collect status pages, feeds and series
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/bash %h/.local/share/cursd-collect/scripts/update.sh
+TimeoutStartSec=30min
+Nice=10
+NoNewPrivileges=yes
