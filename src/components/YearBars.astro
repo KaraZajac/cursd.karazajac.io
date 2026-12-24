@@ -84,8 +84,8 @@ const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
   {trend && (
     <p class="small muted" style="margin:0.5rem 0 0">
       Trend {trend.years[0]}–{trend.years[1]}: {trend.change >= 0 ? '+' : ''}{fmtPct(trend.change)} a year
-      (95% range {trend.low >= 0 ? '+' : ''}{fmtPct(trend.low)} to {trend.high >= 0 ? '+' : ''}{fmtPct(trend.high)}), counting
-      {cyber ? 'events rated 3 to 5. Newer events' : 'outages rated 3 to 5. Newer outages'} are easier to find, so treat a rising trend with care.
+      (95% range {trend.low >= 0 ? '+' : ''}{fmtPct(trend.low)} to {trend.high >= 0 ? '+' : ''}{fmtPct(trend.high)}), 
+      counting {cyber ? 'events rated 3 to 5. Newer events' : 'outages rated 3 to 5. Newer outages'} are easier to find, so treat a rising trend with care.
     </p>
   )}
   <details class="table-view">
