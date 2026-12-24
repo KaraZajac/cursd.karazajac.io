@@ -37,10 +37,13 @@ function place(x, y) {
   tip.style.top = `${top}px`;
 }
 
+// A long note ends at a word, not in the middle of one
+const short = (note) => (!note || note.length <= 150 ? note : `${note.slice(0, 141).replace(/\s+\S*$/, '').slice(0, 140)}…`);
+
 function show(el, x, y) {
   const d = el.dataset;
   const sub = [d.tipWho, d.tipSub].filter(Boolean).join(' · ');
-  fill(d.tip || el.nextElementSibling?.dataset.title, d.tipTitle, sub, d.tipNote?.slice(0, 140));
+  fill(d.tip || el.nextElementSibling?.dataset.title, d.tipTitle, sub, short(d.tipNote));
   place(x, y);
 }
 function hide() { tip.hidden = true; }
