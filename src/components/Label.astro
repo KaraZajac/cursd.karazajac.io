@@ -1,0 +1,8 @@
+---
+// What a picture is called, "Banks & payments: 30-day outage score since 2016", in two parts
+// for aria-labelledby={`${id} ${id}-b`}: read out as one, but each part is translated once
+// for all the pictures that share it.
+interface Props { id: string; of: string; what: string }
+const { id, of, what } = Astro.props;
+---
+<span hidden id={id}>{`${of}:`}</span><span hidden id={`${id}-b`}>{what}</span>

@@ -11,7 +11,7 @@ const { events, empty = 'No outages in the catalog for this period.' } = Astro.p
       <li>
         <div class="when">{fmtDate(e.date)}</div>
         <div class="what">
-          <a href={`/outages/#${e.id}`}><strong>{e.title}</strong></a>
+          <a href={`/outages/#${e.id}`}><strong data-record="title">{e.title}</strong></a>
           <div class="meta">
             <span class={`sev sev-${e.severity}`}>{SEVERITY[e.severity].label} ({e.severity})</span>
             <span class="tag">{sectorById[e.sector]?.short}</span>

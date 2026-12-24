@@ -79,10 +79,10 @@ const sourceCount = events.reduce((n, e) => n + e.sources.length, 0);
     <table class="data">
       <thead><tr><th>Level</th><th>Share of past windows that scored at least as much</th><th>In words</th></tr></thead>
       <tbody>
-        <tr><td><span class="level level-normal"><span class="ic" aria-hidden="true">●</span>Normal</span></td><td>more than {CUTS.elevated * 100}%</td><td>Business as usual</td></tr>
-        <tr><td><span class="level level-elevated"><span class="ic" aria-hidden="true">▲</span>Elevated</span></td><td>{CUTS.elevated * 100}% or less</td><td>Busier than three in four comparable periods</td></tr>
-        <tr><td><span class="level level-high"><span class="ic" aria-hidden="true">◆</span>High</span></td><td>{CUTS.high * 100}% or less</td><td>Rare: about one period in twenty is this busy</td></tr>
-        <tr><td><span class="level level-abnormal"><span class="ic" aria-hidden="true">■</span>Abnormal</span></td><td>{CUTS.abnormal * 100}% or less</td><td>Exceptional: one period in a hundred, or never</td></tr>
+        <tr><td><span class="level level-normal"><span class="ic" aria-hidden="true">●</span><span>Normal</span></span></td><td>more than {CUTS.elevated * 100}%</td><td>Business as usual</td></tr>
+        <tr><td><span class="level level-elevated"><span class="ic" aria-hidden="true">▲</span><span>Elevated</span></span></td><td>{CUTS.elevated * 100}% or less</td><td>Busier than three in four comparable periods</td></tr>
+        <tr><td><span class="level level-high"><span class="ic" aria-hidden="true">◆</span><span>High</span></span></td><td>{CUTS.high * 100}% or less</td><td>Rare: about one period in twenty is this busy</td></tr>
+        <tr><td><span class="level level-abnormal"><span class="ic" aria-hidden="true">■</span><span>Abnormal</span></span></td><td>{CUTS.abnormal * 100}% or less</td><td>Exceptional: one period in a hundred, or never</td></tr>
       </tbody>
     </table>
     <p>

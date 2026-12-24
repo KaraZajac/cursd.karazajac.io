@@ -59,12 +59,14 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
       <Level level={lv} big />
       <span class="verdict-text">{answer}</span>
     </div>
-    <p class="lede">
-      {plural(all30.count, 'significant outage')} in the last 30 days scored {fmtNum(all30.score)} points
-      (severity 3 counts 1, severity 4 counts 3, severity 5 counts 9). A typical 30 days in the past five years scored
-      {' '}{fmtNum(all30.baseline.median)}, and three in four scored {fmtNum(all30.baseline.p75)} or less. {lastSeen}
-      {hot.length > 0 && <> Most of it comes from {hot.map((x, i) => <>{i > 0 && (i === hot.length - 1 ? ' and ' : ', ')}<a href={`/sectors/${x.s.id}/`}>{x.s.name.toLowerCase()}</a> ({x.a30.level.label.toLowerCase()})</>)}.</>}
-    </p>
+    <div class="lede p">
+      <span>{plural(all30.count, 'significant outage')} in the last 30 days scored {fmtNum(all30.score)} points
+      (severity 3 counts 1, severity 4 counts 3, severity 5 counts 9).</span>{' '}
+      <span>A typical 30 days in the past five years scored
+      {' '}{fmtNum(all30.baseline.median)}, and three in four scored {fmtNum(all30.baseline.p75)} or less.</span>{' '}
+      <span>{lastSeen}</span>
+      {hot.length > 0 && <> <span>Most of it comes from</span> {hot.map((x, i) => <>{i > 0 && (i === hot.length - 1 ? <> <span>and</span> </> : ', ')}<a href={`/sectors/${x.s.id}/`}>{x.s.name.toLowerCase()}</a> (<span>{x.a30.level.label.toLowerCase()}</span>)</>)}.</>}
+    </div>
     <div class="tiles">
       <div class="tile">
         <div class="tile-label">Outages in the news, last 30 days</div>
@@ -120,9 +122,9 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
         return (
           <a class="card sector-card" href={`/sectors/${s.id}/`}>
             <div class="row"><h3>{s.name}</h3><Level level={a30.level} /></div>
-            <div class="figs">score {fmtNum(a30.score)} · typical {fmtNum(a30.baseline.median)} · 90 days: {a90.level?.label ?? '–'}</div>
-            <Spark events={events} asOf={asOf} W={30} sector={s.id} threshold={a30.thresholds?.elevated} label={`${s.name}: 30-day outage score over the last three years`} />
-            <div class="latest">{lead ? <>Latest: {fmtDate(lead.date, { year: false })}, {lead.title}</> : 'No outages in the last 30 days.'}</div>
+            <div class="figs"><span>score {fmtNum(a30.score)}</span> · <span>typical {fmtNum(a30.baseline.median)}</span> · <span>90 days:</span> <span>{a90.level?.label ?? '–'}</span></div>
+            <Spark events={events} asOf={asOf} W={30} sector={s.id} threshold={a30.thresholds?.elevated} of={s.name} label="30-day outage score over the last three years" />
+            <div class="latest">{lead ? <div><span>Latest: {fmtDate(lead.date, { year: false })},</span> <span data-record="title">{lead.title}</span></div> : 'No outages in the last 30 days.'}</div>
           </a>
         );
       })}
@@ -152,7 +154,7 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
           <li>
             <div class="when">{fmtDate(e.date)}</div>
             <div class="what">
-              <a href={`/cyber/events/#${e.id}`}><strong>{e.title}</strong></a>
+              <a href={`/cyber/events/#${e.id}`}><strong data-record="title">{e.title}</strong></a>
               <div class="meta">
                 <span class={`sev sev-${e.severity}`}>Severity {e.severity}</span>
                 <span class="tag">{KIND[e.kind]?.short}</span>

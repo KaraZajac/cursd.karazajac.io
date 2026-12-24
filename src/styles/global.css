@@ -124,7 +124,9 @@ h1, h2, h3, h4 { color: var(--ink-strong); line-height: 1.2; margin: 0; letter-s
 h1 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.6rem); font-weight: 750; letter-spacing: -0.02em; }
 h2 { font-size: 1.35rem; font-weight: 700; }
 h3 { font-size: 1.05rem; font-weight: 650; }
-p { margin: 0 0 0.9em; }
+/* .p: a paragraph made of separate pieces (label, name, sentence), each in its own element so
+   that each is translated once, whatever it stands next to */
+p, .p { margin: 0 0 0.9em; }
 code, .mono { font-family: var(--mono); font-size: 0.88em; }
 small, .small { font-size: 0.85rem; }
 .muted { color: var(--muted); }
@@ -165,7 +167,7 @@ small, .small { font-size: 0.85rem; }
 main { padding: 1.6rem 0 3rem; }
 section { margin: 0 0 2.75rem; }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 0 0 0.9rem; }
-.section-head p { margin: 0.25rem 0 0; color: var(--muted); max-width: 70ch; }
+.section-head p, .section-head .p { margin: 0.25rem 0 0; color: var(--muted); max-width: 70ch; }
 .lede { font-size: 1.08rem; color: var(--ink-2); max-width: 72ch; }
 .eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.4rem; }
 
@@ -298,7 +300,7 @@ table.data th[aria-sort="descending"] button::after { content: " ↓"; }
 .ev-row details summary .t-title::after { content: " +"; color: var(--muted); font-weight: 500; }
 .ev-row details[open] summary .t-title::after { content: " –"; }
 .ev-more { margin: 0.45rem 0 0.2rem; font-size: 0.86rem; color: var(--ink-2); max-width: 75ch; }
-.ev-more p { margin: 0 0 0.4rem; }
+.ev-more p, .ev-more .p { margin: 0 0 0.4rem; }
 .ev-more ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
 
 /* the outage table: columns on wide screens, one card per outage on a phone */

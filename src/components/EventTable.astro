@@ -1,7 +1,10 @@
 ---
 // The outage catalog as a filterable, sortable table. Without JavaScript it is a plain
 // table of everything, newest first.
-import { fmtDate, fmtDuration, fmtCompact, fmtRegion, SEVERITY, CAUSE } from '../lib/format.js';
+// data-record marks the words of the record itself (title, summary, impact, cause), which are
+// translated apart from the site's own; names, places' codes and ids are translate="no".
+import Regions from './Regions.astro';
+import { fmtDate, fmtDuration, fmtCompact, fmtInt, SEVERITY, CAUSE } from '../lib/format.js';
 import { sectorById, sectors } from '../lib/data.js';
 interface Props { events: any[]; id?: string; filters?: boolean; sectorFilter?: boolean }
 const { events, id = 'outages', filters = true, sectorFilter = true } = Astro.props;
@@ -40,7 +43,7 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
         {causes.map((c) => <option value={c}>{CAUSE[c]}</option>)}
       </select>
     </label>
-    <output aria-live="polite">{events.length} outages</output>
+    <output aria-live="polite">{fmtInt(events.length)} outages</output>
   </form>
 )}
 <div class="card table-card">
@@ -66,32 +69,32 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
             <td class="num c-date">{fmtDate(e.date)}</td>
             <td class="c-title">
               <details>
-                <summary><span class="t-title">{e.title}</span></summary>
+                <summary><span class="t-title" data-record="title">{e.title}</span></summary>
                 <div class="ev-more">
-                  {e.summary && <p>{e.summary}</p>}
-                  {e.impact && <p><strong>Impact:</strong> {e.impact}</p>}
-                  <p>
-                    <strong>Who:</strong> {e.orgs.join(', ')}
-                    {e.services.length > 0 && <> · <strong>Services:</strong> {e.services.join(', ')}</>}
-                    · <strong>Where:</strong> {fmtRegion(e.region)}
-                    {e.start_utc && <> · <strong>Began:</strong> {e.start_utc.replace('T', ' ').replace('Z', ' UTC')}</>}
-                  </p>
-                  {e.cause_note && <p><strong>Cause:</strong> {e.cause_note}{e.third_party ? ' (a supplier)' : ''}</p>}
-                  {e.also.length > 0 && <p><strong>Also hit:</strong> {e.also.map((s) => sectorById[s]?.name).join(', ')}</p>}
+                  {e.summary && <p data-record="summary">{e.summary}</p>}
+                  {e.impact && <div class="p"><strong>Impact:</strong> <span data-record="impact">{e.impact}</span></div>}
+                  <div class="p">
+                    <strong>Who:</strong> <span translate="no">{e.orgs.join(', ')}</span>
+                    {e.services.length > 0 && <> · <strong>Services:</strong> <span translate="no">{e.services.join(', ')}</span></>}
+                    · <strong>Where:</strong> <Regions list={e.region} />
+                    {e.start_utc && <> · <strong>Began:</strong> <span translate="no">{e.start_utc.replace('T', ' ').replace('Z', ' UTC')}</span></>}
+                  </div>
+                  {e.cause_note && <div class="p"><strong>Cause:</strong> <span data-record="cause">{e.cause_note}</span>{e.third_party && <>{' '}<span>(a supplier)</span></>}</div>}
+                  {e.also.length > 0 && <div class="p"><strong>Also hit:</strong> {e.also.map((s, i) => <>{i > 0 && ', '}<span>{sectorById[s]?.name}</span></>)}</div>}
                   <p><strong>Sources:</strong></p>
                   <ul>
                     {e.sources.map((s) => (
-                      <li><a href={s.url} rel="noopener noreferrer">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>
+                      <li><a href={s.url} rel="noopener noreferrer" translate="no">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>
                     ))}
                   </ul>
-                  <p class="muted small">Catalog id <code>{e.id}</code> · <a href={`#${e.id}`}>link to this outage</a></p>
+                  <div class="p muted small"><span>Catalog id</span> <code>{e.id}</code> · <a href={`#${e.id}`}>link to this outage</a></div>
                 </div>
               </details>
             </td>
             <td class="c-sector"><span class="tag">{sectorById[e.sector]?.short}</span></td>
             <td class="n c-sev"><span class={`sev sev-${e.severity}`} title={SEVERITY[e.severity].label}>{e.severity}<span class="c-sev-word"> {SEVERITY[e.severity].label}</span></span></td>
             <td class="n c-dur">{e.duration_h != null ? fmtDuration(e.duration_h) : <span class="dash">–</span>}</td>
-            <td class="n c-dd">{e.dd_peak != null ? <>{fmtCompact(e.dd_peak)}<span class="c-dd-word"> Downdetector reports</span></> : <span class="dash">–</span>}</td>
+            <td class="n c-dd">{e.dd_peak != null ? <><span>{fmtCompact(e.dd_peak)}</span><span class="c-dd-word"> Downdetector reports</span></> : <span class="dash">–</span>}</td>
             <td class="small c-cause">{CAUSE[e.cause]}</td>
           </tr>
         ))}

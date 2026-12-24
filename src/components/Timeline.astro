@@ -27,11 +27,9 @@ const dots = events
     cx: +x(e.date).toFixed(1),
     cy: m.t + lane * laneOf[e[field]] + lane / 2,
     r: R[e.severity] ?? 3,
-    tip: JSON.stringify({
-      v: e.title,
-      t: `${fmtDate(e.date)} · ${SEVERITY[e.severity].label} (${e.severity})`,
-      s: [[e.orgs.slice(0, 3).join(', '), e.duration_h != null ? fmtDuration(e.duration_h) : ''].filter(Boolean).join(' · ')],
-    }),
+    when: `${fmtDate(e.date)} · ${SEVERITY[e.severity].label} (${e.severity})`,
+    who: e.orgs.slice(0, 3).join(', '),
+    down: e.duration_h != null ? fmtDuration(e.duration_h) : undefined,
   }));
 const nowX = m.l + ((d1 - W + 1 - d0) / (d1 - d0)) * (w - m.l - m.r);
 ---
@@ -50,13 +48,13 @@ const nowX = m.l + ((d1 - W + 1 - d0) / (d1 - d0)) * (w - m.l - m.r);
       <line class="baseline" x1={m.l} x2={w - m.r} y1={h - m.b + 0.5} y2={h - m.b + 0.5} />
       {dots.map((d) => (
         <g>
-          <circle class="hit" cx={d.cx} cy={d.cy} r={Math.max(9, d.r + 4)} data-tip={d.tip} />
-          <circle class={`dot s${d.e.severity}`} cx={d.cx} cy={d.cy} r={d.r} style="pointer-events:none" />
+          <circle class="hit" cx={d.cx} cy={d.cy} r={Math.max(9, d.r + 4)} data-tip="" data-tip-title={d.when} data-tip-who={d.who} data-tip-sub={d.down} />
+          <circle class={`dot s${d.e.severity}`} cx={d.cx} cy={d.cy} r={d.r} data-record="title" data-title={d.e.title} style="pointer-events:none" />
         </g>
       ))}
     </svg>
   </div>
-  <figcaption class="chart-foot">
+  <figcaption><div class="chart-foot">
     <span class="legend">
       {[5, 4, 3, 2].map((s) => (
         <span class="key"><span class="dt" style={`width:${R[s] * 2}px;height:${R[s] * 2}px;background:var(--sev${s})`}></span>{SEVERITY[s].label} ({s})</span>
@@ -64,5 +62,5 @@ const nowX = m.l + ((d1 - W + 1 - d0) / (d1 - d0)) * (w - m.l - m.r);
       <span class="key"><span class="sw" style="background:var(--window)"></span>The last {W} days</span>
     </span>
     <a href={link}>Every one as a table</a>
-  </figcaption>
+  </div></figcaption>
 </figure>

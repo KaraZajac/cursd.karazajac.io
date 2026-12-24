@@ -35,7 +35,7 @@ const feedRows = feeds.map((f) => ({ f, n: f.records.length, first: f.records.ma
       <div class="svc-grid">
         {rows.filter((r) => r.svc.sector === s.id).map(({ svc, a, q }) => (
           <div class="card svc-card">
-            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : a.stale ? <span class="level level-none">Not posting</span> : <Level level={a.level} />}</div>
+            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer" translate="no">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : a.stale ? <span class="level level-none">Not posting</span> : <Level level={a.level} />}</div>
             <p class="figs">
               {a.tooShort
                 ? `History starts ${fmtDate(svc.first_incident ?? svc.since)}; 18 months are needed.`
@@ -68,7 +68,7 @@ const feedRows = feeds.map((f) => ({ f, n: f.records.length, first: f.records.ma
           <thead><tr><th>Feed</th><th>Sector</th><th class="n">Incidents kept</th><th>Earliest</th><th>Kept since</th></tr></thead>
           <tbody>
             {feedRows.map(({ f, n, first }) => (
-              <tr><td><a href={f.source} rel="noopener noreferrer">{f.name}</a></td><td>{sectorById[f.sector]?.short}</td><td class="n">{n}</td><td>{first ? fmtDate(first) : '–'}</td><td>{fmtDate(f.tracking_since)}</td></tr>
+              <tr><td><a href={f.source} rel="noopener noreferrer" translate="no">{f.name}</a></td><td>{sectorById[f.sector]?.short}</td><td class="n">{n}</td><td>{first ? fmtDate(first) : '–'}</td><td>{fmtDate(f.tracking_since)}</td></tr>
             ))}
           </tbody>
         </table>

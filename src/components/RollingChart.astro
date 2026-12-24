@@ -1,8 +1,9 @@
 ---
 // The rolling outage score since 2016, with the three bars the current window is judged
 // against (drawn over the five-year baseline they come from) and the current window shaded.
-import { eventSeries, statusSeries, toDay, fromDay, START } from '../lib/analysis.js';
-import { fmtDate, fmtNum, plural } from '../lib/format.js';
+import Label from './Label.astro';
+import { eventSeries, toDay, fromDay, START } from '../lib/analysis.js';
+import { fmtDate, fmtNum } from '../lib/format.js';
 
 interface Props {
   asOf: string;
@@ -10,17 +11,17 @@ interface Props {
   assessment: any;
   events?: any[];
   sector?: string | null;
-  service?: any;
   label: string;
+  /** The sector the label is about, read out before it. */
+  of?: string;
   height?: number;
-  unit?: string;
   start?: string;
   /** What the score is of, for the legend ("Outage", "Cyber-event"). */
   what?: string;
 }
-const { asOf, W, assessment: a, events = [], sector = null, service = null, label, height = 250, unit = 'score', start = START, what = 'Outage' } = Astro.props;
+const { asOf, W, assessment: a, events = [], sector = null, label, of, height = 250, start = START, what = 'Outage' } = Astro.props;
 
-const series = service ? statusSeries(service, { asOf, W }) : eventSeries(events, { asOf, W, sector, start });
+const series = eventSeries(events, { asOf, W, sector, start });
 const w = 1000, h = height;
 const m = { l: 34, r: 104, t: 14, b: 26 };
 const d0 = series.length ? series[0].day : toDay(START) + W, d1 = toDay(asOf);
@@ -55,14 +56,8 @@ for (const r of [...thr].reverse()) {
 }
 const nowX = x(d1 - W + 1);
 const last = series.at(-1);
-const word = unit === 'incidents' ? 'major or critical incidents' : 'score';
-const points = series.map((p) => [
-  +x(p.day).toFixed(1),
-  +y(p.v).toFixed(1),
-  `${W} days to ${fmtDate(fromDay(p.day))}`,
-  unit === 'incidents' ? plural(p.v, 'major or critical incident') : `Score ${fmtNum(p.v)}`,
-  unit === 'incidents' ? '' : plural(p.n, 'significant outage'),
-]);
+// for the tooltip, which tip.js words
+const points = series.map((p) => [+x(p.day).toFixed(1), +y(p.v).toFixed(1), p.day, p.v, p.n]);
 // table view: the highest window of each year
 const byYear = new Map();
 for (const p of series) {
@@ -70,11 +65,12 @@ for (const p of series) {
   const r = byYear.get(yr);
   if (!r || p.v > r.v) byYear.set(yr, p);
 }
-const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, points });
+const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, days: W, points });
 ---
 <figure class="chart" data-rolling={cfg}>
+  {of && <Label id="rolling-label" of={of} what={label} />}
   <div class="scroll-x">
-    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label} style="min-width:640px">
+    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={of ? undefined : label} aria-labelledby={of ? 'rolling-label rolling-label-b' : undefined} style="min-width:640px">
       <g class="grid">
         {ticks.map((v) => <line x1={m.l} x2={w - m.r} y1={y(v) + 0.5} y2={y(v) + 0.5} />)}
       </g>
@@ -106,7 +102,7 @@ const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, points });
   </div>
   <figcaption class="chart-foot">
     <span class="legend">
-      <span class="key"><span class="ln" style="border-color:var(--line)"></span>{unit === 'incidents' ? `Major or critical incidents in the ${W} days to each date` : `${what} score of the ${W} days to each date`}</span>
+      <span class="key"><span class="ln" style="border-color:var(--line)"></span>{what} score of the {W} days to each date</span>
       <span class="key"><span class="sw" style="background:var(--window)"></span>The last {W} days</span>
       <span class="key"><span class="ln" style="border-color:var(--critical)"></span>Bars for this window, from the 5 years before it</span>
     </span>
@@ -115,7 +111,7 @@ const cfg = JSON.stringify({ w, x0: m.l, x1: w - m.r, points });
     <summary>Table view</summary>
     <div class="scroll-x">
       <table class="data">
-        <thead><tr><th>Year</th><th class="n">Highest {W}-day {word}</th><th>Window ending</th></tr></thead>
+        <thead><tr><th>Year</th><th class="n">Highest {W}-day score</th><th>Window ending</th></tr></thead>
         <tbody>
           {[...byYear.entries()].map(([yr, p]) => (
             <tr><td>{yr}</td><td class="n">{fmtNum(p.v)}</td><td>{fmtDate(fromDay(p.day))}</td></tr>

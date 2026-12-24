@@ -1,6 +1,8 @@
 ---
 // The cyber-event catalog as a filterable, sortable table (shares table.js with the outages).
-import { fmtDate, fmtDuration, fmtRegion, SEVERITY } from '../lib/format.js';
+// data-record marks the words of the record itself, as in EventTable.astro.
+import Regions from './Regions.astro';
+import { fmtDate, fmtDuration, fmtInt, SEVERITY } from '../lib/format.js';
 import { sectorById, sectors } from '../lib/data.js';
 import { KIND, DISRUPTION, ACTOR } from '../lib/cyber.js';
 interface Props { events: any[]; id?: string }
@@ -25,11 +27,11 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
   <label>Year
     <select name="year"><option value="">All years</option>{years.map((y) => <option value={y}>{y}</option>)}</select>
   </label>
-  <output aria-live="polite">{events.length} cyber events</output>
+  <output aria-live="polite">{fmtInt(events.length)} cyber events</output>
 </form>
 <div class="card table-card">
   <div class="scroll-x">
-    <table class="data ev" id={id} data-filterable data-noun="cyber events">
+    <table class="data ev" id={id} data-filterable data-catalog="cyber">
       <thead>
         <tr>
           <th aria-sort="descending" data-key="date"><button type="button">Date</button></th>
@@ -49,20 +51,20 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
             <td class="num c-date">{fmtDate(e.date)}</td>
             <td class="c-title">
               <details>
-                <summary><span class="t-title">{e.title}</span></summary>
+                <summary><span class="t-title" data-record="title">{e.title}</span></summary>
                 <div class="ev-more">
-                  {e.summary && <p>{e.summary}</p>}
-                  {e.impact && <p><strong>Impact:</strong> {e.impact}</p>}
-                  <p>
-                    <strong>Victims:</strong> {e.orgs.join(', ') || '–'} · <strong>Where:</strong> {fmtRegion(e.region)}
-                    · <strong>Sectors:</strong> {e.sectors.map((s) => sectorById[s]?.name).join(', ')}
-                    {e.duration_h != null && <> · <strong>Down for:</strong> {fmtDuration(e.duration_h)}</>}
-                  </p>
-                  {e.actor && <p><strong>Attribution, as reported:</strong> {e.actor}</p>}
-                  {e.outage_id && <p><strong>Outage:</strong> <a href={`/outages/#${e.outage_id}`}>in the outage catalog</a></p>}
+                  {e.summary && <p data-record="summary">{e.summary}</p>}
+                  {e.impact && <div class="p"><strong>Impact:</strong> <span data-record="impact">{e.impact}</span></div>}
+                  <div class="p">
+                    <strong>Victims:</strong> <span translate="no">{e.orgs.join(', ') || '–'}</span> · <strong>Where:</strong> <Regions list={e.region} />
+                    · <strong>Sectors:</strong> {e.sectors.map((s, i) => <>{i > 0 && ', '}<span>{sectorById[s]?.name}</span></>)}
+                    {e.duration_h != null && <> · <strong>Down for:</strong> <span>{fmtDuration(e.duration_h)}</span></>}
+                  </div>
+                  {e.actor && <div class="p"><strong>Attribution, as reported:</strong> <span data-record="actor">{e.actor}</span></div>}
+                  {e.outage_id && <div class="p"><strong>Outage:</strong> <a href={`/outages/#${e.outage_id}`}>in the outage catalog</a></div>}
                   <p><strong>Sources:</strong></p>
-                  <ul>{e.sources.map((s) => <li><a href={s.url} rel="noopener noreferrer">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>)}</ul>
-                  <p class="muted small">Catalog id <code>{e.id}</code> · <a href={`#${e.id}`}>link to this event</a></p>
+                  <ul>{e.sources.map((s) => <li><a href={s.url} rel="noopener noreferrer" translate="no">{s.publisher || host(s.url)}</a>{s.date && <span class="muted"> · {s.date}</span>}</li>)}</ul>
+                  <div class="p muted small"><span>Catalog id</span> <code>{e.id}</code> · <a href={`#${e.id}`}>link to this event</a></div>
                 </div>
               </details>
             </td>

@@ -23,29 +23,33 @@ const trend = poissonTrend(rows.filter((r) => !r.partial));
 const orgs = byOrg(mine, { minSeverity: 3, top: 12 });
 const orgMax = Math.max(1, ...orgs.map((o) => o.n));
 const svcs = services.filter((s) => s.sector === sector.id).map((svc) => ({ svc, a: assessStatus(svc, { asOf: statusAsOf, W: 90 }), q: quarterly(svc, { asOf: statusAsOf }) }));
-const say = (a) => {
-  if (!a.level) return 'There is not enough history to judge.';
-  if (a.score === 0) return `No outages rated 3 or higher in the last ${a.W} days.`;
+// What a level rests on, as whole sentences (each is translated on its own).
+const why = (a) => {
+  if (!a.level) return ['There is not enough history to judge.'];
+  if (a.score === 0) return [`No outages rated 3 or higher in the last ${a.W} days.`];
   const rare = a.exceed <= 0.01 ? 'fewer than 1 in 100' : `${fmtPct(a.exceed)}`;
-  const last = a.highestSinceStart ? ` No ${a.W} days since 2016 scored this high.` : a.lastAsHigh ? ` Last this high in ${fmtMonth(a.lastAsHigh)}.` : '';
-  return `Score ${fmtNum(a.score)} from ${plural(a.count, 'significant outage')}. Over the past five years, ${rare} of ${a.W}-day windows scored as much; the typical one scored ${fmtNum(a.baseline.median)}.${last}`;
+  return [
+    `Score ${fmtNum(a.score)} from ${plural(a.count, 'significant outage')}.`,
+    `Over the past five years, ${rare} of ${a.W}-day windows scored as much; the typical one scored ${fmtNum(a.baseline.median)}.`,
+    a.highestSinceStart ? `No ${a.W} days since 2016 scored this high.` : a.lastAsHigh ? `Last this high in ${fmtMonth(a.lastAsHigh)}.` : '',
+  ].filter(Boolean);
 };
 ---
 <Base title={sector.name} description={`${sector.name}: are recent outages business as usual? Ten years of outages (${sector.covers}), scored and compared.`}>
-  <p class="crumbs"><a href="/sectors/">Sectors</a> › {sector.name}</p>
+  <div class="crumbs"><a href="/sectors/">Sectors</a> › <span>{sector.name}</span></div>
   <h1>{sector.name}</h1>
-  <p class="lede" style="margin-top:0.5rem">{sector.covers}.</p>
+  <div class="lede p" style="margin-top:0.5rem"><span>{sector.covers}</span>.</div>
 
   <section class="tiles" style="margin-top:1.2rem" aria-label="Levels">
     <div class="tile">
       <div class="tile-label">Last 30 days</div>
       <div class="tile-value"><Level level={a30.level} big /></div>
-      <div class="tile-sub">{say(a30)}</div>
+      <div class="tile-sub">{why(a30).map((t, i) => <>{i > 0 && ' '}<span>{t}</span></>)}</div>
     </div>
     <div class="tile">
       <div class="tile-label">Last 90 days</div>
       <div class="tile-value"><Level level={a90.level} big /></div>
-      <div class="tile-sub">{say(a90)}</div>
+      <div class="tile-sub">{why(a90).map((t, i) => <>{i > 0 && ' '}<span>{t}</span></>)}</div>
     </div>
     <div class="tile">
       <div class="tile-label">Outages in the catalog</div>
@@ -61,12 +65,12 @@ const say = (a) => {
 
   <section aria-labelledby="rolling-h">
     <div class="section-head"><div><h2 id="rolling-h">The 30-day score since 2016</h2><p>The coloured lines are the bars the last 30 days had to clear.</p></div></div>
-    <div class="card"><RollingChart events={events} sector={sector.id} asOf={asOf} W={30} assessment={a30} label={`${sector.name}: 30-day outage score since 2016`} /></div>
+    <div class="card"><RollingChart events={events} sector={sector.id} asOf={asOf} W={30} assessment={a30} of={sector.name} label="30-day outage score since 2016" /></div>
   </section>
 
   <section aria-labelledby="years-h">
     <div class="section-head"><div><h2 id="years-h">Per year</h2><p>Outages rated 3 to 5 in this sector, each year.</p></div></div>
-    <div class="card"><YearBars rows={rows} trend={trend} label={`${sector.name}: significant outages per year`} /></div>
+    <div class="card"><YearBars rows={rows} trend={trend} of={sector.name} label="significant outages per year" /></div>
   </section>
 
   {orgs.length > 0 && (
@@ -76,7 +80,7 @@ const say = (a) => {
         <div class="bars-h">
           {orgs.map((o) => (
             <div class="row">
-              <span class="name" title={o.org}>{o.org}</span>
+              <span class="name" title={o.org} translate="no">{o.org}</span>
               <span class="bar-track"><span class="bar-fill" style={`display:block;width:${(o.n / orgMax) * 100}%`}></span></span>
               <span class="num">{o.n}</span>
             </div>
@@ -92,7 +96,7 @@ const say = (a) => {
       <div class="svc-grid">
         {svcs.map(({ svc, a, q }) => (
           <div class="card svc-card">
-            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : a.stale ? <span class="level level-none">Not posting</span> : <Level level={a.level} />}</div>
+            <div class="row"><h3><a href={`https://${svc.host}/history`} rel="noopener noreferrer" translate="no">{svc.name}</a></h3>{a.tooShort ? <span class="level level-none">Too new</span> : a.stale ? <span class="level level-none">Not posting</span> : <Level level={a.level} />}</div>
             <p class="figs">{a.tooShort ? 'Less than 18 months of history.' : a.stale ? `Nothing posted since ${fmtDate(a.lastPost)}.` : `${a.score} major or critical in 90 days · typical ${fmtNum(a.baseline.median)}`}</p>
             <StatusBars rows={q} label={`${svc.name}: incidents per quarter`} />
           </div>

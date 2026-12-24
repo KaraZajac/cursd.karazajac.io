@@ -34,18 +34,18 @@ if (judge && vals.length >= 9) {
 {s && vals.length > 0 && (
   <div class="card svc-card">
     <div class="row"><h3>{title ?? s.title}</h3>{level && <Level level={level} />}</div>
-    <p class="figs">
-      {fmt(lastV.value)} {unit} in {lastV.period}{vals.length > 1 && <>, against {fmt(vals[0].value)} in {vals[0].period}</>}{peak !== lastV && <>; peak {fmt(peak.value)} in {peak.period}</>}.
-    </p>
+    <div class="figs">
+      <span>{fmt(lastV.value)} {unit} in {lastV.period}{vals.length > 1 && <>, against {fmt(vals[0].value)} in {vals[0].period}</>}</span>{peak !== lastV && <>; <span>peak {fmt(peak.value)} in {peak.period}</span></>}.
+    </div>
     <div class="chart">
       <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={`${s.title}: ${vals[0].period} to ${lastV.period}`}>
-        {bars.map((b, i) => <path class={`bar ${i === bars.length - 1 ? 's4' : 's3'}`} d={b.d} data-tip={JSON.stringify({ v: `${fmt(b.v.value)} ${unit}`, t: b.v.period, s: b.v.note ? [String(b.v.note).slice(0, 140)] : [] })} />)}
+        {bars.map((b, i) => <path class={`bar ${i === bars.length - 1 ? 's4' : 's3'}`} d={b.d} data-tip={`${fmt(b.v.value)} ${unit}`} data-tip-title={b.v.period} data-tip-note={b.v.note || undefined} />)}
         <line class="baseline" x1="0" x2={w} y1={h - m.b + 0.5} y2={h - m.b + 0.5} />
         <text x={bars[0].cx} y={h - 2} text-anchor="start" style="font-size:9px">{vals[0].period}</text>
         <text x={bars.at(-1).cx} y={h - 2} text-anchor="end" style="font-size:9px">{lastV.period}</text>
         <text x={w - 2} y={10} text-anchor="end" style="font-size:9px">max {fmt(vmax)}</text>
       </svg>
     </div>
-    <p class="small muted" style="margin:0.4rem 0 0">{note ?? ''} {s.publisher}: <a href={s.url} rel="noopener noreferrer">{host(s.url)}</a></p>
+    <div class="small muted" style="margin:0.4rem 0 0">{note && <><span>{note}</span>{' '}</>}<span translate="no">{s.publisher}</span>: <a href={s.url} rel="noopener noreferrer" translate="no">{host(s.url)}</a></div>
   </div>
 )}

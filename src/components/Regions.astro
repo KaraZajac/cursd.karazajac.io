@@ -1,0 +1,7 @@
+---
+// Where an event was felt: "Worldwide", names of countries, or the code of a country without a name here.
+import { REGION_NAMES } from '../lib/format.js';
+interface Props { list?: string[] }
+const { list } = Astro.props;
+---
+{(list ?? []).map((r, i) => <>{i > 0 && ', '}<span translate={REGION_NAMES[r] ? undefined : 'no'}>{REGION_NAMES[r] ?? r}</span></>)}

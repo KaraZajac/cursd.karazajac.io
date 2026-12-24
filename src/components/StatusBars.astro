@@ -34,7 +34,7 @@ const bars = rows.map((r, i) => {
     <text x={m.l - 4} y={y(0)} text-anchor="end" aria-hidden="true">0</text>
     {bars.map((b) => (
       <g class="bar" tabindex="-1"
-        data-tip={JSON.stringify({ v: `${b.r.critical + b.r.major} major or critical`, t: `${b.r.q}${b.r.partial ? ' so far' : ''}`, s: [`${b.r.minor} minor · ${b.r.major} major · ${b.r.critical} critical`] })}>
+        data-tip={`${b.r.critical + b.r.major} major or critical`} data-tip-title={`${b.r.q}${b.r.partial ? ' so far' : ''}`} data-tip-sub={`${b.r.minor} minor · ${b.r.major} major · ${b.r.critical} critical`}>
         <rect x={b.x0 - 1} y={m.t} width={bw + 2} height={h - m.t - m.b} fill="transparent" />
         {b.segs.map((s) => <rect class={s.cls} x={s.x} y={s.y} width={bw} height={s.hgt} />)}
       </g>

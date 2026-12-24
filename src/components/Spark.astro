@@ -1,9 +1,11 @@
 ---
 // Sparkline of a rolling score for a sector card: the last three years, the bar the
 // current window had to clear to count as Elevated, and the current value.
+import Label from './Label.astro';
 import { eventSeries, toDay } from '../lib/analysis.js';
-interface Props { events: any[]; asOf: string; W: number; sector: string | null; threshold?: number | null; label: string }
-const { events, asOf, W, sector, threshold = null, label } = Astro.props;
+// The label is about the sector `of`, which is read out before it.
+interface Props { events: any[]; asOf: string; W: number; sector: string; threshold?: number | null; of: string; label: string }
+const { events, asOf, W, sector, threshold = null, of, label } = Astro.props;
 const series = eventSeries(events, { asOf, W, sector });
 const d1 = toDay(asOf), d0 = d1 - Math.round(3 * 365.25);
 const pts = series.filter((p) => p.day >= d0);
@@ -16,7 +18,8 @@ const area = pts.length ? `${path}L${x(pts.at(-1).day).toFixed(1)},${h - pad}L${
 const last = pts.at(-1);
 ---
 <div class="chart">
-  <svg class="spark" viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label}>
+  <Label id={`spark-${sector}`} of={of} what={label} />
+  <svg class="spark" viewBox={`0 0 ${w} ${h}`} role="img" aria-labelledby={`spark-${sector} spark-${sector}-b`}>
     <line class="baseline" x1={pad} x2={w - pad} y1={h - pad + 0.5} y2={h - pad + 0.5} />
     {threshold != null && threshold > 0 && threshold <= vmax && (
       <g class="thr thr-elevated"><line x1={pad} x2={w - pad} y1={y(threshold)} y2={y(threshold)} /></g>

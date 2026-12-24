@@ -55,5 +55,4 @@ export const CAUSE = {
   unknown: 'Not stated',
 };
 export const REGION_NAMES = { global: 'Worldwide', US: 'United States', GB: 'United Kingdom', UK: 'United Kingdom', CA: 'Canada', AU: 'Australia', JP: 'Japan', DE: 'Germany', FR: 'France', IE: 'Ireland', SG: 'Singapore', NZ: 'New Zealand', IN: 'India', NL: 'Netherlands', BE: 'Belgium', KR: 'South Korea', ES: 'Spain', IT: 'Italy', SE: 'Sweden', NO: 'Norway', DK: 'Denmark', CH: 'Switzerland', AT: 'Austria', BR: 'Brazil', MX: 'Mexico', ZA: 'South Africa' };
-export const fmtRegion = (list) => (list ?? []).map((r) => REGION_NAMES[r] ?? r).join(', ');
 export const plural = (n, one, many = `${one}s`) => `${fmtInt(n)} ${n === 1 ? one : many}`;

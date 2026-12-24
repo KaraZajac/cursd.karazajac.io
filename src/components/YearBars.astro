@@ -1,10 +1,12 @@
 ---
 // Significant outages per year, stacked by severity (severe at the base), with this year's
 // pace drawn as an outline over the partial column.
-import { fmtInt, fmtNum, fmtPct } from '../lib/format.js';
+import Label from './Label.astro';
+import { fmtPct } from '../lib/format.js';
 
-interface Props { rows: any[]; label: string; trend?: any }
-const { rows, label, trend = null } = Astro.props;
+// `of` is the sector the label is about, read out before it.
+interface Props { rows: any[]; label: string; of?: string; trend?: any }
+const { rows, label, of, trend = null } = Astro.props;
 const w = 1000, h = 260;
 const m = { l: 34, r: 16, t: 22, b: 28 };
 const last = rows.at(-1);
@@ -44,15 +46,16 @@ const cols = rows.map((r, i) => {
 const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
 ---
 <figure class="chart">
+  {of && <Label id="years-label" of={of} what={label} />}
   <div class="scroll-x">
-    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label} style="min-width:560px">
+    <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={of ? undefined : label} aria-labelledby={of ? 'years-label years-label-b' : undefined} style="min-width:560px">
       <g class="grid">{ticks.map((v) => <line x1={m.l} x2={w - m.r} y1={y(v) + 0.5} y2={y(v) + 0.5} />)}</g>
       <g aria-hidden="true">{ticks.map((v) => <text x={m.l - 8} y={y(v) + 4} text-anchor="end">{v}</text>)}</g>
       {cols.map(({ r, cx, segs }) => (
         <g>
           {segs.map((s) => (
             <path class={`bar s${s.sev}`} d={s.d} tabindex="0"
-              data-tip={JSON.stringify({ v: `${s.n} ${sevName[s.sev]}`, t: `${r.year}${r.partial ? ' so far' : ''}`, s: [`${r.significant} significant outages in all`] })} />
+              data-tip={`${s.n} ${sevName[s.sev]}`} data-tip-title={`${r.year}${r.partial ? ' so far' : ''}`} data-tip-sub={`${r.significant} significant outages in all`} />
           ))}
           {!(r.partial && pace != null && pace > r.significant && y(r.significant) - y(pace) < 18) && (
             <text x={cx} y={y(r.significant) - 7} text-anchor="middle" class="label-strong">{r.significant}</text>
@@ -69,7 +72,7 @@ const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
       <line class="baseline" x1={m.l} x2={w - m.r} y1={y(0) + 0.5} y2={y(0) + 0.5} />
     </svg>
   </div>
-  <figcaption class="chart-foot">
+  <figcaption><div class="chart-foot">
     <span class="legend">
       <span class="key"><span class="sw" style="background:var(--sev5)"></span>Severe (5)</span>
       <span class="key"><span class="sw" style="background:var(--sev4)"></span>Major (4)</span>
@@ -77,7 +80,7 @@ const sevName = { 3: 'significant (3)', 4: 'major (4)', 5: 'severe (5)' };
       {pace != null && <span class="key"><span class="sw" style="border:1.5px solid var(--ink-2);background:transparent"></span>{last.year} at this year's pace</span>}
     </span>
     {last?.partial && <span>* {last.year} to date ({fmtPct(last.fraction)} of the year)</span>}
-  </figcaption>
+  </div></figcaption>
   {trend && (
     <p class="small muted" style="margin:0.5rem 0 0">
       Trend {trend.years[0]}–{trend.years[1]}: {trend.change >= 0 ? '+' : ''}{fmtPct(trend.change)} a year

@@ -37,27 +37,27 @@ const FIELDS = [
       <div class="card">
         <h3>Outage catalog</h3>
         <p class="card-note">{fmtInt(events.length)} outages since 2016, each rated and sourced.</p>
-        <p><a href="/data/events.json">events.json</a> · <a href="/data/events.csv">events.csv</a></p>
+        <p translate="no"><a href="/data/events.json">events.json</a> · <a href="/data/events.csv">events.csv</a></p>
       </div>
       <div class="card">
         <h3>Cyber-event catalog</h3>
         <p class="card-note">{fmtInt(cyber.length)} major cyber events since 2006, each rated and sourced.</p>
-        <p><a href="/data/cyber.json">cyber.json</a> · <a href="/data/cyber.csv">cyber.csv</a> · <a href="/data/cyber-brief.md">brief</a></p>
+        <div class="p"><a href="/data/cyber.json" translate="no">cyber.json</a> · <a href="/data/cyber.csv" translate="no">cyber.csv</a> · <a href="/data/cyber-brief.md">brief</a></div>
       </div>
       <div class="card">
         <h3>Monthly series</h3>
         <p class="card-note">Ransomware leak-site posts, CISA KEV additions, NVD CVEs and Hacker News attention, by month.</p>
-        <p>{Object.values(series).map((s, i) => <>{i > 0 && ' · '}<a href={`/data/series/${s.id}.json`}>{s.id}</a></>)}</p>
+        <p translate="no">{Object.values(series).map((s, i) => <>{i > 0 && ' · '}<a href={`/data/series/${s.id}.json`}>{s.id}</a></>)}</p>
       </div>
       <div class="card">
         <h3>Levels</h3>
         <p class="card-note">The computed 30- and 90-day levels for every sector and status page, with their baselines.</p>
-        <p><a href="/data/indicators.json">indicators.json</a></p>
+        <p translate="no"><a href="/data/indicators.json">indicators.json</a></p>
       </div>
       <div class="card">
         <h3>Research brief and corrections</h3>
         <p class="card-note">The written rules every sector's research followed, and every correction made after checking.</p>
-        <p><a href="/data/research-brief.md">research-brief.md</a> · <a href="/data/corrections.json">corrections.json</a></p>
+        <p translate="no"><a href="/data/research-brief.md">research-brief.md</a> · <a href="/data/corrections.json">corrections.json</a></p>
       </div>
     </div>
   </section>
@@ -65,8 +65,8 @@ const FIELDS = [
   <section aria-labelledby="sp-h">
     <h2 id="sp-h" style="margin-bottom:0.8rem">Status-page histories</h2>
     <p class="muted">Incidents each company rated minor, major or critical, from its public status page.</p>
-    <p style="line-height:2">{services.map((s, i) => <>{i > 0 && ' · '}<a href={`/data/status/${s.id}.json`}>{s.name}</a></>)}</p>
-    <p class="muted">Rolling feeds kept daily: {feeds.map((f, i) => <>{i > 0 && ' · '}<a href={`/data/feeds/${f.id}.json`}>{f.name}</a></>)}</p>
+    <p style="line-height:2" translate="no">{services.map((s, i) => <>{i > 0 && ' · '}<a href={`/data/status/${s.id}.json`}>{s.name}</a></>)}</p>
+    <div class="p muted"><span>Rolling feeds kept daily:</span> <span translate="no">{feeds.map((f, i) => <>{i > 0 && ' · '}<a href={`/data/feeds/${f.id}.json`}>{f.name}</a></>)}</span></div>
   </section>
 
   <section aria-labelledby="schema-h">
@@ -87,6 +87,6 @@ const FIELDS = [
   <section aria-labelledby="pubs-h">
     <h2 id="pubs-h" style="margin-bottom:0.8rem">Most-cited sources</h2>
     <p class="muted" style="max-width:75ch">{fmtInt(pubs.size)} publishers in all. Every outage links to its sources on the <a href="/outages/">catalog page</a>.</p>
-    <p style="line-height:2">{topPubs.map(([p, n], i) => <>{i > 0 && ' · '}{p} <span class="muted">({n})</span></>)}</p>
+    <p style="line-height:2" translate="no">{topPubs.map(([p, n], i) => <>{i > 0 && ' · '}{p} <span class="muted">({n})</span></>)}</p>
   </section>
 </Base>

@@ -50,11 +50,11 @@ const pub = Object.fromEntries((Array.isArray(contextCyber) ? contextCyber : [])
     {have ? (
       <>
         <div class="verdict"><Level level={lv} big /><span class="verdict-text">{answer}</span></div>
-        <p class="lede">
-          {plural(a30.count, 'significant cyber event')} in the last 30 days scored {fmtNum(a30.score)} points on the same scale as outages.
-          A typical 30 days in the past five years scored {fmtNum(a30.baseline.median)}; three in four scored {fmtNum(a30.baseline.p75)} or less.
-          {a30.highestSinceStart ? ' No 30 days since 2006 scored this high.' : a30.lastAsHigh ? ` The last 30-day stretch to score this high ended in ${fmtMonth(a30.lastAsHigh)}.` : ''}
-        </p>
+        <div class="lede p">
+          <span>{plural(a30.count, 'significant cyber event')} in the last 30 days scored {fmtNum(a30.score)} points on the same scale as outages.</span>{' '}
+          <span>A typical 30 days in the past five years scored {fmtNum(a30.baseline.median)}; three in four scored {fmtNum(a30.baseline.p75)} or less.</span>{' '}
+          <span>{a30.highestSinceStart ? 'No 30 days since 2006 scored this high.' : a30.lastAsHigh ? `The last 30-day stretch to score this high ended in ${fmtMonth(a30.lastAsHigh)}.` : ''}</span>
+        </div>
         <div class="tiles">
           <div class="tile"><div class="tile-label">Last 30 days</div><div class="tile-value"><Level level={a30.level} /></div><div class="tile-sub">score {fmtNum(a30.score)} · typical {fmtNum(a30.baseline.median)} · Abnormal from {fmtNum(a30.thresholds?.abnormal)}</div></div>
           <div class="tile"><div class="tile-label">Last 90 days</div><div class="tile-value"><Level level={a90.level} /></div><div class="tile-sub">score {fmtNum(a90.score)} · typical {fmtNum(a90.baseline.median)} · {plural(a90.count, 'significant event')}</div></div>
@@ -68,14 +68,14 @@ const pub = Object.fromEntries((Array.isArray(contextCyber) ? contextCyber : [])
   {have && (
     <>
       <section aria-labelledby="recent-h">
-        <div class="section-head"><div><h2 id="recent-h">The last 90 days</h2><p>Events rated 3 or higher, newest first.{recentModerate > 0 && <> Plus {recentModerate} moderate (severity 2) events in <a href="/cyber/events/">the full table</a>.</>}</p></div></div>
+        <div class="section-head"><div><h2 id="recent-h">The last 90 days</h2><div class="p"><span>Events rated 3 or higher, newest first.</span>{recentModerate > 0 && <> <span>Plus {recentModerate} moderate (severity 2) events in <a href="/cyber/events/">the full table</a>.</span></>}</div></div></div>
         {recent.length ? (
           <ul class="event-list">
             {recent.map((e) => (
               <li>
                 <div class="when">{fmtDate(e.date)}</div>
                 <div class="what">
-                  <a href={`/cyber/events/#${e.id}`}><strong>{e.title}</strong></a>
+                  <a href={`/cyber/events/#${e.id}`}><strong data-record="title">{e.title}</strong></a>
                   <div class="meta">
                     <span class={`sev sev-${e.severity}`}>{SEVERITY[e.severity].label} ({e.severity})</span>
                     <span class="tag">{KIND[e.kind]?.short}</span>
@@ -109,7 +109,7 @@ const pub = Object.fromEntries((Array.isArray(contextCyber) ? contextCyber : [])
         <div class="card">
           <div class="bars-h">
             {kinds.map((k) => (
-              <div class="row" data-tip={JSON.stringify({ v: `${k.all} since 2006`, t: KIND[k.k].label, s: [`${k.recent} since ${Number(asOf.slice(0, 4)) - 4}`] })}>
+              <div class="row" data-tip={`${k.all} since 2006`} data-tip-title={KIND[k.k].label} data-tip-sub={`${k.recent} since ${Number(asOf.slice(0, 4)) - 4}`}>
                 <span class="name">{KIND[k.k].label}</span>
                 <span class="bar-track"><span class="bar-fill" style={`display:block;width:${(k.all / kmax) * 100}%`}></span></span>
                 <span class="num">{k.all}</span>

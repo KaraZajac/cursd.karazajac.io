@@ -6,7 +6,7 @@ const { level, big = false, title } = Astro.props;
 const lv = level ?? null;
 ---
 {lv ? (
-  <span class:list={['level', `level-${lv.id}`, { big }]} title={title}><span class="ic" aria-hidden="true">{lv.icon}</span>{lv.label}</span>
+  <span class:list={['level', `level-${lv.id}`, { big }]} title={title}><span class="ic" aria-hidden="true">{lv.icon}</span><span>{lv.label}</span></span>
 ) : (
   <span class:list={['level', 'level-none', { big }]} title={title}>Not enough history</span>
 )}

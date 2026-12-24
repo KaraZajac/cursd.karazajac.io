@@ -1,4 +1,6 @@
 // Filter and sort the outage tables. Rows carry their values in data- attributes.
+import { say } from './say.js';
+
 for (const table of document.querySelectorAll('table[data-filterable]')) {
   const form = document.querySelector(`form[data-filters-for="${table.id}"]`);
   const body = table.tBodies[0];
@@ -20,8 +22,11 @@ for (const table of document.querySelectorAll('table[data-filterable]')) {
       r.hidden = !ok;
       if (ok) shown++;
     }
-    const noun = table.dataset.noun || 'outages';
-    if (out) out.textContent = shown === rows.length ? `${rows.length} ${noun}` : `${shown} of ${rows.length} ${noun}`;
+    if (!out) return;
+    const n = rows.length, all = shown === n;
+    out.textContent = table.dataset.catalog === 'cyber'
+      ? all ? say("{n} cyber events", { n }) : say("{shown} of {n} cyber events", { shown, n })
+      : all ? say("{n} outages", { n }) : say("{shown} of {n} outages", { shown, n });
   };
   form?.addEventListener('input', apply);
   form?.addEventListener('change', apply);

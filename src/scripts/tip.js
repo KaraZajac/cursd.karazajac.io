@@ -1,23 +1,28 @@
 // One tooltip for the whole page.
-//  - Any element with data-tip='{"v":"value","t":"title","s":["line", ...]}' shows it on
-//    hover and keyboard focus (the values are also in the tables, so the tip never gates).
+//  - Any element with data-tip shows it on hover and keyboard focus (the values are also in
+//    the tables, so the tip never gates). Its lines are the value (data-tip), a title
+//    (data-tip-title) and what is below it: names (data-tip-who), figures (data-tip-sub),
+//    a note (data-tip-note). An empty data-tip takes the title of the record drawn after it.
 //  - A figure[data-rolling] gets a crosshair that snaps to the nearest week.
-// Text goes in with textContent only: titles come from the data files.
+// Text goes in with textContent only: titles come from the data files. The other languages
+// translate the attributes on the page, and the sentences written here through say().
+import { locale, num, say } from './say.js';
 
 const tip = document.getElementById('tip');
 
-function fill(data) {
+function fill(value, title, ...subs) {
   tip.replaceChildren();
   const add = (cls, text) => {
     if (text == null || text === '') return;
     const el = document.createElement('div');
     el.className = cls;
+    el.dir = 'auto';
     el.textContent = text;
     tip.append(el);
   };
-  add('t-value', data.v);
-  add('t-title', data.t);
-  for (const line of data.s ?? []) add('t-sub', line);
+  add('t-value', value);
+  add('t-title', title);
+  for (const line of subs) add('t-sub', line);
 }
 
 function place(x, y) {
@@ -32,12 +37,12 @@ function place(x, y) {
   tip.style.top = `${top}px`;
 }
 
-function parse(el) {
-  const raw = el.getAttribute('data-tip');
-  try { return JSON.parse(raw); } catch { return { t: raw }; }
+function show(el, x, y) {
+  const d = el.dataset;
+  const sub = [d.tipWho, d.tipSub].filter(Boolean).join(' · ');
+  fill(d.tip || el.nextElementSibling?.dataset.title, d.tipTitle, sub, d.tipNote?.slice(0, 140));
+  place(x, y);
 }
-
-function show(el, x, y) { fill(parse(el)); place(x, y); }
 function hide() { tip.hidden = true; }
 
 document.addEventListener('pointerover', (ev) => {
@@ -61,11 +66,19 @@ document.addEventListener('focusin', (ev) => {
 document.addEventListener('focusout', hide);
 window.addEventListener('scroll', hide, { passive: true });
 
+// 17 Nov 2026 in English, as everywhere on the site; the other languages in their own way
+function date(day) {
+  const d = new Date(day * 864e5);
+  const as = (options) => d.toLocaleDateString(locale, { timeZone: 'UTC', ...options });
+  return locale === 'en-US' ? `${d.getUTCDate()} ${as({ month: 'short' })} ${d.getUTCFullYear()}`
+    : as({ day: 'numeric', month: locale === 'vi' ? 'long' : 'short', year: 'numeric' });
+}
+
 // ---- crosshair on rolling-score charts
 for (const fig of document.querySelectorAll('figure[data-rolling]')) {
   const svg = fig.querySelector('svg');
   const cfg = JSON.parse(fig.getAttribute('data-rolling'));
-  const pts = cfg.points; // [[x, y, label, value, sub], ...] in viewBox units
+  const pts = cfg.points; // [[x, y, last day of the window, score, outages], ...], x and y in viewBox units
   const line = svg.querySelector('.xhair');
   const dot = svg.querySelector('.xdot');
   const move = (clientX, clientY) => {
@@ -79,7 +92,11 @@ for (const fig of document.querySelectorAll('figure[data-rolling]')) {
     line.setAttribute('visibility', 'visible');
     dot.setAttribute('cx', p[0]); dot.setAttribute('cy', p[1]);
     dot.setAttribute('visibility', 'visible');
-    fill({ v: p[3], t: p[2], s: p[4] ? [p[4]] : [] });
+    fill(
+      say("Score {score}", { score: num(p[3]) }),
+      say("{n} days to {date}##the stretch of days that ends on this date", { n: cfg.days, date: date(p[2]) }),
+      say(p[4] === 1 ? "{n} significant outage" : "{n} significant outages", { n: p[4] }),
+    );
     place(clientX, clientY);
   };
   const leave = () => { line.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); hide(); };

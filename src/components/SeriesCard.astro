@@ -20,10 +20,10 @@ const first = vals[0]?.period, last = vals.at(-1)?.period;
   <div class="card svc-card">
     <div class="row"><h3>{title ?? s.name}</h3>{lm ? <Level level={lm.level} /> : <span class="level level-none">Too new</span>}</div>
     {lm ? (
-      <p class="figs">
-        {fmtInt(lm.last.value)} in {fmtMonth(lm.last.period)}; the past {lm.prev.length} months' typical was {fmtInt(lm.median)}, and
-        {' '}{fmtPct(lm.exceed)} of them had as many.{lm.current && <> {fmtMonth(lm.current.period)} so far: {fmtInt(lm.current.value)}.</>}
-      </p>
+      <div class="figs">
+        <span>{fmtInt(lm.last.value)} in {fmtMonth(lm.last.period)}; the past {lm.prev.length} months' typical was {fmtInt(lm.median)}, and
+        {' '}{fmtPct(lm.exceed)} of them had as many.</span>{lm.current && <>{' '}<span>{fmtMonth(lm.current.period)} so far: {fmtInt(lm.current.value)}.</span></>}
+      </div>
     ) : <p class="figs">Not enough months yet to judge.</p>}
     {vals.length > 2 && (
       <div class="chart">
@@ -37,6 +37,6 @@ const first = vals[0]?.period, last = vals.at(-1)?.period;
         </svg>
       </div>
     )}
-    <p class="small muted" style="margin:0.45rem 0 0">{note ?? s.note} <a href={s.source}>{host(s.source)}</a> · <a href={`/data/series/${s.id}.json`}>data</a></p>
+    <div class="small muted" style="margin:0.45rem 0 0"><span>{note ?? s.note}</span> <a href={s.source} translate="no">{host(s.source)}</a> · <a href={`/data/series/${s.id}.json`}>data</a></div>
   </div>
 )}

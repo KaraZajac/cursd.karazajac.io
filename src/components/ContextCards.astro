@@ -1,6 +1,7 @@
 ---
 // Published industry figures (data/context.json). The home page shows six headline cards;
-// the data page (full) lists every series with its values, notes and source.
+// the data page (full) lists every series with its values, notes and source. data-note marks
+// the series' own titles and notes, for whoever translates them.
 import Level from './Level.astro';
 import { context } from '../lib/data.js';
 import { levelFor } from '../lib/analysis.js';
@@ -97,7 +98,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
             <svg viewBox={`0 0 ${upCols.w} ${upCols.h}`} role="img" aria-label="Uptime Institute: publicly reported outages per year">
               {upCols.bars.map((b) => (
                 <g>
-                  <path class="bar s3" d={b.d} data-tip={JSON.stringify({ v: `${b.v.value} outages`, t: b.v.period })} />
+                  <path class="bar s3" d={b.d} data-tip={`${b.v.value} outages`} data-tip-title={b.v.period} />
                   {b.label && <text x={b.cx} y={upCols.y(b.v.value) - 3} text-anchor="middle" style="font-size:9px">{b.v.value}</text>}
                 </g>
               ))}
@@ -106,7 +107,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
               <text x={upCols.bars.at(-1).cx} y={upCols.h - 2} text-anchor="middle" style="font-size:9px">{upCols.bars.at(-1).v.period}</text>
             </svg>
           </div>
-          <p class="small muted" style="margin:0.4rem 0 0">Uptime says the counts follow what gets reported, not every outage. <a href={uptime.url}>Annual Outage Analysis 2026</a>.</p>
+          <div class="small muted" style="margin:0.4rem 0 0"><span>Uptime says the counts follow what gets reported, not every outage.</span> <a href={uptime.url} translate="no">Annual Outage Analysis 2026</a>.</div>
         </div>
       )}
       {paraCols && (
@@ -117,7 +118,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
             <svg viewBox={`0 0 ${paraCols.w} ${paraCols.h}`} role="img" aria-label="Parametrix: critical cloud downtime hours per year">
               {paraCols.bars.map((b) => (
                 <g>
-                  <path class="bar s4" d={b.d} data-tip={JSON.stringify({ v: `${fmtNum(b.v.value)} hours`, t: b.v.period })} />
+                  <path class="bar s4" d={b.d} data-tip={`${fmtNum(b.v.value)} hours`} data-tip-title={b.v.period} />
                   <text x={b.cx} y={paraCols.y(b.v.value) - 3} text-anchor="middle" style="font-size:9px">{fmtNum(b.v.value, 0)}</text>
                   <text x={b.cx} y={paraCols.h - 2} text-anchor="middle" style="font-size:9px">{b.v.period}</text>
                 </g>
@@ -125,7 +126,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
               <line class="baseline" x1="0" x2={paraCols.w} y1={paraCols.base + 0.5} y2={paraCols.base + 0.5} />
             </svg>
           </div>
-          <p class="small muted" style="margin:0.4rem 0 0"><a href={para.url}>Parametrix Cloud Outage Risk Report</a>.</p>
+          <p class="small muted" style="margin:0.4rem 0 0"><a href={para.url} translate="no">Parametrix Cloud Outage Risk Report</a>.</p>
         </div>
       )}
       {gao && (
@@ -133,16 +134,16 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
           <h3>Aging FAA systems</h3>
           <p class="card-note">Of the FAA's {gaoVal('systems assessed')} air traffic control systems, {gaoVal('unsustainable')} were rated unsustainable and {gaoVal('potentially unsustainable')} potentially unsustainable in its 2024 risk assessment, as reported by GAO.</p>
           <div style="display:flex;gap:2px;height:12px;margin:0.4rem 0 0.5rem" role="img" aria-label={`${gaoVal('unsustainable')} unsustainable, ${gaoVal('potentially unsustainable')} potentially unsustainable, ${gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')} other`}>
-            <span style={`flex:${gaoVal('unsustainable')};background:var(--critical);border-radius:6px 0 0 6px`}></span>
+            <span style={`flex:${gaoVal('unsustainable')};background:var(--critical);border-start-start-radius:6px;border-end-start-radius:6px`}></span>
             <span style={`flex:${gaoVal('potentially unsustainable')};background:var(--serious)`}></span>
-            <span style={`flex:${gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')};background:var(--surface-3);border-radius:0 6px 6px 0`}></span>
+            <span style={`flex:${gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')};background:var(--surface-3);border-start-end-radius:6px;border-end-end-radius:6px`}></span>
           </div>
           <div class="legend">
             <span class="key"><span class="sw" style="background:var(--critical)"></span>Unsustainable {gaoVal('unsustainable')}</span>
             <span class="key"><span class="sw" style="background:var(--serious)"></span>Potentially {gaoVal('potentially unsustainable')}</span>
             <span class="key"><span class="sw" style="background:var(--surface-3)"></span>Other {gaoVal('systems assessed') - gaoVal('unsustainable') - gaoVal('potentially unsustainable')}</span>
           </div>
-          <p class="small muted" style="margin:0.5rem 0 0"><a href={gao.url}>GAO-26-107992</a>.</p>
+          <p class="small muted" style="margin:0.5rem 0 0"><a href={gao.url} translate="no">GAO-26-107992</a>.</p>
         </div>
       )}
       {uk && (
@@ -161,7 +162,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
             <svg viewBox={`0 0 ${enisaCols.w} ${enisaCols.h}`} role="img" aria-label="ENISA: major EU telecom incidents per year">
               {enisaCols.bars.map((b) => (
                 <g>
-                  <path class="bar s3" d={b.d} data-tip={JSON.stringify({ v: `${b.v.value} incidents`, t: b.v.period })} />
+                  <path class="bar s3" d={b.d} data-tip={`${b.v.value} incidents`} data-tip-title={b.v.period} />
                   {b.label && <text x={b.cx} y={enisaCols.y(b.v.value) - 3} text-anchor="middle" style="font-size:9px">{b.v.value}</text>}
                 </g>
               ))}
@@ -170,7 +171,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
               <text x={enisaCols.bars.at(-1).cx} y={enisaCols.h - 2} text-anchor="middle" style="font-size:9px">{enisaCols.bars.at(-1).v.period}</text>
             </svg>
           </div>
-          <p class="small muted" style="margin:0.4rem 0 0"><a href={enisa.values.at(-1).url ?? enisa.url}>ENISA Telecom Security Incidents</a>.</p>
+          <p class="small muted" style="margin:0.4rem 0 0"><a href={enisa.values.at(-1).url ?? enisa.url} translate="no">ENISA Telecom Security Incidents</a>.</p>
         </div>
       )}
     </div>
@@ -183,8 +184,8 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
     <p class="muted" style="max-width:75ch">{intro ?? `${ctx.length} series from outage monitors, surveys, regulators and auditors, each read at the source given. Notes explain definitions and revisions; publishers often restate earlier years.`}</p>
     {ctx.map((s) => (
       <details class="card" style="margin:0 0 0.6rem;padding:0.7rem 1rem">
-        <summary style="cursor:pointer"><strong style="color:var(--ink-strong)">{s.title}</strong> <span class="muted small">· {s.publisher} · {s.values.length} values</span></summary>
-        <p class="small" style="margin:0.6rem 0">{s.notes}</p>
+        <summary style="cursor:pointer"><strong style="color:var(--ink-strong)" data-note="title">{s.title}</strong> <span class="muted small">· <span translate="no">{s.publisher}</span> · <span>{s.values.length} values</span></span></summary>
+        <p class="small" style="margin:0.6rem 0" data-note="series">{s.notes}</p>
         <div class="scroll-x">
           <table class="data">
             <thead><tr><th>Period</th>{s.values.some((v) => v.service) && <th>Service</th>}{s.values.some((v) => v.category) && <th>Category</th>}<th class="n">{s.unit}</th><th>Note</th></tr></thead>
@@ -192,16 +193,16 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
               {s.values.map((v) => (
                 <tr>
                   <td style="white-space:nowrap">{v.period}</td>
-                  {s.values.some((x) => x.service) && <td>{v.service}{v.region ? ` (${v.region})` : ''}</td>}
+                  {s.values.some((x) => x.service) && <td><span translate="no">{v.service}</span>{v.region && <> (<span>{v.region}</span>)</>}</td>}
                   {s.values.some((x) => x.category) && <td>{v.category}</td>}
                   <td class="n">{v.value >= 1e5 ? fmtCompact(v.value) : fmtNum(v.value, Number.isInteger(v.value) ? 0 : 1)}</td>
-                  <td class="small">{v.note}{v.url && v.url !== s.url && <> <a href={v.url}>source</a></>}</td>
+                  <td class="small">{v.note && <span data-note="value">{v.note}</span>}{v.url && v.url !== s.url && <> <a href={v.url}>source</a></>}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p class="small" style="margin:0.5rem 0 0">Source: <a href={s.url} rel="noopener noreferrer">{host(s.url)}</a></p>
+        <div class="small" style="margin:0.5rem 0 0"><span>Source:</span> <a href={s.url} rel="noopener noreferrer" translate="no">{host(s.url)}</a></div>
       </details>
     ))}
   </section>
