@@ -48,6 +48,10 @@ const lastSeen = all30.highestSinceStart
     ? `The last 30-day stretch to score this high ended in ${fmtMonth(all30.lastAsHigh)}.`
     : '';
 const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.severity - a.severity || (a.date < b.date ? 1 : -1));
+// A quiet month fits on the page; in a busy one the rest of the list folds away.
+const listed = [...top, ...all30.events.filter((e) => e.severity < 3)];
+const shown = listed.length > 20 ? listed.slice(0, 15) : listed;
+const folded = listed.slice(shown.length);
 ---
 <Base title="CURSD: are recent outages business as usual?" bare>
   <section class="hero">
@@ -138,7 +142,13 @@ const top = [...all30.events].filter((e) => e.severity >= 3).sort((a, b) => b.se
         <p>{fmtDate(all30.from)} to {fmtDate(asOf)}, most severe first. Severity-2 outages are listed but add nothing to the score.</p>
       </div>
     </div>
-    <EventList events={[...top, ...all30.events.filter((e) => e.severity < 3)]} />
+    <EventList events={shown} />
+    {folded.length > 0 && (
+      <details class="table-view">
+        <summary>{plural(all30.count, 'significant outage')} in all</summary>
+        <EventList events={folded} />
+      </details>
+    )}
   </section>
 
   {cyberRecent.length > 0 && (
