@@ -56,9 +56,15 @@ function columns(series: any, { last = 10 } = {}) {
 }
 const uptime = by['uptime-public-outages-count'];
 const upCols = columns(uptime);
-const serious = by['uptime-serious-severe-share'];
-const seriousLast = serious?.values.at(-1);
-const seriousMax = serious ? serious.values.reduce((a: any, b: any) => (b.value > a.value ? b : a)) : null;
+// Of the publicly reported outages, those that Uptime rated serious (4) or severe (5). Not to be mixed up with
+// uptime-serious-severe-share, which comes from a survey of operators about their own worst outage.
+const rated = (id: string, period: string) => by[id]?.values.find((v: any) => v.period === period)?.value;
+const ratedIn = (period: string) => {
+  const n = [rated('uptime-public-serious-share', period), rated('uptime-public-severe-share', period)];
+  return n.every((x) => typeof x === 'number') ? { period, value: n[0] + n[1] } : null;
+};
+const lastYear = by['uptime-public-serious-share']?.values.at(-1)?.period;
+const badLast = lastYear ? ratedIn(lastYear) : null, badBefore = lastYear ? ratedIn(String(Number(lastYear) - 1)) : null;
 const para = by['parametrix-critical-cloud-downtime-hours'];
 const paraCols = columns(para);
 const enisa = by['enisa-telecom-incidents'];
@@ -93,7 +99,7 @@ const cards = [teCard, upCols, paraCols, enisaCols, gao, uk].filter(Boolean).len
       {upCols && (
         <div class="card">
           <h3>Outages in public view</h3>
-          <p class="card-note">Publicly reported outages Uptime Institute tracked each year: flat at about 110–122 since 2020.{seriousLast && <> The share rated serious or severe was {fmtNum(seriousLast.value)}% in {seriousLast.period}, down from {fmtNum(seriousMax.value)}% in {seriousMax.period}.</>}</p>
+          <p class="card-note">Publicly reported outages Uptime Institute tracked each year: flat at about 110–122 since 2020.{badLast && badBefore && <> It rated {fmtNum(badLast.value)}% of those in {badLast.period} serious or severe, after {fmtNum(badBefore.value)}% in {badBefore.period}.</>}</p>
           <div class="chart">
             <svg viewBox={`0 0 ${upCols.w} ${upCols.h}`} role="img" aria-label="Uptime Institute: publicly reported outages per year">
               {upCols.bars.map((b) => (
