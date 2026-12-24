@@ -22,6 +22,8 @@ const FLOOR = '2016-01-01';
 const UA = 'CURSD outage research (https://cursd.karazajac.io)';
 const PAUSE_MS = 400;
 const RECENT_PAGES = 2; // an incremental run re-reads the last six months
+const TIMEOUT_MS = 90_000; // some pages take half a minute to answer the first request of the day
+const AT_ONCE = 6; // services read side by side; each host still gets one request at a time
 
 const args = process.argv.slice(2);
 const full = args.includes('--full');
@@ -37,7 +39,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function getJSON(url) {
   for (let attempt = 1; attempt <= 4; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/json' } });
+      const res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(TIMEOUT_MS) });
       if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
       if (!res.ok) return { error: `HTTP ${res.status}` };
       // A redirect to another host can drop the ?page= parameter and serve page 1 again.
@@ -136,22 +138,25 @@ await mkdir(DIR, { recursive: true });
 // Compare everything but the bookkeeping, so a quiet day writes nothing (and commits nothing).
 const essence = (r) => JSON.stringify({ ...r, collected: null, pages_read: null });
 let failed = 0;
-for (const svc of services) {
-  if (only.size && !only.has(svc.id)) continue;
-  const file = join(DIR, `${svc.id}.json`);
-  const existing = existsSync(file) ? JSON.parse(await readFile(file, 'utf8')) : null;
-  try {
-    const res = await collect(svc, existing);
-    if (!existing || essence(existing) !== essence(res)) await writeFile(file, JSON.stringify(res, null, 1) + '\n');
-    const by = {};
-    for (const i of res.incidents) by[i.impact] = (by[i.impact] ?? 0) + 1;
-    console.log(`${svc.id.padEnd(12)} since ${res.since}  ${String(res.incidents.length).padStart(5)} incidents  ${JSON.stringify(by)}  (${res.pages_read} pages)`);
-  } catch (err) {
-    failed++;
-    console.error(`${svc.id}: FAILED ${err.message}`);
+const queue = services.filter((svc) => !only.size || only.has(svc.id));
+async function worker() {
+  while (queue.length) {
+    const svc = queue.shift();
+    const file = join(DIR, `${svc.id}.json`);
+    const existing = existsSync(file) ? JSON.parse(await readFile(file, 'utf8')) : null;
+    try {
+      const res = await collect(svc, existing);
+      if (!existing || essence(existing) !== essence(res)) await writeFile(file, JSON.stringify(res, null, 1) + '\n');
+      const by = {};
+      for (const i of res.incidents) by[i.impact] = (by[i.impact] ?? 0) + 1;
+      console.log(`${svc.id.padEnd(12)} since ${res.since}  ${String(res.incidents.length).padStart(5)} incidents  ${JSON.stringify(by)}  (${res.pages_read} pages)`);
+    } catch (err) {
+      failed++;
+      console.error(`${svc.id}: FAILED ${err.message}`);
+    }
   }
-  await sleep(PAUSE_MS);
 }
+await Promise.all(Array.from({ length: AT_ONCE }, worker));
 // One small file records the day the pages were last read; the site judges the last 90 days
 // up to that day.
 if (!only.size && failed < services.length) {
