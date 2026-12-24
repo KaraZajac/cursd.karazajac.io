@@ -8,7 +8,7 @@ years and some well-known outages are missing. This pass fills those gaps. **Eve
 ## What is different this time
 
 1. **Check the catalog before adding anything.** The merged catalog is
-   `/home/kara/Projects/cursd.karazajac.io/data/events.json` (`events` array, each with `date`,
+   `data/events.json` (`events` array, each with `date`,
    `title`, `orgs`, `sector`). An outage already there (same organisation within about three
    days) must not be added again. Use a quick `python3 -c` or `grep -i` on that file.
 2. **Search is rationed.** All agents share a web-search budget of about 100 searches an hour.

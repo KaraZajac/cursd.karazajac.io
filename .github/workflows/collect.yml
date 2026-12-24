@@ -1,16 +1,15 @@
-# Read the public status pages, feeds and series and commit what changed (scripts/update.sh).
-# A commit to main makes the server rebuild the site (cursd-sync on the server, every
-# 10 minutes).
+# Read the public status pages, feeds and series every six hours and commit what changed
+# (scripts/update.sh). A commit to main makes the server rebuild the site (cursd-sync on the
+# server, every 10 minutes). Quiet runs commit nothing.
 #
-# Only by hand (Actions, Collect status data, Run workflow). The regular runs come from a timer
-# on Kara's laptop, deploy/cursd-collect.timer: for a private repository GitHub refuses every run
-# once the account's free minutes are used up or a payment fails, as it did from 21 December 2026.
-# To give the schedule back to GitHub, add this under "on:" and switch the timer off:
-#   schedule:
-#     - cron: "23 */6 * * *"
+# GitHub often starts a scheduled run hours late, and sends an email about one that fails. The
+# runs cost nothing because the repository is public. While it was private, GitHub refused every
+# run from 21 December 2026 on, for billing reasons.
 name: Collect status data
 
 on:
+  schedule:
+    - cron: "23 */6 * * *"
   workflow_dispatch:
 
 permissions:

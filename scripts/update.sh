@@ -2,10 +2,9 @@
 # Collect everything that updates by itself, commit what changed and push it to main. The
 # server sees the push within ten minutes and publishes the site.
 #
-# Runs every six hours from a systemd user timer (deploy/cursd-collect.timer) in a clone of its
-# own, or by hand on GitHub (.github/workflows/collect.yml). Every attempt starts from
-# origin/main and throws away whatever else is in the folder, so it refuses to run in a
-# checkout that somebody works in: the timer's clone is marked with
+# Runs every six hours in GitHub Actions (.github/workflows/collect.yml). Every attempt starts
+# from origin/main and throws away whatever else is in the folder, so it refuses to run in a
+# checkout that somebody works in. To run it elsewhere, give it a clone of its own, marked with
 #   git config cursd.collector true
 # The two catalogs are not collected: they are reviewed (research/UPDATE.md).
 set -uo pipefail
@@ -14,9 +13,6 @@ FAILED=()
 
 give_up() {
   echo "CURSD update failed: $1" >&2
-  # Without this the site would just go on showing old figures. At most one a run, so four a day.
-  [[ -n "${GITHUB_ACTIONS:-}" ]] || notify-send --app-name=CURSD "CURSD could not update" \
-    "$1. Details: journalctl --user -u cursd-collect" 2>/dev/null
   exit 1
 }
 
@@ -48,7 +44,7 @@ main() {
 
   local try wait
   for try in 1 2 3; do
-    # Right after the laptop wakes there may be no network yet: allow five minutes.
+    # If GitHub does not answer at once, allow it five minutes.
     wait=0
     until git fetch --quiet origin main; do
       (( ++wait <= 10 )) || give_up "GitHub cannot be reached"

@@ -1,6 +1,6 @@
 # CURSD verification pass
 
-The catalog (`/home/kara/Projects/cursd.karazajac.io/data/events.json`) was built by several
+The catalog (`data/events.json`) was built by several
 researchers working fast against a search budget. Before it is published, a sample of its
 records is checked against their own sources. You are a checker: you do not add outages.
 

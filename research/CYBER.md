@@ -90,7 +90,7 @@ can fetch directly, then fetch the articles they cite:
 - CISA emergency directives (https://www.cisa.gov/news-events/directives) and joint advisories.
 - Specialist press archives and tag pages (BleepingComputer, The Record, SecurityWeek, The Register).
 
-Before adding an event, check the outage catalog `/home/kara/Projects/cursd.karazajac.io/data/events.json`:
+Before adding an event, check the outage catalog `data/events.json`:
 if the cyber event caused an outage listed there (same victim, within a few days), add
 `"outage_id": "<that record's id>"` to your record.
 
