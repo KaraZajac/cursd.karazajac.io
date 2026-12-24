@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-24T14:43:24Z",
+ "collected": "2026-12-24T17:41:19Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "9zt2bx1t3s43",
+   "title": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+   "impact": "minor",
+   "start": "2026-12-24T15:03Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "xdm09gdz2xhz",
    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
