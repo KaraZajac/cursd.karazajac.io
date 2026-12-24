@@ -37,8 +37,9 @@ function place(x, y) {
   tip.style.top = `${top}px`;
 }
 
-// A long note ends at a word, not in the middle of one
-const short = (note) => (!note || note.length <= 150 ? note : `${note.slice(0, 141).replace(/\s+\S*$/, '').slice(0, 140)}…`);
+// A long note ends at a word, not in the middle of one. Other languages need more room than English.
+const MOST = locale === 'en-US' ? 140 : 190;
+const short = (note) => (!note || note.length <= MOST + 10 ? note : `${note.slice(0, MOST + 1).replace(/\s+\S*$/, '').slice(0, MOST)}…`);
 
 function show(el, x, y) {
   const d = el.dataset;
