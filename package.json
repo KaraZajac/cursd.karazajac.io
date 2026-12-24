@@ -1,6 +1,7 @@
 {
   "name": "cursd",
   "private": true,
+  "license": "BSD-3-Clause",
   "type": "module",
   "description": "CURSD: Cyber Uptime Reliability Standard Disruptor. Are recent outages business as usual, or abnormal?",
   "engines": {

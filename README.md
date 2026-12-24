@@ -72,3 +72,9 @@ as of the day the catalogs were last reviewed. `research/UPDATE.md` says how a r
 The server checks `main` every 10 minutes (`cursd-sync`) and runs
 `site-deploy cursd.karazajac.io`, which builds and publishes `dist/`; `onion-sync` then
 refreshes the onion copy. A push to `main` is a deploy.
+
+## License
+
+Code and original documentation: [BSD 3-Clause](LICENSE). The catalogs are compiled from public
+reports, and every record names its sources. The status histories, feeds and series are figures of the
+companies, agencies and projects named in them, each under its own terms.
