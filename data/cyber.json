@@ -1,8 +1,3874 @@
 {
- "reviewed": "2026-11-17",
+ "reviewed": "2026-12-24",
  "about": "CURSD cyber-event catalog: major cyberattacks, compromises and mass exploitation that caused or could have caused disruption, 2006 to the review date. See https://cursd.karazajac.io/method/.",
- "count": 765,
+ "count": 856,
  "events": [
+  {
+   "id": "2026-12-24-intrusion-into-keirins-core-system-postpones-all",
+   "date": "2026-12-24",
+   "title": "Intrusion into keirin's core system halts Japan's bicycle racing from 24 December",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "consumer"
+   ],
+   "orgs": [
+    "JKA (Japan Keirin Autorace Foundation)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": null,
+   "impact": "All eight meetings of 24 December called off and bets refunded, then those of the 25th as well, apart from three late-night ones still to be decided; official site KEIRIN.JP shut; personal data of its registered bettors may have leaked; nothing decided yet for racing from the 26th",
+   "summary": "The foundation that runs Japan's bicycle-race betting said that some servers of the sport's core information system had been accessed from outside, and stopped racing nationwide while it investigated.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.watch.impress.co.jp/docs/news/2167624.html",
+     "publisher": "Impress Watch",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50848",
+     "publisher": "netkeirin",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50857",
+     "publisher": "netkeirin",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-24|Intrusion into keirin's core system postpones all of Japan's cycle races for a day"
+   ]
+  },
+  {
+   "id": "2026-12-22-threat-to-granicus-firmstep-takes-uk-councils",
+   "date": "2026-12-22",
+   "title": "Threat to Granicus' Firmstep takes UK councils' online forms offline over Christmas",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public",
+    "cloud"
+   ],
+   "orgs": [
+    "Granicus (Firmstep)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GB",
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "The govService/Firmstep platform on which councils take residents' requests down from 22 December and still off on the 24th, while credentials and access keys were changed",
+   "summary": "Granicus said it had taken the service offline under its security protocols to contain a threat and prevent further exploitation. It found no evidence that customer or personal data had been reached.",
+   "outage_id": "2026-12-22-attack-on-granicus-firmstep-takes-uk-councils",
+   "sources": [
+    {
+     "url": "https://status.granicus.com/incidents/9mp9txskwgkr",
+     "publisher": "Granicus",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.milton-keynes.gov.uk/",
+     "publisher": "Milton Keynes City Council",
+     "date": "2026-12-23"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-22|Threat to Granicus' Firmstep takes UK councils' online forms offline over Christmas"
+   ]
+  },
+  {
+   "id": "2026-12-21-cyberattack-takes-orlando-healths-phones-and-records",
+   "date": "2026-12-21",
+   "title": "Cyberattack takes Orlando Health's phones and electronic systems offline in Florida and Alabama",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Orlando Health",
+    "Baptist Health (Alabama)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Email, outside phone lines, internal messaging and the MyChart portal down; hospitals and clinics in Central Florida wrote records and medication orders by hand and postponed some surgery, and eight-hour waits were reported in emergency rooms; ambulance services not affected",
+   "summary": "The hospital group reported a 'cyber event' early on 21 December that also disrupted phones and electronic systems at its Baptist Health hospitals in Alabama. Systems were still down on 23 December, when patients with appointments were turned away, with no restoration date given.",
+   "outage_id": "2026-12-21-cyberattack-puts-orlando-health-hospitals-in-florida",
+   "sources": [
+    {
+     "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/",
+     "publisher": "WFTV",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353",
+     "publisher": "WVTM 13",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines",
+     "publisher": "FOX 35 Orlando",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.wftv.com/news/local/orlando-health-patients-turned-away-appointments-cyber-event-enters-third-day/APNVFDWGJZC4NAA2ZNBOSUON4Y/",
+     "publisher": "WFTV",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-21|Cyberattack takes Orlando Health's phones and records offline at hospitals in Florida and Alabama"
+   ]
+  },
+  {
+   "id": "2026-12-21-suspected-cyberattack-closes-four-large-russian-pharmacy",
+   "date": "2026-12-21",
+   "title": "Suspected cyberattack closes four large Russian pharmacy chains, including Ozerki and Doctor Stoletov",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Erkapharm",
+    "Ozerki",
+    "Doctor Stoletov",
+    "Samson-Pharma",
+    "Superapteka"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "RU"
+   ],
+   "duration_h": null,
+   "impact": "Shops in Moscow and St Petersburg stopped serving customers and websites, apps and call centres went dark on 21 December; on the 24th the sites were still down and shops visited in St Petersburg still closed, although the company said it was reopening them gradually; the group has more than 1,100 pharmacies and over 7 million customers a month",
+   "summary": "Erkapharm, one of Russia's largest pharmacy operators, spoke only of technical problems, while sources told the trade publication Vademecum that a large hacker attack was the cause. No group has claimed it.",
+   "outage_id": "2026-12-21-outage-closes-four-russian-pharmacy-chains-in",
+   "sources": [
+    {
+     "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+     "publisher": "The Record",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://vademec.ru/news/2026/12/24/erkfarm-prostaivaet-chetvertyy-den/",
+     "publisher": "Vademecum",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.fontanka.ru/2026/12/24/76854652/",
+     "publisher": "Fontanka",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-21|Suspected cyberattack closes four large Russian pharmacy chains, including Ozerki and Doctor Stoletov"
+   ]
+  },
+  {
+   "id": "2026-12-21-cyberattack-shuts-the-app-and-online-office",
+   "date": "2026-12-21",
+   "title": "Cyberattack shuts the app and online office of Spain's traffic authority DGT",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Dirección General de Tráfico (DGT)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "ES"
+   ],
+   "duration_h": null,
+   "impact": "miDGT app, which holds digital driving licences, and the electronic office down from the afternoon of 21 December, then all online services to citizens and companies suspended; still out on 24 December, with the deadlines for fines, licence renewals, vehicle registrations and everything else extended",
+   "summary": "The authority confirmed a cybersecurity incident and said services would return step by step once their safety was checked with the national cryptology centre. Rated 3: a national agency's online services out for days, like the employment service SEPE in 2021.",
+   "outage_id": "2026-12-21-cyberattack-takes-spains-traffic-authority-website-and",
+   "sources": [
+    {
+     "url": "https://rtvc.es/un-ciberataque-afecta-a-los-servicios-de-la-dgt-21diciembre-2026/",
+     "publisher": "RTVC",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.vozpopuli.com/sucesos/un-ciberataque-paraliza-la-dgt-y-desvia-tramites-oficiales-hacia-paginas-de-descargas-de-juegos-en-tailandes.html",
+     "publisher": "Vozpópuli",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.adslzone.net/noticias/seguridad/dgt-sufre-ciberataque-servicio-interrumpido/",
+     "publisher": "ADSLZone",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://rtvc.es/trafico-amplia-los-plazos-de-todos-los-tramites-24-diciembre-2026/",
+     "publisher": "RTVC",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-21|Cyberattack shuts the app and online office of Spain's traffic authority DGT"
+   ]
+  },
+  {
+   "id": "2026-12-21-network-breach-takes-canadian-blood-services-online",
+   "date": "2026-12-21",
+   "title": "Network breach takes Canadian Blood Services' online booking offline before the holidays",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Canadian Blood Services"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "CA"
+   ],
+   "duration_h": null,
+   "impact": "Online services, including appointment booking, unavailable from 21 December and still down the next day; donor centres stayed open and took walk-ins",
+   "summary": "The organisation traced technical problems on 21 December to unauthorised access and shut some systems. It found no evidence that information had been misused.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://globalnews.ca/news/12203172/canadian-blood-services-cybersecurity-breach/",
+     "publisher": "Global News",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
+     "publisher": "The Canadian Press (via CP24)",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-21|Network breach takes Canadian Blood Services' online booking offline before the holidays"
+   ]
+  },
+  {
+   "id": "2026-12-21-card-skimmers-slip-into-digicert-barnes-noble",
+   "date": "2026-12-21",
+   "title": "Card skimmers slip into DigiCert, Barnes & Noble and other shops through hijacked supplier scripts",
+   "kind": "supply-chain",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "commerce",
+    "cloud"
+   ],
+   "orgs": [
+    "Clarip",
+    "TransPerfect (OneLink)",
+    "DigiCert",
+    "Barnes & Noble"
+   ],
+   "actor": "unattributed; tracked as QuickFetch by Sansec",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "On 21 December scripts hosted by the privacy-software vendor Clarip were altered for Barnes & Noble and six other shops and cleaned up the same day; on the 22nd a payment-card skimmer was found in the shopping cart of the certificate authority DigiCert, planted through a translation service",
+   "summary": "A group active since at least June moved from small shops to the suppliers of larger ones in October and to large retailers in December, according to the e-commerce security firm Sansec. Earlier targets it names include Fandango, Gap and Lowe's; for most of them theft has not been confirmed.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://sansec.io/research/quickfetch-supply-chain-attacks",
+     "publisher": "Sansec",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-23"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-21|Card skimmers slip into DigiCert, Barnes & Noble and other shops through hijacked supplier scripts"
+   ]
+  },
+  {
+   "id": "2026-12-21-luxembourg-shuts-its-land-registrys-systems-days",
+   "date": "2026-12-21",
+   "title": "Luxembourg shuts its land registry's systems, days after hackers reached a government network",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Administration du cadastre et de la topographie",
+    "Inspection générale de la sécurité sociale"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "LU"
+   ],
+   "duration_h": null,
+   "impact": "All IT services of the land registry and mapping authority, including the national Geoportal, suspended after servers were compromised in the night to 21 December; no return announced by 24 December",
+   "summary": "On 9 December attackers had used the NemesIIS flaw to enter a server of the social security inspectorate and had moved from there to a technical server on the government's IT network. The national cyber risk cell met over both cases; the government has not said that they are linked.",
+   "outage_id": "2026-12-21-server-compromise-shuts-luxembourgs-land-registry-it",
+   "sources": [
+    {
+     "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html",
+     "publisher": "Government of Luxembourg",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html",
+     "publisher": "Government of Luxembourg (Infocrise)",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php111.html",
+     "publisher": "Government of Luxembourg (Infocrise)",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://en.paperjam.lu/article/cadastre-services-suspended-after-malicious-act",
+     "publisher": "Paperjam",
+     "date": "2026-12-21"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-21|Luxembourg shuts its land registry's systems, days after hackers reached a government network"
+   ]
+  },
+  {
+   "id": "2026-12-19-cyberattack-takes-website-and-app-of-portugals",
+   "date": "2026-12-20",
+   "title": "Cyberattack takes website and app of Portugal's largest bank, Caixa Geral, offline for days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "Caixa Geral de Depósitos"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "PT"
+   ],
+   "duration_h": 96,
+   "impact": "Online and mobile banking for more than 2.6 million digital customers of the state-owned bank switched off as a precaution on 20 December; website back on the evening of the 21st, most branch business possible again on the 22nd, app and online banking restored on the morning of the 24th; cards and cash machines kept working",
+   "summary": "Caixa Geral de Depósitos confirmed on 21 December that it had been attacked over the weekend and said it saw no sign that customer data or money were affected.",
+   "outage_id": "2026-12-19-cyberattack-takes-portugals-largest-bank-offline-for",
+   "sources": [
+    {
+     "url": "https://www.rtp.pt/noticias/pais/ciberataque-a-cgd-caixa-retoma-progressivamente-a-disponibilizacao-dos-seus-servicos_n1787160",
+     "publisher": "RTP",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.cmjornal.pt/economia/detalhe/caixa-anuncia-reposicao-gradual-dos-servicos-e-lamenta-constrangimentos-apos-ciberataque",
+     "publisher": "Correio da Manhã",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://pg.publico.pt/2026/12/21/economia/noticia/site-aplicacao-caixa-geral-depositos-estao-indisponiveis-terceiro-dia-2198997",
+     "publisher": "Público",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.noticiasaominuto.com/tech/3103663/cgd-maioria-de-operacoes-ja-pode-ser-feita-patrimonio-nao-foi-afetado",
+     "publisher": "Notícias ao Minuto (Lusa)",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://eco.sapo.pt/2026/12/24/app-e-homebanking-da-caixa-ja-estao-disponiveis-apos-ciberataque/",
+     "publisher": "ECO",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-19|Cyberattack takes website and app of Portugal's largest bank, Caixa Geral, offline for days"
+   ]
+  },
+  {
+   "id": "2026-12-20-attack-on-french-software-firm-cegid-cuts",
+   "date": "2026-12-20",
+   "title": "Attack on French software firm Cegid cuts bank links; Qonto and Thémis Banque suspend services",
+   "kind": "supply-chain",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "finance",
+    "cloud"
+   ],
+   "orgs": [
+    "Cegid",
+    "Qonto",
+    "Thémis Banque"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "FR"
+   ],
+   "duration_h": null,
+   "impact": "Two Cegid platforms that pass statements and payment orders between banks and accounting software shut down; about 22,000 Qonto business customers unable to pay or synchronise through the link, some of whom saw small test payments attempted; Thémis Banque suspended online banking",
+   "summary": "Cegid, whose accounting software is used by 750,000 customers, found the intrusion on 20 December and took both banking services offline. They were still down on 22 December, with no date for their return.",
+   "outage_id": "2026-12-20-attack-on-french-software-firm-cegid-cuts",
+   "sources": [
+    {
+     "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+     "publisher": "The Record",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours",
+     "publisher": "Le Progrès",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-20|Attack on French software firm Cegid cuts bank links; fintechs Qonto and Thémis suspend services"
+   ]
+  },
+  {
+   "id": "2026-12-20-wyoming-takes-state-web-servers-offline-after",
+   "date": "2026-12-20",
+   "title": "Wyoming takes state web servers offline after AI-assisted intrusion",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "State of Wyoming",
+    "Wyoming Enterprise Technology Services"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Governor's website, several online services of the secretary of state and environmental reporting portals unavailable; no date for their return had been given by 22 December",
+   "summary": "State teams isolated the web servers early on 20 December after detecting unauthorised activity. Officials said that automated, AI-assisted tools had been used to find and exploit weaknesses in web applications and servers. Other state sites and services stayed up. The outage at contractor CGI, which had delayed the state's payments to suppliers earlier in the month, was a separate incident.",
+   "outage_id": "2026-12-20-wyoming-takes-state-web-servers-and-online",
+   "sources": [
+    {
+     "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/",
+     "publisher": "StateScoop",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/",
+     "publisher": "WyoFile",
+     "date": "2026-12-21"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-20|Wyoming takes state web servers offline after AI-assisted intrusion"
+   ]
+  },
+  {
+   "id": "2026-12-19-intrusion-takes-electronic-applications-on-japans-myna",
+   "date": "2026-12-19",
+   "title": "Intrusion takes electronic applications on Japan's Myna Portal offline",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Digital Agency (Japan)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": null,
+   "impact": "Online filings to municipalities, such as changes of address, and the one-stop service for founding companies unavailable from the night of 19 December and still off on 22 December; users with urgent passport or child-allowance applications sent to counters",
+   "summary": "Japan's digital minister confirmed unauthorised access to two application systems behind the national citizens' portal, which the agency shut down and cut off from outside. Whether personal data leaked had not been said.",
+   "outage_id": "2026-12-19-unauthorised-access-takes-japans-myna-portal-online",
+   "sources": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+     "publisher": "ITmedia",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.digital.go.jp/speech/minister-261222-01",
+     "publisher": "Digital Agency (Japan)",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-19|Intrusion takes electronic applications on Japan's Myna Portal offline"
+   ]
+  },
+  {
+   "id": "2026-12-19-attack-on-state-telecom-ltt-disrupts-libyan",
+   "date": "2026-12-19",
+   "title": "Attack on state telecom LTT disrupts Libyan government websites",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "telecom",
+    "public"
+   ],
+   "orgs": [
+    "Libya Telecom and Technology (LTT)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "LY"
+   ],
+   "duration_h": null,
+   "impact": "Access to several government sites hosted by the state-owned internet provider disrupted over the weekend of 19-20 December",
+   "summary": "Libya's telecoms and cybersecurity authorities confirmed an attack on LTT's servers and were still working to restore services on 20 December. Which sites were hit was not disclosed.",
+   "outage_id": "2026-12-19-attack-on-libyas-state-telecom-provider-ltt",
+   "sources": [
+    {
+     "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+     "publisher": "The Record",
+     "date": "2026-12-21"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-19|Attack on state telecom LTT disrupts Libyan government websites"
+   ]
+  },
+  {
+   "id": "2026-12-18-cyberattack-stops-belgian-post-bposts-shipping-labels",
+   "date": "2026-12-18",
+   "title": "Cyberattack stops Belgian post bpost's shipping labels in the week before Christmas",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 3,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "bpost"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "BE"
+   ],
+   "duration_h": 84,
+   "impact": "A few hundred online shops, mostly small and medium-sized and with about a quarter of bpost's parcels, could not create labels or ship through it from the evening of 18 December until 22 December; bpost's own web shop and postcard service also offline; parcels already in the network were delivered; identity-card data of 292,000 people stolen",
+   "summary": "Unauthorised access to the national postal operator's online platforms knocked out its Shipping Manager tool in the week before Christmas. All systems were working again on 22 December. That evening bpost confirmed the theft of identity-card data from its registered-mail service and of about 100,000 business contacts.",
+   "outage_id": "2026-12-18-cyberattack-stops-bposts-shipping-label-platform-in",
+   "sources": [
+    {
+     "url": "https://www.rtbf.be/article/une-attaque-informatique-perturbe-les-services-en-ligne-de-bpost-11832707",
+     "publisher": "RTBF",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/20/cyberattaque-chez-bpost-les-services-touches-ne-sont-pas-encore-retablis-MZF6WRXJ3BCHRJXCFDZLD5LPRQ/",
+     "publisher": "Belga via DH",
+     "date": "2026-12-20"
+    },
+    {
+     "url": "https://www.rtbf.be/article/cyberattaque-chez-bpost-pas-encore-de-vue-claire-sur-la-fin-des-problemes-11833125",
+     "publisher": "RTBF",
+     "date": "2026-12-20"
+    },
+    {
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/cyberattaque-chez-bpost-les-boutiques-en-ligne-peuvent-de-nouveau-expedier-des-colis-via-bpost-RKKNIBDMBZASPPZLW7PSCWG5GI/",
+     "publisher": "Belga via La Libre",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.rtbf.be/article/cyberattaques-bpost-confirme-que-les-donnees-de-carte-d-identite-de-292-000-citoyens-ont-ete-illegalement-exfiltrees-pendant-le-week-end-11833998",
+     "publisher": "RTBF",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-18|Cyberattack stops Belgian post bpost's shipping labels in the week before Christmas"
+   ]
+  },
+  {
+   "id": "2026-12-17-ransomware-attack-on-orlen-closes-filling-stations",
+   "date": "2026-12-17",
+   "title": "Ransomware attack on Orlen closes filling stations in Lithuania and Slovakia and halts its gas trading",
+   "kind": "ransomware",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Orlen",
+    "ORLEN Baltics Retail",
+    "ORLEN Unipetrol"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "PL",
+    "LT",
+    "SK",
+    "CZ"
+   ],
+   "duration_h": null,
+   "impact": "Card payments at Orlen's Polish stations and deliveries from its fuel depots disrupted for about a day and a half; all 30 Lithuanian stations and the Slovak network closed, most of the staffed Slovak ones still on 21 December; gas trading on the Polish exchange suspended and wholesale fuel orders in Czechia delayed; refineries kept running",
+   "summary": "The Polish energy group, which runs about 3,500 stations across Europe, was hit on 17 December in what a deputy defence minister called the largest cyberattack on Orlen in years; the digital affairs minister confirmed ransomware. Poland has not attributed it, though the energy minister said Orlen suspected Russia. All fuel depots were working again by the evening of 18 December, but on 22 December the chief executive said that the company was not yet back at full capacity. Rated 3, like the attack on Suncor in 2023: the main failures lasted less than two days.",
+   "outage_id": "2026-12-17-ransomware-at-orlen-disrupts-fuel-depots-card",
+   "sources": [
+    {
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "publisher": "The Record",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+     "publisher": "LRT",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://businessinsider.com.pl/wiadomosci/orlen-sparalizowany-na-slowacji-65-stacji-nadal-zamknietych/9226jt1",
+     "publisher": "Business Insider Polska",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.bankier.pl/wiadomosc/prezes-orlenu-nie-doszlismy-do-stuprocentowej-sprawnosci-dzialania-po-ataku-cyberataku-9243395.html",
+     "publisher": "PAP via Bankier.pl",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-17|Ransomware attack on Orlen closes filling stations in Lithuania and Slovakia and halts its gas trading"
+   ]
+  },
+  {
+   "id": "2026-12-17-advancedmd-shuts-down-its-medical-records-platform",
+   "date": "2026-12-17",
+   "title": "AdvancedMD shuts down its medical-records platform, leaving 14,000 US practices without key tools",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public",
+    "cloud"
+   ],
+   "orgs": [
+    "AdvancedMD",
+    "LifeStance Health"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": 128,
+   "impact": "Medical records, appointments, electronic prescribing, telehealth and billing unavailable to more than 65,000 practitioners at over 14,000 practices from 17 December; limited access from the afternoon of 22 December (Utah time), with other functions returning in stages",
+   "summary": "The Utah software company took its whole cloud platform offline after finding unauthorised activity and said the shutdown, not the intrusion, caused the interruption. It believes no patient data was involved. Rated 3 because the practices affected are mostly small and could go on seeing patients.",
+   "outage_id": "2026-12-17-advancedmd-platform-shutdown-leaves-14000-us-medical",
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://therecord.media/quest-cyberattack-data-sec",
+     "publisher": "The Record",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://status.advancedmd.com/",
+     "publisher": "AdvancedMD (status page)",
+     "date": "2026-12-23"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-17|AdvancedMD shuts down its medical-records platform, leaving 14,000 US practices without key tools"
+   ]
+  },
+  {
+   "id": "2026-12-17-ai-driven-attack-makes-ivanti-shut-its",
+   "date": "2026-12-17",
+   "title": "AI-driven attack makes Ivanti shut its ITSM cloud worldwide; customers' Entra ID credentials abused",
+   "kind": "supply-chain",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "cloud",
+    "workplace"
+   ],
+   "orgs": [
+    "Ivanti"
+   ],
+   "actor": "Storm-3429, a name Microsoft uses for the activity; no government attribution",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "All cloud environments of Ivanti's IT service management product suspended on 21 December with no restoration date; the company told all commercial customers to treat credentials shared with the platform as compromised, and hundreds reported attempts to use them",
+   "summary": "Suspicious activity seen on 17 December in one US data centre region spread to others by 20 December. The attackers used an automated framework, ARTEX according to Ivanti, and took credentials with which they signed in to customers' Microsoft 365 tenants to search mailboxes.",
+   "outage_id": "2026-12-21-ivanti-takes-its-cloud-service-desk-platform",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+     "publisher": "CyberScoop",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-17|AI-driven attack makes Ivanti shut its ITSM cloud worldwide; customers' Entra ID credentials abused"
+   ]
+  },
+  {
+   "id": "2026-12-17-freshbooks-shuts-its-accounting-platform-for-three",
+   "date": "2026-12-17",
+   "title": "FreshBooks shuts its accounting platform for three days after attempted attack",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "cloud",
+    "finance"
+   ],
+   "orgs": [
+    "FreshBooks"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": 72,
+   "impact": "Small businesses could not send invoices, take payments, run payroll or open their accounts from the morning of 17 December until log-in returned on the morning of 20 December; all core services were back that evening",
+   "summary": "FreshBooks first spoke of emergency maintenance, then of a security threat that made it isolate its systems. It said it had found no sign that customer data was affected.",
+   "outage_id": "2026-12-17-freshbooks-accounting-platform-offline-for-three-days",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.accountingtoday.com/news/freshbooks-returns-after-2-day-outage-from-attempted-cyberattack",
+     "publisher": "Accounting Today",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://status.freshbooks.com/",
+     "publisher": "FreshBooks status",
+     "date": "2026-12-20"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-17|FreshBooks shuts its accounting platform for three days after attempted attack"
+   ]
+  },
+  {
+   "id": "2026-12-16-cyberattack-on-billing-provider-csg-blocks-payments",
+   "date": "2026-12-16",
+   "title": "Cyberattack on billing provider CSG blocks payments for Comcast, Spectrum and DISH customers for days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance",
+    "telecom"
+   ],
+   "orgs": [
+    "CSG Systems (CSG Forte)",
+    "Comcast",
+    "Charter Communications (Spectrum)",
+    "DISH Network"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "CSG, which runs billing and customer care for more than 900 companies, shut its systems down; customers of the largest US cable and satellite providers could not pay bills or activate services, and counties could not take card payments for taxes; services began to return in stages on 20 December",
+   "summary": "CSG's payment platform failed on the evening of 16 December, and the next day the company confirmed a security incident; it said it believes artificial intelligence was used and that it is working with the FBI. Rated 3 rather than 4 because television and internet services themselves kept running.",
+   "outage_id": "2026-12-17-cyberattack-at-csg-halts-bill-payment-for",
+   "sources": [
+    {
+     "url": "https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/",
+     "publisher": "Cord Cutters News",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.krcu.org/news/2026-12-21/nationwide-cyberattack-impacts-missouri-taxpayers",
+     "publisher": "KRCU / Missouri News Service",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.cabletv.com/news/csg-cyberattack-bill-pay",
+     "publisher": "CableTV.com",
+     "date": "2026-12-21"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-16|Cyberattack on billing provider CSG blocks payments for Comcast, Spectrum and DISH customers for days"
+   ]
+  },
+  {
+   "id": "2026-12-15-attacks-on-bangladeshs-banks-lead-dozens-of",
+   "date": "2026-12-15",
+   "title": "Attacks on Bangladesh's banks lead dozens of lenders to suspend online services",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 4,
+   "sectors": [
+    "finance",
+    "public"
+   ],
+   "orgs": [
+    "Sonali Bank",
+    "Islami Bank Bangladesh",
+    "Bangladesh Development Bank",
+    "Bangladesh Krishi Bank",
+    "Nagad"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "BD"
+   ],
+   "duration_h": null,
+   "impact": "Central bank named 14 institutions attacked, among them 12 banks and the mobile money service Nagad; money was taken from customer accounts at several; Sonali Bank's digital services were off from mid-December, and on 20-21 December almost all banks, according to Prothom Alo, suspended or limited online transactions; the government said there was no widespread disruption",
+   "summary": "The government traced a parallel, AI-assisted intrusion into servers of the national data centre to 30 November, when attackers used a known GeoServer flaw at an agricultural research council; 72 servers were cleaned or rebuilt. The date is when Sonali Bank's online services stopped. Rated 4 rather than 5 because most shutdowns were precautionary and the government said that digital transactions were not widely disrupted in any sector.",
+   "outage_id": "2026-12-20-cyberattacks-lead-more-than-two-dozen-bangladeshi",
+   "sources": [
+    {
+     "url": "https://en.prothomalo.com/bangladesh/ux3s1e8pl0",
+     "publisher": "Prothom Alo",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://bdnews24.com/business/cs6uvih2fa",
+     "publisher": "bdnews24",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/national/no-widespread-disruption-to-digital-transactions-occurred-in-any-sector",
+     "publisher": "The Financial Express (government statement)",
+     "date": "2026-12-22"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-15|Attacks on Bangladesh's banks lead dozens of lenders to suspend online services"
+   ]
+  },
+  {
+   "id": "2026-12-14-uk-blames-russias-fsb-for-a-june",
+   "date": "2026-12-14",
+   "title": "UK blames Russia's FSB for a June cyberattack on its energy sector",
+   "kind": "intrusion",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "unnamed British energy organisation"
+   ],
+   "actor": "Centre 16 of Russia's FSB, per the UK government ('almost certainly'); attributed together with Poland",
+   "actor_type": "state",
+   "region": [
+    "GB"
+   ],
+   "duration_h": null,
+   "impact": "Impact described as limited, with no threat to the country's energy supply; target and effects not disclosed; the UK sanctioned the unit and briefed energy company chiefs",
+   "summary": "The government said an offensive attack hit a target in Britain's energy sector in June 2026 and called it the first known of its kind by the Russian state against the UK; The Record and The Register pointed to earlier Russian attacks that Britain had itself attributed. The date here is that of the disclosure, 14 December, because the day of the attack is not public. Rated 2: one undisclosed target and, according to the government, a limited impact.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+     "publisher": "GOV.UK",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+     "publisher": "The Register",
+     "date": "2026-12-16"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-14|UK blames Russia's FSB for a June cyberattack on its energy sector, the first of its kind"
+   ]
+  },
+  {
+   "id": "2026-12-13-ransomware-cuts-phones-internet-and-police-systems",
+   "date": "2026-12-13",
+   "title": "Ransomware cuts phones, internet and police systems in Omaha and Douglas County, Nebraska",
+   "kind": "ransomware",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "City of Omaha",
+    "Douglas County, Nebraska",
+    "DOTComm"
+   ],
+   "actor": "a ransomware group, per the city and county; claimed by the INC gang",
+   "actor_type": "criminal",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Phones, internet, computers and printers down across the city and county governments; offices closed, jurors told not to come to court and police booking suspects on paper; emergency calls kept working; services still limited on 23 December",
+   "summary": "The attack began on Sunday 13 December in the systems shared by Nebraska's largest city, of about 488,000 people, and its county. Officials said recovery could take weeks, and on 22 December confirmed ransomware and the theft of data. The shared agency's head of IT said that the attackers got in through NemesIIS, a critical flaw in Microsoft software.",
+   "outage_id": "2026-12-13-ransomware-knocks-out-city-of-omaha-and",
+   "sources": [
+    {
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "publisher": "The Record",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.wowt.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/",
+     "publisher": "WOWT",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.wowt.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/",
+     "publisher": "WOWT",
+     "date": "2026-12-15"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-13|Ransomware cuts phones, internet and police systems in Omaha and Douglas County, Nebraska"
+   ]
+  },
+  {
+   "id": "2026-12-13-gmo-shuts-web-servers-of-onamaecom-and",
+   "date": "2026-12-13",
+   "title": "GMO shuts web servers of Onamae.com and ConoHa WING for a week after intrusion, then again",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "GMO Internet (Onamae.com Rental Server)",
+    "ConoHa WING"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": 133,
+   "impact": "All web servers of two of Japan's large hosting services stopped from 13 December; most mail back the same evening, websites in stages from the 17th, more than half of them by the 19th and all on the 20th; new intrusions on 21-22 December led to another partial shutdown at Onamae.com and disabled accounts",
+   "summary": "GMO found signs of unauthorised access on 12 December and switched the servers off the next day to investigate. Its Onamae Desktop Cloud, shut after a break-in in October, was closed for good on 24 December without returning customers' data.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://internet.watch.impress.co.jp/docs/news/2164487.html",
+     "publisher": "INTERNET Watch",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://atmarkit.itmedia.co.jp/ait/spv/2612/15/news067.html",
+     "publisher": "@IT (ITmedia)",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://internet.gmo/info/news/6/",
+     "publisher": "GMO Internet",
+     "date": "2026-12-20"
+    },
+    {
+     "url": "https://internet.watch.impress.co.jp/docs/news/2167606.html",
+     "publisher": "INTERNET Watch",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://internet.watch.impress.co.jp/docs/news/2167862.html",
+     "publisher": "INTERNET Watch",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-13|GMO shuts web servers of Onamae.com and ConoHa WING for a week after intrusion, then again"
+   ]
+  },
+  {
+   "id": "2026-12-12-ana-cargo-stops-accepting-domestic-freight-across",
+   "date": "2026-12-12",
+   "title": "ANA Cargo stops accepting domestic freight across Japan after intrusion attempts; ANA member services down",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "aviation",
+    "commerce"
+   ],
+   "orgs": [
+    "All Nippon Airways",
+    "ANA Cargo"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": null,
+   "impact": "Domestic cargo reservations and acceptance suspended at all Japanese airports, delaying parcels of Yamato, Sagawa and Japan Post; member functions of a loyalty programme with 47 million members off for about two days; cargo bookings still suspended on 15 December; flights not affected",
+   "summary": "ANA suspended member services on 12 December and its cargo company stopped taking domestic freight after unauthorised access attempts on two separate systems were detected around the same time. ANA found no leak of personal data and reopened member services in stages from the evening of 14 December.",
+   "outage_id": "2026-12-12-intrusion-attempts-lead-ana-to-stop-domestic",
+   "sources": [
+    {
+     "url": "https://www.nippon.com/en/articles/-/58852",
+     "publisher": "Jiji Press via Nippon.com",
+     "date": "2026-12-13"
+    },
+    {
+     "url": "https://www.watch.impress.co.jp/docs/news/2165053.html",
+     "publisher": "Impress Watch",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90915",
+     "publisher": "NHK",
+     "date": "2026-12-13"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-12|ANA Cargo stops accepting domestic freight across Japan after intrusion attempts; ANA member services down"
+   ]
+  },
+  {
+   "id": "2026-12-12-intrusion-shuts-japans-national-billing-system-for",
+   "date": "2026-12-12",
+   "title": "Intrusion shuts Japan's national billing system for nursing-care providers for nine days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Ministry of Health, Labour and Welfare (Japan)",
+    "All-Japan Federation of National Health Insurance Organizations"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": 207,
+   "impact": "Eight linked systems offline from the evening of 12 December, among them the one through which care providers claim insurance payments; four, including billing, back on 21 December; intruders used 384 accounts and filed changes of bank details, which were cancelled",
+   "summary": "The health ministry said attackers used a flaw in its public database of care services to reach the electronic claims system. No damage to claims data had been found; the date for reopening the database was open.",
+   "outage_id": "2026-12-11-intrusion-takes-japans-long-term-care-claims",
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+     "publisher": "Ministry of Health, Labour and Welfare (Japan)",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.sbbit.jp/article/cont1/189450",
+     "publisher": "Business+IT (Japan)",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://smartscope.blog/blog/long-term-care-electronic-billing-system-384-ids-2026/",
+     "publisher": "SmartScope",
+     "date": "2026-12-21"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-12|Intrusion shuts Japan's national billing system for nursing-care providers for nine days"
+   ]
+  },
+  {
+   "id": "2026-12-10-cyberattack-on-vendor-vimo-takes-nine-us",
+   "date": "2026-12-10",
+   "title": "Cyberattack on vendor Vimo takes nine US states' health insurance marketplaces offline at enrolment peak",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Vimo (GetInsured)",
+    "Get Covered Illinois",
+    "Nevada Health Link",
+    "Pennie (Pennsylvania)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Marketplaces of Georgia, Illinois, Minnesota, Nevada, New Jersey, New Mexico, Oregon, Pennsylvania and Virginia went down, days before the 15 December cut-off for January cover in four of them; six were back by 12 December, Illinois, Nevada and Pennsylvania later; data of 63,126 Illinois customers and some Nevada customers exposed; four states extended their deadlines",
+   "summary": "Unusual activity at Vimo, formerly GetInsured, which runs the enrolment platforms of nine states, led the company and the states to take the marketplaces offline from 10 December. Vimo later confirmed that consumer data in two states had been exposed; the federal HealthCare.gov was not affected.",
+   "outage_id": "2026-12-10-vendor-security-incident-takes-nine-us-state",
+   "sources": [
+    {
+     "url": "https://www.nbcconnecticut.com/news/national-international/unusual-cyber-activity-health-insurance-marketplaces-offline/3805373/",
+     "publisher": "NBC News",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.newsweek.com/map-shows-states-where-health-insurance-unemployment-systems-still-down-12820573",
+     "publisher": "Newsweek",
+     "date": "2026-12-13"
+    },
+    {
+     "url": "https://www.yourvalley.net/stories/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor,750858",
+     "publisher": "AP via Daily Independent",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.insurancebusinessmag.com/us/news/benefits/nine-state-aca-marketplaces-went-down-during-open-enrollment--here-are-the-new-deadlines-601143.aspx",
+     "publisher": "Insurance Business",
+     "date": "2026-12-15"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-10|Cyberattack on vendor Vimo takes nine US states' health insurance marketplaces offline at enrolment peak"
+   ]
+  },
+  {
+   "id": "2026-12-10-czech-interior-ministry-cuts-its-whole-network",
+   "date": "2026-12-10",
+   "title": "Czech Interior Ministry cuts its whole network after cyberattack; ID cards, passports and portals down",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Ministry of the Interior (Czechia)",
+    "Digital and Information Agency (Czechia)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "CZ"
+   ],
+   "duration_h": null,
+   "impact": "The issue of passports, identity cards and driving licences and changes to the population register stopped across the country on 11 December, though applications for cards and passports were taken again from that morning; immigration offices closed; the Citizen Portal, the public administration portal and the eDoklady digital ID went down with them; most public services back over the following weekend, the ministry's internal network still disrupted, with full recovery possibly months away",
+   "summary": "The ministry disconnected all its systems on the evening of 10 December after an unusually fast and aggressive attack, which came in through an old account of a police trade union's web application. The prime minister said the country had been hours away from total paralysis. Rated 3 rather than 4 because the services citizens use were largely back within three days.",
+   "outage_id": "2026-12-10-attack-on-czech-interior-ministry-halts-id",
+   "sources": [
+    {
+     "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+     "publisher": "The Record",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://therecord.media/czech-republic-cyberattack-babis",
+     "publisher": "The Record",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.expats.cz/czech-news/article/czechia-reveals-scale-of-government-cyberattack-as-recovery-could-take-weeks",
+     "publisher": "Expats.cz",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://www.isvs.cz/kyberutok-na-vnitro-doklady-a-evidence-obyvatel-znovu-funguji-erecept-mel-nocni-odstavku/",
+     "publisher": "ISVS.CZ",
+     "date": "2026-12-12"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-10|Czech Interior Ministry cuts its whole network after cyberattack; ID cards, passports and portals down"
+   ]
+  },
+  {
+   "id": "2026-12-10-cyberattack-cuts-email-and-teams-at-britains",
+   "date": "2026-12-10",
+   "title": "Cyberattack cuts email and Teams at Britain's nuclear fusion laboratory",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public",
+    "workplace"
+   ],
+   "orgs": [
+    "UK Atomic Energy Authority"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GB"
+   ],
+   "duration_h": null,
+   "impact": "Some Microsoft services shut down as a precaution; staff without email and Teams two days later; by 15 December the authority had stopped user access to its IT systems while it recovered and encouraged work in person that needs no IT; sites safe and secure",
+   "summary": "The authority disclosed the incident on 10 December, without saying when it began, and said two days later that the intrusion had been contained. A phased recovery has been under way since 11 December. Whether the NemesIIS flaw published that week was used is not known.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+     "publisher": "The Register",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.ukaea.org/news/incident/",
+     "publisher": "UKAEA",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://www.ukaea.org/news/incident-update-15/",
+     "publisher": "UKAEA",
+     "date": "2026-12-15"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-10|Cyberattack cuts email and Teams at Britain's nuclear fusion laboratory"
+   ]
+  },
+  {
+   "id": "2026-12-10-cyberattack-stops-suntorys-drinks-shipments-across-japan",
+   "date": "2026-12-10",
+   "title": "Cyberattack stops Suntory's drinks shipments across Japan for a day",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Suntory Holdings"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": 24,
+   "impact": "No domestic shipments of alcohol, soft drinks and food on 11 December; resumed on 12 December with a substitute system; operations abroad not affected",
+   "summary": "The brewer and drinks maker said its shipping systems were attacked on 10 December and gave no details of the attack.",
+   "outage_id": "2026-12-11-suntory-halts-drink-shipments-for-a-day",
+   "sources": [
+    {
+     "url": "https://www.daily.co.jp/society/economics/2026/12/11/0021125667.shtml",
+     "publisher": "Daily Sports (Japan)",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.vinetur.com/en/20261215113341/a-cyberattack-halts-suntorys-shipments-in-japan-for-a-day.html",
+     "publisher": "Vinetur",
+     "date": "2026-12-15"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-10|Cyberattack stops Suntory's drinks shipments across Japan for a day"
+   ]
+  },
+  {
+   "id": "2026-12-09-ddos-attack-knocks-national-australia-banks-internet",
+   "date": "2026-12-09",
+   "title": "DDoS attack knocks National Australia Bank's internet banking and app offline for hours",
+   "kind": "ddos",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "National Australia Bank"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "AU"
+   ],
+   "duration_h": 5,
+   "impact": "Personal and business online banking of a bank with more than 8.5 million customers unavailable from about 4:45 p.m. until around 10 p.m. on 9 December (Sydney time); two other large Australian banks fended off similar attacks the same day",
+   "summary": "One of Australia's four big banks said a distributed denial-of-service attack had flooded its online services, in the middle of a wave of attacks on Australian companies. It said there was no evidence that accounts or data had been compromised.",
+   "outage_id": "2026-12-09-ddos-attack-takes-national-australia-banks-app",
+   "sources": [
+    {
+     "url": "https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
+     "publisher": "SBS News",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965",
+     "publisher": "The Nightly",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.yourlifechoices.com.au/finance/cyber-attack-behind-nab-online-banking-outage-as-two-other-major-banks-fend-off-attacks/",
+     "publisher": "ABC News via YourLifeChoices",
+     "date": "2026-12-10"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-09|DDoS attack knocks National Australia Bank's internet banking and app offline for hours"
+   ]
+  },
+  {
+   "id": "2026-12-09-britains-governing-labour-party-takes-campaign-and",
+   "date": "2026-12-09",
+   "title": "Britain's governing Labour Party takes campaign and membership tools offline after cyber incident",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Labour Party (UK)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GB"
+   ],
+   "duration_h": null,
+   "impact": "Eight internal platforms for canvassing, organising and membership shut down, among them Contact Creator, which holds members' and supporters' details",
+   "summary": "The party told members it had switched off its digital tools while it contained the incident, and reported it to the National Cyber Security Centre and the data protection regulator. The date is that of its first statement; it has not said when the incident began.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bbc.com/news/articles/ckge3pl0q9yjo",
+     "publisher": "BBC",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://therecord.media/uk-labour-party-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-12-10"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-09|Britain's governing Labour Party takes campaign and membership tools offline after cyber incident"
+   ]
+  },
+  {
+   "id": "2026-12-08-cyberattack-shuts-woolworths-online-shopping-in-australia",
+   "date": "2026-12-08",
+   "title": "Cyberattack shuts Woolworths' online shopping in Australia and New Zealand and leaves shelves empty",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 4,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Woolworths Group",
+    "Woolworths New Zealand",
+    "BIG W",
+    "Milkrun"
+   ],
+   "actor": "offshore criminal groups, per the Australian Cyber Security Centre; Woolworths itself speaks of a criminal attack",
+   "actor_type": "criminal",
+   "region": [
+    "AU",
+    "NZ"
+   ],
+   "duration_h": null,
+   "impact": "Online shopping and apps of Australia's largest supermarket chain shut down from 8 December and, apart from its MILKRUN delivery service, not due back before the new year; warehouses and stores fell back to manual work, with days of empty shelves; sales down about A$180 million by 13 December; data of up to 14 million customers stolen in a breach disclosed on 4 December",
+   "summary": "Days after disclosing the theft of a customer database, Woolworths found intruders in more systems and isolated them, which stopped e-commerce and disrupted distribution while stores stayed open. Suppliers such as the poultry producer Inghams also reported losses.",
+   "outage_id": "2026-12-08-cyberattack-halts-woolworths-online-shopping-and-disrupts",
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+     "publisher": "AP via SecurityWeek",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+     "publisher": "AP via SecurityWeek",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+     "publisher": "Woolworths Group",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.milkrun.com/discover/faqs",
+     "publisher": "MILKRUN (Woolworths Group)",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-08|Cyberattack shuts Woolworths' online shopping in Australia and New Zealand and leaves shelves empty"
+   ]
+  },
+  {
+   "id": "2026-12-08-nemesiis-critical-microsoft-iisaspnet-flaw-mass-exploited",
+   "date": "2026-12-08",
+   "title": "NemesIIS: critical Microsoft IIS/ASP.NET flaw mass-exploited within hours; worm and ransomware follow",
+   "kind": "vulnerability",
+   "disruption": "degraded",
+   "severity": 4,
+   "sectors": [
+    "cloud",
+    "workplace",
+    "public"
+   ],
+   "orgs": [
+    "Microsoft",
+    "US Department of Justice",
+    "Trend Micro",
+    "US federal, state and local agencies"
+   ],
+   "actor": "multiple actors, unattributed; researchers describe Chinese-speaking hackers, ransomware gangs and cryptominers",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "By 16 December Huntress had seen about 3,700 servers at 3,300 organisations compromised; about 80 servers of 65 US government bodies backdoored; a self-spreading worm and the Mallox, Weaxor and Sorry ransomware used the flaw; CISA gave federal agencies three days to patch; the Justice Department took a legacy emergency-notification system offline",
+   "summary": "Attackers began using CVE-2026-142748, which lets a single web request run code on Windows web servers with classic ASP.NET, hours after Microsoft's patch of 8 December, and stole machine keys that keep working after patching. The UK's NCSC advised isolating affected systems even at the cost of an outage. Three English councils, which reported problems from 10 December, took systems offline over what they called a Microsoft security incident, and two of them were still restoring services on 18 December.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+     "publisher": "The Record",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+     "publisher": "The Register",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-08|NemesIIS: critical Microsoft IIS/ASP.NET flaw mass-exploited within hours; worm and ransomware follow"
+   ]
+  },
+  {
+   "id": "2026-12-08-security-incident-at-contractor-cgi-halts-state",
+   "date": "2026-12-08",
+   "title": "Security incident at contractor CGI halts state payment systems in seven US states",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public",
+    "finance"
+   ],
+   "orgs": [
+    "CGI",
+    "Illinois Office of Comptroller"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Accounting and payment systems that CGI hosts for states including Illinois, Arizona, Colorado, Iowa, Michigan, Utah and Wyoming taken offline; Arizona had to rerun an old payroll; in Illinois fewer than 7,500 state pay cheques could arrive a day late",
+   "summary": "CGI shut down the servers on 8 December after finding suspicious activity and later confirmed it was investigating a cybersecurity incident affecting some state and local clients. Illinois, whose central payment system came back on 12 December, said there was no evidence that data had been compromised.",
+   "outage_id": "2026-12-08-cgi-shutdown-after-intrusion-attempt-halts-payroll",
+   "sources": [
+    {
+     "url": "https://www.arabnews.com/world/cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multiple-us-states-3016057",
+     "publisher": "AP via Arab News",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://illinoiscomptroller.gov/newsroom/press-releases/comptroller-mendoza-announces-illinois-statewide-accounting-management-system-has-resumed-operations",
+     "publisher": "Illinois Office of Comptroller",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.azfamily.com/2026/12/19/arizona-vendors-remain-unpaid-after-cyberattack-state-payroll-contractor/",
+     "publisher": "AZFamily",
+     "date": "2026-12-19"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-08|Security incident at contractor CGI halts state payment systems in seven US states"
+   ]
+  },
+  {
+   "id": "2026-12-07-suspected-ransomware-forces-paris-clinic-bizet-to",
+   "date": "2026-12-07",
+   "title": "Suspected ransomware forces Paris clinic Bizet to cancel nearly 150 operations",
+   "kind": "ransomware",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Clinique Bizet"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "FR"
+   ],
+   "duration_h": null,
+   "impact": "All software used by care staff and the telephones down; two days of surgery cancelled and urgent patients moved to other hospitals; consultations continued",
+   "summary": "The private clinic was hit in the night of 6-7 December, with a ransom demand according to France Inter; the Paris prosecutor's cybercrime unit opened an investigation.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+     "publisher": "The Record",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-une-clinique-privee-parisienne-victime-d-une-cyberattaque-pres-de-150-operations-annulees_8318238.html",
+     "publisher": "franceinfo",
+     "date": "2026-12-07"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-07|Suspected ransomware forces Paris clinic Bizet to cancel nearly 150 operations"
+   ]
+  },
+  {
+   "id": "2026-12-09-breach-of-cloud-host-latitudesh-leads-to",
+   "date": "2026-12-07",
+   "title": "Breach of cloud host Latitude.sh leads to hacked customer servers and suspended virtual machines",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "Latitude.sh",
+    "Megaport"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "API and customer portal shut and later back with limited functions; all virtual machines suspended; unauthorised access found on 20 physical servers of customers, five of them compromised, with checks of 3,000 still to come",
+   "summary": "The bare-metal provider took its API and customer portal offline on the afternoon of 7 December (UTC); its Australian owner Megaport disclosed the attack on the 9th. When the intrusion began is not public. A back-office database with customer data was also read.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.straitstimes.com/business/australias-megaport-says-20-servers-accessed-in-cybersecurity-incident",
+     "publisher": "Reuters (via The Straits Times)",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://cryptobriefing.com/latitude-sh-security-incident-solana-validators/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-08"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-09|Breach of cloud host Latitude.sh leads to hacked customer servers and suspended virtual machines"
+   ]
+  },
+  {
+   "id": "2026-12-06-cyberattack-halts-production-at-all-of-lg",
+   "date": "2026-12-06",
+   "title": "Cyberattack halts production at all of LG Energy Solution's battery plants worldwide",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "LG Energy Solution"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "KR",
+    "US",
+    "CA",
+    "CN",
+    "PL",
+    "ID"
+   ],
+   "duration_h": 60,
+   "impact": "All 15 production sites in South Korea, the US, Canada, China, Poland and Indonesia stopped after networks were shut down as a precaution; seven had resumed by the afternoon of 7 December, all but one by the 8th and the last on the 9th",
+   "summary": "One of the world's largest makers of electric-vehicle batteries detected an attack early on 6 December and cut its networks worldwide. South Korean media reported suspected ransomware, which the company did not confirm. Rated 3 because plants began to restart after about a day.",
+   "outage_id": "2026-12-06-cyberattack-halts-battery-production-at-all-15",
+   "sources": [
+    {
+     "url": "https://en.yna.co.kr/view/AEN20261207004051320",
+     "publisher": "Yonhap",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.cpomagazine.com/cyber-security/cyber-attack-at-largest-non-chinese-battery-maker-lg-energy-solution-disrupts-global-production/",
+     "publisher": "CPO Magazine",
+     "date": "2026-12-11"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-06|Cyberattack halts production at all of LG Energy Solution's battery plants worldwide"
+   ]
+  },
+  {
+   "id": "2026-12-05-hashicorp-build-systems-breached-hcp-terraform-cloud",
+   "date": "2026-12-05",
+   "title": "HashiCorp build systems breached; HCP Terraform cloud suspended for six days",
+   "kind": "supply-chain",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "HashiCorp (IBM)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": 133,
+   "impact": "Two hijacked automation accounts stole secrets from at least six repositories, including Vault, Packer and the Terraform providers for AWS, Azure and Google Cloud; new software releases were restricted; HCP Terraform, the hosted service companies use to manage cloud infrastructure, was off from 9 to 15 December",
+   "summary": "Attackers planted credential-stealing workflows in HashiCorp's GitHub repositories on 5 December, and the company then suspended its hosted Terraform service after seeing possible misuse of some customers' API tokens. It later found no sign that the platform itself had been breached or that released software had been altered. Rated 3: the hosted service stood still for days, but self-managed products were not affected.",
+   "outage_id": "2026-12-09-hashicorp-suspends-its-hosted-terraform-service-for",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://thenextweb.com/news/hcp-terraform-restored-hashicorp-breach-github-bots",
+     "publisher": "The Next Web",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+     "publisher": "HashiCorp",
+     "date": "2026-12-17"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-05|HashiCorp build systems breached; HCP Terraform cloud suspended for six days"
+   ]
+  },
+  {
+   "id": "2026-12-05-standard-chartered-switches-off-online-and-mobile",
+   "date": "2026-12-05",
+   "title": "Standard Chartered switches off online and mobile banking across Asia and Africa after attack attempts",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "Standard Chartered"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "HK",
+    "SG",
+    "IN",
+    "PK",
+    "KE",
+    "NG",
+    "TW",
+    "BW"
+   ],
+   "duration_h": 45,
+   "impact": "Retail customers in Hong Kong, Singapore, India, Pakistan, Kenya and other markets could not log in over the weekend of 5-6 December; app back on 6 December, web banking on 7 December; Singapore's regulator is following up",
+   "summary": "The bank said it had found unusual but limited activity and suspended services to add security measures; Bloomberg, citing insiders, reported attempted cyberattacks. Whether anyone got in is not known. The duration is an estimate from Downdetector data.",
+   "outage_id": "2026-12-05-standard-chartered-switches-off-online-and-mobile",
+   "sources": [
+    {
+     "url": "https://www.insurancejournal.com/news/international/2026/12/07/894799.htm",
+     "publisher": "Bloomberg via Insurance Journal",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.thestandard.com.hk/news/article/350592/Standard-Chartered-pauses-online-banking-services-to-tighten-security-as-mobile-app-resumes",
+     "publisher": "The Standard (Hong Kong)",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.straitstimes.com/business/banking/cant-pay-while-overseas-standard-chartered-singapore-users-disappointed-at-banks-outage",
+     "publisher": "The Straits Times",
+     "date": "2026-12-07"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-05|Standard Chartered switches off online and mobile banking across Asia and Africa after attack attempts"
+   ]
+  },
+  {
+   "id": "2026-12-08-poisoned-notice-feeds-turn-extendthemes-and-popup",
+   "date": "2026-12-05",
+   "title": "Poisoned notice feeds turn ExtendThemes and Popup Maker WordPress plugins into backdoors",
+   "kind": "supply-chain",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "cloud",
+    "commerce"
+   ],
+   "orgs": [
+    "ExtendThemes",
+    "Popup Maker"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "The eight ExtendThemes plugins with the flaw have about 225,000 installations, though the notice is only known to have run through one of them, Kubio; Popup Maker has 600,000, about half of them on an affected version; when an administrator opened the dashboard, hidden administrator accounts were created and a rogue plugin installed; number of hijacked sites not known",
+   "summary": "An attacker got into the notification server of ExtendThemes on 5 December and replaced a notice with malicious code; a week later the feed of Popup Maker was poisoned by nearly the same method. Wordfence reported the two cases on 6 and 14 December; a common author is not proven.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://kubiobuilder.com/security-incident-dec-5th/",
+     "publisher": "ExtendThemes (KubioBuilder)",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://webhosting.today/2026/12/07/attackers-used-notices-from-wordpress-plugin-kubio-to-add-hidden-admins/",
+     "publisher": "webhosting.today",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-14"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-08|Poisoned notice feeds turn ExtendThemes and Popup Maker WordPress plugins into backdoors"
+   ]
+  },
+  {
+   "id": "2026-12-04-ai-driven-attacks-hit-unemployment-benefit-systems",
+   "date": "2026-12-04",
+   "title": "AI-driven attacks hit unemployment-benefit systems across the US, taking state portals offline",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 4,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "US state unemployment agencies",
+    "Texas Workforce Commission",
+    "Maryland Department of Labor",
+    "Kansas Department of Labor",
+    "New Jersey Department of Labor"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "At least 17 states' unemployment-insurance systems attacked within a week and at least seven portals taken offline; Kansas later spoke of more than 30 states and still had no system on 21 December; Maryland, Missouri and Kansas declared emergencies and the Social Security Administration cut its links to state systems",
+   "summary": "From 4 December attackers changed claimants' e-mail addresses and bank details and filed claims in the names of dead people, and states from Texas to Maryland shut their unemployment portals, some for days, Kansas and Maryland for two weeks or longer; officials said artificial intelligence was used. Rated 4 rather than 5 because the attacks hit separate state systems, several of which came back within days, and some states went on processing claims or took them by phone.",
+   "outage_id": "2026-12-04-ai-driven-attacks-knock-us-state-unemployment",
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+     "publisher": "AP (via SecurityWeek)",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+     "publisher": "The Record",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+     "publisher": "StateScoop",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "publisher": "The Record",
+     "date": "2026-12-23"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-04|AI-driven attacks hit unemployment-benefit systems across the US, taking state portals offline"
+   ]
+  },
+  {
+   "id": "2026-12-04-cyberattack-takes-transnets-terminal-system-offline-halting",
+   "date": "2026-12-04",
+   "title": "Cyberattack takes Transnet's terminal system offline, halting South African container terminals for days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 4,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Transnet Port Terminals"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "ZA"
+   ],
+   "duration_h": 84,
+   "impact": "Navis terminal operating system shut down after malicious software was found; five container terminals halted or left to work by hand; force majeure from 6 to 17 December; all terminals were handling ships again on 8 December, at about 70% of capacity and 85% two days later, with a backlog of trucks, containers and ships",
+   "summary": "South Africa's state port operator took the system that runs its container terminals offline on Friday 4 December and declared force majeure two days later, its second such declaration over a cyberattack after July 2021. All container terminals were working again on 8 December; Transnet said no data was compromised and has not said what the malware was.",
+   "outage_id": "2026-12-04-malware-attack-shuts-transnets-terminal-system-halting",
+   "sources": [
+    {
+     "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+     "publisher": "AP via SecurityWeek",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.sanews.gov.za/south-africa/transnet-port-terminals-resumes-container-operations",
+     "publisher": "SAnews (South African government)",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.sanews.gov.za/south-africa/transnet-port-terminals-fully-resumes-operations-after-cyber-threat",
+     "publisher": "SAnews (South African government)",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://www.sanews.gov.za/south-africa/no-data-compromised-during-transnet-cyber-threat",
+     "publisher": "SAnews (South African government)",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-04|Cyberattack takes Transnet's terminal system offline, halting South African container terminals for days"
+   ]
+  },
+  {
+   "id": "2026-12-07-munich-re-takes-all-internet-facing-systems",
+   "date": "2026-12-04",
+   "title": "Munich Re takes all internet-facing systems offline worldwide after attacks on several group companies",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "Munich Re",
+    "ERGO",
+    "MEAG"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "Online services of the world's largest reinsurer, its insurer ERGO and its asset manager MEAG shut down as a precaution; restart in stages from 7 December, with a warning that full recovery may take considerable time",
+   "summary": "Munich Re said on 7 December that it had detected and managed attacks on several group entities during the previous week and disconnected everything that faces the internet. It gave no exact date; the record uses Friday 4 December, from which the website of its insurer ERGO was reported down. Whether data was stolen is still being examined.",
+   "outage_id": "2026-12-04-munich-re-takes-all-internet-facing-systems",
+   "sources": [
+    {
+     "url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
+     "publisher": "Munich Re",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+     "publisher": "The Record",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.techradar.com/pro/security/munich-re-faces-disruptive-attack-shuts-down-all-internet-facing-systems",
+     "publisher": "TechRadar",
+     "date": "2026-12-09"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-07|Munich Re takes all internet-facing systems offline worldwide after attacks on several group companies"
+   ]
+  },
+  {
+   "id": "2026-12-04-cyberattack-on-greek-state-it-hub-tax",
+   "date": "2026-12-04",
+   "title": "Cyberattack on Greek state IT hub; tax portal taken offline for hours",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "General Secretariat for Information Systems (Greece)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GR"
+   ],
+   "duration_h": null,
+   "impact": "myAADE tax portal down for nearly three hours on 5 December; infrastructure behind tax services and hundreds of government applications under continued attack; citizens told to change their Taxisnet passwords",
+   "summary": "Officials called the attack on the secretariat that runs Greece's central government systems serious; Kathimerini reported that a Java flaw was used. The secretariat put the portal's downtime down to upgrades, and no data leak was found.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "publisher": "The Record",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.ekathimerini.com/news/1323506/authorities-investigate-possible-data-breach-after-cyberattack-on-govt-systems/",
+     "publisher": "Kathimerini",
+     "date": "2026-12-04"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-04|Cyberattack on Greek state IT hub; tax portal taken offline for hours"
+   ]
+  },
+  {
+   "id": "2026-12-02-cyberattack-takes-principal-financial-offline-locking-millions",
+   "date": "2026-12-02",
+   "title": "Cyberattack takes Principal Financial offline, locking millions out of retirement accounts for days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "Principal Financial Group"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": 288,
+   "impact": "Website, customer portals, app and call centres of a company with about 83 million customers taken offline from 2-3 December; retirement savers locked out for about 12 days, until the morning of 15 December, and cheques could not be printed or mailed; three proposed class actions filed",
+   "summary": "One of the largest managers of US workplace retirement plans found suspicious activity late on 2 December and shut down its systems. It has not said what the activity was; savings stayed invested and it found no harm to customer accounts. Rated 3, like the attack on mortgage servicer Mr. Cooper in 2023: one large financial firm shut for days.",
+   "outage_id": "2026-12-03-principal-financial-takes-systems-offline-after-intrusion",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+     "publisher": "The Record",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.investmentnews.com/retirement-planning/principal-ends-12-day-401k-lockout-erisa-class-actions-remain/269498",
+     "publisher": "InvestmentNews",
+     "date": "2026-12-15"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-02|Cyberattack takes Principal Financial offline, locking millions out of retirement accounts for days"
+   ]
+  },
+  {
+   "id": "2026-12-02-hijacked-update-server-for-deutz-engine-software",
+   "date": "2026-12-02",
+   "title": "Hijacked update server for DEUTZ engine software spreads credential stealer to hundreds of companies",
+   "kind": "supply-chain",
+   "disruption": "possible",
+   "severity": 3,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "DEUTZ AG (SerDia)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "More than 1,000 devices at hundreds of enterprises received malicious updates that collected browser, Windows, VPN, cloud and developer credentials; Microsoft counted seven versions of the collection script in under two hours",
+   "summary": "Attackers using an automated AI framework broke into the hosting behind the update service of SerDia, the diagnostic tool that technicians worldwide use on DEUTZ engines, and pushed malware through it from 2-3 December. The findings are Microsoft's; Field Effect reported the same campaign on 4 December.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-15"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-02|Hijacked update server for DEUTZ engine software spreads credential stealer to hundreds of companies"
+   ]
+  },
+  {
+   "id": "2026-12-02-hack-of-intersolve-disables-most-dutch-gift",
+   "date": "2026-12-02",
+   "title": "Hack of Intersolve disables most Dutch gift cards for more than three weeks",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "commerce",
+    "finance"
+   ],
+   "orgs": [
+    "Intersolve",
+    "bol",
+    "HEMA",
+    "VVV Nederland"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "NL"
+   ],
+   "duration_h": null,
+   "impact": "Gift cards of more than 800 brands, about 80% of the Dutch market, could be neither sold nor used from 2 December, through Sinterklaas and the Christmas shopping season; Red Cross grocery cards for poor households worked again from 11 December; on 21 December the company did not expect gift cards to be usable before the new year",
+   "summary": "Intersolve, which processes 3.3 billion euros a year in gift-card transactions, switched its platform off when it discovered the hack. It says all balances are safe but has confirmed that the attackers copied card data; customers whose personal data leaked have been told, without a number being given.",
+   "outage_id": "2026-12-02-hack-at-intersolve-disables-most-dutch-gift",
+   "sources": [
+    {
+     "url": "https://nos.nl/artikel/2642060-grootste-deel-nederlandse-cadeaukaarten-werkt-niet-door-hack",
+     "publisher": "NOS",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://ioplus.nl/en/posts/card-data-copied-from-intersolve",
+     "publisher": "IO+",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://nltimes.nl/2026/12/14/gift-cards-albert-heijn-hema-others-still-unusable-week-hack",
+     "publisher": "NL Times",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://nos.nl/artikel/2644895-intersolve-na-hack-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar",
+     "publisher": "NOS",
+     "date": "2026-12-21"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-02|Hack of Intersolve disables most Dutch gift cards for the whole of December"
+   ]
+  },
+  {
+   "id": "2026-12-02-cyber-incidents-take-down-texas-environmental-agencys",
+   "date": "2026-12-02",
+   "title": "Cyber incidents take down Texas environmental agency's systems and state retirement portal",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Texas Commission on Environmental Quality",
+    "Employees Retirement System of Texas"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Website, phone lines and licence applications of the environmental regulator down, with its public applications fully back on 23 December; the benefits portal of the state employees' retirement system, which covers more than 552,500 people, suspended on 3 December and still offline on 24 December",
+   "summary": "The environmental agency went offline on the morning of 2 December and staff were told not to connect to its networks. Texas Cyber Command is investigating; whether the two incidents are linked has not been said.",
+   "outage_id": "2026-12-02-cyberattack-takes-texas-environmental-agencys-website-phones",
+   "sources": [
+    {
+     "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+     "publisher": "The Texas Tribune",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+     "publisher": "The Record",
+     "date": "2026-12-04"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/news/releases/tceq-announces-full-restoration-of-external-applications-following-cyber-incident",
+     "publisher": "Texas Commission on Environmental Quality",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://ers.texas.gov/",
+     "publisher": "Employees Retirement System of Texas",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-02|Cyber incidents take down Texas environmental agency's systems and state retirement portal"
+   ]
+  },
+  {
+   "id": "2026-12-01-french-bank-bred-shuts-online-banking-after",
+   "date": "2026-12-01",
+   "title": "French bank BRED shuts online banking after hackers take customers' account details",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "BRED Banque Populaire"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "FR"
+   ],
+   "duration_h": null,
+   "impact": "Website and app of a bank with 1.7 million customers suspended and transfers restricted from 1 December, then restored step by step; identity data and account numbers of fewer than 3% of customers exposed; card payments kept working",
+   "summary": "The bank confirmed the breach on 2 December and said it had limited transactions to prevent fraud. It found no losses.",
+   "outage_id": "2026-12-01-french-bank-bred-closes-its-website-and",
+   "sources": [
+    {
+     "url": "https://therecord.media/france-cyberattack-bred-breach",
+     "publisher": "The Record",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
+     "publisher": "BRED",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/",
+     "publisher": "Next",
+     "date": "2026-12-02"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-12-01|French bank BRED shuts online banking after hackers take customers' account details"
+   ]
+  },
+  {
+   "id": "2026-11-29-intrusion-disrupts-ionos-public-cloud-in-five",
+   "date": "2026-11-29",
+   "title": "Intrusion disrupts IONOS public cloud in five countries for days",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 3,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "IONOS"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "DE",
+    "FR",
+    "GB",
+    "ES",
+    "US"
+   ],
+   "duration_h": 216,
+   "impact": "VPN gateways failed on 29 November, control of managed Kubernetes clusters at all sites the next day, then load balancers, cloud servers, virtual servers and the control panel; control of the clusters returned by 6 December, most VPN gateways on the 8th and the last functions on the 10th; customers had to change their VPN keys",
+   "summary": "The German hosting group, many of whose customers are companies and public bodies, confirmed on 2 December that someone had gained unauthorised access to its public cloud and that it had limited services as a precaution. A day later it said that access and configuration data had been reached in parts of the platform, and the systems of some customers. Press reports that administrator credentials had been taken as early as October are not confirmed by the company.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+     "publisher": "heise online",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.it-daily.net/shortnews/ionos-angriff-public-cloud",
+     "publisher": "it-daily.net",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/",
+     "publisher": "IONOS",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://status.ionos.cloud/incidents/5wm6hxsyvsmf",
+     "publisher": "IONOS Cloud status",
+     "date": "2026-12-10"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-29|Intrusion disrupts IONOS public cloud in five countries for days"
+   ]
+  },
+  {
+   "id": "2026-11-28-defacement-forces-czechia-to-take-its-citizen",
+   "date": "2026-11-29",
+   "title": "Defacement forces Czechia to take its Citizen Portal and digital ID app offline",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Digital and Information Agency (Czechia)"
+   ],
+   "actor": "unattributed; the message left on the site named 'Gothic Panda', which authorities have not confirmed",
+   "actor_type": "unknown",
+   "region": [
+    "CZ"
+   ],
+   "duration_h": 48,
+   "impact": "Citizen Portal, Public Administration Portal and the eDoklady identity app offline from the morning of Sunday 29 November to the morning of Tuesday 1 December; no data leak found",
+   "summary": "The agency shut the three services after an attempted attack that changed the portal's header, and brought them back after security tests. The same message had appeared on other European public sites in the weeks before.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+     "publisher": "The Record",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana",
+     "publisher": "Digital and Information Agency (Czechia)",
+     "date": "2026-11-29"
+    },
+    {
+     "url": "https://deutsch.radio.cz/tschechische-behoerdenportale-nach-cyberangriff-wieder-betrieb-8904053",
+     "publisher": "Radio Prague International",
+     "date": "2026-12-01"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-28|Defacement forces Czechia to take its Citizen Portal and digital ID app offline"
+   ]
+  },
+  {
+   "id": "2026-11-29-south-koreas-nhn-cloud-breached-through-gpu",
+   "date": "2026-11-29",
+   "title": "South Korea's NHN Cloud breached through GPU drivers, then hit by DDoS",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "NHN Cloud"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "KR"
+   ],
+   "duration_h": null,
+   "impact": "Malware installed and a hypervisor compromised in the Gwangju region, with traces of outside communication from some customers' machines; the payment service Payco, also of the NHN group, said that data of about 5.7 million members had been exposed; API access cut during the clean-up and restored on 7 December; a DDoS attack on another region disrupted the console on 4 December",
+   "summary": "Attackers used flaws in NVIDIA graphics drivers to breach containers at one of the country's main cloud providers, which serves more than 7,200 customers including the central bank. The first attempt was recorded on 29 November.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://biz.heraldcorp.com/article/10963213",
+     "publisher": "Herald Business",
+     "date": "2026-12-09"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-29|South Korea's NHN Cloud breached through GPU drivers, then hit by DDoS"
+   ]
+  },
+  {
+   "id": "2026-11-26-ai-enabled-cyberattack-forces-britains-welfare-and",
+   "date": "2026-11-26",
+   "title": "AI-enabled cyberattack forces Britain's welfare and pensions department to take online services offline",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Department for Work and Pensions (UK)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GB"
+   ],
+   "duration_h": 144,
+   "impact": "Online Universal Credit, State Pension, Child Maintenance and other services shut down on 26 November; Universal Credit back on 2 December, pensions and child maintenance on 4 December and most other services by 18 December; 1,400 staff moved to phone lines; benefit payments continued",
+   "summary": "The UK's largest spending department detected the intrusion on 26 November and took systems offline as a precaution; ministers called it a deliberate, malicious attack enabled by AI tools. The government said some back-end credentials were accessed but no customer data. The duration given is that of the Universal Credit outage.",
+   "outage_id": "2026-11-26-cyberattack-takes-uk-benefits-and-pensions-online",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+     "publisher": "GOV.UK (DWP)",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+     "publisher": "The Record",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-01"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-26|AI-enabled cyberattack forces Britain's welfare and pensions department to take online services offline"
+   ]
+  },
+  {
+   "id": "2026-11-26-ransomware-puts-the-courts-of-cook-county",
+   "date": "2026-11-26",
+   "title": "Ransomware puts the courts of Cook County, Illinois, on paper for three weeks",
+   "kind": "ransomware",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Clerk of the Circuit Court of Cook County"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": 528,
+   "impact": "Electronic filing, case records and the attorneys' portal down for the second most populous US county, with more than 5.1 million residents; completely out for at least a week, paper-only filing from 30 November, and e-filing back on 18 December with a backlog",
+   "summary": "The clerk's office was hit on Thanksgiving Day, 26 November, and later confirmed ransomware. It said that hearings would go ahead and that personal information had not been compromised.",
+   "outage_id": "2026-11-26-ransomware-shuts-cook-county-court-e-filing",
+   "sources": [
+    {
+     "url": "https://www.govtech.com/security/cook-county-ill-courts-restore-e-filing-remote-functions",
+     "publisher": "Chicago Tribune via Government Technology",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+     "publisher": "The Record",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://abc7chicago.com/post/cybersecurity-news-today-clerk-circuit-court-cook-county-moving-paper-operations-incident/20100626/",
+     "publisher": "ABC7 Chicago",
+     "date": "2026-11-30"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-26|Ransomware puts the courts of Cook County, Illinois, on paper for three weeks"
+   ]
+  },
+  {
+   "id": "2026-11-26-ai-assisted-attack-on-college-board-blocks",
+   "date": "2026-11-26",
+   "title": "AI-assisted attack on College Board blocks new accounts and financial-aid forms in application season",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "public",
+    "consumer"
+   ],
+   "orgs": [
+    "College Board"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Creation of new accounts suspended until 11 December for students and 15 December for education professionals; the CSS Profile financial-aid application offline, with its return expected by 15 January 2027; user data read and some passwords reset without permission; affected accounts disabled",
+   "summary": "The body that runs the SAT and AP exams said intruders using sophisticated AI tools had reached its sign-up and financial-aid systems, after students reported password changes on Thanksgiving. It saw no access to test scores or content.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://therecord.media/cyberattack-college-board-ai",
+     "publisher": "The Record",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://newsroom.collegeboard.org/securityupdate",
+     "publisher": "College Board",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-26|AI-assisted attack on College Board blocks new accounts and financial-aid forms in application season"
+   ]
+  },
+  {
+   "id": "2026-11-26-cyberattack-forces-afp-to-take-its-news",
+   "date": "2026-11-26",
+   "title": "Cyberattack forces AFP to take its news-distribution platform AFP Forum offline",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "consumer"
+   ],
+   "orgs": [
+    "Agence France-Presse"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "The site where media worldwide download the agency's stories, photos and videos unavailable from the early hours of 26 November and still down the next day; subscribers given other ways to get content",
+   "summary": "AFP isolated the platform after an intrusion that began at about 01:30 Paris time. It did not know who was behind it.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/france-afp-hit-by-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.lefigaro.fr/secteur/high-tech/l-agence-france-presse-victime-d-une-cyberattaque-sa-plateforme-de-photos-et-videos-temporairement-inaccessible-20261126",
+     "publisher": "Le Figaro",
+     "date": "2026-11-26"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-26|Cyberattack forces AFP to take its news-distribution platform AFP Forum offline"
+   ]
+  },
+  {
+   "id": "2026-11-26-hackers-reach-saps-software-development-systems-signing",
+   "date": "2026-11-26",
+   "title": "Hackers reach SAP's software development systems; signing keys replaced",
+   "kind": "intrusion",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "cloud",
+    "commerce"
+   ],
+   "orgs": [
+    "SAP"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "According to press reports, employee access tokens were used to copy and change source code on GitHub, and the company restricted access, stopped automated builds and replaced the keys that prove its software is genuine; no sign that altered code reached customers",
+   "summary": "SAP, whose software runs accounting and supply chains of companies worldwide, confirmed suspicious activity after a report in Der Spiegel on 26 November, which is the date used here; the intrusion was noticed some days earlier. Details of the source-code access and of the countermeasures come from press reports, not from SAP.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/sap-germany-cyberattack-github",
+     "publisher": "The Record",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-27"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-26|Hackers reach SAP's software development systems; signing keys replaced"
+   ]
+  },
+  {
+   "id": "2026-11-25-cyberattacks-disrupt-ghanas-banks-and-mobile-money",
+   "date": "2026-11-25",
+   "title": "Cyberattacks disrupt Ghana's banks and mobile money for a week; central bank limits withdrawals",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 4,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "Fidelity Bank Ghana",
+    "GCB Bank",
+    "Access Bank Ghana",
+    "First Atlantic Bank",
+    "Stanbic Bank Ghana",
+    "Bank of Ghana"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GH"
+   ],
+   "duration_h": null,
+   "impact": "Banking apps, transfers and bank-to-wallet payments failed at several of the country's largest banks, some into December; the central bank confirmed cyberattacks on 29 November, cut daily limits on accounts and mobile money wallets and extended branch hours; the president set up a task force",
+   "summary": "Outages first reported around 24-25 November and explained by banks as maintenance turned out to be attacks on Ghana's financial sector, which the central bank's head of supervision said involved artificial intelligence. The Bank of Ghana called them largely contained by 1 December. Rated 4 rather than 5 because not every bank or service stopped.",
+   "outage_id": "2026-11-25-cyberattacks-knock-out-banking-apps-and-mobile",
+   "sources": [
+    {
+     "url": "https://therecord.media/ghana-cyberattack-financial-system",
+     "publisher": "The Record",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+     "publisher": "Dark Reading",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://weetracker.com/2026/12/03/ghana-bank-cyber-attack-mobile-money-lockout/",
+     "publisher": "WeeTracker",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://the420.in/ghana-cyberattacks-disrupt-banks-and-mobile-money-services-as-payment-crisis-deepens/",
+     "publisher": "The420",
+     "date": "2026-12-04"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-25|Cyberattacks disrupt Ghana's banks and mobile money for a week; central bank limits withdrawals"
+   ]
+  },
+  {
+   "id": "2026-11-25-attack-on-ticketing-provider-init-takes-germanys",
+   "date": "2026-11-25",
+   "title": "Attack on ticketing provider INIT takes Germany's Deutschlandticket app offline for three weeks",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public",
+    "commerce"
+   ],
+   "orgs": [
+    "INIT Cloud Solutions",
+    "HandyTicket Deutschland",
+    "Verkehrsverbund Berlin-Brandenburg",
+    "Dresdner Verkehrsbetriebe"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "DE"
+   ],
+   "duration_h": 504,
+   "impact": "Mobile tickets could not be bought, shown or renewed in the Deutschlandticket and HandyTicket apps and in those of operators in Berlin-Brandenburg, Dresden, Bielefeld, Mainz and smaller networks; the Deutschlandticket app came back on 16 December, at first only to display tickets already bought, and in full on 18 December",
+   "summary": "INIT isolated its cloud ticketing platform on 25 November after noticing irregularities and kept it down while forensic specialists worked. Transport companies sent substitute tickets and asked inspectors for leniency. INIT speaks of an IT security incident and has not said who was behind it. On 4 December it saw no sign of a data leak; a week later one operator told its customers that intruders had had access to their data.",
+   "outage_id": "2026-11-25-security-incident-at-init-takes-germanys-deutschlandticket",
+   "sources": [
+    {
+     "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+     "publisher": "The Record",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://cs.initse.com/news/2026/01.12.2026-informationen-zum-it-sicherheitsvorfall.html",
+     "publisher": "INIT",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/deutschlandticket-app-stoerung-17-12-2026/",
+     "publisher": "MS Aktuell",
+     "date": "2026-12-17"
+    },
+    {
+     "url": "https://cs.initse.com/news/2026/18.12.2026-deutschlandticket-app-wieder-vollst%C3%A4ndig-verf%C3%BCgbar.html",
+     "publisher": "INIT Cloud Solutions",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-25|Attack on ticketing provider INIT takes Germany's Deutschlandticket app offline for three weeks"
+   ]
+  },
+  {
+   "id": "2026-11-25-cyberattack-halts-claims-at-pacific-blue-cross",
+   "date": "2026-11-25",
+   "title": "Cyberattack halts claims at Pacific Blue Cross, health insurer to 1.7 million in British Columbia",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance",
+    "public"
+   ],
+   "orgs": [
+    "Pacific Blue Cross"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "CA"
+   ],
+   "duration_h": null,
+   "impact": "Website, contact centre and claims processing down from 25 November; direct billing for dentists and pharmacies was restored first, but claims and payments to patients still could not be processed electronically more than two weeks after the attack",
+   "summary": "The not-for-profit insurer, British Columbia's largest provider of health benefits, asked members to hold on to receipts while it rebuilt its systems. Disability payments went on, and it has not said whether data was taken.",
+   "outage_id": "2026-11-25-cyberattack-stops-claims-at-canadian-insurer-pacific",
+   "sources": [
+    {
+     "url": "https://www.bankinfosecurity.com/pacific-blue-crosss-cyberattack-disruption-still-lingers-a-33677",
+     "publisher": "BankInfoSecurity",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://globalnews.ca/news/12170225/pacific-blue-cross-cyberincident/",
+     "publisher": "Global News",
+     "date": "2026-11-28"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-25|Cyberattack halts claims at Pacific Blue Cross, health insurer to 1.7 million in British Columbia"
+   ]
+  },
+  {
+   "id": "2026-11-25-cyberattack-shuts-south-african-trading-platform-easyequities",
+   "date": "2026-11-25",
+   "title": "Cyberattack shuts South African trading platform EasyEquities for a week",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "EasyEquities",
+    "Purple Group"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "ZA"
+   ],
+   "duration_h": 144,
+   "impact": "About 1.3 million clients locked out of share and crypto accounts from 26 November to 2 December; passwords reset on return; owner's shares down more than 10% at one point on 1 December and 5% at the close; no client money lost, according to the company",
+   "summary": "Purple Group found unauthorised access to its cloud environment on 25 November and closed its platforms the next day. It said the attack was not ransomware and was not related to a breach in September at a supplier it uses for identity checks.",
+   "outage_id": "2026-11-26-cyberattack-keeps-south-african-investment-platform-easyequities",
+   "sources": [
+    {
+     "url": "https://techcentral.co.za/easyequities-back-online/288953/",
+     "publisher": "TechCentral",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://iol.co.za/news/2026-12-01-easyequities-outage-enters-sixth-day-ahead-of-tuesdays-jse-9am-open/",
+     "publisher": "IOL",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.ewn.co.za/2026/12/02/yes-they-were-hacked-says-easyequities-ceo-after-platform-goes-back-online",
+     "publisher": "EWN",
+     "date": "2026-12-02"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-25|Cyberattack shuts South African trading platform EasyEquities for a week"
+   ]
+  },
+  {
+   "id": "2026-11-25-ai-assisted-attack-takes-canadas-export-permit",
+   "date": "2026-11-25",
+   "title": "AI-assisted attack takes Canada's export-permit system offline for three days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Global Affairs Canada"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "CA"
+   ],
+   "duration_h": 72,
+   "impact": "Exporters could not file or change permits until 28 November; about 125,000 documents and some 4,600 people and organisations affected; other government sites, including military recruitment, also shut for a time",
+   "summary": "Canada's foreign ministry found the breach of its New Export Controls Online system on 25 November. The government said it had detected unauthorised activity in its networks for several weeks that appeared to involve AI-enabled tools.",
+   "outage_id": "2026-11-25-canada-takes-export-permit-system-offline-after",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+     "publisher": "AP via SecurityWeek",
+     "date": "2026-12-02"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-25|AI-assisted attack takes Canada's export-permit system offline for three days"
+   ]
+  },
+  {
+   "id": "2026-11-25-attacks-on-reykjavik-city-and-web-host",
+   "date": "2026-11-25",
+   "title": "Attacks on Reykjavík City and web host 1984 set off Iceland's infrastructure response plan",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public",
+    "cloud"
+   ],
+   "orgs": [
+    "Reykjavík City",
+    "1984 ehf.",
+    "Blue Lagoon"
+   ],
+   "actor": "unattributed; the managing director of 1984 thinks a state, which he did not name, was very probably behind the attack on his company",
+   "actor_type": "unknown",
+   "region": [
+    "IS"
+   ],
+   "duration_h": null,
+   "impact": "The capital disconnected many digital services on 25 November and had nearly all of them back the following week; 1984, which calls itself probably by far Iceland's largest web and e-mail host, shut everything down on 20 November, affecting tens of thousands of customers; the Blue Lagoon's booking pages were attacked too",
+   "summary": "Civil protection and the computer emergency team CERT-IS activated the plan for critical information infrastructure, at the 'uncertainty' level, because attacks using artificial intelligence were increasing. The city says its attackers were stopped before they stole or encrypted data. Rated 2 rather than 3 because the city had nearly all of its systems back within a week and officials saw no danger to the public.",
+   "outage_id": "2026-11-25-cyberattack-forces-reykjavik-city-to-take-its",
+   "sources": [
+    {
+     "url": "https://www.ruv.is/frettir/innlent/2026-11-25-umfangsmikil-tolvuaras-a-upplysingainnvidi-vidbragdsaaetlun-almannavarna-virkjud-493798",
+     "publisher": "RÚV",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.ruv.is/english/2026-11-20-serious-cyberattack-thought-backed-by-wealthy-operators-493411",
+     "publisher": "RÚV English",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://reykjavik.is/en/news/2026/reykjavik-citys-digital-services-returning-normal",
+     "publisher": "Reykjavík City",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://reykjavik.is/en/news/2026/data-safe-and-services-are-returning-normal",
+     "publisher": "Reykjavík City",
+     "date": "2026-12-02"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-25|Attacks on Reykjavík City and web host 1984 set off Iceland's infrastructure response plan"
+   ]
+  },
+  {
+   "id": "2026-11-24-us-treasurys-fincen-takes-systems-offline-after",
+   "date": "2026-11-24",
+   "title": "US Treasury's FinCEN takes systems offline after intrusion, delaying banks' crime reports",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public",
+    "finance"
+   ],
+   "orgs": [
+    "Financial Crimes Enforcement Network (FinCEN)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Some services behind the filing system that banks use for suspicious-activity reports unavailable; deadlines extended and urgent reports taken by telephone hotline",
+   "summary": "The Treasury's anti-money-laundering bureau said an intruder had reached a limited subset of its systems and that it had taken some offline as a precaution. It found no sign of a breach of the Bank Secrecy Act or beneficial-ownership databases. The date is that of its notice; it has not said when the intrusion began.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident",
+     "publisher": "The Record",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/",
+     "publisher": "CyberScoop",
+     "date": "2026-11-25"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-24|US Treasury's FinCEN takes systems offline after intrusion, delaying banks' crime reports"
+   ]
+  },
+  {
+   "id": "2026-11-24-american-bar-associations-website-down-for-more",
+   "date": "2026-11-24",
+   "title": "American Bar Association's website down for four weeks under AI-powered attack",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "American Bar Association"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Website and online membership renewals of the largest US lawyers' association offline from 24 November; still unavailable on 23 December, according to its own journal",
+   "summary": "The association took its site offline because of what it called a high volume of AI-powered malicious activity, and denied having received a ransom demand.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "publisher": "The Record",
+     "date": "2026-12-04"
+    },
+    {
+     "url": "https://www.abajournal.com/news/article/accessing-the-model-rules-during-the-aba-website-outage",
+     "publisher": "ABA Journal",
+     "date": "2026-12-23"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-24|American Bar Association's website down for more than ten days under AI-powered attack"
+   ]
+  },
+  {
+   "id": "2026-11-23-breach-takes-state-departments-shifts-payment-system",
+   "date": "2026-11-23",
+   "title": "Breach takes State Department's SHIFTS payment system for embassies offline",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "US Department of State"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "File-transfer system through which US embassies distribute money for housing, transport and pay down for at least two weeks; payments continued through a workaround",
+   "summary": "The department confirmed in December that it had found inappropriate activity in SHIFTS and closed the flaw behind it. The date is approximate: NBC News, which broke the story on 7 December, said the system had been taken offline two weeks before.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+     "publisher": "The Record",
+     "date": "2026-12-08"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-23|Breach takes State Department's SHIFTS payment system for embassies offline"
+   ]
+  },
+  {
+   "id": "2026-11-22-attack-on-the-port-authority-of-livorno",
+   "date": "2026-11-22",
+   "title": "Attack on the port authority of Livorno in Italy forces emergency gate controls",
+   "kind": "ransomware",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+   ],
+   "actor": "unattributed; claimed by the Booba group",
+   "actor_type": "unknown",
+   "region": [
+    "IT"
+   ],
+   "duration_h": null,
+   "impact": "Computers of the authority, which runs Livorno and neighbouring ports, disconnected from the network and still blocked three weeks later, with full service hoped for by 15 December; the system that checks people and vehicles at the gates unplugged for some days and replaced by emergency procedures",
+   "summary": "An intruder got into the port authority's systems on 22 November and made them crash, according to the authority, which reported the attack to the national cyber agency and the police.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.iltirreno.it/livorno/cronaca/2026/11/26/news/livorno-attacco-hacker-ai-sistemi-di-gestione-del-porto-attivate-subito-le-misure-precauzionali-1.100947490",
+     "publisher": "Il Tirreno",
+     "date": "2026-11-26"
+    },
+    {
+     "url": "https://www.lanazione.it/cronaca/cyber-attack-allautorita-portuale-in-d8e7dac7",
+     "publisher": "La Nazione",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.iltirreno.it/livorno/cronaca/2026/12/12/news/livorno-attacco-hacker-ai-computer-dell-authority-sono-bloccati-da-tre-settimane-1.100953849",
+     "publisher": "Il Tirreno",
+     "date": "2026-12-12"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-22|Attack on the port authority of Livorno in Italy forces emergency gate controls"
+   ]
+  },
+  {
+   "id": "2026-11-21-ransomware-forces-guadeloupes-main-hospital-to-suspend",
+   "date": "2026-11-21",
+   "title": "Suspected ransomware disrupts cancer treatment and surgery at Guadeloupe's main hospital",
+   "kind": "ransomware",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "CHU de la Guadeloupe"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "GP"
+   ],
+   "duration_h": null,
+   "impact": "Phones, imaging, laboratory systems, printers and patient records out at three sites; radiotherapy suspended, chemotherapy, surgery and consultations cancelled for days; staff worked on paper; still not back to normal on 24 December",
+   "summary": "Systems at the largest hospital of the French Caribbean island, home to about 380,000 people, failed on the evening of 21 November. France's cyber agency ANSSI said the incident appeared to involve ransomware and was looking at an IT supplier compromised months earlier; the hospital said it had received no demand.",
+   "outage_id": "2026-11-22-cyberattack-cripples-guadeloupes-university-hospital-still-degraded",
+   "sources": [
+    {
+     "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
+     "publisher": "The Record",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://rci.fm/guadeloupe/infos/Sante/Le-CHU-de-Guadeloupe-victime-dune-cyberattaque-une-cellule-de-crise-declenchee",
+     "publisher": "RCI Guadeloupe",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-chu-guadeloupe-a-l-approche-des-fetes-l-ars-appelle-a-composer-le-15-avant-de-se-rendre-aux-urgences-1770074.html",
+     "publisher": "Guadeloupe La 1ère",
+     "date": "2026-12-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-21|Ransomware forces Guadeloupe's main hospital to suspend cancer treatment and postpone surgery"
+   ]
+  },
+  {
+   "id": "2026-11-21-compromised-systems-stop-invoicing-at-bolivias-state",
+   "date": "2026-11-21",
+   "title": "Compromised systems stop invoicing at Bolivia's state fuel company YPFB",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "YPFB"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "BO"
+   ],
+   "duration_h": null,
+   "impact": "YPFB's filling stations unable to issue invoices from the afternoon of 21 November; still being repaired two days later",
+   "summary": "The state oil and gas company said its computer systems had been compromised and that it had secured its data and begun restoring them. It did not say who was responsible.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://eldeber.com.bo/economia/ypfb-admite-sistemas-informaticos-fueron-comprometidos_1795464637",
+     "publisher": "El Deber",
+     "date": "2026-11-23"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-21|Compromised systems stop invoicing at Bolivia's state fuel company YPFB"
+   ]
+  },
+  {
+   "id": "2026-11-20-cyber-incident-in-control-systems-halts-peninsula",
+   "date": "2026-11-20",
+   "title": "Cyber incident in control systems halts Peninsula Energy's uranium mine in Wyoming",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Peninsula Energy (Lance Project)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US",
+    "AU"
+   ],
+   "duration_h": null,
+   "impact": "Operations at the Lance uranium project suspended after its plant and wellfield control systems were hit; share trading halted in Australia; office systems not affected; on 30 November the company expected extraction to restart within three to five days and full operation to take four to six weeks",
+   "summary": "The company told the Australian exchange that the incident of 20 November was confined to operating and control systems. On 30 November it said that the software had been restored, that the incident was contained and that a staged restart would begin. It did not say how the attackers got in or whether ransomware was used.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://industrialcyber.co/critical-infrastructure/peninsula-energy-cyber-incident-disrupts-wyoming-uranium-operations-as-osaki-electric-prepares-staged-production-restart/",
+     "publisher": "Industrial Cyber",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://world-nuclear-news.org/articles/lance-restarts-operations-as-cybersecurity-incident-contained",
+     "publisher": "World Nuclear News",
+     "date": "2026-12-02"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-20|Cyber incident in control systems halts Peninsula Energy's uranium mine in Wyoming"
+   ]
+  },
+  {
+   "id": "2026-11-19-ai-driven-intrusions-reach-cia-odni-and",
+   "date": "2026-11-19",
+   "title": "Intrusions reach CIA, ODNI and FBI systems as CISA reports a wave of AI-aided attacks on US agencies",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "CIA",
+    "Office of the Director of National Intelligence",
+    "National Geospatial-Intelligence Agency",
+    "FBI (National Crime Information Center)",
+    "US Cyber Command"
+   ],
+   "actor": "unattributed; the FBI has not said who breached its database",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "An open-source intelligence system shared by the CIA and other spy agencies was breached and disrupted, and the FBI database that police across the US use for warrants and missing persons was breached; CISA said on 1 December it had responded to numerous incidents at federal, state and local agencies and critical infrastructure; the Pentagon paused software development after an attack on its development environment",
+   "summary": "A series of intrusions into US government systems became known within about three weeks, several of them made with the ARTEX attack framework according to unnamed people quoted by the press; no classified data is known to be affected. The date is the reported intrusion into the FBI's National Crime Information Center. Rated 3 because most of it was access rather than disruption.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/fbi-cyberattack-data-breach",
+     "publisher": "The Record",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/",
+     "publisher": "Nextgov/FCW",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+     "publisher": "The Record",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/",
+     "publisher": "Nextgov/FCW",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-11"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-19|AI-driven intrusions reach CIA, ODNI and FBI systems as CISA reports a wave of attacks on US agencies"
+   ]
+  },
+  {
+   "id": "2026-11-19-cyberattack-takes-down-west-virginia-legislatures-website",
+   "date": "2026-11-19",
+   "title": "Cyberattack takes down West Virginia Legislature's website and IT systems",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "West Virginia Legislature"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Website and some IT systems of both chambers disabled from 19 November; other state agencies not affected",
+   "summary": "Staff contained the incident with outside specialists and would not say whether ransomware was involved.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/west-virginia-legislature-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://westvirginiawatch.com/2026/11/20/cybersecurity-incident-hits-west-virginia-legislature/",
+     "publisher": "West Virginia Watch",
+     "date": "2026-11-20"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-19|Cyberattack takes down West Virginia Legislature's website and IT systems"
+   ]
+  },
+  {
+   "id": "2026-11-20-flaw-in-glinets-cloud-service-lets-attackers",
+   "date": "2026-11-19",
+   "title": "Flaw in GL.iNet's cloud service lets attackers plant malware on customers' routers",
+   "kind": "supply-chain",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "cloud",
+    "telecom"
+   ],
+   "orgs": [
+    "GL.iNet"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "Number of infected routers and remote-control (KVM) devices not disclosed; one consultancy found suspicious activity on 152 of 183 routers it manages; devices need new firmware to remove the malware",
+   "summary": "The maker of popular travel routers confirmed on 20 November that a hole in its GoodCloud remote-management platform had been used to install malicious software; its logs show the first unauthorised activity on 19 November. It later admitted that some of the remote connections customers had noticed were its own, made to investigate and repair devices.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-22"
+    },
+    {
+     "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-05"
+    },
+    {
+     "url": "https://www.gl-inet.com/en-us/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04",
+     "publisher": "GL.iNet",
+     "date": "2026-12-04"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-20|Flaw in GL.iNet's cloud service lets attackers plant malware on customers' routers"
+   ]
+  },
+  {
+   "id": "2026-11-19-series-of-attacks-makes-portugals-transport-authority",
+   "date": "2026-11-19",
+   "title": "Series of attacks makes Portugal's transport authority IMT suspend its services",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Instituto da Mobilidade e dos Transportes (IMT)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "PT"
+   ],
+   "duration_h": null,
+   "impact": "Services of the authority for driving licences, vehicles and transport firms suspended nationwide as a precaution; when they fully returned is not documented",
+   "summary": "IMT said it had been the target of several cyberattacks on 19 November and had found no sign that data was copied.",
+   "outage_id": "2026-11-19-portugals-transport-authority-imt-suspends-its-services",
+   "sources": [
+    {
+     "url": "https://eco.sapo.pt/2026/11/19/imt-suspende-servicos-apos-varios-ciberataques/",
+     "publisher": "ECO",
+     "date": "2026-11-19"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-19|Series of attacks makes Portugal's transport authority IMT suspend its services"
+   ]
+  },
+  {
+   "id": "2026-11-18-allstate-takes-systems-offline-over-ai-driven",
+   "date": "2026-11-18",
+   "title": "Allstate takes systems offline over AI-driven attacks, disrupting agents and customers for weeks",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "finance"
+   ],
+   "orgs": [
+    "Allstate"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Customer service, agent support and sales of new policies disrupted by rolling shutdowns; customer services largely back by 1 December, but the website and internal systems went down again on 10 December and some were still offline in mid-December; late fees waived and lapsed policies reinstated",
+   "summary": "One of the largest US property and car insurers told regulators that suspicious activity from 18 November was, it believes, a series of attacks driven by artificial intelligence, and that it took applications offline to contain them. It has not said whether data was exposed.",
+   "outage_id": "2026-11-23-allstate-shuts-down-systems-in-cyberattack-cutting",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+     "publisher": "TechCrunch",
+     "date": "2026-12-10"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-18|Allstate takes systems offline over AI-driven attacks, disrupting agents and customers for weeks"
+   ]
+  },
+  {
+   "id": "2026-11-18-cyberattack-keeps-colorados-mycolorado-digital-id-app",
+   "date": "2026-11-18",
+   "title": "Cyberattack keeps Colorado's myColorado digital-ID app offline for two weeks",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "State of Colorado (myColorado)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": 360,
+   "impact": "App with 2.1 million users, used for digital driving licences, documents and state services, shut down on 18 November and only partly restored on 3 December; documents of about 100,000 people accessed; residents told to carry physical identity cards over Thanksgiving",
+   "summary": "Colorado's IT office took the app offline after its cloud monitoring caught intruders reading files that residents had stored in it.",
+   "outage_id": "2026-11-18-colorados-digital-id-and-state-services-app",
+   "sources": [
+    {
+     "url": "https://therecord.media/mycolorado-app-down-data-breach",
+     "publisher": "The Record",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+     "publisher": "The Record",
+     "date": "2026-12-04"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-18|Cyberattack keeps Colorado's myColorado digital-ID app offline for two weeks"
+   ]
+  },
+  {
+   "id": "2026-11-17-azure-api-management-flaw-exploited-to-steal",
+   "date": "2026-11-17",
+   "title": "Azure API Management flaw exploited to steal secrets; Equinor's internal IT disrupted for days",
+   "kind": "vulnerability",
+   "disruption": "degraded",
+   "severity": 3,
+   "sectors": [
+    "cloud",
+    "commerce"
+   ],
+   "orgs": [
+    "Microsoft (Azure API Management)",
+    "Equinor",
+    "Skagerak Energi"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "The Norwegian energy group Equinor detected the attack on 17 November and contained it on 20 November, with internal services, reportedly including email, disrupted while oil and gas production went on; power producer Skagerak Energi also hit; Microsoft warned customers that stored keys and secrets may have been taken; CISA added the flaw to its exploited list on 4 December",
+   "summary": "Attackers abused a flaw in the older 'Classic' tiers of Microsoft's Azure API Management to reach stored credentials of customers. Equinor helped to find it, and Norway's National Security Authority linked it to the attacks on both energy companies and said organisations in several sectors, in Norway and abroad, were affected.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/norway-microsoft-cyberattack-equinor",
+     "publisher": "The Record",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://therecord.media/norway-equinor-cyberattack-energy",
+     "publisher": "The Record",
+     "date": "2026-11-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-17|Azure API Management flaw exploited to steal secrets; Equinor's internal IT disrupted for days"
+   ]
+  },
+  {
+   "id": "2026-11-17-rackspace-closes-its-spot-cloud-platform-for",
+   "date": "2026-11-17",
+   "title": "Rackspace closes its Spot cloud platform for good after hackers enter customers' Kubernetes clusters",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "Rackspace"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "Administration console disabled from 18 November and service back on 21 November; customers then had until 8 December to move their workloads before the platform was shut down permanently; cluster secrets and stored files may have been read",
+   "summary": "An intruder used leaked credentials on 17 November to act as users of Rackspace Spot, start unauthorised workloads and read Kubernetes secrets. A week later Rackspace decided to wind the service down; its other platforms were not affected.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-21"
+    },
+    {
+     "url": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
+     "publisher": "The Register",
+     "date": "2026-11-26"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-17|Rackspace closes its Spot cloud platform for good after hackers enter customers' Kubernetes clusters"
+   ]
+  },
+  {
+   "id": "2026-11-18-ransomware-halts-smart-meter-production-at-japans",
+   "date": "2026-11-17",
+   "title": "Ransomware halts smart-meter production at Japan's Osaki Electric",
+   "kind": "ransomware",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "Osaki Electric"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": 240,
+   "impact": "Production systems stopped at three Japanese sites on 17 November; production resumed in stages from 27 November, shipments from 1 December and new orders from 4 December, with normal operation from 10 December; utilities in the Asia-Pacific region warned of delays to meters and spare parts; 86,565 customer records of a power-grid company may have leaked",
+   "summary": "Intruders entered through a VPN device on 15 November, and two days later the electricity-meter maker found its servers encrypted and shut its production systems down. The duration runs to the restart of production. Ransomware trackers list it as a victim of the Qilin gang, which is not confirmed.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://industrialcyber.co/threats-attacks/osaki-electric-ransomware-attack-disrupts-smart-meter-production-raising-supplier-continuity-concerns-across-asia-pacific/",
+     "publisher": "Industrial Cyber",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.osaki.co.jp/ja/notice/20261204.html",
+     "publisher": "Osaki Electric",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.osaki.co.jp/ja/notice/COPY-notice-20261222.html",
+     "publisher": "Osaki Electric",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-18|Ransomware halts smart-meter production at Japan's Osaki Electric"
+   ]
+  },
+  {
+   "id": "2026-11-17-microsofts-agent-framework-python-package-poisoned-with",
+   "date": "2026-11-17",
+   "title": "Microsoft's Agent Framework Python package poisoned with credential stealer",
+   "kind": "supply-chain",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "Microsoft (Agent Framework)",
+    "PyPI"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": 0.7,
+   "impact": "Two malicious versions, online for well under an hour, stole Azure, AWS, GitHub and AI-service keys whenever Python started; the package has about 190,000 downloads a month",
+   "summary": "Someone with publishing rights to Microsoft's official package released versions 1.26.1 and 1.26.2 on 17 November, the second minutes after the first had been blocked. How the access was gained is not known.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-17|Microsoft's Agent Framework Python package poisoned with credential stealer"
+   ]
+  },
+  {
+   "id": "2026-11-17-vermont-gives-up-its-police-and-fire",
+   "date": "2026-11-17",
+   "title": "Vermont gives up its police and fire dispatch software after a breach at the supplier",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "CrossWind Technologies (Valcour)",
+    "Vermont Department of Public Safety"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": 744,
+   "impact": "35 police and 62 fire and ambulance agencies without shared dispatch and records from 17 November; cases on paper, licence plates checked by radio and some slower responses; the emergency number kept working",
+   "summary": "Vermont took the Valcour system offline after its operator warned of a potential security breach, and three weeks later decided not to restore it; agencies were on an interim system by 18 December. The FBI is investigating.",
+   "outage_id": "2026-11-17-vermonts-police-and-emergency-records-system-shut",
+   "sources": [
+    {
+     "url": "https://www.vermontpublic.org/local-news/2026-12-08/vermont-officials-abandon-public-safety-records-software-outage",
+     "publisher": "Vermont Public",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.wcax.com/2026/11/19/fbi-joins-investigation-into-vermont-police-software-outage/",
+     "publisher": "WCAX",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.wcax.com/2026/12/18/vermont-responders-move-interim-records-system-after-valcour-outage/",
+     "publisher": "WCAX",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-17|Vermont gives up its police and fire dispatch software after a breach at the supplier"
+   ]
+  },
   {
    "id": "2026-11-16-optimizely-supply-chain-attack-injects-malicious-javascript",
    "date": "2026-11-16",
@@ -33,13 +3899,18 @@
    ],
    "duration_h": null,
    "impact": "Researcher Scott Helme found 188 infected Optimizely script files belonging to 178 organisations; the injected loader skimmed payment cards, swapped crypto-wallet addresses and served iOS exploit kits to visitors of sites including CNN, Fox News, BBC, Salesforce, Zoom, GitLab, KLM, Air France and HSBC Insurance",
-   "summary": "Attackers exploited a flaw in Optimizely's Experimentation account sign-up flow to add malicious JavaScript to customer projects, so the experimentation scripts that major websites load pulled a skimming and crypto-stealing payload. Optimizely blocked the path, removed the code and reset access on 16-17 November; the date is the disclosure, the start of the injection is not public.",
+   "summary": "Attackers exploited a flaw in a legacy free-trial sign-up flow of Optimizely's Experimentation product to add malicious JavaScript to customer projects, so the experimentation scripts that major websites load pulled a skimming and crypto-stealing payload. The attacker set up accounts on 13 November; the first report came almost six hours after the main attack had begun, and every project was clean by 22:24 UTC on 16 November. The company knows of no confirmed card or crypto losses.",
    "outage_id": null,
    "sources": [
     {
      "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
      "publisher": "BleepingComputer",
      "date": "2026-11-16"
+    },
+    {
+     "url": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+     "publisher": "Optimizely",
+     "date": "2026-11-25"
     },
     {
      "url": "https://status.optimizely.com/",
@@ -52,6 +3923,304 @@
    ],
    "keys": [
     "2026-11-16|Optimizely supply-chain attack injects malicious JavaScript into major websites"
+   ]
+  },
+  {
+   "id": "2026-11-16-security-breach-shuts-the-us-department-of",
+   "date": "2026-11-16",
+   "title": "Security breach shuts the US Department of Agriculture's farm loan and payment systems for a week",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "US Department of Agriculture",
+    "Farm Service Agency"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Farm Service Agency loan software, conservation payments and mapping systems down nationwide, so farmers could not receive or make payments during the year-end sign-up season; most systems expected back by 20-22 November",
+   "summary": "USDA's security centre flagged a breach on 16 November and staff reset every database password, which took the applications offline. The under secretary called it a cyberthreat and said no data was lost.",
+   "outage_id": "2026-11-16-usda-farm-loan-and-payment-systems-down",
+   "sources": [
+    {
+     "url": "https://www.goodmorningamerica.com/food/story/new-government-report-sparks-concern-potential-cyberattack-us-138316014",
+     "publisher": "ABC News",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.thepacker.com/news/cyberattack-hits-usda-agency-expects-fsa-programs-be-and-running-soon",
+     "publisher": "The Packer",
+     "date": "2026-11-21"
+    },
+    {
+     "url": "https://www.farmprogress.com/tv-and-radio/usda-cyberattack-knocks-out-farm-loan-systems-for-a-week",
+     "publisher": "Farm Progress",
+     "date": "2026-11-27"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-16|Security breach shuts the US Department of Agriculture's farm loan and payment systems for a week"
+   ]
+  },
+  {
+   "id": "2026-11-16-breach-at-n-able-disables-the-controls",
+   "date": "2026-11-16",
+   "title": "Breach at N-able disables the controls of its Mail Assure and SpamExperts email-security clouds",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "cloud",
+    "workplace"
+   ],
+   "orgs": [
+    "N-able"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": 120,
+   "impact": "Management portals, quarantine, logs and mailbox synchronisation unavailable to service providers in the Americas, Europe and Asia-Pacific from 16 to 21 November; mail delivery and spam filtering went on; CISA gave agencies until 26 November to patch the flaw involved",
+   "summary": "N-able first blamed configuration, then said attackers had breached one of its hosted servers and probably read credentials stored there. It called the incident unrelated to the N-central flaws published a week earlier.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://therecord.media/cisa-nable-cybersecurity-bug",
+     "publisher": "The Record",
+     "date": "2026-11-24"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-16|Breach at N-able disables the controls of its Mail Assure and SpamExperts email-security clouds"
+   ]
+  },
+  {
+   "id": "2026-11-16-hackers-show-bomb-threats-on-inmates-tablets",
+   "date": "2026-11-16",
+   "title": "Hackers show bomb threats on inmates' tablets in US jails after breach of a technology supplier",
+   "kind": "intrusion",
+   "disruption": "degraded",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Prodigy Solutions",
+    "Zapata County Regional Jail",
+    "Canadian County Jail",
+    "Wapello County Jail"
+   ],
+   "actor": "claimed by Handala, a persona the US government has linked to Iran's intelligence ministry; no official attribution of this attack",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Threats displayed on tablets in three jails in Texas, Oklahoma and Iowa; recordings, messages and photos of inmates copied, with about 130 GB shown to Reuters as proof; FBI investigating",
+   "summary": "The jail-technology provider told sheriffs on 16 November of a cybersecurity incident, the day the group announced the attack to Reuters. How many jails were affected is not known.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails",
+     "publisher": "Reuters via Al-Monitor",
+     "date": "2026-12-04"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-16|Hackers show bomb threats on inmates' tablets in US jails after breach of a technology supplier"
+   ]
+  },
+  {
+   "id": "2026-11-15-cyberattack-stops-production-at-agcos-precision-farming",
+   "date": "2026-11-15",
+   "title": "Cyberattack halts some plants of AGCO's precision-farming unit PTx, delaying orders",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "AGCO",
+    "PTx"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "Some PTx plants unavailable and orders unfilled more than three weeks after the attack; the maker of Fendt and Massey Ferguson tractors told investors to expect a material effect on its fourth-quarter and full-year results",
+   "summary": "AGCO detected an intrusion into business and manufacturing systems of PTx, its precision-agriculture business, on 15 November and disclosed it on 7 December. It said the threat was contained within PTx and gave no date for full recovery.",
+   "outage_id": "2026-11-15-cyberattack-disrupts-manufacturing-and-orders-at-agcos",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+     "publisher": "The Record",
+     "date": "2026-12-08"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-15|Cyberattack stops production at AGCO's precision-farming unit PTx, delaying orders for weeks"
+   ]
+  },
+  {
+   "id": "2026-11-14-japan-shuts-down-the-fugaku-supercomputer-for",
+   "date": "2026-11-14",
+   "title": "Japan shuts down the Fugaku supercomputer for weeks after intruders reach its internal servers",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 3,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "RIKEN (Fugaku)"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "JP"
+   ],
+   "duration_h": null,
+   "impact": "National supercomputer used for drug discovery, weather and other research offline from 14 November, with all jobs stopped and login keys disabled; still down in early December with no restart date; contact data of up to 4,597 users and 430 stored credentials may have been taken",
+   "summary": "Intruders got into Fugaku's operating network between 10 and 13 November through a public status dashboard; RIKEN found the breach on 13 November and stopped the machine the next morning. It later said the way in was a combination of settings, not a software flaw, and will decide on a restart once servers are rebuilt.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.riken.jp/pr/news/2026/20261116_2/index.html",
+     "publisher": "RIKEN",
+     "date": "2026-11-16"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-17"
+    },
+    {
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
+     "publisher": "ScanNetSecurity",
+     "date": "2026-12-10"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-14|Japan shuts down the Fugaku supercomputer for weeks after intruders reach its internal servers"
+   ]
+  },
+  {
+   "id": "2026-11-14-cyberattack-stops-online-orders-and-card-systems",
+   "date": "2026-11-14",
+   "title": "Cyberattack halts The Container Store's online orders and limits in-store payments",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "commerce"
+   ],
+   "orgs": [
+    "The Container Store"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Online ordering shut down and about 100 US shops used substitute payment procedures until systems were restored by 20 November",
+   "summary": "The attack began on the weekend of 14-15 November. The parent company said no customer payment data appeared to have been taken and its other brands were not affected; it did not comment on a claim by the n0n extortion group, which had listed the retailer on its leak site.",
+   "outage_id": "2026-11-14-cyberattack-stops-the-container-stores-online-orders",
+   "sources": [
+    {
+     "url": "https://therecord.media/container-store-restores-systems-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.retaildive.com/news/container-store-neighborhood-intelligence-cybersecurity-incident/875342/",
+     "publisher": "Retail Dive",
+     "date": "2026-11-20"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-14|Cyberattack stops online orders and card systems at The Container Store for a week"
+   ]
+  },
+  {
+   "id": "2026-11-13-silentair-spies-found-intercepting-calls-and-texts",
+   "date": "2026-11-13",
+   "title": "SilentAir spies found intercepting calls and texts from inside Asian mobile networks",
+   "kind": "intrusion",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "telecom"
+   ],
+   "orgs": [
+    "mobile operators in at least six Asian countries"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "TW"
+   ],
+   "duration_h": null,
+   "impact": "Hijacked network nodes at operators in at least six Asian countries used to reroute calls and text messages, mainly of subscribers in Taiwan, among them political and government figures; a dozen other countries also targeted",
+   "summary": "The telecom security company Enea described the group on 13 November, which is the date used here. It has followed the attacks since early 2025, rates the group with high confidence as a state-level actor and links it to China with low confidence; when the operators were broken into is not known.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-13"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-13|SilentAir spies found intercepting calls and texts from inside Asian mobile networks"
    ]
   },
   {
@@ -243,6 +4412,47 @@
    ]
   },
   {
+   "id": "2026-11-09-react2keys-automated-campaign-steals-50000-credentials-from",
+   "date": "2026-11-09",
+   "title": "React2Keys: automated campaign steals 50,000 credentials from servers of 400 organisations",
+   "kind": "vulnerability",
+   "disruption": "possible",
+   "severity": 2,
+   "sectors": [
+    "cloud"
+   ],
+   "orgs": [
+    "Next.js / React users"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "global"
+   ],
+   "duration_h": null,
+   "impact": "More than 19,000 hosts drained of cloud, database, payment and AI-service keys between 9 and 19 November; victims in dozens of countries, Brazil hit most, followed by India, Germany, Russia and France",
+   "summary": "An AI-assisted operation found new web servers within minutes through certificate logs and used React2Shell, a flaw patched in December 2025, against those still unpatched. The figures come from CloudSEK, which got into the attacker's infrastructure; no agency has confirmed them.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-01"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-09|React2Keys: automated campaign steals 50,000 credentials from servers of 400 organisations"
+   ]
+  },
+  {
    "id": "2026-11-08-n-able-takes-hosted-n-central-offline",
    "date": "2026-11-08",
    "title": "N-able takes hosted N-central offline after zero-days published, then exploited",
@@ -261,7 +4471,7 @@
     "global"
    ],
    "duration_h": null,
-   "impact": "Hosted N-central environments in the Americas, Europe and Asia-Pacific taken offline on 9 Nov and on-premises customers told to shut their servers; emergency fixes on 10 Nov; further zero-days ('4EverAble2Shell') exploited within hours on 12 Nov, with at least 21 servers compromised to run cryptominers",
+   "impact": "Hosted N-central environments in the Americas, Europe and Asia-Pacific taken offline on 9 Nov and back online by 12 Nov, with no sign of compromise on the hosted servers according to N-able; on-premises customers told to shut their servers; emergency fixes on 10 Nov; further zero-days ('4EverAble2Shell') exploited within hours on 12 Nov, with at least 21 servers compromised to run cryptominers; patches of 16 Nov closed 17 more flaws",
    "summary": "A researcher published 30+ unpatched flaws with exploits for N-able's N-central remote-management platform, used by managed service providers to run customer networks, forcing N-able to take its cloud service offline worldwide; new exploits released on 12 November were used in attacks within hours.",
    "outage_id": null,
    "sources": [
@@ -274,6 +4484,16 @@
      "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
      "publisher": "BleepingComputer",
      "date": "2026-11-12"
+    },
+    {
+     "url": "https://www.securityweek.com/hackers-target-n-central-zero-days-as-n-able-rushes-patches/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-12"
+    },
+    {
+     "url": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-17"
     }
    ],
    "found_by": [
@@ -281,6 +4501,52 @@
    ],
    "keys": [
     "2026-11-08|N-able takes hosted N-central offline after zero-days published, then exploited"
+   ]
+  },
+  {
+   "id": "2026-11-08-cyberattack-keeps-new-hampshires-monadnock-hospital-diverting",
+   "date": "2026-11-08",
+   "title": "Cyberattack keeps New Hampshire's Monadnock hospital diverting ambulances for 40 days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public"
+   ],
+   "orgs": [
+    "Monadnock Community Hospital"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "US"
+   ],
+   "duration_h": null,
+   "impact": "Laboratory, radiology and registration systems down from 8 November; ambulances sent to hospitals farther away until 18 December, some with journeys of about 90 minutes, and some major surgery delayed; laboratory services and major surgery due back on 21 December, radiology later",
+   "summary": "The small hospital in Peterborough confirmed a cyber incident that hit its servers on a Sunday afternoon, and brought in federal investigators. It has not said whether ransomware was involved.",
+   "outage_id": "2026-11-08-cyberattack-forces-new-hampshires-monadnock-hospital-to",
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2026/12/19/business/hospital-cyberattack-new-hampshire/",
+     "publisher": "The Boston Globe",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://www.ems1.com/cybersecurity/n-h-hospital-remains-on-ambulance-diversion-a-month-after-cyber-incident",
+     "publisher": "EMS1",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://monadnockcommunityhospital.com/server-outage-faq/",
+     "publisher": "Monadnock Community Hospital",
+     "date": "2026-12-18"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-11-08|Cyberattack keeps New Hampshire's Monadnock hospital diverting ambulances for six weeks"
    ]
   },
   {
@@ -302,8 +4568,8 @@
     "BR"
    ],
    "duration_h": null,
-   "impact": "Port authority online systems partially unavailable from 6 November; route scheduling, arrival records and billing done manually and operators reported loading and unloading delays; still restoring a week later; Federal Police investigating",
-   "summary": "The authority that runs Latin America's largest port confirmed a cyberattack (reported as ransomware) after systems went down on 6 November; terminals said their own operations were not hit.",
+   "impact": "About 170 virtual servers and 42 critical applications of the port authority cut off from 6 November; route scheduling, arrival records and billing done manually, and operators reported loading and unloading delays; more than 90% of the systems restored by 10 December",
+   "summary": "The authority that runs Latin America's largest port confirmed a cyberattack (reported as ransomware) after systems went down on 6 November; terminals said their own operations were not hit. The authority says that port operations were never interrupted and that no data was lost or leaked. The Federal Police and the intelligence agency Abin are investigating.",
    "outage_id": null,
    "sources": [
     {
@@ -315,6 +4581,11 @@
      "url": "https://therecord.media/shipping-giant-maersk-says-recent-incident-affected-legacy-system",
      "publisher": "The Record",
      "date": "2026-11-12"
+    },
+    {
+     "url": "https://agenciainfra.com/blog/aps-restabelece-mais-de-90-dos-sistemas-apos-ataque-cibernetico/",
+     "publisher": "Agência iNFRA",
+     "date": "2026-12-10"
     }
    ],
    "found_by": [
@@ -342,8 +4613,8 @@
    "region": [
     "US"
    ],
-   "duration_h": null,
-   "impact": "Services down across 66 branches serving 2.3 million residents; branches stayed open",
+   "duration_h": 456,
+   "impact": "Services down across 66 branches serving 2.3 million residents, with nearly all public ones back on 23 November; branches stayed open",
    "summary": "A ransomware attack knocked out public computers, Wi-Fi and checkout systems at one of the largest US library systems.",
    "outage_id": "2026-11-04-ransomware-takes-down-queens-public-library-computers",
    "sources": [
@@ -380,11 +4651,12 @@
     "Kesko",
     "Établissement Français du Sang"
    ],
-   "actor": "unattributed; same technique as the IRGC-attributed French wave",
+   "actor": "unattributed; claimed by pro-Russian hacktivist groups",
    "actor_type": "unknown",
    "region": [
     "BE",
     "LU",
+    "NL",
     "SE",
     "FI",
     "IE",
@@ -392,7 +4664,7 @@
     "FR"
    ],
    "duration_h": null,
-   "impact": "Dozens of Delhaize stores and 15 Carrefour and 15 Intermarché stores in Belgium plus stores in Sweden, Finland, Ireland and Estonia lost cooling and discarded some food; temperature thresholds raised at three French blood-service sites (no products lost); CISA and FBI issued a warning to cooling-system operators",
+   "impact": "More than 100 stores in Belgium, Luxembourg, the Netherlands, Sweden, Finland, Ireland and Estonia lost cooling and some discarded food, among them dozens of Delhaize stores and 15 Carrefour and 15 Intermarché stores in Belgium; temperature thresholds raised at three French blood-service sites (no products lost); CISA and FBI issued a warning to cooling-system operators",
    "summary": "Three weeks after the French attacks, exposed refrigeration controllers were again forced into heating and defrost cycles across several European countries, and cold rooms at France's national blood service were tampered with.",
    "outage_id": "2026-11-02-second-refrigeration-hack-wave-hits-supermarkets-in",
    "sources": [
@@ -400,6 +4672,11 @@
      "url": "https://www.cnbc.com/2026/11/03/supermarket-fridges-hack-cyberattack-europe.html",
      "publisher": "CNBC",
      "date": "2026-11-03"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo",
+     "publisher": "BBC",
+     "date": "2026-11-02"
     },
     {
      "url": "https://therecord.media/france-cyberattack-blood-refrigeration",
@@ -410,6 +4687,11 @@
      "url": "https://therecord.media/cyberattacks-refrigeration-cisa-fbi",
      "publisher": "The Record",
      "date": "2026-11-05"
+    },
+    {
+     "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-15"
     }
    ],
    "found_by": [
@@ -437,8 +4719,8 @@
    "region": [
     "global"
    ],
-   "duration_h": 12,
-   "impact": "cPGuard versions 5.88.12-5.88.19 pushed from 02:06 UTC on 2 November carried a backdoor and data-stealing script to hosting servers until the vendor stopped distribution within 12 hours; OpsShield said 2,946 servers were affected and had password hashes, root database configuration, shell history and SSH files copied, and its own billing database was copied too",
+   "duration_h": 1.2,
+   "impact": "cPGuard versions 5.88.12-5.88.19 with a backdoor and data-stealing script pushed for about 70 minutes on 2 November; about 2,950 customer servers ran them and had password hashes, root SSH keys, database passwords and shell history exposed; about 7,900 billing accounts and copies of three of the vendor's own cloud servers taken too",
    "summary": "Attackers compromised the auto-update channel of a web-hosting security suite, turning a protection tool into a delivery mechanism.",
    "outage_id": null,
    "sources": [
@@ -446,6 +4728,11 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/",
      "publisher": "BleepingComputer",
      "date": "2026-11-03"
+    },
+    {
+     "url": "https://www.networkworld.com/article/4244919/attackers-turned-opsshields-trusted-update-channel-into-a-supply-chain-attack.html",
+     "publisher": "Network World",
+     "date": "2026-11-04"
     }
    ],
    "found_by": [
@@ -553,7 +4840,7 @@
     "global"
    ],
    "duration_h": 60,
-   "impact": "$6.3 billion stolen in the largest crypto theft on record (about $3 billion later frozen); Binance suspended all deposits and withdrawals for 48 hours",
+   "impact": "$6.3 billion stolen in the largest crypto theft on record; $2.7 billion of it later frozen, of which US courts let the Justice Department seize or restrain more than $1.2 billion; Binance suspended all deposits and withdrawals until the morning of 1 November",
    "summary": "After a months-long campaign that began in June with a malicious download on an engineer's laptop, attackers obtained access to systems that authorised withdrawals and drained $6.3 billion from the world's largest crypto exchange on the evening of 29 October; the FBI blamed North Korea's TraderTraitor.",
    "outage_id": null,
    "sources": [
@@ -571,6 +4858,11 @@
      "url": "https://therecord.media/binance-cryptocurrency-theft-months-long-campaign-nkorea",
      "publisher": "The Record",
      "date": "2026-11-03"
+    },
+    {
+     "url": "https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted",
+     "publisher": "The Record",
+     "date": "2026-11-12"
     }
    ],
    "found_by": [
@@ -955,8 +5247,8 @@
    "region": [
     "US"
    ],
-   "duration_h": null,
-   "impact": "Digital services of a 21-hospital system still offline on 2 November with no restoration timeline; appointments and elective procedures rescheduled",
+   "duration_h": 384,
+   "impact": "Digital services of a 21-hospital system offline from 22 October; the patient portal was back on 7 November with some features missing; appointments and elective procedures rescheduled",
    "summary": "An undisclosed cyberattack forced one of Ohio's largest health systems to take its digital systems offline, disrupting care for more than two weeks.",
    "outage_id": "2026-10-22-cyberattack-takes-university-hospitals-cleveland-digital-systems",
    "sources": [
@@ -1011,6 +5303,48 @@
    ]
   },
   {
+   "id": "2026-10-22-ai-assisted-attack-puts-european-commission-staff",
+   "date": "2026-10-22",
+   "title": "AI-assisted attack puts European Commission staff systems out of action for more than ten days",
+   "kind": "intrusion",
+   "disruption": "outage",
+   "severity": 2,
+   "sectors": [
+    "public",
+    "workplace"
+   ],
+   "orgs": [
+    "European Commission"
+   ],
+   "actor": "unattributed",
+   "actor_type": "unknown",
+   "region": [
+    "BE"
+   ],
+   "duration_h": null,
+   "impact": "Personnel platform, payroll, leave and medical-reimbursement tools and translation services disrupted after the Commission took applications offline",
+   "summary": "The Commission detected the attack on 22 October but confirmed it only on 19 November, after a report by Politico; it called it an AI-generated campaign and said it had found no broad breach of staff data. Politico reported that the ARTEX framework had been used.",
+   "outage_id": null,
+   "sources": [
+    {
+     "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
+     "publisher": "The Record",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
+     "publisher": "SecurityWeek",
+     "date": "2026-11-20"
+    }
+   ],
+   "found_by": [
+    "cyber-2026-12-24"
+   ],
+   "keys": [
+    "2026-10-22|AI-assisted attack puts European Commission staff systems out of action for more than ten days"
+   ]
+  },
+  {
    "id": "2026-10-21-php2shell-critical-php-flaws-trigger-emergency-patching",
    "date": "2026-10-21",
    "title": "PHP2Shell: critical PHP flaws trigger emergency patching and precautionary site shutdowns",
@@ -1032,7 +5366,7 @@
     "global"
    ],
    "duration_h": null,
-   "impact": "Hundreds of websites taken offline by governments and companies (e.g. Nintendo) before patches; UK NCSC told organisations to patch or take PHP systems offline; CISA added both CVEs to KEV with a days-long deadline; exploitation attempts from 17 Oct; Check Point gateways breached via PHP2Shell and a wiper deployed on VMware ESXi hosts at Israeli organisations from 30 Oct",
+   "impact": "Hundreds of websites taken offline by governments and companies (e.g. Nintendo) before patches; UK NCSC told organisations to patch or take PHP systems offline; CISA added both CVEs to KEV with a days-long deadline; exploitation attempts from 17 Oct; Check Point gateways breached via PHP2Shell and a wiper deployed on VMware ESXi hosts at Israeli organisations from 30 Oct, then a second wave against organisations in several countries from 2 Nov",
    "summary": "Two critical remote-code-execution flaws in PHP (CVE-2026-109618/109619), which runs most of the web, caused a global emergency response on 20-21 October; mass exploitation proved limited, but attackers used them to breach US government-affiliated servers and, chained with a Check Point zero-day, to wipe systems. Rated 3 rather than 4 because confirmed exploitation was limited.",
    "outage_id": null,
    "sources": [
@@ -1079,7 +5413,7 @@
    ],
    "duration_h": null,
    "impact": "Malware may have been installed on up to 26,739 customer servers, which were shut down; GMO later urged customers to disconnect and shut down PCs ahead of a threatened ransomware attack, and company and customer data were published",
-   "summary": "An intruder detected on 20 October in the VPS platform of one of Japan's largest domain registrars led GMO to shut customer servers down and, a week later, to tell customers to go offline before a threatened ransomware deployment.",
+   "summary": "An intruder detected on 20 October in the VPS platform of one of Japan's largest domain registrars led GMO to shut customer servers down and, a week later, to tell customers to go offline before a threatened ransomware deployment. On 24 December GMO announced that it is closing the service.",
    "outage_id": null,
    "sources": [
     {
@@ -1239,7 +5573,7 @@
     "E.Leclerc",
     "Danfoss"
    ],
-   "actor": "Shahid Kaveh unit of Iran's IRGC, per the French government",
+   "actor": "Shahid Kaveh unit of Iran's IRGC, per the French government and the EU, which sanctioned the unit on 14 December 2026",
    "actor_type": "state",
    "region": [
     "FR"
@@ -5084,7 +9418,7 @@
    "orgs": [
     "Polish energy sector (combined heat-and-power plants, wind and solar dispatch)"
    ],
-   "actor": "Russia, per Poland's digital affairs minister ('everything points to Russian sabotage'); researchers link it to Sandworm (ESET) and Electrum (Dragos)",
+   "actor": "Centre 16 of Russia's FSB, per the Polish and UK governments (December 2026); researchers had linked it to Sandworm (ESET) and Electrum (Dragos)",
    "actor_type": "state",
    "region": [
     "PL"
@@ -5107,7 +9441,17 @@
     {
      "url": "https://therecord.media/poland-cyberattack-grid-russia",
      "publisher": "The Record",
-     "date": "2026-01-14"
+     "date": "2026-01-13"
+    },
+    {
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "publisher": "The Record",
+     "date": "2026-12"
+    },
+    {
+     "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+     "publisher": "UK government",
+     "date": "2026-12-14"
     }
    ],
    "found_by": [

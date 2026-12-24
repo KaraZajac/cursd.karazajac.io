@@ -242,8 +242,32 @@
   "2026-11-17-apple-account-sign-in-app-store-and": {
    "cause": "change",
    "cause_note": "Apple said an internal update caused the outages and that it was not a cyberattack",
-   "summary": "An internal Apple update broke Apple Account and iCloud sign-in on the morning of 17 November (Pacific time), taking down the App Store, Apple Music and other account-linked services for about two hours, followed by iCloud Mail and iCloud.com problems for some users; Apple said it was not a cyberattack.",
-   "why": "Verification: Re-fetched 20:49 UTC. MacRumors (9:47 am PST, update 1:10 p.m. ET), 9to5Mac (9:33 am PT) and TechCrunch (10:55 AM PST, updated 20:37 UTC): status page showed iCloud Account & Sign In issues for all users plus App Store, Apple Music and AppleCare on Device outages, developer outages for Accounts and App Store Connect, later iCloud Mail, iCloud.com, Apple School Manager, Schoolwork and VPP; sign-outs, failed activation, Apple Pay and retail problems. Date, title and severity 3 fit (keep 3: ~2 h, tech press; Bloomberg had Apple's statement, which leans toward 4 but not shown here). Now sourced: A"
+   "summary": "An internal Apple update broke Apple Account and iCloud sign-in on the morning of 17 November (Pacific time) and with it the App Store, Apple Music, iCloud Mail and Apple's own shops. Sign-in and mail were back after about four and a half hours; Apple said everything was restored by about 2:46 p.m. PT. It said it was not a cyberattack.",
+   "why": "Update of 24 December 2026: the record was written while the outage was still running (2.2 h). Apple's status feed, kept in data/feeds/apple.json, ends the App Store trouble at 20:00 UTC, sign-in and Mail at 21:15 UTC and the business tools at 22:00 UTC; TechRepublic reports that Apple told CBS News everything was restored by about 5:46 p.m. ET. Severity stays 3. Earlier: Verification: Re-fetched 20:49 UTC. MacRumors (9:47 am PST, update 1:10 p.m. ET), 9to5Mac (9:33 am PT) and TechCrunch (10:55 AM PST, updated 20:37 UTC): status page showed iCloud Account & Sign In issues for all users plus App Store, Apple Music and AppleCare on Device outages, developer outages for Accounts and App Store Connect, later iCloud Mail, iCloud.com, Apple School Manager, Schoolwork and VPP; sign-outs, failed activation, Apple Pay and retail problems. Date, title and severity 3 fit (keep 3: ~2 h, tech press; Bloomberg had Apple's statement, which leans toward 4 but not shown here). Now sourced: A",
+   "duration_h": 4.5,
+   "impact": "Apple Account and iCloud sign-in failed or were slow from 8:45 a.m. PT, at first for all users; the App Store was disrupted until about noon PT, sign-in, iCloud Mail and iCloud.com until 1:15 p.m. PT, the business and school tools until 2 p.m. PT; Apple's shops could not complete sales and new iPhones could not be activated",
+   "sources": [
+    {
+     "url": "https://www.techrepublic.com/article/news-apple-outage-icloud-app-store/",
+     "publisher": "TechRepublic",
+     "date": "2026-11-18"
+    },
+    {
+     "url": "https://www.macrumors.com/2026/11/17/apple-outage-internal-update/",
+     "publisher": "MacRumors",
+     "date": "2026-11-17"
+    },
+    {
+     "url": "https://6abc.com/story/apple-joins-parade-technology-hiccups-recent-days/20048749/",
+     "publisher": "Associated Press (via 6abc)",
+     "date": "2026-11-17"
+    },
+    {
+     "url": "https://www.macrumors.com/2026/11/17/apple-accounts-experiencing-issues/",
+     "publisher": "MacRumors",
+     "date": "2026-11-17"
+    }
+   ]
   },
   "2023-01-01-air-traffic-management-centre-failure-closes-philippine": {
    "severity": 5,
@@ -299,21 +323,1508 @@
   },
   "2026-10-30-abrigo-pulls-sageworks-lending-platform-used-by": {
    "title": "Abrigo takes Sageworks lending platform offline over irregular activity",
-   "cause": "unknown",
+   "cause": "cyberattack",
    "impact": "Sageworks (loan applications, credit analysis, portfolio monitoring) offline from about 11:25 a.m. ET on 30 October through the weekend; most functions back on 2 November except borrower-facing features; Abrigo serves more than 2,400 US community banks and credit unions",
-   "summary": "Fintech firm Abrigo shut down its Sageworks lending platform after detecting irregular activity, disrupting a loan-processing tool used by US community banks and credit unions for about three days; whether it was a breach was not disclosed. Rated 2: back-office software, no consumer payments affected.",
-   "why": "Verification: BleepingComputer (2 Nov): Abrigo disabled Sageworks at about 11:25 a.m. ET 30 Oct (15:25Z) after 'irregular activity'; outage continued through the weekend; on 2 Nov most functionality was restored except borrower-facing features; Online Portal Now, Sageworks Analyst and Sageworks API affected. Date, start, severity fine. But the 2,400 figure is Abrigo's total customer count ('serves more than 2,400 entities'), not Sageworks users, and the article says 'it is unclear if the outage was caused by a breach or a technical issue', so cause should be unknown per the brief."
+   "summary": "Fintech firm Abrigo shut down its Sageworks lending platform after detecting irregular activity, later confirmed as a data security incident, and so cut US community banks and credit unions off from a loan-processing tool for about three days. Rated 2: back-office software, no consumer payments affected.",
+   "why": "Update of 24 December 2026: American Banker (3 November) reports that Abrigo confirmed a data security incident behind the outage. Abrigo's status page: disabled about 11:25 a.m. ET on 30 October, most functions back on the morning of 2 November, about 69 hours; the borrower-facing part took longer. Earlier: Verification: BleepingComputer (2 Nov): Abrigo disabled Sageworks at about 11:25 a.m. ET 30 Oct (15:25Z) after 'irregular activity'; outage continued through the weekend; on 2 Nov most functionality was restored except borrower-facing features; Online Portal Now, Sageworks Analyst and Sageworks API affected. Date, start, severity fine. But the 2,400 figure is Abrigo's total customer count ('serves more than 2,400 entities'), not Sageworks users, and the article says 'it is unclear if the outage was caused by a breach or a technical issue', so cause should be unknown per the brief.",
+   "duration_h": 69,
+   "cause_note": "a data security incident, as Abrigo confirmed on 3 November; the company switched the application off itself after noticing irregular activity",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-02"
+    },
+    {
+     "url": "https://www.americanbanker.com/news/abrigo-confirms-data-security-incident-caused-3-day-outage",
+     "publisher": "American Banker",
+     "date": "2026-11-03"
+    },
+    {
+     "url": "https://status.abrigo.com/incidents/17r7p3z8m38d",
+     "publisher": "Abrigo",
+     "date": "2026-11-02"
+    }
+   ]
   },
   "2026-11-02-second-refrigeration-hack-wave-hits-supermarkets-in": {
    "cause_note": "attackers remotely raised fridge and freezer temperatures; an expert said the refrigeration control units sit directly on the public internet; unclaimed",
-   "impact": "Dozens of Delhaize stores in Belgium and Luxembourg, 15 Carrefour, 15 Intermarché and 5 Colruyt Spar stores in Belgium, plus stores in Sweden, Finland, Ireland and Estonia; up to 50°C in one store; food discarded",
-   "summary": "On 2 November attackers again remotely overheated supermarket fridges and freezers, this time in Belgium, Luxembourg, Sweden, Finland, Ireland and Estonia, and stores had to discard food; Ahold Delhaize said its stores were back to normal by the next day.",
-   "why": "Verification: CNBC (3 Nov): on Monday 2 Nov attackers remotely heated supermarket fridges and freezers: dozens of Delhaize stores in Belgium and Luxembourg (food discarded, since back to normal), 15 Carrefour and 15 of 153 Intermarché stores in Belgium, 5 Colruyt Spar stores, IKEA Mons, ICA (Sweden), Kesko (Finland), Supervalu (Ireland), One Selver (Estonia); second hit in a month after October's French attack. Date, countries, severity fine. Not in the source: 'no closures' / 'no stores closed'; 'losses far smaller than in October' was only Intermarché's comment on its own stores; and it does not say the s"
+   "impact": "Dozens of Delhaize stores in Belgium and Luxembourg, 15 Carrefour, 15 Intermarché and 5 Colruyt Spar stores in Belgium, at least 17 businesses in the Netherlands, plus stores in Sweden, Finland, Ireland and Estonia; up to 50°C in one store; food discarded",
+   "summary": "On 2 November attackers again remotely overheated supermarket fridges and freezers, this time in Belgium, Luxembourg, the Netherlands, Sweden, Finland, Ireland and Estonia, and stores had to discard food; Ahold Delhaize said its stores were back to normal by the next day.",
+   "why": "Update of 24 December 2026: the BBC counts seven countries and adds the Netherlands, where the maker of the controllers said at least 17 businesses were hit. No source gives an end for all of them, so the duration stays empty. Earlier: Verification: CNBC (3 Nov): on Monday 2 Nov attackers remotely heated supermarket fridges and freezers: dozens of Delhaize stores in Belgium and Luxembourg (food discarded, since back to normal), 15 Carrefour and 15 of 153 Intermarché stores in Belgium, 5 Colruyt Spar stores, IKEA Mons, ICA (Sweden), Kesko (Finland), Supervalu (Ireland), One Selver (Estonia); second hit in a month after October's French attack. Date, countries, severity fine. Not in the source: 'no closures' / 'no stores closed'; 'losses far smaller than in October' was only Intermarché's comment on its own stores; and it does not say the s",
+   "title": "Second refrigeration hack wave hits supermarkets in seven European countries",
+   "region": [
+    "BE",
+    "LU",
+    "NL",
+    "SE",
+    "FI",
+    "IE",
+    "EE"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/11/03/supermarket-fridges-hack-cyberattack-europe.html",
+     "publisher": "CNBC",
+     "date": "2026-11-03"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo",
+     "publisher": "BBC",
+     "date": "2026-11-03"
+    }
+   ]
   },
   "2026-11-17-charles-schwab-website-shows-server-errors-during": {
    "start_utc": "2026-11-17T14:55Z",
    "duration_h": 0.7,
    "why": "Verification: Yahoo/Business Insider (17 Nov): website showed an 'internal error or misconfiguration' page for some users on Tuesday; more than 1,400 Downdetector reports by 10:20 a.m. ET; working again around 10:38 a.m. ET; Schwab: 'brief webpage loading issue', trading, schwab.com/login and the app available. IBTimes AU: Downdetector reports began about 9:55 a.m. EST; Chase, Wells Fargo and BofA problems on Monday. Everything in the record is supported; the fix only fills start_utc and duration_h, which the sources give (about 14:55Z to 15:38Z, roughly 45 min)."
+  },
+  "2026-12-03-principal-financial-takes-systems-offline-after-intrusion": {
+   "severity": 3,
+   "impact": "Retirement-plan members could not see balances, direct their accounts or take withdrawals for about 12 days; Principal served about 42,000 plans with 11.3 million eligible participants; at least 12 listed companies, among them American Express, Darden and Stanley Black & Decker, filed blackout notices; log-in back 14 December, transactions 7:55 a.m. ET on 15 December",
+   "summary": "Principal Financial Group shut its website, app and call centres after detecting suspicious activity, freezing 401(k) accounts for millions of US savers for about 12 days; three proposed class actions followed. Rated 3, like the lockouts at mortgage servicer Mr. Cooper in 2023 and pension fund UniSuper in 2024: it hit the customers of one firm, whose savings stayed invested, and not everyday banking.",
+   "why": "Verification: InvestmentNews, Fortune and BleepingComputer support the dates, the 12 days and the figures. Severity 3 instead of 4: the scale's 3 covers the shutdown of one large company's operations, and the catalog rates the same kind of event 3 (mortgage servicer Mr. Cooper, locked for days in 2023; pension fund UniSuper, offline for a week in 2024). In finance a 4 has gone to a large bank's everyday banking (TSB 2018, DBS 2021) or to payment systems and exchanges. In doubt the lower level applies. 'Change contributions' is not in the cited pages; InvestmentNews says members could not direct their accounts."
+  },
+  "2026-11-26-cyberattack-takes-uk-benefits-and-pensions-online": {
+   "summary": "The DWP shut many public-facing services on 26 November after detecting an intrusion. The duration runs to the return of Universal Credit accounts, which millions of people use; other services took up to three weeks. Rated 4 rather than 5 because benefit and pension payments and phone lines kept working.",
+   "why": "Verification: The dated update log on GOV.UK confirms 26 November, Universal Credit back on 2 December, State Pension and Child Maintenance on the 4th and the 'vast majority' of services on the 18th; The Register and BleepingComputer support the millions of claimants, the 1,400 staff and the continued payments. Severity 4 fits: a national service down for its users for days, like South Korea's Saeol failure of 2023. The only change removes 'Jobcentres' from the reason given for the rating, because none of the cited pages mentions them."
+  },
+  "2026-12-21-outage-closes-four-russian-pharmacy-chains-in": {
+   "impact": "Pharmacies of all four chains in Moscow and St Petersburg stopped serving customers on Monday 21 December; on the 24th the sites were still down and shops visited in St Petersburg still closed, although the company said it was reopening them gradually; the group has more than 1,100 shops and over 7 million customers a month",
+   "summary": "Erkapharm, one of Russia's five largest pharmacy groups, suspended the work of its Doctor Stoletov, Ozerki, Samson-Pharma and Superapteka chains when its systems failed on 21 December, and the failure went on into a fourth day. Rated 3: one large retailer's shops and online ordering stopped for days; the company has not said how many shops closed.",
+   "sources": [
+    {
+     "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+     "publisher": "The Record",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://vademec.ru/news/2026/12/24/erkfarm-prostaivaet-chetvertyy-den/",
+     "publisher": "Vademecum",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.fontanka.ru/2026/12/24/76854652/",
+     "publisher": "Fontanka",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: The Record, Vademecum and Fontanka agree on the four chains and the start on 21 December. Brought up to date: Vademecum reports a fourth day of trouble on 24 December with the sites still down, and Fontanka found several shops in St Petersburg closed that morning, although the group's director had said the day before that they were reopening step by step. A severity 3 needs more than one outlet, so the two Russian reports were added. The cause stays unknown: the company speaks only of technical problems, and the attack rests on Vademecum's unnamed sources."
+  },
+  "2026-12-17-advancedmd-platform-shutdown-leaves-14000-us-medical": {
+   "start_utc": "2026-12-17T14:08Z",
+   "duration_h": 128,
+   "impact": "over 65,000 practitioners at more than 14,000 practices and 900 billing firms without records, scheduling, prescribing and billing from 17 Dec; limited access to charts and schedules from the afternoon of 22 Dec (Utah time) and e-prescribing that evening; reports and some other functions still missing on 23 Dec",
+   "summary": "Practice-software provider AdvancedMD took its whole platform offline on 17 December after an intrusion, leaving medical practices across the US without patient charts, appointments or electronic prescriptions for more than five days. The start is the time of the first status notice, and the duration runs to the first, limited reopening.",
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+     "publisher": "SecurityWeek",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://therecord.media/quest-cyberattack-data-sec",
+     "publisher": "The Record",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://status.advancedmd.com/",
+     "publisher": "AdvancedMD (status page)",
+     "date": "2026-12-23"
+    }
+   ],
+   "why": "Verification: SecurityWeek and The Record support the date, the cause and the figures. The platform is no longer wholly offline: AdvancedMD's status page opens the incident at 07:08 MST on 17 December (14:08 UTC) and announces limited access to practice management and health records at 14:55 MST on 22 December (21:55 UTC), about 128 hours later; its resource centre still listed missing functions on the 23rd. Severity 3 matches the week-long Allscripts outage of 2018."
+  },
+  "2026-12-09-amadeus-configuration-change-knocks-out-check-in": {
+   "sources": [
+    {
+     "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377394/cathay-pacific-self-check-system-fails-hong-kong-and-narita-airports",
+     "publisher": "South China Morning Post",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.aviationwire.jp/archives/356109",
+     "publisher": "Aviation Wire",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.chinadailyhk.com/hk/article/644017",
+     "publisher": "Xinhua (via China Daily)",
+     "date": "2026-12-09"
+    }
+   ],
+   "why": "Verification: The record is right; one source is replaced. Aviation Wire supports the 116 cancellations, the 14,154 passengers and the recovery at 16:15 (JAL) and 17:30 (ANA); the South China Morning Post has Cathay Pacific's machines failing around midday and returning at about 1.45 pm. The start at about 12:30 was in none of the cited pages: ANA gave 12:45, and NHK's openly readable text says only 'just after noon'. Xinhua, quoting NHK and the transport ministry, gives 12:30 for JAL and names the five airlines. Severity 3 matches earlier Amadeus failures (2017, 2018)."
+  },
+  "2026-12-21-server-compromise-shuts-luxembourgs-land-registry-it": {
+   "impact": "all IT services of the cadastre and mapping authority, including the national Geoportal, suspended from 21 Dec; still off on 24 Dec, with no date given for their return",
+   "sources": [
+    {
+     "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html",
+     "publisher": "Government of Luxembourg",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://act.public.lu/fr/actualites/2026/decembre/suspension-services-decembre2026.html",
+     "publisher": "Administration du cadastre et de la topographie",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://en.paperjam.lu/article/cadastre-services-suspended-after-malicious-act",
+     "publisher": "Paperjam",
+     "date": "2026-12-21"
+    }
+   ],
+   "why": "Verification: The government's statement supports the compromise of servers overnight into 21 December and the suspension of every service. Brought up to date: the authority's own notice, still in place on 24 December, says that no date can be given for the return of the services, and the Geoportal did not answer that day. Paperjam is added as an independent report, because a severity 2 needs two outlets."
+  },
+  "2026-12-19-attack-on-libyas-state-telecom-provider-ltt": {
+   "title": "Attack on Libya's state telecom provider LTT disrupts access to government websites",
+   "impact": "access to several government websites partly disrupted from Saturday 19 Dec; restoration still under way on 20 Dec; number of sites and duration not disclosed",
+   "sources": [
+    {
+     "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+     "publisher": "The Record",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+     "publisher": "Al Jazeera",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/21/cyberattack-disrupts-libyan-state-websites",
+     "publisher": "Reuters (via The Star)",
+     "date": "2026-12-21"
+    }
+   ],
+   "why": "Verification: The attack, its target and the date hold: the joint statement of the Libyan authorities, carried by Reuters and Al Jazeera, dates it to Saturday 19 December. It says that access to several government websites was partially disrupted, so 'cuts access' and 'unreachable' go too far and were toned down. Two further outlets are added, because a severity 2 needs two. No report of a full recovery was found by 24 December."
+  },
+  "2026-11-25-cyberattack-forces-reykjavik-city-to-take-its": {
+   "impact": "digital service systems disconnected on 25 Nov; many were working again by 29 Nov and nearly all by 2 Dec; Iceland activated its response plan for critical infrastructure after this and other attacks",
+   "summary": "Iceland's capital disconnected its digital services after an attack on 25 November and brought them back in stages over about a week.",
+   "sources": [
+    {
+     "url": "https://reykjavik.is/en/news/2026/most-reykjavik-city-digital-service-systems-expected-back-online-today-and-over-weekend",
+     "publisher": "Reykjavík City",
+     "date": "2026-11-27"
+    },
+    {
+     "url": "https://www.ruv.is/frettir/innlent/2026-11-29-gagnagislataka-liklega-markmidid-med-aras-a-kerfi-reykjavikurborgar-494433",
+     "publisher": "RÚV",
+     "date": "2026-11-29"
+    },
+    {
+     "url": "https://www.icelandreview.com/news/iceland-cyberattack-critical-infrastructure-response-plan/",
+     "publisher": "Iceland Review",
+     "date": "2026-11-26"
+    },
+    {
+     "url": "https://reykjavik.is/en/news/2026/data-safe-and-services-are-returning-normal",
+     "publisher": "Reykjavík City",
+     "date": "2026-12-02"
+    }
+   ],
+   "why": "Verification: The attack on Wednesday 25 November and the disconnection hold. The city's notice of 27 November was only a plan to bring most systems back that day and over the weekend, and the summary gave it as fact. RÚV reported on the evening of the 29th that many systems were back in use and part of them still down, and it is also the source for ransomware as the likely aim. The national response plan was activated because of a series of attacks, of which this was one (Iceland Review, 26 November). Severity 2 fits. Added on 24 December: the city's notice of 2 December, 'nearly all' service systems back in operation, a week after the attack.",
+   "duration_h": 168
+  },
+  "2026-12-19-cyberattack-takes-portugals-largest-bank-offline-for": {
+   "duration_h": 96,
+   "impact": "Website and app unreliable from Saturday 19 December and switched off the next morning, locking out more than 2.6 million digital customers; branches could do only part of their work on 21 December; the website came back that evening, most branch operations on the 22nd, and the app and online banking on the morning of the 24th; cards and ATMs kept working; the government gave companies until 24 December to pay taxes due on the 21st",
+   "summary": "State-owned Caixa Geral de Depósitos, Portugal's largest bank, switched off its website and app after a cyberattack on the weekend before Christmas and had online banking back on the morning of 24 December. The duration runs from the shutdown on the Sunday morning. Rated 4: the country's largest bank was without digital banking for about four days; cards and ATMs kept working.",
+   "sources": [
+    {
+     "url": "https://www.rtp.pt/noticias/pais/ciberataque-a-cgd-caixa-retoma-progressivamente-a-disponibilizacao-dos-seus-servicos_n1787160",
+     "publisher": "RTP",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://pg.publico.pt/2026/12/21/economia/noticia/site-aplicacao-caixa-geral-depositos-estao-indisponiveis-terceiro-dia-2198997",
+     "publisher": "Público",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://tribune.com.pk/story/2646717/portugals-largest-bank-suspends-online-services-after-cyberattack",
+     "publisher": "The Express Tribune (Anadolu)",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.noticiasaominuto.com/tech/3103663/cgd-maioria-de-operacoes-ja-pode-ser-feita-patrimonio-nao-foi-afetado",
+     "publisher": "Notícias ao Minuto (Lusa)",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://eco.sapo.pt/2026/12/24/app-e-homebanking-da-caixa-ja-estao-disponiveis-apos-ciberataque/",
+     "publisher": "ECO",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: Brought up to its end: ECO and Notícias ao Minuto report that the app and online banking returned on the morning of Thursday 24 December, four days after the bank had switched them off (96 hours; Observador puts the shutdown on Sunday morning). The figure of more than 2.6 million digital customers and the reduced work in the branches were in none of the cited pages; Público has both and is added. Trouble was felt from Saturday 19 December, so the date stays. Level 4 fits: DBS got 4 in 2021 for two days without digital banking."
+  },
+  "2026-12-04-ai-driven-attacks-knock-us-state-unemployment": {
+   "impact": "at least 17 states attacked or disrupted by 15 Dec, at least seven of them taking portals offline in the first week; Kansas later spoke of over 30 states; Maryland, Missouri and Kansas declared emergencies; at least seven states still disrupted on 22 Dec",
+   "sources": [
+    {
+     "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/",
+     "publisher": "StateScoop",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+     "publisher": "StateScoop",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency",
+     "publisher": "Government Technology",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.govtech.com/security/in-maryland-unemployment-filings-resume-after-cyber-attack",
+     "publisher": "Baltimore Sun (via Government Technology)",
+     "date": "2026-12-18"
+    }
+   ],
+   "why": "Verification: StateScoop (22 December) says that at least seven states were still disrupted, not seven. That Maryland could not take new claims is in none of the cited pages; the Baltimore Sun has it (BEACON down since 8 December, weekly certifications possible again from the 18th, new claims not) and is added. The start on 4 December follows AP and StateScoop; New Jersey had taken its systems offline on the 2nd already, Kansas and Maryland did on the 8th. The other facts are supported, and level 4 fits, like the crash of the state sites in 2020."
+  },
+  "2026-12-24-yahoo-mail-down-in-europe-on-christmas": {
+   "sources": [
+    {
+     "url": "https://www.independent.co.uk/tech/yahoo-mail-down-email-outage-b3108053.html",
+     "publisher": "The Independent",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://dig.watch/updates/yahoo-mail-outage-disrupts-access-christmas-eve",
+     "publisher": "Digital Watch Observatory",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.escudodigital.com/tecnologia/yahoo-mail-presenta-problemas-de-acceso-a-los-mensajes-aunque-no-hay-confirmacion-de-una-caida-generalizada.html",
+     "publisher": "Escudo Digital",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: The Independent (14:49 UTC on 24 December) supports the start, the Dublin data centre, that only Europe was hit and that recovery had just begun; Digital Watch and The Sun the 7,042 reports. Spain was in neither cited page; Escudo Digital names it among the countries with problems and is added. Not over yet: Yahoo's help page still spoke of sign-in problems for EU users at 15:59 UTC, so the end has to be added later. Level 3 fits, like Yahoo's six hours in 2019, and 'power' as in the FIS outage of 2025."
+  },
+  "2026-12-21-cyberattack-takes-spains-traffic-authority-website-and": {
+   "title": "Cyberattack takes online office and licence app of Spain's traffic authority offline",
+   "start_utc": "2026-12-21T14:00Z",
+   "impact": "the miDGT app with digital driving licences and vehicle papers, and every online procedure from fines and licence points to renewals, registrations and transfers, suspended for citizens and companies; still out on 24 December, with all deadlines extended since the 22nd",
+   "summary": "Spain's national traffic authority was hit by an attack on the afternoon of 21 December that took down its app and its online office at the start of the Christmas travel period. It suspended its online services on the advice of the state's cybersecurity centres, and on 24 December it still had no date for their return.",
+   "sources": [
+    {
+     "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
+     "publisher": "Xataka",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.escudodigital.com/ciberseguridad/la-dgt-sufre-ciberataque-puede-afectar-servicios-durante-proximos-dias.html",
+     "publisher": "Escudo Digital",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.adslzone.net/noticias/seguridad/dgt-sufre-ciberataque-servicio-interrumpido/",
+     "publisher": "ADSLZone",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://rtvc.es/trafico-amplia-los-plazos-de-todos-los-tramites-24-diciembre-2026/",
+     "publisher": "RTVC",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: ADSLZone and Qué! date the first failures to 15:00 Spanish time, which is 14:00 UTC; 16:00 is when the attack was detected (Escudo Digital). It was the online office that went down, not the website: Carwow found dgt.es working. Brought up to 24 December with RTVC: all online services suspended on the advice of the national cryptology centre, all deadlines extended from 22 December, return only once the services are safe. The online office did not answer when tried on 24 December, so there is no duration yet. Level 3 fits: a national agency's online services gone for days, like those of the Australian Taxation Office in 2017."
+  },
+  "2026-12-16-resy-restaurant-booking-platform-offline-all-day": {
+   "severity": 2,
+   "duration_h": 30.7,
+   "impact": "More than 25,000 restaurants and other venues could not see their reservations or seat guests with ResyOS, and diners could not book, from about 2:31 am ET on 16 December; restaurants got access back in stages during the night and everyone by 9:11 am ET on the 17th; sister service Tock unaffected",
+   "summary": "American Express's reservation service Resy was completely offline on 16 December, in the busy weeks before Christmas, after it detected suspicious activity on its systems; some restaurants stopped taking bookings because they could not see their own. Rated 2, like the Bullhorn shutdown in October: a full stop for more than a day, but of a mid-sized service.",
+   "sources": [
+    {
+     "url": "https://www.nbcnewyork.com/news/national-international/resy-major-outage-computer-systems-suspicious-activity/6585654/",
+     "publisher": "NBC News",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://resy.statuspage.datadoghq.com/002e36b0-217d-4271-9657-e3da61713399",
+     "publisher": "Resy",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://blog.resy.com/newsroom/resy-service-update/",
+     "publisher": "Resy",
+     "date": "2026-12-17"
+    }
+   ],
+   "why": "Verification: Resy's incident page gives the end that was missing: the first restaurants had access again shortly after midnight on 17 December and services were restored by 9:11 am ET, 30.7 hours after the start at 2:31 am on the 16th. 'Still down after 7 pm' rested only on the time stamp of the NBC report; Resy's page has it still out at 10:08 pm. Level 2 instead of 3: the catalog gave 2 to comparable full stops of mid-sized platforms (Bullhorn and Sageworks in October 2026, IHG's booking in 2022). The cause stays 'unknown', as for Sageworks: Resy speaks only of suspicious activity, and a search found no confirmed attack."
+  },
+  "2026-11-13-claude-logins-then-claude-and-its-api": {
+   "sources": [
+    {
+     "url": "https://www.businesstoday.in/technology/news/story/claude-ai-outage-anthropic-investigates-login-failures-as-ai-chatbot-and-coding-tools-face-outage-567403-2026-11-13",
+     "publisher": "Business Today",
+     "date": "2026-11-13"
+    },
+    {
+     "url": "https://www.thenews.com.pk/latest/1423475-is-claude-down-anthropic-investigates-widespread-login-issues",
+     "publisher": "The News International",
+     "date": "2026-11-13"
+    },
+    {
+     "url": "https://status.claude.com/incidents/nn11wk485zfn",
+     "publisher": "Anthropic",
+     "date": "2026-11-13"
+    },
+    {
+     "url": "https://status.claude.com/incidents/34wq7gxnxvvm",
+     "publisher": "Anthropic",
+     "date": "2026-11-13"
+    }
+   ],
+   "why": "Verification: Anthropic's two incident pages support the times (09:58 to 11:58 and 13:09 to 15:38 UTC, 4.5 hours together), the products and the late or skipped scheduled tasks; Business Today the 2,895 reports and the 'major outage' label. Level 3 needs a second outlet besides the company: The News International reported the login failure the same day and is added. Level 3 fits, like the lock-out of 3 March 2026."
+  },
+  "2026-12-06-granicus-legistar-outage-takes-us-city-council": {
+   "cause_note": "Granicus found suspicious activity and suspended the service itself; it has not said what the activity was, and no attack is confirmed",
+   "impact": "meeting agendas, minutes and legislation searches of many local governments unavailable from 6 to 8 Dec, among them Denver, Charlotte, Oakland and Richmond; a further outage of other Granicus products followed on 9-11 Dec",
+   "summary": "Legistar and its public site InSite, which many US cities and counties use for council agendas and records, were down for just over two days after their supplier Granicus suspended them because of suspicious activity.",
+   "sources": [
+    {
+     "url": "https://status.granicus.com/incidents/xfs57xtv43jv",
+     "publisher": "Granicus",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.axios.com/local/denver/2026/12/08/granicus-legistar-outage-nationwide-public-records",
+     "publisher": "Axios",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://status.granicus.com/incidents/1nhrqrlwb61c",
+     "publisher": "Granicus",
+     "date": "2026-12-14"
+    }
+   ],
+   "why": "Verification: That Granicus gave no cause is wrong: its spokesperson told Axios that it had suspended the service after detecting 'suspicious activity' and that some users would have to change their passwords. The cause stays 'unknown', as for Sageworks in October, because no attack is confirmed. Axios, read in the Internet Archive's copy, replaces KonBriefing's general list, which only points to it; Granicus's second incident page supports the outage of 9 to 11 December. Start, duration (52.5 hours) and level 2 are right."
+  },
+  "2026-12-08-cyberattack-halts-woolworths-online-shopping-and-disrupts": {
+   "impact": "All online ordering and the BIG W site offline from 8 December and not due back before the new year, the Everyday Rewards app already from 4 December; the MILKRUN delivery service was back in Australia by 24 December; distribution centres ran on manual procedures and many stores had gaps on the shelves; group sales down about A$180 million by 13 December; nearly 1,900 stores stayed open and took cards and cash",
+   "summary": "Australia's largest supermarket group shut down its online shopping and many internal systems on 8 December after a second cyberattack in four days, which also slowed deliveries to its stores in the weeks before Christmas; core systems at several distribution centres were coming back from 19-20 December and most online services were still down on 24 December. Rated 4, like Marks & Spencer in 2025: weeks without online ordering and shortages in many stores; not 5 because stores kept trading.",
+   "sources": [
+    {
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+     "publisher": "Woolworths Group",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh",
+     "publisher": "SBS News",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html",
+     "publisher": "Woolworths Group",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.milkrun.com/discover/faqs",
+     "publisher": "MILKRUN (Woolworths Group)",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: Woolworths' own pages, SBS and BleepingComputer confirm the shutdown of 8 December, the loss of A$180 million by 13 December, manual distribution centres, nearly 1,900 open stores and online services that stay off until the new year (repeated by the company on 23 December). Changed after reading the full pages on 24 December: the MILKRUN delivery service is back in Australia, according to its own notice, though not in New Zealand; the Everyday Rewards app went offline on 4 December, not 8 December. 'Stores nationwide' became 'many stores', because Woolworths' daily reports listed no shortages in Western Australia and Tasmania. The restart of core systems at several distribution centres on the weekend of 19-20 December comes from the company's update of 21 December, now cited. Severity 4 stands, as for Marks & Spencer in 2025."
+  },
+  "2026-12-21-ivanti-takes-its-cloud-service-desk-platform": {
+   "start_utc": "2026-12-21T03:22Z",
+   "impact": "All cloud environments of the IT service-management platform suspended on 21 December, the Washington region already on 19 December; company help desks lost their tickets, with no exports or backups on offer and no date for a return; still offline on 24 December",
+   "summary": "Ivanti switched off its entire cloud IT service-management platform to contain an attack, leaving corporate help desks without their ticket systems just before Christmas. Rated 3, as was Rackspace's hosted email shutdown of 2022: a whole business service gone for days. On 24 December the service was still suspended.",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+     "publisher": "The Register",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://status.ivanticloud.com/",
+     "publisher": "Ivanti",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: BleepingComputer and The Register (22 Dec) confirm the attack, the suspension of all ITSM cloud environments, the missing exports and backups and the lack of a return date. Ivanti's status page gives the time of the worldwide suspension, 03:22 UTC on 21 December, shows that the Washington region had already been locked on 19 December, and at 14:38 UTC on 24 December still listed the service as suspended. Start time added and the wording brought up to 24 December. Severity 3 fits and matches the outage record of Rackspace's hosted email in 2022."
+  },
+  "2026-12-14-instagram-facebook-whatsapp-and-messenger-disrupted-worldwide": {
+   "summary": "Meta's apps failed in part for users around the world from late evening on 13 December in the US, the middle of the day in Asia, until about 07:20 UTC. That end is taken from Meta's status page for its business tools and does not show when every user was back. Rated 3 rather than 4 because the problems varied by service and user and much kept working, although BBC, CNBC and Reuters all covered it.",
+   "why": "Verification: Al Jazeera, TechRepublic and IBTimes UK confirm the start at 03:50 UTC, the fixes between 06:24 and 07:19 UTC, about 34,000 US reports at 11:45 p.m. ET, the countries and Meta's statement (a technical issue in an internal system, not a cyberattack). Two claims of the summary are in none of them and were removed: that many users were back after about two hours, and that CNN covered it; they also do not call the apps 'slow'. Severity 3 is kept as the lower of two possible levels: IBTimes says that problems varied by service and user and that some people noticed nothing, and earlier Meta outages of a similar length or report count (July 2020, April 2024) are rated 3, against 4 for December 2024 with 97,000 reports."
+  },
+  "2026-12-11-intrusion-takes-japans-long-term-care-claims": {
+   "duration_h": 224,
+   "impact": "care providers across Japan could not submit claims or notifications online; the claims system and three linked services were down from 18:00 JST on 12 Dec to the morning of 21 Dec, the care information system and its three subsystems from 01:00 JST on 12 Dec with no date for their return",
+   "summary": "Japan's health ministry and the national health insurance association shut the online systems that care providers use for claims, filings and data exchange after an intrusion. The duration runs to the return of the claims system on 21 December. Rated 2: nationwide, but a specialised service.",
+   "sources": [
+    {
+     "url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+     "publisher": "Ministry of Health, Labour and Welfare",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.sbbit.jp/article/cont1/189450",
+     "publisher": "Business+IT (Japan)",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://smartscope.blog/blog/long-term-care-electronic-billing-system-384-ids-2026/",
+     "publisher": "SmartScope",
+     "date": "2026-12-21"
+    }
+   ],
+   "why": "Verification: The health ministry's notice (18 Dec) confirms the flaw in the care information system, 384 user IDs, the stop of four systems at about 01:00 JST and of the other four, among them the claims system, at about 18:00 JST on 12 December. Overtaken since: according to SmartScope, which quotes the fifth notice of the government's care information portal, the claims system and three linked services came back on 21 December; the claims federation had announced 9 a.m. The care information system's own page still said 'from 12 December, end undecided' on 24 December. Added: the return, the duration up to it (224 hours from the first stop) and two more sources; the record rested on the ministry alone. Severity 2 is kept: a nationwide but specialised service."
+  },
+  "2026-12-09-hashicorp-suspends-its-hosted-terraform-service-for": {
+   "start_utc": "2026-12-09T16:13Z",
+   "summary": "HashiCorp, part of IBM, took its hosted Terraform service offline worldwide for almost six days while it investigated an attack. Rated 3: a full stop of a widely used service for days, though self-managed Terraform was not affected.",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://thenextweb.com/news/hcp-terraform-restored-hashicorp-breach-github-bots",
+     "publisher": "The Next Web",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+     "publisher": "HashiCorp",
+     "date": "2026-12-17"
+    }
+   ],
+   "why": "Verification: HashiCorp's bulletin and incident page date the suspension to 16:13 UTC on 9 December (not 16:11) and the full return to 05:33 UTC on 15 December: 133.3 hours, so the duration stands. BleepingComputer and The Next Web confirm the rest. The bulletin replaces the status history as a source, because the history page shows only the end of the incident and will roll over, and it also holds the final finding of 17 December (no evidence of a compromise of the platform). No source says that infrastructure already running kept running; the reason for the rating now rests on what HashiCorp did say, that self-managed Terraform was not affected. Severity 3 fits."
+  },
+  "2026-12-05-standard-chartered-switches-off-online-and-mobile": {
+   "impact": "Failed log-ins from Saturday morning Hong Kong time in at least 13 markets; mobile banking back in most of them on Sunday, Hong Kong and Singapore first; about 45 hours by Downdetector's data; web banking returned last, on 7 December, when the bank said that all affected markets had been restored; branches and phone lines open; Singapore's regulator followed up",
+   "sources": [
+    {
+     "url": "https://www.insurancejournal.com/news/international/2026/12/07/894799.htm",
+     "publisher": "Insurance Journal (Bloomberg)",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.businessday.co.za/world/international-companies/2026-12-06-standard-chartered-restores-digital-banking-after-temporary-shutdown/",
+     "publisher": "Business Day (Reuters)",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.thestandard.com.hk/news/article/350592/Standard-Chartered-pauses-online-banking-services-to-tighten-security-as-mobile-app-resumes",
+     "publisher": "The Standard (Hong Kong)",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.straitstimes.com/business/banking/cant-pay-while-overseas-standard-chartered-singapore-users-disappointed-at-banks-outage",
+     "publisher": "The Straits Times",
+     "date": "2026-12-07"
+    }
+   ],
+   "why": "Verification: Bloomberg (via Insurance Journal), Reuters (via Business Day) and The Standard confirm the suspension from the morning of Saturday 5 December (9 a.m. in the Taiwanese notice, 01:00 UTC), 13 markets, about 45 hours by Downdetector's data and the reported attack attempts. The cited sources do not name the markets where web banking was still off on 7 December, and that state ended the same day: The Straits Times reports that mobile banking was back in Singapore on 6 December and web banking on 7 December, and that the bank said on 7 December that services had been restored in all affected markets. The wording now gives that end. Severity 3 fits: under two days, like HSBC UK in January 2016."
+  },
+  "2026-11-25-security-incident-at-init-takes-germanys-deutschlandticket": {
+   "impact": "passengers in Berlin-Brandenburg, Dresden, Bielefeld, Mainz and other networks could not buy, show or renew mobile tickets; the Deutschlandticket app returned on 16 Dec, at first only to show tickets already bought, and in full on 18 Dec; HandyTicket and most regional apps were to follow later",
+   "sources": [
+    {
+     "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+     "publisher": "The Record",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://cs.initse.com/news/2026/01.12.2026-informationen-zum-it-sicherheitsvorfall.html",
+     "publisher": "INIT Cloud Solutions",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/deutschlandticket-app-stoerung-17-12-2026/",
+     "publisher": "MS Aktuell",
+     "date": "2026-12-17"
+    },
+    {
+     "url": "https://cs.initse.com/news/2026/18.12.2026-deutschlandticket-app-wieder-vollst%C3%A4ndig-verf%C3%BCgbar.html",
+     "publisher": "INIT Cloud Solutions",
+     "date": "2026-12-18"
+    }
+   ],
+   "why": "Verification: The Record, INIT's notice of 1 December and MS Aktuell confirm the irregularities found on 25 November, the isolated platform, the operators affected, the other sales channels and the partial return of the app on Wednesday 16 December (504 hours). INIT's notice of 18 December adds that the Deutschlandticket app has worked in full since that afternoon and the Mainz app since the day before, while HandyTicket and the other regional apps were to follow by the end of the year. Added, with its source, because the record left the app at its limited state. Severity 3 fits: partial, nationwide and three weeks long."
+  },
+  "2026-12-19-partial-radar-outage-at-southern-california-tracon": {
+   "summary": "A partial radar outage at the approach control for Los Angeles led the FAA to hold LAX-bound flights for 78 minutes on the evening of Friday 18 December (local time).",
+   "why": "Verification: AeroCorner, quoting the FAA command centre, and Reuters confirm the ground stop from 18:11 to 19:29 PST on 18 December (02:11 to 03:29 UTC on 19 December, 78 minutes), ten en-route centres, average and longest projected delays of 43 and 73 minutes and the FAA's 'equipment outage' and 'partial radar outage'. Neither mentions a pre-Christmas rush; that phrase was removed. Severity 2 matches the radar fault at the Miami and Jacksonville centres in March 2023 (one hour, 2)."
+  },
+  "2026-12-17-microsoft-365-sign-in-fails-for-some": {
+   "region": [
+    "global"
+   ],
+   "summary": "Some Microsoft 365 users, mostly in Europe and India, could not sign in for several hours on 17 December, at least the third disruption of Microsoft's cloud services in five days. Rated 2: only some users, and automatic retries let part of them back in early. The start is the time of the first notice.",
+   "why": "Verification: Crypto Briefing gives Microsoft's first notice at about 08:58 UTC and says that Europe and parts of India were hit hardest; The American Bazaar gives the all-clear at 7:01 p.m. IST (13:31 UTC), so 4.6 hours between the two notices; Inc42 lists the disruptions of 12, 13-14 and 14 December. Changed: 4.6 hours are not 'much of 17 December'. No source names Britain, Germany, France, the Netherlands or Poland; Inc42 speaks of users globally and of India, the US and European countries, so the region is given as global, as in earlier records that span several continents. Severity 2 fits."
+  },
+  "2026-12-02-cyberattack-takes-texas-environmental-agencys-website-phones": {
+   "duration_h": 504,
+   "impact": "website and phones down and no new online licence applications from 2 Dec; staff told not to connect to the agency's networks; public applications fully back on 23 Dec; the state employees' retirement portal was suspended over a separate incident on 3 Dec",
+   "summary": "The Texas environmental regulator lost its website, phone lines and online licence applications to a cyberattack on the morning of 2 December. The duration runs to its announcement on 23 December that all external applications were restored.",
+   "sources": [
+    {
+     "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+     "publisher": "The Texas Tribune",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+     "publisher": "The Record",
+     "date": "2026-12-04"
+    },
+    {
+     "url": "https://www.tceq.texas.gov/news/releases/tceq-announces-full-restoration-of-external-applications-following-cyber-incident",
+     "publisher": "Texas Commission on Environmental Quality",
+     "date": "2026-12-23"
+    }
+   ],
+   "why": "Verification: The Texas Tribune and The Record confirm the loss of the website and phone lines on the morning of 2 December, the stop of new licence applications, the order to stay off the agency's networks and the separate incident at the retirement system. The agency's own release of 23 December announces the full restoration of its external applications and extends public comment periods for the time of the outage. The end and the duration (21 days) were added with that source. Severity 2 is kept: one state agency, whose core work went on."
+  },
+  "2026-11-08-cyberattack-forces-new-hampshires-monadnock-hospital-to": {
+   "impact": "ambulances sent to other hospitals for 40 days, until 18 Dec, some trips nearly doubling to about 90 minutes; some major surgery delayed; laboratory and major surgery due back on 21 Dec, radiology later",
+   "summary": "The hospital in Peterborough, New Hampshire, lost its lab, radiology and registration systems on 8 November and accepted ambulances again only from 18 December. The duration runs to 21 December, when laboratory services and major surgery were due back.",
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2026/12/19/business/hospital-cyberattack-new-hampshire/",
+     "publisher": "The Boston Globe",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://www.ems1.com/cybersecurity/n-h-hospital-remains-on-ambulance-diversion-a-month-after-cyber-incident",
+     "publisher": "EMS1",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://monadnockcommunityhospital.com/server-outage-faq/",
+     "publisher": "Monadnock Community Hospital",
+     "date": "2026-12-18"
+    }
+   ],
+   "why": "Verification: EMS1 (9 Dec) and The Boston Globe (19 Dec) confirm the failure of the laboratory, radiology and registration systems on 8 November, the diverted ambulances, journeys of about 90 minutes and the delayed surgery. The hospital's own notice of 18 December says that it was 'officially off ambulance diversion as of December 18 at 5:00 PM' and that walk-in laboratory services and major surgery would resume on 21 December, with outpatient radiology still limited. The record knew only the forecast; the end of the diversion after 40 days was added. The duration to 21 December stands and the summary says what it covers. Severity 2 matches other single hospitals in the catalog."
+  },
+  "2026-12-04-malware-attack-shuts-transnets-terminal-system-halting": {
+   "summary": "Transnet Port Terminals took its Navis operating system offline after detecting malware on the afternoon of 4 December, stopping or slowing cargo at five state-run container terminals for about three and a half days. Rated 4, like DP World Australia in 2023: all the container terminals that Transnet runs itself, in four ports, were disrupted for days, and force majeure lasted until 17 December.",
+   "sources": [
+    {
+     "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+     "publisher": "SecurityWeek (AP)",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/",
+     "publisher": "Daily Maverick",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://hackread.com/south-africa-transnet-port-terminals-cyberattack/",
+     "publisher": "Hackread",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.sanews.gov.za/south-africa/no-data-compromised-during-transnet-cyber-threat",
+     "publisher": "SAnews (South African government)",
+     "date": "2026-12-18"
+    }
+   ],
+   "why": "Verification: Transnet's statements of 5 to 17 December, SAnews, AP, Daily Maverick and Hackread agree: malware found on the afternoon of Friday 4 December, Navis isolated, force majeure declared on the 6th, Durban Pier 1 back on the morning of the 7th, and all terminals handling ships again at about 70% of capacity in the statement issued on the morning of the 8th, so 84 hours fits. No source says that the terminals hit make up 'most of a country's container port capacity', and Durban Gateway Terminal was spared; that reason is replaced by one the sources support, namely that all five container terminals run by Transnet itself were affected. The end of the force majeure is added. Severity 4 is in line with Transnet 2021 and DP World Australia 2023."
+  },
+  "2026-12-22-xbox-live-sign-in-fails-worldwide-for": {
+   "dd_peak": 6700,
+   "summary": "Xbox Live sign-in failed for many players for almost six and a half hours on 22 December, when many people had time off to play. Rated 3, as was the seven-hour Xbox outage of July 2024: a single gaming network, down for part of a day, with about 6,700 reports on Downdetector at the peak.",
+   "why": "Verification: Times, cause and scope hold: first logged at 5:30 a.m. ET, declared over at 11:58 a.m. ET; Xbox's technology chief said that some servers fell out of sync and that the fix had to reach each service individually; the status page said that most games, apps and social features which need a sign-in would not work. The Downdetector figure was not the peak: 3,533 is the count in an early entry of the Tom's Guide live blog (11:50 UTC), while its entry of 17:43 UTC speaks of 'the 6,700 peak'. The reason for the rating is reworded to match, also because Xbox first spoke of 'some players' but later of 'many players'. Severity 3 is in line with earlier Xbox outages in the catalog."
+  },
+  "2026-12-16-schwab-pulls-thinkorswim-desktop-offline-for-two": {
+   "impact": "Active traders could not log in to the desktop trading platform from before the US market opened on 16 December; access restored in stages from 17 December; on the 18th Schwab said that all platforms were running, while some users said they were still shut out; thinkorswim web and mobile, Schwab.com and the Schwab app stayed up",
+   "summary": "Charles Schwab took its thinkorswim desktop trading platform offline as a security precaution on 16 December and brought it back in stages over the next two days. Rated 3: a widely used trading platform down for about two trading days, with other ways to trade still open.",
+   "sources": [
+    {
+     "url": "https://www.investmentnews.com/fintech/schwab-thinkorswim-outage-tied-to-security-review-stretches-into-day-2/269548",
+     "publisher": "InvestmentNews",
+     "date": "2026-12-17"
+    },
+    {
+     "url": "https://thinkadvisor.com/2026/12/17/schwab-takes-thinkorswim-desktop-offline-to-review-security-issue/",
+     "publisher": "ThinkAdvisor",
+     "date": "2026-12-17"
+    },
+    {
+     "url": "https://www.ibtimes.com.au/schwab-thinkorswim-desktop-outage-phased-restoration-1880936",
+     "publisher": "International Business Times AU",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
+     "publisher": "ThinkAdvisor",
+     "date": "2026-12-18"
+    }
+   ],
+   "why": "Verification: InvestmentNews, ThinkAdvisor and IBTimes bear out the date, the precautionary shutdown and the platforms that stayed up; the first trouble reports came at about 4:29 a.m. ET on 16 December. Schwab said on the 17th that it was restoring access in stages, so 'fully down through two market sessions' goes further than the sources and is reworded. The cited articles did not show an end: ThinkAdvisor of 18 December has Schwab saying that all platforms were up and running while some clients reported a third day offline, which supports about 48 hours. The cause stays unknown, because Schwab has not said whether it was an attack. Severity 3 fits."
+  },
+  "2026-12-08-cgi-shutdown-after-intrusion-attempt-halts-payroll": {
+   "impact": "state finance systems down in at least Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming; Illinois back online on 12 Dec; Arizona still not paying vendors on 19 Dec, with $665 million in critical payments identified",
+   "summary": "Contractor CGI switched off the finance platform it hosts for a string of US states on 8 December after finding suspicious activity on a server, stopping state payments and complicating payroll for four days in Illinois and for more than ten in Arizona.",
+   "sources": [
+    {
+     "url": "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway",
+     "publisher": "Illinois Office of Comptroller",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://illinoiscomptroller.gov/newsroom/press-releases/comptroller-mendoza-announces-illinois-statewide-accounting-management-system-has-resumed-operations",
+     "publisher": "Illinois Office of Comptroller",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems",
+     "publisher": "SC Media",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.azfamily.com/2026/12/19/arizona-vendors-remain-unpaid-after-cyberattack-state-payroll-contractor/",
+     "publisher": "AZFamily",
+     "date": "2026-12-19"
+    }
+   ],
+   "why": "Verification: SC Media wrote that Illinois was restored by the morning of 11 December, but the Illinois Comptroller, whose system it is, said on the 14th that it was brought back online at midday on Saturday 12 December; corrected, and with it the 'three days' in the summary. CGI and Illinois speak of suspicious or unauthorised activity on CGI's servers, not of an intruder who had been found, so the summary now says that. The seven states, the start on 8 December, the shutdown by the supplier and the $665 million (AZFamily) hold. Severity 3 is in line with Rhode Island's benefits system in 2024."
+  },
+  "2026-12-02-hack-at-intersolve-disables-most-dutch-gift": {
+   "sources": [
+    {
+     "url": "https://nos.nl/artikel/2642060-grootste-deel-nederlandse-cadeaukaarten-werkt-niet-door-hack",
+     "publisher": "NOS",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://nltimes.nl/2026/12/14/gift-cards-albert-heijn-hema-others-still-unusable-week-hack",
+     "publisher": "NL Times",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://nos.nl/artikel/2644895-intersolve-na-hack-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar",
+     "publisher": "NOS",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://nltimes.nl/2026/12/21/dutch-gift-card-disruption-expected-last-january-cyberattack",
+     "publisher": "NL Times",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://nos.nl/artikel/2645020-minima-en-winkeliers-balen-van-storing-cadeaukaarten-wacht-met-smart-op-oplossing",
+     "publisher": "NOS",
+     "date": "2026-12-22"
+    }
+   ],
+   "why": "Verification: NOS and Intersolve's own statements bear out the hack found on the evening of 2 December, the 800 brands, the 80%, the 3.3 billion euros a year and the expectation, given on 21 December, that gift cards will work again only after the new year. The company's status page has no later update, so the cards were still down on 24 December. All the cited reports came from one outlet, which is too thin for a 3; two reports by NL Times are added. The one of 14 December also supports the return of the Red Cross grocery cards on Friday 11 December, which the cited articles did not date. Severity 3 stands."
+  },
+  "2026-12-22-x-shows-no-photos-or-videos-for": {
+   "impact": "Images and videos did not load and some users could not open the app or site; reports from about 10 a.m. PT, around 9,000 on Downdetector at the peak",
+   "sources": [
+    {
+     "url": "https://www.tomsguide.com/news/live/x-outage-december-22-2026",
+     "publisher": "Tom's Guide",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.androidauthority.com/x-media-playback-issues-3749430/",
+     "publisher": "Android Authority",
+     "date": "2026-12-22"
+    }
+   ],
+   "why": "Verification: Tom's Guide has the trouble starting at about 10 a.m. Pacific (18:00 UTC), nearly 9,000 reports at the peak, about two hours in all and no word from X. The record had one source, and a 2 asks for two outlets, so Android Authority is added: reports spiking from about 1 p.m. ET, over 9,000 of them, media failing while posts still loaded, and only a few hundred left at 2:42 p.m. ET. With 'nearly' in one and 'over' in the other, the count now reads 'around 9,000'. Severity 2 fits."
+  },
+  "2026-12-10-chatgpt-on-the-web-and-codex-web": {
+   "impact": "Errors on the web when loading conversations, Projects and GPTs, downloading files or opening the admin console, 09:33 to 10:40 UTC",
+   "why": "Verification: OpenAI's status page puts the start at 09:33 UTC, the recovery of the affected components at 10:36 and the all-clear at 10:40, so times and length hold (the 5:03 a.m. ET in BleepingComputer is the second notice). OpenAI reported elevated errors and degraded performance, with users who 'may experience difficulties' loading these features; 'did not load' is stronger than that and is reworded. The cause was found but not published. Severity 2 is in line with the catalog's other ChatGPT outages of about an hour."
+  },
+  "2026-12-08-power-fault-at-bells-toronto-data-centre": {
+   "impact": "some Bell, Telus, Koodo and Public Mobile customers in Ontario and Manitoba without mobile service from about 12:00 ET until late afternoon; Hamilton and Toronto police reported problems with Bell and Telus lines and asked 911 callers to stay on the line, while Telus said that 911 could still be reached",
+   "sources": [
+    {
+     "url": "https://globalnews.ca/news/12184096/bell-outage-december-2026/",
+     "publisher": "Global News",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.cp24.com/news/canada/2026/12/08/bell-telus-service-being-restored-after-cellular-outage-in-ontario-and-manitoba/",
+     "publisher": "The Canadian Press (via CP24)",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://web.archive.org/web/20261208202646/https://www.cp24.com/news/canada/2026/12/08/bell-customers-experiencing-service-outage-in-ontario-and-manitoba/",
+     "publisher": "CP24 (archived 8 December 2026)",
+     "date": "2026-12-08"
+    }
+   ],
+   "why": "Verification: Global News and The Canadian Press bear out the start shortly after noon ET, the recovery by late afternoon (Telus at about 4:45 p.m.), the power fault at Bell's Toronto data centre as relayed by Telus, and about 8,600 reports at the peak. The passages on 911 and on the brands Koodo and Public Mobile are no longer in the cited articles, which were rewritten during the day; an archived version of CP24's report has both and is added. It says that Hamilton and Toronto police had problems with Bell and Telus lines, not that 911 calls failed, so the wording is corrected. Severity 2 is kept as the lower choice: some customers only, for about five hours. A 3 would be arguable, as for Bell's outage of May 2025."
+  },
+  "2026-12-01-french-bank-bred-closes-its-website-and": {
+   "sources": [
+    {
+     "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/",
+     "publisher": "Next",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.esecurityplanet.com/threats/news-bred-bank-cyberattack-emea-france/",
+     "publisher": "eSecurity Planet",
+     "date": "2026-12-04"
+    },
+    {
+     "url": "https://www.journaldunet.com/cybersecurite/1559651-la-bred-suspend-ses-services-en-ligne-apres-une-attaque-informatique/",
+     "publisher": "Journal du Net",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://newsroom.bred.fr/actualites/reouverture-des-acces-a-nos-services-bancaires-4c8a8-9c1c2.html",
+     "publisher": "BRED Banque Populaire",
+     "date": "2026-12-03"
+    }
+   ],
+   "why": "Verification: Next, Journal du Net, eSecurity Planet and BRED's own notices bear out the attack of 1 December with a data leak, the closing of online banking and app by the bank itself, the reopening announced on the afternoon of 3 December (about 45 hours, so 48 is a fair rounding), the cards, scheduled transfers and direct debits that kept working, and fewer than 3% of customers exposed. None of the cited articles says that the attack came in the evening; the bank's notice of 3 December does, and is added. Severity 2 fits a mid-sized bank whose payments mostly went on."
+  },
+  "2026-11-18-colorados-digital-id-and-state-services-app": {
+   "impact": "app with 2.1 million users down from the evening of 18 Nov (local time); digital ID back for existing users on 3 Dec; mobile driving licence, licence renewals, stored documents and new accounts still off on 18 Dec; residents told to carry physical ID over Thanksgiving",
+   "sources": [
+    {
+     "url": "https://therecord.media/mycolorado-app-down-data-breach",
+     "publisher": "The Record",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/",
+     "publisher": "StateScoop",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://mycolorado.gov/",
+     "publisher": "State of Colorado (myColorado)",
+     "date": "2026-12-18"
+    }
+   ],
+   "why": "Verification: The Record and StateScoop bear out the discovery on the evening of 18 November, the 2.1 million users, the advice for Thanksgiving and the return of the digital ID on 3 December (15 days, 360 hours). 'Other functions later' is not borne out: the state's own outage page, last updated on 18 December, still lists the mobile driving licence, licence renewals, account changes, stored documents and new accounts as unavailable. Severity 2 is kept: the ID and the services could be had by other means."
+  },
+  "2026-12-10-attack-on-czech-interior-ministry-halts-id": {
+   "impact": "the issue of ID cards, passports and driving licences and changes to population records stopped at municipal offices across the country on 11 Dec, though applications for ID cards and passports were taken again from that morning; citizen portals and the digital ID app were down; document services were back on 12 Dec",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://deutsch.radio.cz/tschechisches-innenministerium-nimmt-nach-cyberangriff-zahlreiche-8905075",
+     "publisher": "Radio Prague International",
+     "date": "2026-12-12"
+    },
+    {
+     "url": "https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-v-patek-nelze-vyridit-doklady-ani-ukony-evidence-obyvatel/",
+     "publisher": "ISVS.CZ",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.isvs.cz/kyberutok-na-vnitro-doklady-a-evidence-obyvatel-znovu-funguji-erecept-mel-nocni-odstavku/",
+     "publisher": "ISVS.CZ",
+     "date": "2026-12-12"
+    }
+   ],
+   "why": "Verification: ISVS.cz gives the ministry's first notice at 17:58 local time on 10 Dec (16:58 UTC); the issue of documents and the population records were back on the morning of Saturday 12 Dec, which Radio Prague reported at 11:41 local time, so about 42 h. Date, start, duration and level 4 hold (the same kind of failure as South Korea's Saeol network in 2023, rated 4). One point went too far: from the morning of Friday 11 Dec the offices took applications for ID cards and passports again (ISVS.cz, 11 and 12 Dec), so not all document work was impossible that day. Impact corrected, source added."
+  },
+  "2026-12-21-cyberattack-puts-orlando-health-hospitals-in-florida": {
+   "title": "Cyberattack cuts phones and computer systems at Orlando Health in Florida and Alabama",
+   "impact": "phones, email and patient portal down across its Central Florida network from early 21 Dec, with paper records, some surgery postponed and patients turned away; phones and electronic systems also disrupted at its Baptist Health hospitals in Alabama; still down on 23 Dec; 911 and ambulances unaffected",
+   "summary": "A cyber incident disabled computer systems and phone lines at Orlando Health in Central Florida early on 21 December and disrupted them at its Baptist Health hospitals in Alabama. It went into its third day on 23 December, and no end had been reported by 24 December.",
+   "why": "Verification: WFTV: phones, email and the patient portal down and paper records in the Central Florida network since the morning of Monday 21 Dec. For Alabama the sources (WVTM 13, ABC 33/40) report only disrupted electronic systems and phone lines, and none mentions paper records there, so title and impact claimed too much. WFTV's report on the 'third day' describes Wednesday 23 Dec, not 24 Dec or 'three days later'. A search on 24 Dec found no report that the systems were back, so the duration stays empty. Level 3 fits, like Scripps 2021 and McLaren 2024."
+  },
+  "2026-12-10-vendor-security-incident-takes-nine-us-state": {
+   "impact": "marketplaces of GA, IL, MN, NV, NJ, NM, OR, PA and VA down from the evening of 10 Dec, days before the 15 Dec deadline that applied in GA, IL, MN and PA; six states back by 12 Dec, Illinois, Nevada and Pennsylvania later; those four states extended their deadlines",
+   "summary": "A security incident at the vendor behind nine state-run insurance marketplaces stopped enrolment near the height of the season, days before the deadline for January coverage in four of the states. The duration runs to the return of the first six states; HealthCare.gov was not affected.",
+   "why": "Verification: Insurance Business, NBC News and Get Covered Illinois support the nine states, the vendor, the start on the evening of 10 Dec, the 63,126 customers and six states back by 12 Dec (48 h is an upper estimate, since no hour is given). The 15 Dec deadline, however, applied only in Georgia, Illinois, Minnesota and Pennsylvania, the four states that extended it; the other five already had 31 Dec (Insurance Business). Impact and summary corrected. Level 3 fits, like Rhode Island's benefits system in 2024."
+  },
+  "2026-11-26-cyberattack-keeps-south-african-investment-platform-easyequities": {
+   "impact": "3.2 million registered client accounts could not log in, trade or withdraw from 26 November until about 9 am on 2 December; about 480 accounts accessed or targeted; no client money lost; withdrawals working normally again by 8 December",
+   "sources": [
+    {
+     "url": "https://techcentral.co.za/easyequities-back-online/288953/",
+     "publisher": "TechCentral",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8",
+     "publisher": "ITWeb",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-02-easyequities-platforms-restored-and-now-available-to-clients/",
+     "publisher": "Business Day",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026",
+     "publisher": "EasyEquities",
+     "date": "2026-12-08"
+    }
+   ],
+   "why": "Verification: TechCentral, ITWeb and Business Day support the intrusion found on 25 Nov, the precautionary closure, about 480 of some 3.2 million registered accounts accessed or targeted, logins back by 9 am on 2 Dec and that it was not ransomware. The lock-out ran from 26 Nov (IOL counts 1 Dec as day six), so six days and four trading days are right. That withdrawals reopened in stages is only a plan in the cited articles; the company's own page says that deposits and withdrawals were working normally on 8 Dec. Wording corrected, source added. Level 3 kept."
+  },
+  "2026-12-10-three-cambridgeshire-councils-cut-systems-off-over": {
+   "title": "Three Cambridgeshire councils cut systems off over Microsoft flaw, services down a week",
+   "duration_h": 168,
+   "cause_note": "the councils disconnected their shared data centre from the internet after a Microsoft alert about a flaw they did not name (The Register suspects NemesIIS, in the IIS web server); no data breach, and Huntingdonshire said the incident was limited to one server that holds no data",
+   "impact": "benefits, council tax, planning and housing services disrupted from 10 Dec; South Cambridgeshire fully restored by 17 Dec, Cambridge's systems back on 23 Dec with a backlog, Huntingdonshire's planning system still limited on 24 Dec; payments and bin collections continued",
+   "summary": "Three neighbouring councils that share a data centre took it off the internet after Microsoft warned of a newly found flaw, and spent more than a week bringing services back. The duration runs to 17 December, when most services had returned.",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+     "publisher": "The Register",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.cambridge.gov.uk/news/2026/12/14/councils-confirm-no-data-breach-following-national-microsoft-cyber-security-incident",
+     "publisher": "Cambridge City Council",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.cambridge.gov.uk/updates/2026/12/10/technical-issues-affecting-systems",
+     "publisher": "Cambridge City Council",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.huntingdonshire.gov.uk/news/cyber-security-incident-affecting-council-services/",
+     "publisher": "Huntingdonshire District Council",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: The Register and Cambridge City Council support the three councils, the shared data centre, the start on 10 Dec, the services and that no data was breached. The councils speak only of 'a newly identified vulnerability affecting some of [Microsoft's] services'; NemesIIS is The Register's suspicion, drawn from notices on their procurement portals, so title, cause note and summary no longer state it as a fact. Later council pages: most Huntingdonshire services back by 17 Dec and Cambridge's on 23 Dec, Huntingdonshire's planning system still limited on 24 Dec. The duration is counted to 17 Dec, when most services were back. Cause 'software' kept, as for the PHP2Shell shutdowns of October 2026: no council says that attackers got in."
+  },
+  "2026-12-20-cyberattacks-lead-more-than-two-dozen-bangladeshi": {
+   "impact": "More than two dozen banks, among them Sonali Bank, BRAC Bank, City Bank and Dutch-Bangla Bank, stopped or limited online banking, apps and e-commerce payments, most of them from the night of 20 December; transfers between banks and mobile wallets such as bKash halted; BRAC Bank was back on the afternoon of the 21st and most banks on a limited scale by the 24th, when the central bank did not yet allow a full restart; online sellers were still waiting for their money on the 22nd; ATMs and card terminals kept working at several banks",
+   "summary": "Bangladeshi banks shut internet and app banking one after another after attackers took money from accounts; state-owned Sonali Bank went first, most followed on the night of 20 December, and the central bank told them not to restart until security was assured. Most were back in limited form by the 24th. Rated 4: much of a country's digital banking off for a day or more; not 5 because ATMs and card terminals went on working at several banks and some banks were soon back. The government said there had been no widespread disruption.",
+   "sources": [
+    {
+     "url": "https://unb.com.bd/category/Business/over-two-dozen-banks-suspend-or-limit-digital-services-amid-cyber-threat-fears/203305",
+     "publisher": "United News of Bangladesh",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://bdnews24.com/business/q4kcylam7w",
+     "publisher": "bdnews24.com",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/national/no-widespread-disruption-to-digital-transactions-occurred-in-any-sector",
+     "publisher": "The Financial Express (Bangladesh)",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://en.prothomalo.com/business/local/v8b36c222k",
+     "publisher": "Prothom Alo",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: UNB, bdnews24 and the government's statement in the Financial Express support the suspensions, the 14 institutions named by the central bank, the thefts and the return of BRAC Bank. Brought up to date: Prothom Alo reported on 24 December that most banks were back on a limited scale, while the central bank would not allow a full restart yet; the report is added as a source. ATMs and card terminals are reported as working at several banks, not everywhere, and the summary now says so as well. Level 4 fits, as for TSB (2018) and DBS (2021): according to Prothom Alo the country's banks practically went through 21 December without online transactions."
+  },
+  "2026-12-17-cyberattack-at-csg-halts-bill-payment-for": {
+   "title": "Cyberattack at CSG halts bill payment for Comcast, Spectrum and DISH customers",
+   "orgs": [
+    "CSG Systems (CSG Forte)",
+    "Comcast",
+    "Charter Communications (Spectrum)",
+    "DISH Network",
+    "DC Water"
+   ],
+   "cause_note": "CSG took its services offline after the attack, in which it said it believes artificial intelligence was used",
+   "impact": "CSG bills and collects for more than 900 companies, though it said not all were hit; subscribers of large US cable and satellite providers could not pay bills or change accounts online; DC Water could not print, send or show bills, and county tax offices in Missouri could not take card payments; CSG Forte's payment interfaces came back one by one on 21-23 December and other services were still being restored on the 24th",
+   "summary": "An attack on billing and payments supplier CSG took down bill payment and account tools at Comcast, Spectrum and DISH from the night of 16 December, along with billing at DC Water and card payments at county tax offices, with recovery in stages from the 20th. Rated 3 rather than 4: billing and payments failed for days, but television, internet and water did not.",
+   "sources": [
+    {
+     "url": "https://status.forte.net/",
+     "publisher": "CSG Forte",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.csgi.com/csg-service-update",
+     "publisher": "CSG",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/",
+     "publisher": "Cord Cutters News",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://wjla.com/news/local/dc-water-says-customer-data-not-compromised-in-csg-cybersecurity-billing-incident",
+     "publisher": "WJLA",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://www.krcu.org/news/2026-12-21/nationwide-cyberattack-impacts-missouri-taxpayers",
+     "publisher": "KRCU / Missouri News Service",
+     "date": "2026-12-21"
+    }
+   ],
+   "why": "Verification: CSG Forte's status page supports the start (22:25 PST on 16 December) and the return in stages, and on 24 December it still spoke of services to be restored; CSG's own page of 23 December says that not all of its customers were hit. Corrected: the title said that bill payment had stopped at 'US utilities'. The one utility in the cited sources, DC Water, could not print, send or show bills, and water customers in Greensboro, the other one found, could go on paying online (WXII). KRCU is added for the county tax offices in Missouri without card payments and for CSG's own wording, that it believes artificial intelligence was used. Two links led to the same WJLA article, and three companies were listed twice. Level 3 fits. The doubled list of services was tidied.",
+   "services": [
+    "CSG billing and customer care platforms",
+    "CSG Forte payment processing",
+    "online bill payment",
+    "card and ACH payments",
+    "phone payments",
+    "account activations"
+   ]
+  },
+  "2026-12-09-websites-of-bq-wickes-and-travis-perkins": {
+   "impact": "All three sites offline on Friday 11 December; Wickes had been down for more than two days by then, Travis Perkins from about 2 pm on 10 December for several days and back by the 15th; B&Q was offline for part of that Friday and working again by 7 pm; Travis Perkins went on trading",
+   "summary": "Three of Britain's biggest DIY and building-supply chains were without their websites at the same time in the second week of December; Travis Perkins said it had been attacked, the others gave no reason. Rated 3 for three national chains at once, two of them for days; each alone would be 2.",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c95y1znl3k70o",
+     "publisher": "BBC News",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c39w9zpyelz0o",
+     "publisher": "BBC News",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://www.techradar.com/pro/security/uk-diy-giants-b-and-q-wickes-and-travis-perkins-hit-by-suspected-ransomware-attack",
+     "publisher": "TechRadar",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack",
+     "publisher": "Computer Weekly",
+     "date": "2026-12-11"
+    }
+   ],
+   "why": "Verification: The BBC, TechRadar (quoting the Guardian) and LBC support the three outages on 11 December, the start on the 9th at Wickes and on the afternoon of the 10th at Travis Perkins, the holding messages and the claim by one gang. Corrected: B&Q's site was not down for several days. Computer Weekly, now added, found it widely available again at 7 pm on the 11th, while the other two were still down. No report says when Wickes came back; an archived copy shows its holding page on the morning of the 12th. Level 3 stays: two national chains offline for days and a third for hours, reported by several national outlets."
+  },
+  "2026-10-12-cut-fibre-line-stops-flights-at-raleigh": {
+   "title": "Cut fibre line brings a day of ground stops and delays at Raleigh-Durham airport",
+   "sources": [
+    {
+     "url": "https://www.wral.com/news/local/raleigh-durham-international-airport-ground-stop-equipment-october-2026/",
+     "publisher": "WRAL",
+     "date": "2026-10-13"
+    },
+    {
+     "url": "https://aerocorner.com/news/rdu-ground-stop-fiber-line-cut-faa-tower-outage/",
+     "publisher": "AeroCorner",
+     "date": "2026-10-13"
+    },
+    {
+     "url": "https://avweb.com/aviation-news/severed-fiber-line-disrupts-raleigh-flight/",
+     "publisher": "AVweb",
+     "date": "2026-10-13"
+    }
+   ],
+   "why": "Verification: WRAL and AeroCorner support the cut by a contractor of the FAA, the first ground stop at 10:10 a.m., the limit of 10 arrivals an hour, the end of the restrictions at 8:48 p.m., 266 delays and 47 cancellations. The title said that flights stopped for most of a day, but the airport called the ground stops 'intermittent', and between them flights arrived at a reduced rate. AVweb is added, because a level 3 needs major outlets or the trade press and the other two are a local broadcaster and an aviation website. Level 3 fits: a regional outage of more than ten hours that forced ground stops at a busy airport, as at Newark in 2025."
+  },
+  "2026-12-21-erie-insurance-switches-off-online-accounts-and": {
+   "date": "2026-12-16",
+   "cause_note": "an intruder copied data; Erie switched the services off itself as a security measure; 16 December is the date of the notice on its homepage and of the earliest event in its SEC filing",
+   "impact": "Policyholders of the 11th-largest US car insurer could not use online accounts or the app from 16 December; the notice was still on the homepage on 24 December, with no date for their return; payments by phone, late ones accepted, claims through agents; the company called the effect on its business minor",
+   "summary": "Erie Insurance told customers its online account services and mobile app were unavailable while it dealt with a break-in, 18 months after a month-long outage in 2025. Rated 2: customer self-service only; agents still took claims and payments could be made by phone.",
+   "sources": [
+    {
+     "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm",
+     "publisher": "Insurance Journal",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.erienewsnow.com/news/erie-insurance-investigates-data-breach-and-cyberattacks/article_7fc9774f-17f9-45b8-8495-18e95bd019e6.html",
+     "publisher": "Erie News Now",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://beinsure.com/news/erie-insurance-data-breach-disrupts-online-accounts-mobile-app-services/",
+     "publisher": "Beinsure",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://web.archive.org/web/20261219064713/https://www.erieinsurance.com/",
+     "publisher": "Erie Insurance (homepage, archived)",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://www.erieinsurance.com/",
+     "publisher": "Erie Insurance",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: Insurance Journal, Erie News Now and Beinsure support the intrusion, the copied data and the services that Erie switched off. The date was that of the SEC filing. Erie's homepage, archived in the night to 19 December, already told customers that online accounts and the app were unavailable; in the source of the page that notice bears the date 2026-12-16, which Beinsure also gives as the earliest event in the filing. The notice was still up on 24 December. According to it, claims go through agents and payments can be made by phone; no source says that agents take payments. Level 2 fits."
+  },
+  "2026-11-25-cyberattack-stops-claims-at-canadian-insurer-pacific": {
+   "impact": "Website, contact centre and claims processing of British Columbia's largest health-benefits provider, with about 1.7 million members, down from 25 November; direct billing for dentists and pharmacies came back first, but on 10 December claims and payments to patients still could not be processed electronically; by 21 December members could log in and use online services again; disability payments continued",
+   "summary": "Canadian health, dental and travel insurer Pacific Blue Cross lost its website and claims processing to a cyberattack on 25 November and was still restoring them more than two weeks later, leaving some small clinics unpaid; online services were open to members again by 21 December. Rated 2: a regional insurer; the exact day of recovery is not known.",
+   "sources": [
+    {
+     "url": "https://www.bankinfosecurity.com/pacific-blue-crosss-cyberattack-disruption-still-lingers-a-33677",
+     "publisher": "BankInfoSecurity",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://globalnews.ca/news/12170225/pacific-blue-cross-cyberincident/",
+     "publisher": "Global News",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://web.archive.org/web/20261222021938/https://www.pac.bluecross.ca/",
+     "publisher": "Pacific Blue Cross (homepage, archived)",
+     "date": "2026-12-21"
+    }
+   ],
+   "why": "Verification: BankInfoSecurity, Global News and BleepingComputer support the attack of 25 November, the 1.7 million members, the loss of the website, the contact centre and claims processing, and direct billing restored first. Brought up to date: the insurer's own homepage, archived on the evening of 21 December (local time), tells members that they can once again log in and use the online services. No source gives the day on which they returned, so the duration stays empty. Level 2 is the lower of two that can be defended: a regional insurer whose coverage and disability payments went on. The doubled list of services was tidied.",
+   "services": [
+    "website",
+    "contact centre",
+    "claims processing and submission",
+    "plan administration"
+   ]
+  },
+  "2026-11-14-cyberattack-stops-the-container-stores-online-orders": {
+   "sources": [
+    {
+     "url": "https://therecord.media/container-store-restores-systems-cyberattack",
+     "publisher": "The Record",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://www.retaildive.com/news/container-store-neighborhood-intelligence-cybersecurity-incident/875342/",
+     "publisher": "Retail Dive",
+     "date": "2026-11-20"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/articles/container-store-neighborhood-intelligence-company-123300704.html",
+     "publisher": "Neighborhood Intelligence (Business Wire)",
+     "date": "2026-11-20"
+    }
+   ],
+   "why": "Verification: The Record supports every statement in the record. Only the sources change: a level 2 needs reports by two outlets and only one was cited, so Retail Dive and the parent company's own statement are added. Both say that online ordering was suspended on purpose and that the website and systems were restored by 20 November. Level 2 matches Ace Hardware and Staples (2023)."
+  },
+  "2026-11-25-cyberattacks-knock-out-banking-apps-and-mobile": {
+   "impact": "Apps, internet banking and transfers to other banks and mobile wallets failed, at first at single banks (Stanbic around 24 November, Fidelity on the 25th) and by Friday the 27th at five large banks, GCB among them; the central bank cut daily limits on bank accounts and mobile-money wallets and had banks open longer; ATMs, branches and agents kept working",
+   "sources": [
+    {
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf",
+     "publisher": "Bank of Ghana",
+     "date": "2026-11-29"
+    },
+    {
+     "url": "https://www.graphic.com.gh/news/general-news/service-disruptions-reported-across-seceal-banking-apps-digital-payment-channels-in-ghana.html",
+     "publisher": "Graphic Online",
+     "date": "2026-11-29"
+    },
+    {
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+     "publisher": "Dark Reading",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://the420.in/ghana-cyberattacks-disrupt-banks-and-mobile-money-services-as-payment-crisis-deepens/",
+     "publisher": "The420",
+     "date": "2026-12-04"
+    }
+   ],
+   "why": "Verification: The Bank of Ghana, Graphic and Dark Reading support the five banks, the shutdown of digital channels by 27 November, the lower limits, the longer opening hours, and the central bank's 'largely contained' by 1 December while some outages went on. One detail differs: The420, citing Le Monde, has transfers failing at Stanbic Bank around 24 November and at Fidelity Bank a day later, as the cyber record of the same attacks says, so Fidelity was not the first. Wording changed and the source added. No report gives an end date, and Wise still listed transfers to Ghana as paused on 24 December, so the duration stays empty. Level 4 fits, as for DBS in 2021: several main banks without digital channels for days."
+  },
+  "2026-12-20-perus-interbank-switches-off-app-online-banking": {
+   "duration_h": 48,
+   "impact": "Customers of one of Peru's largest banks could not use the app, online banking or ATMs on Sunday 20 December; ATMs, agents and cards came back that afternoon, the digital channels only on Tuesday the 22nd; the bank promised to refund charges made from 20 to 22 December; the banking regulator, the central bank and the consumer authority are examining the case",
+   "sources": [
+    {
+     "url": "https://gestion.pe/tu-dinero/finanzas-personales/interbank-revela-que-apago-sus-canales-tras-detectar-ciberataque-potenciado-por-ia-noticia/",
+     "publisher": "Gestión",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.primicias.ec/internacional/banco-peru-ciberataques-ia-interbank-clientes-dinero-140155/",
+     "publisher": "EFE via Primicias",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.infobae.com/peru/2026/12/21/interbank-atribuye-caida-a-decision-preventiva-y-no-fija-plazo-de-recuperacion-total/",
+     "publisher": "Infobae",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://gestion.pe/economia/empresas/interbank-devolvera-los-gastos-ocasionados-por-fallos-en-sus-operaciones-noticia/",
+     "publisher": "Gestión",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://gestion.pe/tu-dinero/interbank-sbs-endurecera-sanciones-a-bancos-por-interrupcion-de-operaciones-quien-compensara-a-clientes-noticia/",
+     "publisher": "Gestión",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: Gestión, Infobae, La República, El Peruano and EFE agree on the shutdown of Sunday 20 December and on the bank's change of story from maintenance to an AI-assisted attack. The app began to return, with gaps, on the evening of the 21st; EFE has the digital channels back on the 22nd, after two days, and the regulator told Congress on the 23rd that services had been restored. Hence 48 hours. The refunds were announced, not yet paid, so 'refunded' became 'promised'; the central bank is weighing fines as well. ATMs and cards: EFE puts their return at late Monday, but La República and Infobae carried the bank's statement that they had worked since Sunday afternoon already on Monday morning. The record cited a single newspaper; independent reports are added. Level 3 fits, as for HSBC UK in January 2016: one bank, with cash and cards working."
+  },
+  "2026-12-18-cyberattack-stops-bposts-shipping-label-platform-in": {
+   "impact": "By bpost's estimate a few hundred online shops, mostly small and medium-sized and with a quarter of its parcels, could not create shipping labels from the evening of 18 December; bpost's own webshop and postcard service were down too; PostNL took over part of the deliveries; all systems working again on 22 December; parcels already in the network were not affected; identity-card details of 292,000 people stolen",
+   "summary": "A break-in at Belgium's postal operator bpost put the platform that web shops use to make shipping labels out of action for more than three days, in the week before Christmas. Rated 3, like the La Poste outage of December 2025: a national postal service partly down before Christmas.",
+   "sources": [
+    {
+     "url": "https://nos.nl/artikel/2644654-belgisch-postplatform-bpost-gehackt-postnl-neemt-deel-service-over",
+     "publisher": "NOS",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://www.rtbf.be/article/cyberattaque-chez-bpost-pas-encore-de-vue-claire-sur-la-fin-des-problemes-11833125",
+     "publisher": "RTBF",
+     "date": "2026-12-20"
+    },
+    {
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/cyberattaque-chez-bpost-les-boutiques-en-ligne-peuvent-de-nouveau-expedier-des-colis-via-bpost-RKKNIBDMBZASPPZLW7PSCWG5GI/",
+     "publisher": "Belga via La Libre",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://nos.nl/artikel/2645068-bijna-300-000-id-kaartgegevens-gestolen-bij-cyberaanval-op-belgisch-postbedrijf",
+     "publisher": "NOS",
+     "date": "2026-12-22"
+    }
+   ],
+   "why": "Verification: NOS, RTBF and Belga bear out the start on the evening of Friday 18 December, the failed label tool, the webshop and postcard service, PostNL's help, the return of all systems by Tuesday morning (84 hours) and the theft of identity-card details of 292,000 people. No source calls it the busiest parcel week of the year; RTBF only says that bpost handles more than half a million parcels a day at this time of year. Replaced by 'the week before Christmas'. bpost's own estimate (a few hundred shops, a quarter of its parcels) replaces 'many shops', as in the cyber record. Level 3 fits, as for La Poste in 2025."
+  },
+  "2026-12-17-ransomware-at-orlen-disrupts-fuel-depots-card": {
+   "title": "Ransomware at Orlen halts Polish fuel depots, shuts stations in Lithuania and Slovakia",
+   "impact": "Card payments failed at some of Orlen's Polish stations; fuel depots stopped issuing fuel, the last of them back on Friday 18 December; all 30 Lithuanian stations and the whole Slovak network closed, with most of the staffed Slovak ones still shut on 21 December; wholesale orders in Czechia delayed; delays refuelling aircraft at Warsaw Chopin; gas trading suspended; refineries and power plants kept running",
+   "summary": "A ransomware attack on the Polish energy group Orlen on 17 December disrupted card payments and fuel deliveries in Poland and closed its stations in Lithuania and Slovakia. By the evening of the 18th all depots were working and Polish stations took cards again, but most of the staffed Slovak stations were still shut on the 21st, and on the 22nd the chief executive said that the company was not yet back at full capacity. Rated 3, like Suncor in 2023: the main failures were over by the next evening.",
+   "sources": [
+    {
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "publisher": "The Record",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://hydrocarbonprocessing.com/news/2026/12/polands-orlen-restores-operation-at-fuel-depots-after-cyberattack/",
+     "publisher": "Hydrocarbon Processing",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+     "publisher": "LRT",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://businessinsider.com.pl/wiadomosci/orlen-sparalizowany-na-slowacji-65-stacji-nadal-zamknietych/9226jt1",
+     "publisher": "Business Insider Polska",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://www.bankier.pl/wiadomosc/prezes-orlenu-nie-doszlismy-do-stuprocentowej-sprawnosci-dzialania-po-ataku-cyberataku-9243395.html",
+     "publisher": "PAP via Bankier.pl",
+     "date": "2026-12-22"
+    }
+   ],
+   "why": "Verification: The Record, Hydrocarbon Processing, LRT and PAP support the attack of 17 December, the ransomware, the stopped depots, the closed Lithuanian and Slovak stations, Warsaw Chopin and the gas trading. The title had stations hit in four countries: those in Czechia stayed open and only wholesale orders were delayed (Orlen Unipetrol), and in Poland card payments failed at part of the stations, as the government spokesperson said. On 22 December the chief executive was not sure whether all Slovak stations were open (PAP); that some were shut that day was UA.NEWS's retelling. The last count, of 21 December, has most of the staffed ones still shut (Business Insider Polska), and no report says that all have reopened. Sources changed to match. Thirty hours fits: from Thursday morning to Friday evening. Level 3 as for Suncor in 2023. 'Orlen Pay' was taken out of the list of services: no source names it.",
+   "services": [
+    "card payments at Orlen petrol stations",
+    "fuel depots",
+    "Vitay loyalty app and fleet cards",
+    "wholesale fuel orders (Czech Republic)",
+    "gas trading on the Polish Power Exchange",
+    "petrol stations in Lithuania and Slovakia"
+   ]
+  },
+  "2026-12-04-munich-re-takes-all-internet-facing-systems": {
+   "title": "Munich Re takes all internet-facing systems offline; ERGO and DKV sites down for two weeks",
+   "region": [
+    "global"
+   ],
+   "impact": "All internet-facing systems of the group taken offline worldwide as a precaution and restarted in stages from 7 December; reinsurance and asset management fully back by the 15th; the websites of its German insurers ERGO and DKV out of reach from Friday 4 December, ERGO's site, portal and app at least until the 19th and, as a further precaution, over Christmas until the 28th; phone and e-mail worked and daily business largely went on",
+   "summary": "The world's largest reinsurer cut its whole group off from the internet after attacks on several of its companies. Its reinsurance business was fully back by 15 December, but customers of its German insurers ERGO and DKV were without full online services for more than two weeks. Rated 3 rather than 4: insurance business carried on by phone and e-mail.",
+   "sources": [
+    {
+     "url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
+     "publisher": "Munich Re",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.sueddeutsche.de/wirtschaft/ergo-dkv-munich-re-hackerangriff-li.3596538",
+     "publisher": "Süddeutsche Zeitung",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://www.cio.de/article/4257861/nach-hackerangriffen-munich-re-und-toechter-fahren-systeme-weiter-hoch.html",
+     "publisher": "dpa via CIO",
+     "date": "2026-12-15"
+    },
+    {
+     "url": "https://web.archive.org/web/20261219185932/https://www.ergo.de/",
+     "publisher": "ERGO (archived page)",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://web.archive.org/web/20261223203241/https://www.ergo.de/",
+     "publisher": "ERGO (archived page)",
+     "date": "2026-12-23"
+    }
+   ],
+   "why": "Verification: The shutdown, its date and the staged restart are right, but the record ended it too early. Süddeutsche Zeitung (15 December) has the websites of ERGO and DKV out of reach since 4 December, eleven days on; dpa reports the same day that reinsurance and asset management were fully restored and ERGO's online services were not. ERGO's own page still gave its portal and app as unavailable on 19 December, when DKV's pages did not answer either. On 23 December ERGO announced that its site, portal and app stay offline until the 28th, as a pure precaution for the holidays. So 'about a week' became 'more than two weeks'; the end cannot be dated. The 35 million are ERGO's customers in 30 countries, not the people locked out, and were dropped. Region set to global, because the company says that it disconnected its systems worldwide, and as in the cyber record. Level 3 fits: claims and contracts were handled by phone and e-mail. munichre.com was taken out of the list of services: its front page answered on 6 December.",
+   "services": [
+    "ERGO and DKV websites, customer portals and apps",
+    "online insurance sales"
+   ]
+  },
+  "2026-10-16-data-network-fault-halves-italys-air-traffic": {
+   "title": "Data network fault halves Italy's air traffic control capacity for a morning",
+   "cause_note": "faults on the data network that serves air traffic control, which TIM runs and maintains for ENAV; no attack or sabotage found",
+   "impact": "Italian airspace capacity cut to half from 06:00 local time, then raised in steps on a satellite back-up network and back to normal from the early afternoon; sixty flights cancelled at Rome Fiumicino, delays of half an hour to more than two hours at Milan Malpensa and Linate, similar problems at many other airports",
+   "sources": [
+    {
+     "url": "https://www.enav.it/node/18704",
+     "publisher": "ENAV",
+     "date": "2026-10-16"
+    },
+    {
+     "url": "https://www.enav.it/node/18705",
+     "publisher": "ENAV",
+     "date": "2026-10-16"
+    },
+    {
+     "url": "https://www.enav.it/node/18707",
+     "publisher": "ENAV",
+     "date": "2026-10-16"
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/10/16/caos-nei-cieli-italiani-cancellazioni-e-ritardi-per-i-voli_d9146593-74cc-47ae-9c1f-a00c71879b3f.html",
+     "publisher": "ANSA",
+     "date": "2026-10-16"
+    },
+    {
+     "url": "https://aerocorner.com/news/italy-enav-data-network-fault-flight-delays/",
+     "publisher": "AeroCorner",
+     "date": "2026-10-16"
+    }
+   ],
+   "why": "Verification: ENAV's five statements of 16 October and ANSA: traffic normal until 06:00, then half the capacity during the morning, more than half and later 75% on a satellite back-up network, and 100% the same day; ANSA has it returning to normal in the early afternoon, so eight hours fits. Capacity was halved for the morning, not for most of a day; title and wording changed. ENAV itself says that TIM runs and maintains the data network, so this no longer rests on the minister alone. ANSA reports sixty cancellations at Fiumicino but only delays at Malpensa and Linate. Malicious activity was ruled out. Level 3 stays, the lower of two defensible levels: a nationwide system at reduced capacity for hours, with no national count of cancellations."
+  },
+  "2026-12-21-ddos-attacks-briefly-knock-out-bankid-swedens": {
+   "title": "DDoS attack briefly knocks out BankID, Sweden's electronic ID, days before Christmas",
+   "impact": "BankID down for almost an hour on the afternoon of Monday 21 December (49 minutes on the status page of payment service Swish); nearly 5,000 Downdetector reports; three more short disturbances that evening, on the 22nd and on the morning of the 24th; Swish payments hit each time",
+   "sources": [
+    {
+     "url": "https://www.aftonbladet.se/nyheter/a/lMzXWL/bank-id-ligger-nere-kan-inte-betala-ut-lonerna-till-jul",
+     "publisher": "Aftonbladet",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://finanstid.se/overbelastningsattack-mot-bank-id",
+     "publisher": "Finanstid (TT)",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://status.bankid.com/history",
+     "publisher": "BankID status",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://status.swish.nu/history",
+     "publisher": "Swish status",
+     "date": "2026-12-24"
+    }
+   ],
+   "why": "Verification: The status pages of BankID and Swish, TT (in Finanstid), Aftonbladet and Expressen agree on the outage of Monday afternoon, the DDoS attack, the nearly 5,000 reports and the three short disturbances that followed. The 15 minutes were an early agency figure, not the company's: its spokesperson said at about 14:30 that the attack was still going on, BankID gave the all-clear at 14:55, Aftonbladet has almost an hour, and Swish lists 14:01 to 14:50. Only the first outage was confirmed as an attack; the cause of the others is not known, so the title now speaks of one attack. Level 2 fits: nationwide, but less than an hour each time."
+  },
+  "2026-12-17-freshbooks-accounting-platform-offline-for-three-days": {
+   "region": [
+    "global"
+   ],
+   "why": "Verification: FreshBooks' status page, BleepingComputer, Accounting Today and BetaKit bear out the times, the attempted attack, the services hit and that no sign of harm to account data was found: first notice at 9:21 am ET on 17 December, log-in back at 9:32 am on the 20th (72 hours), all core services at 5:53 pm. Only the region changes: the whole platform was offline, and FreshBooks has customers far beyond North America (paying customers in more than 100 countries, by its press release of 2020), so 'global', as in the cyber record. Level 2 matches Bullhorn (October 2026). The doubled list of services was tidied.",
+   "services": [
+    "FreshBooks accounting and invoicing",
+    "FreshBooks Payments",
+    "FreshBooks Payroll",
+    "FreshBooks mobile apps",
+    "freshbooks.com"
+   ]
+  },
+  "2026-11-15-cyberattack-disrupts-manufacturing-and-orders-at-agcos": {
+   "region": [
+    "global"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+     "publisher": "BleepingComputer",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+     "publisher": "The Record",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://www.topagrar.com/technik/news/offenbar-hackerangriff-auf-agco-tochter-ptx-20032020.html",
+     "publisher": "top agrar",
+     "date": "2026-12-08"
+    }
+   ],
+   "why": "Verification: BleepingComputer and The Record quote AGCO's filing of 7 December: intruders found on 15 November in business and manufacturing systems of PTx, some sites unavailable, orders delayed, a material effect on the fourth quarter likely, no date for recovery. No later filing or report says that work has resumed, so the duration stays empty. The region was too narrow: nothing limits the disruption to the US, and AGCO speaks of restoring PTx's worldwide operations (top agrar, EconoTimes). Set to global, as in the cyber record. Level 2 is the lower of two defensible levels: some sites of one division."
+  },
+  "2026-11-13-faa-telecom-failure-at-air-route-traffic": {
+   "cause_note": "a technician of the contractor L3Harris went ahead with installing a new router at El Dorado, Arkansas, although a fault in the fibre line kept it from being configured; over a backup copper line it flooded the FAA's telecom network and made 17 of the 22 en-route centres unstable (FAA administrator, 1 December). L3Harris blames an incompatibility between two types of router, which the Transportation Secretary rejected",
+   "impact": "all US departures halted for 4.4 h; operators cancelled about 12,460 flights that day, 9,082 of them at major airlines (the FAA says not all because of the stop), and more than 2,500 the next day; 827 flights diverted",
+   "sources": [
+    {
+     "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+     "publisher": "FAA",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.nbcwashington.com/news/national-international/faa-leader-congress-nationwide-ground-stop/4189629/",
+     "publisher": "Associated Press (via NBC4 Washington)",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://aerocorner.com/news/duffy-senate-ground-stop-testimony/",
+     "publisher": "AeroCorner",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/14/faa-ground-stop-lifted-why-were-us-flights-grounded-and-whats-next",
+     "publisher": "Al Jazeera",
+     "date": "2026-11-14"
+    },
+    {
+     "url": "https://www.cnn.com/2026/11/13/us/live-news/flights-ground-stop-faa",
+     "publisher": "CNN",
+     "date": "2026-11-13"
+    }
+   ],
+   "why": "Update of 24 December 2026: the cause as the FAA administrator told the House aviation subcommittee on 1 December (AP; OPB, https://www.opb.org/article/2026/12/02/faa-head-details-causes-behind-november-national-ground-stop/), L3Harris's account (https://airlinegeeks.com/2026/12/01/l3harris-incompatible-network-routers-triggered-atc-shutdown/) and the Transportation Secretary's answer. The FAA's own page gives 17 of 22 centres and the cancellations (12,462, of them 9,082 at major airlines). Severity stays 5."
+  },
+  "2026-11-12-global-microsoft-365-outage-takes-down-outlookexchange": {
+   "impact": "mailboxes unreachable worldwide (Americas first) through Outlook, the web and mobile clients; Teams calendars, Copilot, Intune, Purview and Power BI hit; at the worst point over 80% of the North American gateway servers did not respond; incidents EX1550543 and MO1550821; about 130,000 Downdetector reports for Outlook at the peak and 3.95 million on the busiest day, the most of any outage of 2026 up to mid-November; some UK hospitals moved procedures, the agency that oversees Japan's government IT could not receive email and New Zealand paused visa processing; some mail to consumer mailboxes unused for more than 30 days never arrived",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026",
+     "publisher": "The Register",
+     "date": "2026-11-16"
+    },
+    {
+     "url": "https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656",
+     "publisher": "The Register",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://www.ookla.com/articles/largest-outages-of-2026",
+     "publisher": "Ookla",
+     "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.theregister.com/saas/2026/11/13/microsoft-services-restored-to-all-customers-company-says-its-deeply-sorry/5309609",
+     "publisher": "The Register",
+     "date": "2026-11-13"
+    }
+   ],
+   "why": "Update of 24 December 2026: Microsoft's final report, as told by The Register on 23 November, confirms the cause (a change made in July), limits the figure of 80% to North American gateway servers and adds the lost mail; Ookla's list of the year's largest outages (9 December) gives the scale. Severity stays 4, the brief's own example."
+  },
+  "2026-10-22-cyberattack-takes-university-hospitals-cleveland-digital-systems": {
+   "duration_h": 384,
+   "impact": "the patient portal, online billing and other digital services of a 21-hospital system offline from 22 October; the portal was back on 7 November with some features missing; appointments and elective procedures rescheduled, hospitals stayed open",
+   "summary": "University Hospitals in Ohio took digital services offline after a cyberattack identified on 22 October 2026; hospitals stayed open, but the patient portal was down for 16 days.",
+   "sources": [
+    {
+     "url": "https://hipaajournal.com/university-hospitals-eyemed-facial-surgery-group-data-breaches",
+     "publisher": "HIPAA Journal",
+     "date": "2026-11-03"
+    },
+    {
+     "url": "https://www.cleveland19.com/2026/11/07/mychart-back-online-university-hospitals-after-cybersecurity-incident/",
+     "publisher": "Cleveland 19 News",
+     "date": "2026-11-07"
+    },
+    {
+     "url": "https://www.news5cleveland.com/news/local-news/we-follow-through/uh-mychart-back-up-and-running-reportedly-recovered-from-cybersecurity-incident",
+     "publisher": "News 5 Cleveland",
+     "date": "2026-11-07"
+    }
+   ],
+   "why": "Update of 24 December 2026: University Hospitals said on 7 November that its MyChart portal was back and called this 'the sign that UH has recovered' (Cleveland 19 News, News 5 Cleveland): 22 October to 7 November is 16 days. It was still working to restore everything."
+  },
+  "2026-11-04-ransomware-takes-down-queens-public-library-computers": {
+   "duration_h": 456,
+   "impact": "Services down across 66 branches serving 2.3 million residents; public computers, printing, digital collections, website and app back on 23 November; branches stayed open",
+   "sources": [
+    {
+     "url": "https://therecord.media/queens-library-ransomware-causes-disruptions",
+     "publisher": "The Record",
+     "date": "2026-11-05"
+    },
+    {
+     "url": "https://www.queenslibrary.org/about-us/news-media/blog/6893",
+     "publisher": "Queens Public Library",
+     "date": "2026-11-23"
+    },
+    {
+     "url": "https://qns.com/2026/11/library-restores-services/",
+     "publisher": "QNS",
+     "date": "2026-11-23"
+    }
+   ],
+   "why": "Update of 24 December 2026: the library announced on 23 November that 'virtually all' its public-facing services were restored, 19 days after the attack."
+  },
+  "2026-11-16-united-airlines-weight-and-balance-system-outage": {
+   "start_utc": "2026-11-16T21:02Z",
+   "why": "Update of 24 December 2026: the first crew report of missing final weights came at about 4:02 p.m. ET (https://aerocorner.com/news/united-system-outage-weight-balance-departures/). United has not said what failed."
+  },
+  "2026-10-23-nyse-american-options-halts-trading-in-some": {
+   "start_utc": "2026-10-23T14:17Z",
+   "duration_h": 5.7,
+   "impact": "Two matching engines, which process options on 431 securities, Apple, Chevron and Disney among them, halted from about 10:17 a.m. ET for the rest of the trading day; other exchanges ignored NYSE American quotes; the venue handles about 10% of US equity options volume",
+   "why": "Update of 24 December 2026: Market Briefs, quoting the exchange's notices and a Bloomberg count (https://www.briefs.co/news/nyse-american-options-halts-trading-on-hundreds-of-stocks/): first notice at 10:17 a.m., and shortly after 2 p.m. the two engines were suspended for the rest of the day; the duration runs to the 4 p.m. close. No cause has been published."
+  },
+  "2026-10-11-hack-of-refrigeration-controllers-spoils-food-at": {
+   "impact": "About 700 supermarkets and other shops hit overnight (Intermarché, U, Carrefour, Monoprix and Leclerc among them); fresh and frozen stock discarded, at least 15 fires; food losses of tens of millions of euros",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/france/20261012-french-supermarket-chains-say-cyberattack-shut-down-refrigerators",
+     "publisher": "France 24",
+     "date": "2026-10-12"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/",
+     "publisher": "BleepingComputer",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/11/03/supermarket-fridges-hack-cyberattack-europe.html",
+     "publisher": "CNBC",
+     "date": "2026-11-03"
+    }
+   ],
+   "why": "Update of 24 December 2026: figures the French authorities gave in November (BleepingComputer): about 700 retail locations, at least 15 fires, tens of millions of euros in food losses. The record still had hundreds of stores and several million euros."
   }
  },
  "drop": {
