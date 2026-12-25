@@ -7,16 +7,43 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-25T06:36:17Z",
+ "collected": "2026-12-25T18:53:09Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "pcr1xbv1w34w",
+   "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+   "impact": "minor",
+   "start": "2026-12-25T14:56Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "j3bvkkyg8h03",
+   "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+   "impact": "minor",
+   "start": "2026-12-25T14:39Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "57w2dmt590k9",
+   "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+   "impact": "minor",
+   "start": "2026-12-25T08:59Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "9zt2bx1t3s43",
    "title": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
    "impact": "minor",
    "start": "2026-12-24T15:03Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-25T12:00Z",
+   "minutes": 1257,
    "approx": false
   },
   {
