@@ -7,12 +7,12 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-24T17:41:19Z",
+ "collected": "2026-12-25T06:36:17Z",
  "pages_read": 2,
  "incidents": [
   {
    "code": "9zt2bx1t3s43",
-   "title": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+   "title": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
    "impact": "minor",
    "start": "2026-12-24T15:03Z",
    "end": null,
