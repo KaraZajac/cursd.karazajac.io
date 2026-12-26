@@ -7,16 +7,25 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-25T18:53:09Z",
+ "collected": "2026-12-26T06:20:48Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "v7mcln2f8hzw",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
+   "impact": "minor",
+   "start": "2026-12-25T21:33Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "pcr1xbv1w34w",
    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
    "impact": "minor",
    "start": "2026-12-25T14:56Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-26T03:16Z",
+   "minutes": 740,
    "approx": false
   },
   {
@@ -24,13 +33,13 @@
    "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
    "impact": "minor",
    "start": "2026-12-25T14:39Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-25T19:09Z",
+   "minutes": 270,
    "approx": false
   },
   {
    "code": "57w2dmt590k9",
-   "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "impact": "minor",
    "start": "2026-12-25T08:59Z",
    "end": null,
@@ -48,7 +57,7 @@
   },
   {
    "code": "xdm09gdz2xhz",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
    "start": "2026-12-24T12:48Z",
    "end": null,
@@ -345,7 +354,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
