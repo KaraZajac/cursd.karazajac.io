@@ -7,12 +7,30 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-26T13:34:39Z",
+ "collected": "2026-12-26T22:10:37Z",
  "pages_read": 2,
  "incidents": [
   {
+   "code": "zsn23gqw4f5n",
+   "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+   "impact": "minor",
+   "start": "2026-12-26T17:46Z",
+   "end": "2026-12-26T20:57Z",
+   "minutes": 191,
+   "approx": false
+  },
+  {
+   "code": "2t9lbcs0s4mt",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+   "impact": "minor",
+   "start": "2026-12-26T14:43Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
    "code": "r89cwwzz750z",
-   "title": "SMS Delivery Failures from Twilio to Wind Tre Italy",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
    "impact": "minor",
    "start": "2026-12-26T13:25Z",
    "end": null,
@@ -24,8 +42,8 @@
    "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
    "impact": "minor",
    "start": "2026-12-25T21:33Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-26T15:03Z",
+   "minutes": 1050,
    "approx": false
   },
   {
