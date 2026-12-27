@@ -7,9 +7,18 @@
  "page_created": "2013-08-28",
  "since": "2016-01-01",
  "first_incident": "2016-01-12",
- "collected": "2026-12-25T18:53:10Z",
+ "collected": "2026-12-27T06:08:34Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "bk5f2jylk4ww",
+   "title": "Coinbase Developer Platform Payments - Degraded Performance",
+   "impact": "minor",
+   "start": "2026-12-27T00:23Z",
+   "end": "2026-12-27T01:22Z",
+   "minutes": 59,
+   "approx": false
+  },
   {
    "code": "tzf8cpj42534",
    "title": "Delayed Sends and Receives - Solana",

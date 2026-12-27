@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-26T22:10:37Z",
+ "collected": "2026-12-27T06:08:33Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -66,7 +66,7 @@
   },
   {
    "code": "57w2dmt590k9",
-   "title": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "impact": "minor",
    "start": "2026-12-25T08:59Z",
    "end": null,
@@ -84,7 +84,7 @@
   },
   {
    "code": "xdm09gdz2xhz",
-   "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
    "start": "2026-12-24T12:48Z",
    "end": null,
@@ -381,7 +381,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,
