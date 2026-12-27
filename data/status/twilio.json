@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-27T06:08:33Z",
+ "collected": "2026-12-27T13:43:46Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -24,8 +24,8 @@
    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
    "impact": "minor",
    "start": "2026-12-26T14:43Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-27T09:50Z",
+   "minutes": 1147,
    "approx": false
   },
   {
