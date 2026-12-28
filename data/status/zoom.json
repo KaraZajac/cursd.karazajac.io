@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-19T05:27:56Z",
+ "collected": "2026-12-28T22:48:24Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "xz2dbg05ksc4",
+   "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+   "impact": "minor",
+   "start": "2026-12-28T20:15Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "my0j4p2w7cvb",
    "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",

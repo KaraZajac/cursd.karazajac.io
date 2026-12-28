@@ -6,6 +6,17 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "arn:aws:health:eu-central-1::event/CONNECT/AWS_CONNECT_OPERATIONAL_ISSUE/AWS_CONNECT_OPERATIONAL_ISSUE_E2469_F8E48345915",
+   "start": "2026-12-28T14:14Z",
+   "end": "2026-12-28T17:07Z",
+   "severity": "1",
+   "impact": null,
+   "service": "connect-eu-central-1",
+   "title": "[Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "url": "https://health.aws.amazon.com/health/status",
+   "first_seen": "2026-12-28T22:48:21Z"
+  },
+  {
    "key": "arn:aws:health:us-east-1::event/MULTIPLE_SERVICES/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE",
    "start": "2026-11-15T12:38Z",
    "end": "2026-11-15T14:53Z",
