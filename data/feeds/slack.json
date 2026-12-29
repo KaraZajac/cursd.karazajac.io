@@ -6,6 +6,17 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "1586",
+   "start": "2026-12-29T15:40Z",
+   "end": null,
+   "severity": null,
+   "impact": "incident",
+   "service": "Connectivity",
+   "title": "Some users seeing outdated information in Slack",
+   "url": "https://slack-status.com/2026-12/87c8bc26cc93e861",
+   "first_seen": "2026-12-29T20:14:40Z"
+  },
+  {
    "key": "1585",
    "start": "2026-12-09T16:37Z",
    "end": "2026-12-09T16:37Z",

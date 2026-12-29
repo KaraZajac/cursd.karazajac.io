@@ -7,9 +7,36 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-28T22:48:26Z",
+ "collected": "2026-12-29T20:14:46Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "9mcs9dqmbbg4",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+   "impact": "minor",
+   "start": "2026-12-29T19:08Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "72sy69lvjx7y",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+   "impact": "minor",
+   "start": "2026-12-29T14:52Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
+  {
+   "code": "8fw0l5x2x4lf",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "impact": "minor",
+   "start": "2026-12-29T11:01Z",
+   "end": "2026-12-29T14:23Z",
+   "minutes": 202,
+   "approx": false
+  },
   {
    "code": "cj0gzcqn86qh",
    "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
