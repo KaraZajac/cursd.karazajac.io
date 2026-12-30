@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-30T06:54:57Z",
+ "collected": "2026-12-30T19:46:21Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -21,11 +21,11 @@
   },
   {
    "code": "9mcs9dqmbbg4",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
    "impact": "minor",
    "start": "2026-12-29T19:08Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-30T14:42Z",
+   "minutes": 1174,
    "approx": false
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "code": "xdm09gdz2xhz",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
    "start": "2026-12-24T12:48Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-30T14:09Z",
+   "minutes": 8721,
    "approx": false
   },
   {
@@ -444,7 +444,7 @@
   },
   {
    "code": "g546y8dlg4rl",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "start": "2026-12-14T15:34Z",
    "end": null,

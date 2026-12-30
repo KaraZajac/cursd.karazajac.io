@@ -7,9 +7,18 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-30T06:54:58Z",
+ "collected": "2026-12-30T19:46:21Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "flyzbt0hwzjd",
+   "title": "Edge Delivery issues related to Edge Workers",
+   "impact": "minor",
+   "start": "2026-12-30T15:10Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "5zflypv03v29",
    "title": "Issues with security configuration activations",

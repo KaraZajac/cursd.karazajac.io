@@ -7,9 +7,18 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-24T14:42:44Z",
+ "collected": "2026-12-30T19:46:20Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "2cybvqg9d47d",
+   "title": "Delays in Actions runner group updates",
+   "impact": "minor",
+   "start": "2026-12-30T12:13Z",
+   "end": "2026-12-30T16:21Z",
+   "minutes": 248,
+   "approx": false
+  },
   {
    "code": "m2td10j57zfm",
    "title": "Missing Code Scanning/Quality runs on some PRs",
