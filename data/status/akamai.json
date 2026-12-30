@@ -7,7 +7,7 @@
  "page_created": "2020-10-26",
  "since": "2020-10-26",
  "first_incident": "2021-10-04",
- "collected": "2026-12-29T07:29:41Z",
+ "collected": "2026-12-30T06:54:58Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Issues with security configuration activations",
    "impact": "minor",
    "start": "2026-12-29T06:50Z",
-   "end": null,
-   "minutes": null,
+   "end": "2026-12-30T00:11Z",
+   "minutes": 1041,
    "approx": false
   },
   {
