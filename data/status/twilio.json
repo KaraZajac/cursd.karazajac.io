@@ -7,9 +7,18 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2026-12-30T19:46:21Z",
+ "collected": "2026-12-31T06:57:22Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "f5jm7zs90s6j",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+   "impact": "minor",
+   "start": "2026-12-31T06:36Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "nd5pd14rm62q",
    "title": "SMS Delivery Delays from Twilio to GTA United States",

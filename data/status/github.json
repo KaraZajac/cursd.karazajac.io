@@ -7,9 +7,18 @@
  "page_created": "2017-01-31",
  "since": "2017-01-31",
  "first_incident": "2016-09-02",
- "collected": "2026-12-30T19:46:20Z",
+ "collected": "2026-12-31T06:57:19Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "7tc25rmr251l",
+   "title": "Run start delays for Actions runners",
+   "impact": "minor",
+   "start": "2026-12-30T20:05Z",
+   "end": "2026-12-31T00:19Z",
+   "minutes": 254,
+   "approx": false
+  },
   {
    "code": "2cybvqg9d47d",
    "title": "Delays in Actions runner group updates",
