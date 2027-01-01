@@ -6,6 +6,21 @@
  "tracking_since": "2026-11-17",
  "records": [
   {
+   "key": "1000006063-1798732800000",
+   "start": "2026-12-31T16:00Z",
+   "end": "2026-12-31T17:15Z",
+   "severity": "Outage",
+   "impact": "Some users were affected",
+   "service": "Subscription Purchase",
+   "services": [
+    "Subscription Purchase"
+   ],
+   "title": "This service may have been slow or unavailable.",
+   "url": "https://www.apple.com/support/systemstatus/",
+   "status": "resolved",
+   "first_seen": "2027-01-01T07:21:23Z"
+  },
+  {
    "key": "2000005843-1796837280000",
    "start": "2026-12-09T17:28Z",
    "end": "2026-12-09T18:20Z",

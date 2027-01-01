@@ -7,9 +7,18 @@
  "page_created": "2015-01-26",
  "since": "2016-01-01",
  "first_incident": "2016-02-23",
- "collected": "2026-12-29T07:29:37Z",
+ "collected": "2027-01-01T07:21:25Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "cmm3t5xk04ln",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+   "impact": "minor",
+   "start": "2027-01-01T04:39Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "xz2dbg05ksc4",
    "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",

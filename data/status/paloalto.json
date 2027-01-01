@@ -7,9 +7,18 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2026-12-21T22:18:34Z",
+ "collected": "2027-01-01T07:21:28Z",
  "pages_read": 2,
  "incidents": [
+  {
+   "code": "c80ktzfk2n17",
+   "title": "Legacy Protect AI Recon and Protect AI Guardian Outage",
+   "impact": "critical",
+   "start": "2026-12-31T23:59Z",
+   "end": null,
+   "minutes": null,
+   "approx": false
+  },
   {
    "code": "vl966fd880b7",
    "title": "Cortex XDR, Cortex XSIAM, Cortex XSOAR 8, and Cortex Cloud in the US Government region are currently experiencing degraded availability affecting login access",

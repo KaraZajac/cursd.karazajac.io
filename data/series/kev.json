@@ -4,7 +4,7 @@
  "unit": "vulnerabilities per month",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "note": "Vulnerabilities CISA added to its Known Exploited Vulnerabilities catalog each month (catalog started 2021-11; the first months include a backlog). \"ransomware\" counts those CISA marks as known to be used in ransomware campaigns.",
- "partial_month": "2026-12",
+ "partial_month": "2027-01",
  "values": [
   {
    "period": "2021-11",
@@ -315,6 +315,11 @@
    "period": "2026-12",
    "value": 73,
    "ransomware": 1
+  },
+  {
+   "period": "2027-01",
+   "value": 0,
+   "ransomware": 0
   }
  ]
 }
