@@ -7,7 +7,7 @@
  "page_created": "2014-12-03",
  "since": "2016-01-01",
  "first_incident": "2016-01-01",
- "collected": "2027-01-01T20:10:58Z",
+ "collected": "2027-01-02T06:52:20Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -60,8 +60,8 @@
    "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates",
    "impact": "minor",
    "start": "2026-12-31T06:36Z",
-   "end": null,
-   "minutes": null,
+   "end": "2027-01-01T20:54Z",
+   "minutes": 2298,
    "approx": false
   },
   {

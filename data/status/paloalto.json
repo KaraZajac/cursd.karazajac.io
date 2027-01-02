@@ -7,7 +7,7 @@
  "page_created": "2017-09-18",
  "since": "2017-09-18",
  "first_incident": "2018-03-29",
- "collected": "2027-01-01T07:21:28Z",
+ "collected": "2027-01-02T06:52:22Z",
  "pages_read": 2,
  "incidents": [
   {
@@ -15,8 +15,8 @@
    "title": "Legacy Protect AI Recon and Protect AI Guardian Outage",
    "impact": "critical",
    "start": "2026-12-31T23:59Z",
-   "end": null,
-   "minutes": null,
+   "end": "2027-01-02T04:05Z",
+   "minutes": 1686,
    "approx": false
   },
   {
